@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "updated": "2026-11-29",
-  "commit": "49afc99",
+  "commit": "e22189a",
   "release": "0.4.9",
   "mods": [
     {
@@ -24846,26 +24846,48 @@
       "build": "development build 2026-11-27 (4233931)"
     },
     {
-      "id": "chat-heads",
+      "id": "item-highlighter",
       "layer": "dev",
-      "modrinth": "chat-heads",
-      "scanId": "chat-heads",
-      "name": "Chat Heads",
-      "version": "1.3.2",
+      "modrinth": "item-highlighter",
+      "scanId": "item-highlighter",
+      "name": "Item Highlighter",
+      "version": "1.2.3",
       "status": "works",
-      "works": "The sender's head is drawn beside each chat message.",
+      "works": "Marks newly picked-up items in their slots (the hotbar and inventories) until looked at.",
       "note": "From Modrinth, unchanged",
-      "url": "https://modrinth.com/mod/chat-heads",
+      "url": "https://modrinth.com/mod/item-highlighter",
       "checked": {
         "kiln": "main",
-        "commit": "ce921e1c49ec4c37c9d6863a85f57af685644180",
+        "commit": "5d92a6dc8b61423b479f8da53fadb17155086d76",
         "date": "2026-11-28",
         "horizon": "Nightly 2026-11-04 · 3fb4c31",
         "by": "kiln/proof.py on the Linux PC"
       },
       "statusLabel": "Works",
       "statusMeaning": "Tried in the game with Kiln.",
-      "build": "development build 2026-11-28 (ce921e1)"
+      "build": "development build 2026-11-28 (5d92a6d)"
+    },
+    {
+      "id": "worldedit",
+      "layer": "dev",
+      "modrinth": "worldedit",
+      "scanId": "worldedit",
+      "name": "WorldEdit",
+      "version": "7.4.6",
+      "status": "works",
+      "works": "WorldEdit's commands without slashes edit the blocks around the player (/replacenear here); the //-commands and the wand are not there yet.",
+      "note": "From Modrinth, unchanged",
+      "url": "https://modrinth.com/mod/worldedit",
+      "checked": {
+        "kiln": "main",
+        "commit": "ce8ff48e5a690f840c44907d526b75774806655a",
+        "date": "2026-11-27",
+        "horizon": "Nightly 2026-11-04 · 3fb4c31",
+        "by": "kiln/proof.py on the Linux PC"
+      },
+      "statusLabel": "Works",
+      "statusMeaning": "Tried in the game with Kiln.",
+      "build": "development build 2026-11-27 (ce8ff48)"
     },
     {
       "id": "better-archeology",
@@ -24932,72 +24954,6 @@
       "statusLabel": "Works",
       "statusMeaning": "Tried in the game with Kiln.",
       "build": "development build 2026-11-28 (59c6c4f)"
-    },
-    {
-      "id": "xaeros-minimap",
-      "layer": "dev",
-      "modrinth": "xaeros-minimap",
-      "scanId": "xaeros-minimap",
-      "name": "Xaero's Minimap",
-      "version": "fabric-26.3-26.6.2",
-      "status": "works",
-      "works": "A minimap in a corner of the screen, placed, sized and zoomed by its own settings.",
-      "note": "From Modrinth, unchanged",
-      "url": "https://modrinth.com/mod/xaeros-minimap",
-      "checked": {
-        "kiln": "main",
-        "commit": "0964d6714fbaee0d19f1ab0b8d515dd927d2cfa1",
-        "date": "2026-11-28",
-        "horizon": "Nightly 2026-11-04 · 3fb4c31",
-        "by": "kiln/proof.py on the Linux PC"
-      },
-      "statusLabel": "Works",
-      "statusMeaning": "Tried in the game with Kiln.",
-      "build": "development build 2026-11-28 (0964d67)"
-    },
-    {
-      "id": "item-highlighter",
-      "layer": "dev",
-      "modrinth": "item-highlighter",
-      "scanId": "item-highlighter",
-      "name": "Item Highlighter",
-      "version": "1.2.3",
-      "status": "works",
-      "works": "Marks newly picked-up items in their slots (the hotbar and inventories) until looked at.",
-      "note": "From Modrinth, unchanged",
-      "url": "https://modrinth.com/mod/item-highlighter",
-      "checked": {
-        "kiln": "main",
-        "commit": "5d92a6dc8b61423b479f8da53fadb17155086d76",
-        "date": "2026-11-28",
-        "horizon": "Nightly 2026-11-04 · 3fb4c31",
-        "by": "kiln/proof.py on the Linux PC"
-      },
-      "statusLabel": "Works",
-      "statusMeaning": "Tried in the game with Kiln.",
-      "build": "development build 2026-11-28 (5d92a6d)"
-    },
-    {
-      "id": "worldedit",
-      "layer": "dev",
-      "modrinth": "worldedit",
-      "scanId": "worldedit",
-      "name": "WorldEdit",
-      "version": "7.4.6",
-      "status": "works",
-      "works": "WorldEdit's commands without slashes edit the blocks around the player (/replacenear here); the //-commands and the wand are not there yet.",
-      "note": "From Modrinth, unchanged",
-      "url": "https://modrinth.com/mod/worldedit",
-      "checked": {
-        "kiln": "main",
-        "commit": "ce8ff48e5a690f840c44907d526b75774806655a",
-        "date": "2026-11-27",
-        "horizon": "Nightly 2026-11-04 · 3fb4c31",
-        "by": "kiln/proof.py on the Linux PC"
-      },
-      "statusLabel": "Works",
-      "statusMeaning": "Tried in the game with Kiln.",
-      "build": "development build 2026-11-27 (ce8ff48)"
     },
     {
       "id": "justenoughresources",
@@ -25108,6 +25064,138 @@
       "statusLabel": "Works",
       "statusMeaning": "Tried in the game with Kiln.",
       "build": "development build 2026-11-28 (59c6c4f)"
+    },
+    {
+      "id": "advancement-plaques",
+      "layer": "dev",
+      "modrinth": "advancement-plaques",
+      "scanId": "advancement-plaques",
+      "name": "Advancement Plaques",
+      "version": "1.7.3",
+      "status": "works",
+      "works": "An advancement earned shows as a plaque at the top of the screen, with its title and name (partial: no item icon in the plaque, and the game's own toast still shows).",
+      "note": "From Modrinth, unchanged",
+      "url": "https://modrinth.com/mod/advancement-plaques",
+      "checked": {
+        "kiln": "main",
+        "commit": "2d858666c03170f118cc55fbc24f3a72738333d8",
+        "date": "2026-11-28",
+        "horizon": "Nightly 2026-11-04 · 3fb4c31",
+        "by": "kiln/proof.py on the Linux PC"
+      },
+      "statusLabel": "Works",
+      "statusMeaning": "Tried in the game with Kiln.",
+      "build": "development build 2026-11-28 (2d85866)"
+    },
+    {
+      "id": "waystones",
+      "layer": "dev",
+      "modrinth": "waystones",
+      "scanId": "waystones",
+      "name": "Waystones",
+      "version": "26.3.0.3",
+      "status": "works",
+      "works": "Waystones you place and activate; using one opens its destination screen.",
+      "note": "From Modrinth, unchanged",
+      "url": "https://modrinth.com/mod/waystones",
+      "checked": {
+        "kiln": "main",
+        "commit": "9822443036ccaa16a33aa7ffb1d97d34dd98dcc2",
+        "date": "2026-11-27",
+        "horizon": "Nightly 2026-11-04 · 3fb4c31",
+        "by": "kiln/proof.py on the Linux PC"
+      },
+      "statusLabel": "Works",
+      "statusMeaning": "Tried in the game with Kiln.",
+      "build": "development build 2026-11-27 (9822443)"
+    },
+    {
+      "id": "swg-simple-waystones-groups",
+      "layer": "dev",
+      "modrinth": "swg-simple-waystones-groups",
+      "scanId": "swg-simple-waystones-groups",
+      "name": "[SWG] Simple Waystones Groups",
+      "version": "26.3.0.1-1",
+      "status": "works",
+      "works": "Server groups for Waystones: /swg makes, colours and lists them, and the destination screen gets its group buttons.",
+      "note": "From Modrinth, unchanged",
+      "url": "https://modrinth.com/mod/swg-simple-waystones-groups",
+      "checked": {
+        "kiln": "main",
+        "commit": "6a064bb3062ab188cbc057170a93ef68ef732b9a",
+        "date": "2026-11-27",
+        "horizon": "Nightly 2026-11-04 · 3fb4c31",
+        "by": "kiln/proof.py on the Linux PC"
+      },
+      "statusLabel": "Works",
+      "statusMeaning": "Tried in the game with Kiln.",
+      "build": "development build 2026-11-27 (6a064bb)"
+    },
+    {
+      "id": "fps-reducer",
+      "layer": "dev",
+      "modrinth": "fps-reducer",
+      "scanId": "fps-reducer",
+      "name": "FPS Reducer",
+      "version": "26.3-2.18",
+      "status": "works",
+      "works": "Its FPS and CPU counter shows on the HUD; lowering the frame rate while idle is the game's own (Horizon's) and is not done.",
+      "note": "From Modrinth, unchanged",
+      "url": "https://modrinth.com/mod/fps-reducer",
+      "checked": {
+        "kiln": "main",
+        "commit": "e4591bef1b6bc791b9a280625f1d0dad54eb613c",
+        "date": "2026-11-28",
+        "horizon": "Nightly 2026-11-04 · 3fb4c31",
+        "by": "kiln/proof.py on the Linux PC"
+      },
+      "statusLabel": "Works",
+      "statusMeaning": "Tried in the game with Kiln.",
+      "build": "development build 2026-11-28 (e4591be)"
+    },
+    {
+      "id": "freecam",
+      "layer": "dev",
+      "modrinth": "freecam",
+      "scanId": "freecam",
+      "name": "Freecam",
+      "version": "1.5.1",
+      "status": "works",
+      "works": "Its Toggle Freecam key switches free camera mode on and off and says so; the camera itself does not leave the player (it is the game's own, Horizon's).",
+      "note": "From Modrinth, unchanged",
+      "url": "https://modrinth.com/mod/freecam",
+      "checked": {
+        "kiln": "main",
+        "commit": "fc861439d2f982ffa3a034f7c7f127c2872b75fe",
+        "date": "2026-11-28",
+        "horizon": "Nightly 2026-11-04 · 3fb4c31",
+        "by": "kiln/proof.py on the Linux PC"
+      },
+      "statusLabel": "Works",
+      "statusMeaning": "Tried in the game with Kiln.",
+      "build": "development build 2026-11-28 (fc86143)"
+    },
+    {
+      "id": "coolrain",
+      "layer": "dev",
+      "modrinth": "coolrain",
+      "scanId": "coolrain",
+      "name": "CoolRain",
+      "version": "1.4.0-26.3",
+      "status": "works",
+      "works": "Rain plays CoolRain's own sounds for the surface it falls on (metal heard in the try), with its wind and rolling thunder.",
+      "note": "From Modrinth, unchanged",
+      "url": "https://modrinth.com/mod/coolrain",
+      "checked": {
+        "kiln": "main",
+        "commit": "29281e0d21d76f00c6e9fff1d1936d90f8bfc586",
+        "date": "2026-11-27",
+        "horizon": "Nightly 2026-11-04 · 3fb4c31",
+        "by": "kiln/proof.py on the Linux PC"
+      },
+      "statusLabel": "Works",
+      "statusMeaning": "Tried in the game with Kiln.",
+      "build": "development build 2026-11-27 (29281e0)"
     },
     {
       "id": "glasscarpet",
@@ -26320,116 +26408,6 @@
       "build": "development build 2026-11-28 (7a4953e)"
     },
     {
-      "id": "fps-reducer",
-      "layer": "dev",
-      "modrinth": "fps-reducer",
-      "scanId": "fps-reducer",
-      "name": "FPS Reducer",
-      "version": "26.3-2.18",
-      "status": "works",
-      "works": "Its FPS and CPU counter shows on the HUD; lowering the frame rate while idle is the game's own (Horizon's) and is not done.",
-      "note": "From Modrinth, unchanged",
-      "url": "https://modrinth.com/mod/fps-reducer",
-      "checked": {
-        "kiln": "main",
-        "commit": "e4591bef1b6bc791b9a280625f1d0dad54eb613c",
-        "date": "2026-11-28",
-        "horizon": "Nightly 2026-11-04 · 3fb4c31",
-        "by": "kiln/proof.py on the Linux PC"
-      },
-      "statusLabel": "Works",
-      "statusMeaning": "Tried in the game with Kiln.",
-      "build": "development build 2026-11-28 (e4591be)"
-    },
-    {
-      "id": "freecam",
-      "layer": "dev",
-      "modrinth": "freecam",
-      "scanId": "freecam",
-      "name": "Freecam",
-      "version": "1.5.1",
-      "status": "works",
-      "works": "Its Toggle Freecam key switches free camera mode on and off and says so; the camera itself does not leave the player (it is the game's own, Horizon's).",
-      "note": "From Modrinth, unchanged",
-      "url": "https://modrinth.com/mod/freecam",
-      "checked": {
-        "kiln": "main",
-        "commit": "fc861439d2f982ffa3a034f7c7f127c2872b75fe",
-        "date": "2026-11-28",
-        "horizon": "Nightly 2026-11-04 · 3fb4c31",
-        "by": "kiln/proof.py on the Linux PC"
-      },
-      "statusLabel": "Works",
-      "statusMeaning": "Tried in the game with Kiln.",
-      "build": "development build 2026-11-28 (fc86143)"
-    },
-    {
-      "id": "coolrain",
-      "layer": "dev",
-      "modrinth": "coolrain",
-      "scanId": "coolrain",
-      "name": "CoolRain",
-      "version": "1.4.0-26.3",
-      "status": "works",
-      "works": "Rain plays CoolRain's own sounds for the surface it falls on (metal heard in the try), with its wind and rolling thunder.",
-      "note": "From Modrinth, unchanged",
-      "url": "https://modrinth.com/mod/coolrain",
-      "checked": {
-        "kiln": "main",
-        "commit": "29281e0d21d76f00c6e9fff1d1936d90f8bfc586",
-        "date": "2026-11-27",
-        "horizon": "Nightly 2026-11-04 · 3fb4c31",
-        "by": "kiln/proof.py on the Linux PC"
-      },
-      "statusLabel": "Works",
-      "statusMeaning": "Tried in the game with Kiln.",
-      "build": "development build 2026-11-27 (29281e0)"
-    },
-    {
-      "id": "waystones",
-      "layer": "dev",
-      "modrinth": "waystones",
-      "scanId": "waystones",
-      "name": "Waystones",
-      "version": "26.3.0.3",
-      "status": "works",
-      "works": "Waystones you place and activate; using one opens its destination screen.",
-      "note": "From Modrinth, unchanged",
-      "url": "https://modrinth.com/mod/waystones",
-      "checked": {
-        "kiln": "main",
-        "commit": "9822443036ccaa16a33aa7ffb1d97d34dd98dcc2",
-        "date": "2026-11-27",
-        "horizon": "Nightly 2026-11-04 · 3fb4c31",
-        "by": "kiln/proof.py on the Linux PC"
-      },
-      "statusLabel": "Works",
-      "statusMeaning": "Tried in the game with Kiln.",
-      "build": "development build 2026-11-27 (9822443)"
-    },
-    {
-      "id": "swg-simple-waystones-groups",
-      "layer": "dev",
-      "modrinth": "swg-simple-waystones-groups",
-      "scanId": "swg-simple-waystones-groups",
-      "name": "[SWG] Simple Waystones Groups",
-      "version": "26.3.0.1-1",
-      "status": "works",
-      "works": "Server groups for Waystones: /swg makes, colours and lists them, and the destination screen gets its group buttons.",
-      "note": "From Modrinth, unchanged",
-      "url": "https://modrinth.com/mod/swg-simple-waystones-groups",
-      "checked": {
-        "kiln": "main",
-        "commit": "6a064bb3062ab188cbc057170a93ef68ef732b9a",
-        "date": "2026-11-27",
-        "horizon": "Nightly 2026-11-04 · 3fb4c31",
-        "by": "kiln/proof.py on the Linux PC"
-      },
-      "statusLabel": "Works",
-      "statusMeaning": "Tried in the game with Kiln.",
-      "build": "development build 2026-11-27 (6a064bb)"
-    },
-    {
       "id": "just-zoom",
       "layer": "dev",
       "modrinth": "just-zoom",
@@ -26494,6 +26472,50 @@
       "statusLabel": "Works",
       "statusMeaning": "Tried in the game with Kiln.",
       "build": "development build 2026-11-28 (d1e1d5f)"
+    },
+    {
+      "id": "chat-heads",
+      "layer": "dev",
+      "modrinth": "chat-heads",
+      "scanId": "chat-heads",
+      "name": "Chat Heads",
+      "version": "1.3.2",
+      "status": "works",
+      "works": "The sender's head is drawn beside each chat message.",
+      "note": "From Modrinth, unchanged",
+      "url": "https://modrinth.com/mod/chat-heads",
+      "checked": {
+        "kiln": "main",
+        "commit": "ce921e1c49ec4c37c9d6863a85f57af685644180",
+        "date": "2026-11-28",
+        "horizon": "Nightly 2026-11-04 · 3fb4c31",
+        "by": "kiln/proof.py on the Linux PC"
+      },
+      "statusLabel": "Works",
+      "statusMeaning": "Tried in the game with Kiln.",
+      "build": "development build 2026-11-28 (ce921e1)"
+    },
+    {
+      "id": "xaeros-minimap",
+      "layer": "dev",
+      "modrinth": "xaeros-minimap",
+      "scanId": "xaeros-minimap",
+      "name": "Xaero's Minimap",
+      "version": "fabric-26.3-26.6.2",
+      "status": "works",
+      "works": "A minimap in a corner of the screen, placed, sized and zoomed by its own settings.",
+      "note": "From Modrinth, unchanged",
+      "url": "https://modrinth.com/mod/xaeros-minimap",
+      "checked": {
+        "kiln": "main",
+        "commit": "0964d6714fbaee0d19f1ab0b8d515dd927d2cfa1",
+        "date": "2026-11-28",
+        "horizon": "Nightly 2026-11-04 · 3fb4c31",
+        "by": "kiln/proof.py on the Linux PC"
+      },
+      "statusLabel": "Works",
+      "statusMeaning": "Tried in the game with Kiln.",
+      "build": "development build 2026-11-28 (0964d67)"
     }
   ]
 }
