@@ -21,8 +21,6 @@
   "MultiLineEditBox.setValue()",
   "ClientBundleTooltip.<init>()",
   "HeadedModel.translateToHead()",
-  "RenderPipelines.ENTITY_SOLID_GLINT",
-  "RenderPipelines.GLINT",
   "BlockEntityRenderer.shouldRender()",
   "ArmedEntityRenderState.leftHandItemStack",
   "ArmedEntityRenderState.rightHandItemStack",
@@ -33,10 +31,7 @@
   "HumanoidRenderState.rightHandItemStack",
   "LivingEntityRenderState.getData()",
   "LivingEntityRenderState.setData()",
-  "ItemFeatureRenderer.ENCHANTED_GLINT_ITEM",
   "TextureTransform.ENTITY_GLINT_TEXTURING",
-  "LightmapRenderState.needsUpdate",
-  "LightmapRenderState.nightVisionEffectIntensity",
   "FontDescription.DEFAULT",
   "EntityDataSerializers.QUATERNION",
   "ServerLevel.noBlockCollision()",
@@ -50,14 +45,19 @@
   "Display.ItemDisplay.setBrightnessOverride()",
   "Display.ItemDisplay.setItemStack()",
   "Display.ItemDisplay.setItemTransform()",
+  "Display.ItemDisplay.setPosRotInterpolationDuration()",
+  "Display.TextDisplay.setBackgroundColor()",
+  "Display.TextDisplay.setBillboardConstraints()",
+  "Display.TextDisplay.setBrightnessOverride()",
+  "Display.TextDisplay.setTextOpacity()",
   "and 22 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "tcad-26.3-1.3.2.jar",
   "published": "2026-11-09"
  },
@@ -95,5 +95,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; generates in the world"
  },
- "lacks": 69
+ "lacks": 64
 }

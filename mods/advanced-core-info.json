@@ -13,8 +13,6 @@
   "com.mojang.math.Divisor",
   "net.minecraft.util.valueproviders.ClampedInt",
   "net.minecraft.util.valueproviders.ClampedNormalFloat",
-  "FriendlyByteBuf.readNullable()",
-  "FriendlyByteBuf.writeNullable()",
   "WeightedListInt.distribution",
   "MobSpawnSettings.getMobSpawnCost()"
  ],
@@ -22,8 +20,8 @@
  "evidence": "",
  "library": true,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "AdvancedCoreInfo-fabric-26.3-1.6.0.jar",
   "published": "2026-11-25"
  },
@@ -47,5 +45,5 @@
   "class": "partial",
   "why": "runs threads of its own"
  },
- "lacks": 7
+ "lacks": 5
 }

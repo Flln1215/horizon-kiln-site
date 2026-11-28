@@ -11,15 +11,12 @@
  "needs": [
   "an access widener",
   "Mixin: 51 points inside the game's methods",
-  "com.mojang.blaze3d.audio.SoundBuffer",
   "com.mojang.text2speech.Narrator",
   "com.mojang.text2speech.Narrator.InitializeException",
   "com.mojang.text2speech.NarratorLinux",
   "com.mojang.text2speech.OperatingSystem",
   "net.minecraft.client.gui.font.providers.UnihexProvider.ByteContents",
   "net.minecraft.client.gui.font.providers.UnihexProvider.ShortContents",
-  "net.minecraft.client.renderer.texture.Stitcher.SpriteLoader",
-  "net.minecraft.client.renderer.texture.StitcherException",
   "net.minecraft.client.telemetry.ClientTelemetryManager",
   "net.minecraft.world.level.chunk.status.ChunkStatusTasks",
   "org.lwjgl.stb.STBRPContext",
@@ -28,20 +25,15 @@
   "org.lwjgl.stb.STBRPRect",
   "org.lwjgl.stb.STBRPRect.Buffer",
   "org.lwjgl.stb.STBRectPack",
-  "GlyphProvider.getGlyph()",
   "ClientChunkCache.storage",
-  "ClientItem.withRegistrySwapper()",
-  "ModelDiscovery.addSpecialModel()",
-  "ModelDiscovery.resolve()",
-  "ItemModelGenerator.GENERATED_ITEM_MODEL_ID",
   "ChunkMap.visibleChunkMap"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "modernfix-5.27.20-build.2.jar",
   "published": "2026-09-25"
  },
@@ -74,5 +66,5 @@
   "class": "restart",
   "why": "@overwrite and @redirect and @wrap-method and @wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 24
+ "lacks": 16
 }

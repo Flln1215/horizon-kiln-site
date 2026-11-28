@@ -19,17 +19,16 @@
   "DataComponentExactPredicate.expect()",
   "PlacementUtils.register()",
   "BlockTags.HEIGHT_SPECIFIC_ORE_REPLACEABLES",
-  "FurnaceMenu.<init>()",
   "RuleTest.allOf()",
   "RuleTest.anyOf()",
   "RuleTest.not()"
  ],
- "roadmap": "Code next to data (0.3), Machines (0.4), Mixin (0.5)",
+ "roadmap": "Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "simpleores-2.2.6-26.3-fabric.jar",
   "published": "2026-11-19"
  },
@@ -65,5 +64,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); runs threads of its own; generates in the world"
  },
- "lacks": 12
+ "lacks": 11
 }

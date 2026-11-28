@@ -11,17 +11,14 @@
  "needs": [
   "an access widener",
   "Mixin: 1 point inside the game's methods",
-  "SubmitNodeCollector.submitModelPart()",
-  "FirstPersonHandsAndItemsRenderState.mainHandRenderState",
-  "FirstPersonHandsAndItemsRenderState.offHandRenderState",
-  "PlayerRenderState.avatarRenderState"
+  "SubmitNodeCollector.submitModelPart()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "fp_pal-1.1.1-fabric+26.3.jar",
   "published": "2026-10-26"
  },
@@ -56,5 +53,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 4
+ "lacks": 1
 }

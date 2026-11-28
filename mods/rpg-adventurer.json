@@ -1,7 +1,7 @@
 {
  "id": "rpg-adventurer",
  "name": "RPG Adventurer",
- "version": "0.4.2",
+ "version": "0.4.3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -13,12 +13,7 @@
   "Mixin: 35 points inside the game's methods",
   "net.fabricmc.fabric.api.event.client.player.ClientPlayerBlockBreakEvents",
   "net.fabricmc.fabric.api.event.client.player.ClientPlayerBlockBreakEvents.After",
-  "net.minecraft.client.model.object.armorstand.ArmorStandArmorModel",
-  "net.minecraft.client.particle.FlameParticle",
-  "net.minecraft.client.particle.FlameParticle.Provider",
   "net.minecraft.client.renderer.ScreenEffectRenderer",
-  "net.minecraft.client.renderer.blockentity.AbstractEndPortalRenderer",
-  "net.minecraft.client.renderer.state.level.ParticlesRenderState",
   "net.minecraft.world.entity.SteppedInterpolationHandler",
   "net.minecraft.world.entity.animal.wolf.WolfSoundVariants.SoundSet",
   "net.minecraft.world.inventory.GrindstoneMenu.2",
@@ -29,18 +24,16 @@
   "BiomeSelectors.excludeByKey()",
   "AbstractContainerScreen.getTooltipFromContainerItem()",
   "AbstractFurnaceScreen.<init>()",
-  "ModelLayers.PLAYER_ARMOR",
-  "ModelLayers.PLAYER_SLIM",
-  "ModelLayers.PLAYER_SLIM_ARMOR",
   "ModelLayers.SHIELD",
+  "ArmorStandArmorModel.setupAnim()",
   "LocalPlayer.cannotAttackWithItem()",
   "MultiblockChestResources.map()",
   "MultiblockChestResources.select()",
   "RenderPipelines.LIGHTNING_SNIPPET",
   "Sheets.SHIELD_MAPPER",
+  "AbstractEndPortalRenderer.END_SKY_LOCATION",
   "ChestRenderer.LAYERS",
   "ChestRenderer.xmasTextures()",
-  "ArmorModelSet.bake()",
   "CreeperRenderer.extractRenderState()",
   "ItemFrameRenderer.extractRenderState()",
   "ItemFrameRenderer.getBlockLightLevel()",
@@ -51,16 +44,23 @@
   "SpinAttackEffectLayer.TEXTURE",
   "ArmedEntityRenderState.extractArmedEntityRenderState()",
   "ArmorStandRenderState.isMarker",
-  "and 34 more"
+  "ArmorStandRenderState.isSmall",
+  "ArmorStandRenderState.showArms",
+  "ArmorStandRenderState.showBasePlate",
+  "ArmorStandRenderState.wiggle",
+  "HumanoidRenderState.addGeckolibData()",
+  "HumanoidRenderState.getGeckolibData()",
+  "HumanoidRenderState.hasGeckolibData()",
+  "and 29 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
-  "file": "RPG_Adventurer-fabric-26.3-0.4.2-beta.jar",
-  "published": "2026-11-26"
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "file": "RPG_Adventurer-fabric-26.3-0.4.3-beta.jar",
+  "published": "2026-11-27"
  },
  "reports": {
   "works": 0,
@@ -70,8 +70,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -95,5 +95,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; generates in the world"
  },
- "lacks": 230
+ "lacks": 221
 }

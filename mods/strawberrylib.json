@@ -13,13 +13,6 @@
   "Mixin: 28 points inside the game's methods",
   "net.fabricmc.fabric.api.tag.convention.v2.ConventionalFluidTags",
   "net.minecraft.world.entity.animal.Bucketable",
-  "RenderPipelines.ARMOR_CUTOUT_NO_CULL_GLINT",
-  "RenderPipelines.ENTITY_SOLID_GLINT",
-  "RenderPipelines.GLINT",
-  "RenderPipelines.ITEM_CUTOUT_GLINT",
-  "RenderPipelines.ITEM_CUTOUT_GLINT_SPECIAL",
-  "RenderPipelines.ITEM_TRANSLUCENT_GLINT",
-  "RenderPipelines.ITEM_TRANSLUCENT_GLINT_SPECIAL",
   "RenderPipelines.OIT_ITEM_GLINT",
   "RenderPipelines.OIT_ITEM_GLINT_SPECIAL",
   "AvatarRenderState.getData()",
@@ -27,8 +20,6 @@
   "ThrownTridentRenderState.getData()",
   "ThrownTridentRenderState.setData()",
   "ItemStackRenderState.setData()",
-  "RenderTypes.patternedShieldGlint()",
-  "TextureTransform.ARMOR_ENTITY_GLINT_TEXTURING",
   "TextureTransform.ENTITY_GLINT_TEXTURING",
   "TextureTransform.GLINT_TEXTURING",
   "EntityEquipment.dropAll()",
@@ -50,8 +41,8 @@
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "strawberrylib-fabric-26.3-r1.jar",
   "published": "2026-09-16"
  },
@@ -85,5 +76,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels"
  },
- "lacks": 34
+ "lacks": 25
 }

@@ -13,16 +13,10 @@
   "Mixin: 1 point inside the game's methods",
   "net.minecraft.client.particle.EndRodParticle",
   "net.minecraft.client.particle.EndRodParticle.Provider",
-  "net.minecraft.client.particle.FlameParticle",
-  "net.minecraft.client.particle.FlameParticle.Provider",
   "net.minecraft.client.particle.WhiteAshParticle",
   "net.minecraft.client.particle.WhiteAshParticle.Provider",
   "net.minecraft.client.renderer.blockentity.state.CampfireRenderState",
   "org.lwjgl.system.MemoryUtil",
-  "ByteBufferBuilder.build()",
-  "ByteBufferBuilder.reserve()",
-  "IndexType.least()",
-  "PrimitiveTopology.indexCount()",
   "Material.withForceTranslucent()",
   "VegetationPlacements.GRASS_BONEMEAL",
   "WorldGenRegion.getMaxY()",
@@ -38,9 +32,7 @@
   "Foods.ENCHANTED_GOLDEN_APPLE",
   "Foods.SWEET_BERRIES",
   "ItemStack.consumeAndReturn()",
-  "ItemStack.getCraftingRemainder()",
   "PlacementInfo.create()",
-  "Level.recipeAccess()",
   "NaturalSpawner.spawnMobsForChunkGeneration()",
   "GrowingPlantBodyBlock.BERRIES",
   "GrowingPlantBodyBlock.SHAPE",
@@ -51,14 +43,14 @@
   "ChunkGeneratorStructureState.createForNormal()",
   "NoiseBasedChunkGenerator.addDebugScreenInfo()",
   "NoiseBasedChunkGenerator.getOrigin()",
-  "and 3 more"
+  "WorldgenRandom.setDecorationSeed()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "Liroth_R_2.0_26.3.jar",
   "published": "2026-11-27"
  },
@@ -97,5 +89,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes; registers blocks, items or entities (they stay, inert); generates in the world"
  },
- "lacks": 43
+ "lacks": 33
 }

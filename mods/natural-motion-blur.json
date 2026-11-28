@@ -12,9 +12,6 @@
   "an access widener",
   "Mixin: 3 points inside the game's methods",
   "com.mojang.blaze3d.pipeline.MainTarget",
-  "com.mojang.renderpearl.backend.vulkan.VulkanBackend",
-  "com.mojang.renderpearl.backend.vulkan.VulkanConst",
-  "com.mojang.renderpearl.backend.vulkan.VulkanGpuTexture",
   "org.lwjgl.PointerBuffer",
   "org.lwjgl.opengl.EXTMemoryObject",
   "org.lwjgl.opengl.EXTMemoryObjectWin32",
@@ -51,14 +48,17 @@
   "org.lwjgl.vulkan.VkImageSubresourceRange",
   "org.lwjgl.vulkan.VkMemoryAllocateInfo",
   "org.lwjgl.vulkan.VkMemoryBarrier",
-  "and 32 more"
+  "org.lwjgl.vulkan.VkMemoryBarrier.Buffer",
+  "org.lwjgl.vulkan.VkMemoryDedicatedAllocateInfo",
+  "org.lwjgl.vulkan.VkMemoryGetWin32HandleInfoKHR",
+  "and 19 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "naturalmotionblur-1.4.5+mc26.3.jar",
   "published": "2026-09-28"
  },
@@ -92,5 +92,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes"
  },
- "lacks": 72
+ "lacks": 59
 }

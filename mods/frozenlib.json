@@ -16,8 +16,6 @@
   "net.minecraft.client.renderer.blockentity.PistonHeadRenderer",
   "net.minecraft.client.renderer.fog.environment.WaterFogEnvironment",
   "net.minecraft.client.renderer.state.gui.PanoramaRenderState",
-  "net.minecraft.client.renderer.state.level.CameraEntityRenderState",
-  "net.minecraft.client.renderer.state.level.ParticlesRenderState",
   "net.minecraft.client.renderer.state.level.WeatherRenderState",
   "net.minecraft.client.renderer.state.level.WorldBorderRenderState",
   "net.minecraft.client.resources.sounds.BubbleColumnAmbientSoundHandler",
@@ -51,14 +49,16 @@
   "Entity.frozenLib$addTouchingWaterLike()",
   "Entity.frozenLib$clearInWaterLikes()",
   "Entity.frozenLib$clearTouchingWaterLikes()",
-  "and 33 more"
+  "Entity.frozenLib$resetClipGroups()",
+  "Entity.frozenLib$setWaterReplacementParticlesFromBlock()",
+  "and 31 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "FrozenLib-3.0.3-mc26.3-fabric.jar",
   "published": "2026-10-09"
  },
@@ -94,5 +94,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; generates in the world"
  },
- "lacks": 73
+ "lacks": 71
 }

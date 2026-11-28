@@ -10,10 +10,8 @@
  "description": "Client-side Fabric mod for working on Minecraft core shaders, post shaders, post effects, and render pipelines without restarting the game or reloading the resource pack.",
  "needs": [
   "Mixin: 4 points inside the game's methods",
-  "com.mojang.renderpearl.backend.vulkan.VulkanConst",
   "com.mojang.renderpearl.backend.vulkan.VulkanRenderPass",
   "com.mojang.renderpearl.backend.vulkan.VulkanRenderPipeline",
-  "com.mojang.renderpearl.frontend.FrontendRenderPipeline",
   "com.mojang.renderpearl.frontend.shaders.PipelineBuilder",
   "com.mojang.renderpearl.frontend.shaders.SpvUtil",
   "net.minecraft.client.renderer.PostChainConfig.TargetInput",
@@ -24,8 +22,6 @@
   "org.lwjgl.vulkan.VK12",
   "org.lwjgl.vulkan.VkDescriptorSetLayoutBinding",
   "org.lwjgl.vulkan.VkWriteDescriptorSet",
-  "Std140Builder.intoBuffer()",
-  "Std140Builder.putVec4()",
   "RenderSystem.queueFencedTask()",
   "BindGroupLayout.flattenUniforms()",
   "ShaderType.byLocation()",
@@ -33,10 +29,8 @@
   "Minecraft.getShaderManager()",
   "Screenshot.grab()",
   "MultiLineEditBox.setValue()",
-  "GameRenderer.getAppliedPostEffects()",
   "GameRenderer.getRequestedPostEffects()",
   "LevelRenderer.hasRenderedAllSections()",
-  "MappableRingBuffer.currentBuffer()",
   "PostChainConfig.CODEC",
   "RenderPipelines.optionalPipelines()",
   "RenderPipelines.requiredPipelines()",
@@ -46,8 +40,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "coreshader-devtools-1.3.17.jar",
   "published": "2026-09-21"
  },
@@ -80,5 +74,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes; runs threads of its own"
  },
- "lacks": 31
+ "lacks": 25
 }

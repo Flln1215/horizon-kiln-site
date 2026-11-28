@@ -9,16 +9,10 @@
  "author": "L3_N0X",
  "description": "Halfbright allows Minecraft to be brighter without looking worse. The better alternative to Fullbright / Gamma Utils Mods.",
  "needs": [
-  "Std140Builder.intoBuffer()",
-  "Std140Builder.putVec3()",
-  "MappableRingBuffer.currentBuffer()",
-  "MappableRingBuffer.rotate()",
   "LightmapRenderState.blockFactor",
   "LightmapRenderState.blockLightTint",
   "LightmapRenderState.bossOverlayWorldDarkening",
-  "LightmapRenderState.needsUpdate",
   "LightmapRenderState.nightVisionColor",
-  "LightmapRenderState.nightVisionEffectIntensity",
   "LightmapRenderState.skyFactor",
   "LightmapRenderState.skyLightColor"
  ],
@@ -26,8 +20,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "halfbright-fabric-v1.1.5+26.3.jar",
   "published": "2026-10-02"
  },
@@ -61,5 +55,5 @@
   "class": "partial",
   "why": "runs threads of its own"
  },
- "lacks": 12
+ "lacks": 6
 }

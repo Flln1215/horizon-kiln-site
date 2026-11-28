@@ -9,16 +9,14 @@
  "author": "Leclowndu93150",
  "description": "Wakes aims to add simple wakes that fit the spirit of vanilla",
  "needs": [
-  "org.lwjgl.system.MemoryUtil",
-  "RenderPipelines.BEACON_BEAM_TRANSLUCENT",
-  "RenderPipelines.TRANSLUCENT_BLOCK"
+  "org.lwjgl.system.MemoryUtil"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "wakes-26.3-Fabric-1.4.1.jar",
   "published": "2026-09-22"
  },
@@ -52,5 +50,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert)"
  },
- "lacks": 3
+ "lacks": 1
 }

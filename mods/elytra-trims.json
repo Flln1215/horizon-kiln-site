@@ -11,15 +11,13 @@
  "needs": [
   "an access widener",
   "Mixin: 9 points inside the game's methods",
-  "net.minecraft.client.renderer.blockentity.TheEndPortalRenderer",
   "net.minecraft.client.renderer.entity.layers.EquipmentLayerRenderer.LayerTextureKey",
   "net.minecraft.client.renderer.item.properties.conditional.HasComponent",
-  "net.minecraft.client.renderer.item.properties.select.TrimMaterialProperty",
   "net.minecraft.client.renderer.texture.atlas.SpriteSources",
   "net.minecraft.client.renderer.texture.atlas.sources.PalettedPermutations",
   "ItemModelUtils.composite()",
+  "TheEndPortalRenderer.END_SKY_LOCATION",
   "EquipmentLayerRenderer.layerTextureLookup",
-  "PackResources.getRootResource()",
   "SmithingTemplateItem.getAdditionalSlotEmptyIcons()",
   "CustomData.set()"
  ],
@@ -27,8 +25,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "elytratrims-fabric-4.9.6+26.3.jar",
   "published": "2026-11-21"
  },
@@ -64,5 +62,5 @@
   "class": "partial",
   "why": "data pack files (recipes, loot, tags) stay"
  },
- "lacks": 11
+ "lacks": 9
 }

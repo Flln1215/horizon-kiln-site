@@ -17,7 +17,6 @@
   "net.minecraft.client.gui.render.pip.GuiSkinRenderer",
   "net.minecraft.client.renderer.CubeMap",
   "net.minecraft.client.renderer.Panorama",
-  "net.minecraft.client.renderer.chunk.ChunkSectionLayerGroup",
   "net.minecraft.client.renderer.state.gui.pip.GuiSkinRenderState",
   "org.lwjgl.PointerBuffer",
   "org.lwjgl.opengl.GL",
@@ -36,11 +35,9 @@
   "org.lwjgl.system.Pointer",
   "Options.hideSplashTexts()",
   "GuiGraphicsExtractor.skin()",
-  "ModelLayers.PLAYER_SLIM",
   "ElytraModel.createLayer()",
   "PlayerCapeModel.createCapeLayer()",
   "SubmitNodeCollector.submitModelPart()",
-  "ChunkSectionLayer.pipeline()",
   "RenderLayer.submit()",
   "ArmedEntityRenderState.leftHandItemStack",
   "ArmedEntityRenderState.rightHandItemStack",
@@ -52,8 +49,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "Quick Skin - Fabric - 26.3-5.0.2.jar",
   "published": "2026-11-24"
  },
@@ -86,5 +83,5 @@
   "class": "restart",
   "why": "@modify-args and @redirect into the game's classes"
  },
- "lacks": 36
+ "lacks": 33
 }

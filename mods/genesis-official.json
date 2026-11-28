@@ -28,7 +28,6 @@
   "AbstractCraftingMenu.getGridWidth()",
   "ResultContainer.setRecipeUsed()",
   "Item.Properties.requiredFeatures()",
-  "Level.recipeAccess()",
   "Block.boxes()",
   "LootTable.getRandomItems()",
   "TagEntry.expandTag()",
@@ -38,8 +37,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "genesis-1.9.1.jar",
   "published": "2026-10-09"
  },
@@ -78,5 +77,5 @@
   "class": "restart",
   "why": "@modify-args and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
  },
- "lacks": 22
+ "lacks": 21
 }

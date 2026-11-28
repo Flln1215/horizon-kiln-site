@@ -10,29 +10,18 @@
  "description": "A client-side mod that renders inventory & container screens as a 3D plane.",
  "needs": [
   "InputConstants.grabMouse()",
-  "InputConstants.releaseMouse()",
-  "RenderSystem.setGlobalSettingsUniform()",
   "Minecraft.getShaderManager()",
   "MouseHandler.resyncMousePosition()",
   "Options.invertMouseX()",
   "GuiRenderer.endFrame()",
-  "FirstPersonHandsAndItemsRenderer.submitHandsWithItems()",
-  "LevelTargetBundle.MAIN_TARGETS",
-  "Projection.setupPerspective()",
-  "WindowRenderState.guiScale",
-  "GuiRenderState.isHudHidden",
-  "CameraRenderState.depthFar",
-  "CameraRenderState.hudFov",
-  "PlayerRenderState.firstPersonHandsAndItems",
-  "PlayerRenderState.hasPlayer",
   "SDLMouse.SDL_GetWindowRelativeMouseMode()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2)",
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "spatial-gui-1.12.0-hotfix+26.3-fabric.jar",
   "published": "2026-11-22"
  },
@@ -49,5 +38,5 @@
   "class": "restart",
   "why": "@modify-args and @wrap-method and @wrap-operation into the game's classes"
  },
- "lacks": 17
+ "lacks": 6
 }

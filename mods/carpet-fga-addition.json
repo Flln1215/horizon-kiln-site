@@ -29,7 +29,6 @@
   "MapItem.update()",
   "RecipeManager.getSynchronizedItemProperties()",
   "RecipeManager.getSynchronizedStonecutterRecipes()",
-  "Level.recipeAccess()",
   "TrialSpawner.activeConfig()",
   "TrialSpawner.ejectReward()",
   "TrialSpawner.getTargetCooldownLength()",
@@ -49,8 +48,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "carpet-fga-addition-1.7.1-mc26.3.jar",
   "published": "2026-10-18"
  },
@@ -83,5 +82,5 @@
   "class": "partial",
   "why": "runs threads of its own; has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 35
+ "lacks": 34
 }

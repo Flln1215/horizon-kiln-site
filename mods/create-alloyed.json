@@ -14,15 +14,14 @@
   "Fox.setIsCrouching()",
   "Fox.setIsInterested()",
   "Fox.setSitting()",
-  "Fox.setSleeping()",
-  "ItemStack.getCraftingRemainder()"
+  "Fox.setSleeping()"
  ],
  "roadmap": "Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "alloyed-3.0.13+26.3-fabric.jar",
   "published": "2026-11-05"
  },
@@ -56,5 +55,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); data pack files (recipes, loot, tags) stay"
  },
- "lacks": 5
+ "lacks": 4
 }

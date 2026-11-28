@@ -9,7 +9,6 @@
  "author": "Aell_",
  "description": "Huge FIX. Every block lands in the exact state the schematic drew slabs, stairs, rails, double chests, levers. Wrong placements are skipped, tricky states are finished with a click.",
  "needs": [
-  "net.minecraft.client.renderer.chunk.VisGraph",
   "Screenshot.grab()",
   "MultiPlayerGameMode.startDestroyBlock()",
   "BlockTags.CUSHION_USES_COLLISION_SHAPE",
@@ -36,8 +35,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "litematica-easy-place-fix-plus-1.0.22+26.3.jar",
   "published": "2026-10-26"
  },
@@ -72,5 +71,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 22
+ "lacks": 21
 }

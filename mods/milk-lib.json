@@ -28,16 +28,14 @@
   "AbstractArrow.doPostHurtEffects()",
   "AbstractArrow.getEffectSource()",
   "LayeredCauldronBlock.lowerFillLevel()",
-  "GameEvent.DRINK",
-  "FlowingFluid.createFluidStateDefinition()",
-  "FluidState.getValue()"
+  "GameEvent.DRINK"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "milk-lib-1.2.1.jar",
   "published": "2026-11-27"
  },
@@ -71,5 +69,5 @@
   "class": "restart",
   "why": "@overwrite and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 20
+ "lacks": 18
 }

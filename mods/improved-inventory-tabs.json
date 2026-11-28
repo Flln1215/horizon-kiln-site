@@ -10,7 +10,6 @@
  "description": "Adds tabs to access nearby chests and blocks. Fabric, NeoForge & Forge. Updated for 1.20.1, 1.21.1, 26.2",
  "needs": [
   "net.fabricmc.fabric.api.client.networking.v1.ClientLoginConnectionEvents.Init",
-  "InputConstants.releaseMouse()",
   "ClientLoginConnectionEvents.INIT",
   "AbstractContainerMenu.findSlot()"
  ],
@@ -18,8 +17,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "improved-inventory-tabs-fabric-26.3-1.5.0.jar",
   "published": "2026-11-12"
  },
@@ -54,5 +53,5 @@
   "class": "partial",
   "why": "data pack files (recipes, loot, tags) stay"
  },
- "lacks": 4
+ "lacks": 3
 }

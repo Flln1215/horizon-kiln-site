@@ -22,9 +22,6 @@
   "net.minecraft.server.packs.repository.FolderRepositorySource.FolderPackDetector",
   "net.minecraft.server.packs.repository.PackDetector",
   "org.lwjgl.system.MemoryUtil",
-  "Std140Builder.intoBuffer()",
-  "Std140Builder.putInt()",
-  "PoseStack.Pose.scale()",
   "FabricBlockStateModel.particleMaterial()",
   "HumanoidModel.createArmorMeshSet()",
   "ClientChunkCache.storage",
@@ -49,16 +46,19 @@
   "SelectItemModelProperty.Type.catharsis$setTooltipSwitchCodec()",
   "SelectItemModelProperty.Type.createCasesFieldCodec()",
   "RenderTypes.entityCutout()",
-  "RenderTypes.patternedShieldGlint()",
   "SpriteContents.<init>()",
-  "and 31 more"
+  "ModelManager.catharsis$hasCustomModel()",
+  "ServerPackManager.ServerPackData.downloadStatus",
+  "ServerPackManager.ServerPackData.isRemoved()",
+  "ServerPackManager.ServerPackData.promptAccepted",
+  "and 29 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "Catharsis-1.0.0-beta.23-26.3.jar",
   "published": "2026-11-25"
  },
@@ -94,5 +94,5 @@
   "class": "restart",
   "why": "@modify-args and @wrap-method and @wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 74
+ "lacks": 69
 }

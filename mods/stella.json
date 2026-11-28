@@ -22,18 +22,15 @@
   "org.lwjgl.stb.STBTruetype",
   "org.lwjgl.system.MemoryUtil",
   "Window.getPixelDensity()",
-  "PlayerInfo.<init>()",
   "PlayerSkinRenderCache.lookup()",
-  "RenderPipelines.OIT_DEBUG_FILLED_SNIPPET",
-  "GuiRenderState.isHudHidden",
-  "MapDecorationTypes.FRAME"
+  "RenderPipelines.OIT_DEBUG_FILLED_SNIPPET"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
+ "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "stella-1.0.7+26.3.jar",
   "published": "2026-11-22"
  },
@@ -65,5 +62,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 16
+ "lacks": 13
 }

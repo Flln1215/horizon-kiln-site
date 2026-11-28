@@ -26,15 +26,14 @@
   "net.minecraft.server.network.ServerHandshakePacketListenerImpl",
   "net.minecraft.util.EncoderCache.2",
   "BlockTags.PREVENT_MOB_SPAWNING_INSIDE",
-  "WalkNodeEvaluator.isBurningBlock()",
-  "ValueInput.contains()"
+  "WalkNodeEvaluator.isBurningBlock()"
  ],
  "roadmap": "Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "endernexus-2.1.1+26.3.jar",
   "published": "2026-09-16"
  },
@@ -66,5 +65,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 18
+ "lacks": 17
 }

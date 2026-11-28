@@ -17,10 +17,8 @@
   "net.minecraft.client.particle.DripParticle.HoneyFallProvider",
   "net.minecraft.client.particle.DripParticle.HoneyHangProvider",
   "net.minecraft.client.particle.DripParticle.HoneyLandProvider",
-  "net.minecraft.client.particle.FlameParticle",
   "net.minecraft.client.particle.ParticleProvider.Sprite",
   "net.minecraft.client.renderer.ScreenEffectRenderer",
-  "net.minecraft.client.renderer.blockentity.AbstractEndPortalRenderer",
   "net.minecraft.client.renderer.fog.environment.LavaFogEnvironment",
   "net.minecraft.client.renderer.item.properties.numeric.CompassAngleState",
   "net.minecraft.client.renderer.item.properties.numeric.CompassAngleState.CompassTarget",
@@ -34,16 +32,12 @@
   "TagPredicate.matches()",
   "ToastManager.showNowPlayingToast()",
   "RecipeBookComponent.<init>()",
-  "RenderPipelines.CELESTIAL",
-  "EntityRenderer.shouldRender()",
+  "AbstractEndPortalRenderer.END_SKY_LOCATION",
   "LivingEntityRenderer.getShadowRadius()",
-  "LivingEntityRenderer.shouldRender()",
   "RenderTypes.dragonRays()",
   "RenderTypes.energySwirl()",
-  "RenderTypes.patternedShieldGlint()",
   "GameRenderState.requestedPostEffects",
   "CameraRenderState.isFirstPerson",
-  "PlayerRenderState.avatarRenderState",
   "SkyRenderState.skybox",
   "Registries.STRUCTURE_PLACEMENT",
   "PlacementUtils.register()",
@@ -51,14 +45,20 @@
   "EntityDataSerializers.QUATERNION",
   "ServerLevel.resetWeatherCycle()",
   "ServerPlayer.addPostEffect()",
-  "and 39 more"
+  "ServerPlayer.removePostEffect()",
+  "ServerPlayer.sendPostEffects()",
+  "SoundEvents.BREEZE_WIND_CHARGE_BURST",
+  "SoundEvents.LUNGE_1",
+  "SoundEvents.RESPAWN_ANCHOR_DEPLETE",
+  "SoundEvents.TRIDENT_THUNDER",
+  "and 37 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "naraka-fabric-26.3-1.1.5.jar",
   "published": "2026-11-25"
  },
@@ -95,5 +95,5 @@
   "class": "restart",
   "why": "@modify-args into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; generates in the world"
  },
- "lacks": 204
+ "lacks": 197
 }

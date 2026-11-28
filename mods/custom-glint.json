@@ -10,9 +10,7 @@
  "description": "Allows you to change your armor/tools enchant glint live to anything, Allows for custom textures + end gateway shader effect and old enchant glint style toggle as well as enchant bloom works with vulkan mod",
  "needs": [
   "Mixin: 3 points inside the game's methods",
-  "net.minecraft.client.renderer.blockentity.AbstractEndPortalRenderer",
   "RenderPipelines.ENTITY_OUTLINE_BLIT",
-  "TextureTransform.ARMOR_ENTITY_GLINT_TEXTURING",
   "TextureTransform.ENTITY_GLINT_TEXTURING",
   "TextureTransform.GLINT_TEXTURING"
  ],
@@ -20,8 +18,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "CustomGlint-26.3.jar",
   "published": "2026-10-14"
  },
@@ -55,5 +53,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes"
  },
- "lacks": 5
+ "lacks": 3
 }

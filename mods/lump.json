@@ -9,19 +9,17 @@
  "author": "bdev42",
  "description": "Adds a block that prevents mob spawns in a large area at night without torch spam. (sky light based)",
  "needs": [
-  "net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderEvents.BeforeGizmos",
-  "LevelRenderEvents.BEFORE_GIZMOS",
   "SectionPos.cube()",
   "SectionPos.offset()",
   "SectionPos.relativeToBlockPos()",
   "Item.Properties.requiredFeatures()"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3)",
+ "roadmap": "Code next to data (0.3)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "lump-fabric-26.3-0.3.1.jar",
   "published": "2026-11-15"
  },
@@ -55,5 +53,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 6
+ "lacks": 4
 }

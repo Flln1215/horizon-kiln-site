@@ -10,10 +10,8 @@
  "description": "Expand Minecraft's archery/fletching system with customizable arrows. Mix and match different arrowheads, shafts, and fletching materials to create arrows with unique stats and special effects, from increased range and speed to fire and other abilities.",
  "needs": [
   "Mixin: 4 points inside the game's methods",
-  "net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderEvents.BeforeGizmos",
   "net.minecraft.client.gui.BundleMouseActions",
   "net.minecraft.core.dispenser.ProjectileDispenseBehavior",
-  "LevelRenderEvents.BEFORE_GIZMOS",
   "ClientBundleTooltip.<init>()",
   "SoundEvents.CROSSBOW_LOADING_END",
   "SoundEvents.CROSSBOW_LOADING_START",
@@ -35,8 +33,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "sagittary-fabric-26.3-2.1.1.jar",
   "published": "2026-11-12"
  },
@@ -72,5 +70,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 20
+ "lacks": 18
 }

@@ -17,7 +17,6 @@
   "net.minecraft.commands.arguments.SlotSourceArgument",
   "net.minecraft.commands.arguments.SlotSourceArgument.Result",
   "net.minecraft.commands.arguments.item.FunctionArgument",
-  "net.minecraft.commands.arguments.item.ItemPredicateArgument.Result",
   "net.minecraft.commands.execution.ChainModifiers",
   "net.minecraft.commands.execution.CustomCommandExecutor",
   "net.minecraft.commands.execution.CustomCommandExecutor.CommandAdapter",
@@ -51,14 +50,15 @@
   "CommandResultCallback.EMPTY",
   "CommandResultCallback.chain()",
   "CommandResultCallback.onFailure()",
-  "and 29 more"
+  "CommandSourceStack.callback()",
+  "and 28 more"
  ],
  "roadmap": "Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "packtest-2.8.0.jar",
   "published": "2026-10-17"
  },
@@ -90,5 +90,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; runs threads of its own; generates in the world"
  },
- "lacks": 69
+ "lacks": 68
 }

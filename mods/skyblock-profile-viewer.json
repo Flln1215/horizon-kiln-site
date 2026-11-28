@@ -17,11 +17,7 @@
   "net.minecraft.client.model.animal.feline.BabyCatModel",
   "net.minecraft.client.renderer.ScreenEffectRenderer",
   "net.minecraft.client.resources.SkinManager.1",
-  "Std140Builder.intoBuffer()",
   "Std140Builder.putIVec2()",
-  "Std140Builder.putInt()",
-  "Std140SizeCalculator.putIVec2()",
-  "Std140SizeCalculator.putInt()",
   "ClientMannequin.DEFAULT_SKIN",
   "ModelLayers.CAT",
   "PlayerSkinRenderCache.lookup()",
@@ -34,8 +30,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "SkyBlockPv-1.10.0-26.3.jar",
   "published": "2026-11-07"
  },
@@ -75,5 +71,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels"
  },
- "lacks": 18
+ "lacks": 14
 }

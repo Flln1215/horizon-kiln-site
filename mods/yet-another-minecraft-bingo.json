@@ -12,7 +12,6 @@
   "Mixin: 3 points inside the game's methods",
   "net.minecraft.server.commands.GameRuleCommand",
   "MinecraftServer.onGameRuleChanged()",
-  "InteractionResult.SwingSource.SERVER_ONLY",
   "LevelStorageSource.LevelStorageAccess.getLevelDirectory()",
   "SavedDataStorage.<init>()"
  ],
@@ -20,8 +19,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "bingo-2.16.0+mc26.3.jar",
   "published": "2026-11-27"
  },
@@ -58,5 +57,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; generates in the world"
  },
- "lacks": 5
+ "lacks": 4
 }

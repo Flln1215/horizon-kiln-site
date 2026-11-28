@@ -9,7 +9,6 @@
  "author": "JorisStudios",
  "description": "This Fabric mod adds nether variations of the Mooshroom, and makes them spawn in warped and crimson forrests!",
  "needs": [
-  "net.minecraft.client.model.animal.cow.BabyCowModel",
   "ModelLayers.COW",
   "ModelLayers.COW_BABY",
   "AgeableMobRenderer.<init>()",
@@ -20,8 +19,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "warped-mooshrooms-1.0.0.jar",
   "published": "2026-11-11"
  },
@@ -55,5 +54,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); generates in the world"
  },
- "lacks": 6
+ "lacks": 5
 }

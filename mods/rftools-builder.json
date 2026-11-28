@@ -11,7 +11,6 @@
  "needs": [
   "an access widener",
   "org.lwjgl.system.MemoryUtil",
-  "ByteBufferBuilder.clear()",
   "SubmitRenderPhases.SOLID",
   "SubmitRenderPhases.TRANSLUCENT_CUSTOM_GEOMETRY",
   "ConventionalBlockTags.COBBLESTONES",
@@ -21,7 +20,6 @@
   "ConventionalBlockTags.SANDS",
   "ConventionalBlockTags.STONES",
   "OrderedSubmitNodeCollector.submitCustom()",
-  "FluidRenderer.tesselate()",
   "PreparedRenderType.drawFromBufferOit()",
   "TextureAtlas.spriteFinder()",
   "ToolMaterial.applyToolProperties()",
@@ -31,8 +29,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "rftoolsbuilder-fabric-26.3-10.0.2-fabric.jar",
   "published": "2026-11-26"
  },
@@ -69,5 +67,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 16
+ "lacks": 14
 }

@@ -17,7 +17,6 @@
   "net.minecraft.client.renderer.entity.PaintingRenderer",
   "net.minecraft.world.entity.vehicle.minecart.OldMinecartBehavior",
   "net.minecraft.world.level.block.RedStoneWireBlock",
-  "Frustum.getNearPlaneBounds()",
   "CommonComponents.disconnectButtonLabel()",
   "ServerPlayer.swingAndResetAttackStrength()",
   "BlockAttachedEntity.recalculateBoundingBox()",
@@ -31,8 +30,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "slabbed-0.7.2-alpha+26.2-26.3.jar",
   "published": "2026-11-21"
  },
@@ -65,5 +64,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-method and @wrap-operation into the game's classes; @modify-arg Kiln doesn't guard; has network channels"
  },
- "lacks": 16
+ "lacks": 15
 }

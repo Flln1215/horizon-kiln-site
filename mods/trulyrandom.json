@@ -14,7 +14,6 @@
   "net.minecraft.commands.arguments.ResourceOrIdArgument",
   "net.minecraft.commands.arguments.ResourceOrIdArgument.LootTableArgument",
   "net.minecraft.server.commands.LootCommand",
-  "net.minecraft.world.entity.ai.behavior.GiveGiftToHero",
   "net.minecraft.world.entity.animal.feline.Cat.CatRelaxOnOwnerGoal",
   "net.minecraft.world.entity.animal.sniffer.Sniffer.State",
   "net.minecraft.world.inventory.BrewingStandMenu.PotionSlot",
@@ -40,8 +39,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "trulyrandom-3.2.1+26.3-fabric.jar",
   "published": "2026-10-14"
  },
@@ -74,5 +73,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 24
+ "lacks": 23
 }

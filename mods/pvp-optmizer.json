@@ -10,7 +10,6 @@
  "description": "This mod removes the delay you get from swinging a sword, axe, pickaxe or any item Including crystal pvp, anchor pvp, cart pvp, optimizing bows, eating & ender pearls. This mod fixes waiting on the server to do things.",
  "needs": [
   "Mixin: 3 points inside the game's methods",
-  "ModelLayers.ENDER_DRAGON",
   "LocalPlayer.crit()",
   "ArmedEntityRenderState.leftHandItemStack",
   "ArmedEntityRenderState.rightHandItemStack",
@@ -29,8 +28,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "pvpoptimizer-1.6.1+mc26.3.jar",
   "published": "2026-11-19"
  },
@@ -62,5 +61,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 14
+ "lacks": 13
 }

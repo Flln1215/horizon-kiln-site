@@ -16,7 +16,6 @@
   "net.minecraft.world.waypoints.TrackedWaypoint.Type",
   "KeyMapping.forAllKeyMappings()",
   "ClientPacketListener.getWaypointManager()",
-  "LightmapRenderState.needsUpdate",
   "TrackedWaypoint.<init>()",
   "Waypoint.Icon.cloneAndAssignStyle()"
  ],
@@ -24,8 +23,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "CameraTweaks-1.11.2-26.3.jar",
   "published": "2026-09-16"
  },
@@ -58,5 +57,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes"
  },
- "lacks": 8
+ "lacks": 7
 }

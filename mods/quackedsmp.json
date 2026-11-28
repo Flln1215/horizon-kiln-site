@@ -22,7 +22,6 @@
   "DedicatedServer.spawnProtectionRadius()",
   "ChunkMap.forEachReadyToSendChunk()",
   "ServerChunkCache.addTicketAndLoadWithRadius()",
-  "ServerLevel.<init>()",
   "ServerLevel.isCommandBlockEnabled()",
   "ServerLevel.setDragonFight()",
   "ServerPlayer.adjustSpawnLocation()",
@@ -50,14 +49,15 @@
   "LevelChunkSection.getSerializedSize()",
   "LevelChunkSection.write()",
   "EnderDragonFight.resetSpikeCrystals()",
-  "and 4 more"
+  "FlatLevelSource.getSpawnHeight()",
+  "and 3 more"
  ],
  "roadmap": "Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "quackedsmp-fabric-2.3.4.jar",
   "published": "2026-11-25"
  },
@@ -90,5 +90,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 44
+ "lacks": 43
 }

@@ -14,7 +14,6 @@
   "net.minecraft.client.gui.components.SubtitleOverlay",
   "net.minecraft.client.gui.components.debug.DebugEntryPosition",
   "net.minecraft.client.renderer.debug.EntityHitboxDebugRenderer",
-  "net.minecraft.client.renderer.entity.EndCrystalRenderer",
   "net.minecraft.commands.synchronization.ArgumentUtils",
   "net.minecraft.network.protocol.game.ClientboundCommandsPacket.ArgumentNodeStub",
   "org.lwjgl.openal.AL10",
@@ -47,8 +46,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "noxesium-fabric-3.3.0.jar",
   "published": "2026-10-01"
  },
@@ -81,5 +80,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels"
  },
- "lacks": 31
+ "lacks": 30
 }

@@ -7,14 +7,14 @@
  "statusMeaning": "Tried in the game with Kiln.",
  "url": "https://modrinth.com/mod/modern-keystrokes",
  "author": "marblock",
- "description": "A fabric mod that display keystrokes and CPS (26.3-1.20.1)",
+ "description": "A fabric mod that display keystrokes and CPS (1.20.1-26.3)",
  "needs": [],
  "roadmap": "",
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "modern-keystrokes v3.0.0 26.3.jar",
   "published": "2026-09-27"
  },

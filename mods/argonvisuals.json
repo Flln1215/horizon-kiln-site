@@ -16,7 +16,6 @@
   "net.minecraft.client.renderer.UniformValue.FloatUniform",
   "net.minecraft.client.renderer.UniformValue.Vec4Uniform",
   "org.lwjgl.sdl.SDLKeyboard",
-  "LevelTargetBundle.MAIN_TARGETS",
   "PostChain.load()",
   "BlockStateModel.emitQuads()",
   "ItemEntityRenderer.submitMultipleFromCount()",
@@ -29,8 +28,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "ArgonVisuals-0.2.1.jar",
   "published": "2026-11-05"
  },
@@ -62,5 +61,5 @@
   "class": "restart",
   "why": "@modify-args and @redirect into the game's classes"
  },
- "lacks": 14
+ "lacks": 13
 }

@@ -10,14 +10,7 @@
  "description": "Extends Minecraft Vanilla cats' features",
  "needs": [
   "Mixin: 1 point inside the game's methods",
-  "net.minecraft.client.model.object.leash.LeashKnotModel",
-  "net.minecraft.client.renderer.entity.LeashKnotRenderer",
   "net.minecraft.client.renderer.feature.LeashFeatureRenderer",
-  "EntityRenderState.LeashState.endBlockLight",
-  "EntityRenderState.LeashState.endSkyLight",
-  "EntityRenderState.LeashState.slack",
-  "EntityRenderState.LeashState.startBlockLight",
-  "EntityRenderState.LeashState.startSkyLight",
   "LivingEntityRenderState.addGeckolibData()",
   "LivingEntityRenderState.getGeckolibData()",
   "Cat.closerThan()",
@@ -30,8 +23,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "EnhancedCats-26.3-1.2.1.jar",
   "published": "2026-10-17"
  },
@@ -68,5 +61,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; runs threads of its own; has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 15
+ "lacks": 8
 }

@@ -12,12 +12,9 @@
   "an access widener",
   "Mixin: 3 points inside the game's methods",
   "net.fabricmc.fabric.api.client.rendering.v1.ArmorRenderer.Factory",
-  "net.minecraft.client.model.npc.VillagerModel",
   "net.minecraft.client.renderer.entity.SnifferRenderer",
-  "net.minecraft.client.renderer.entity.state.SnifferRenderState",
   "net.minecraft.world.entity.animal.sniffer.Sniffer.State",
   "net.minecraft.world.entity.vehicle.minecart.OldMinecartBehavior",
-  "NativeImage.mappedCopy()",
   "ArmorRenderer.register()",
   "ArmorRenderer.submitTransformCopyingModel()",
   "ModelLayers.VILLAGER",
@@ -25,6 +22,7 @@
   "AgeableMobRenderer.<init>()",
   "VillagerRenderer.CUSTOM_HEAD_TRANSFORMS",
   "HoldingEntityRenderState.extractHoldingEntityRenderState()",
+  "SnifferRenderState.diggingAnimationState",
   "VillagerRenderState.isUnhappy",
   "ServerLevel.getPlayerInAnyDimension()",
   "SoundEvents.HORSE_ARMOR",
@@ -44,8 +42,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "aromaaffect-fabric-1.2.5+MC26.3.jar",
   "published": "2026-11-04"
  },
@@ -80,5 +78,5 @@
   "class": "restart",
   "why": "@overwrite and @redirect into the game's classes; runs threads of its own; generates in the world"
  },
- "lacks": 28
+ "lacks": 26
 }

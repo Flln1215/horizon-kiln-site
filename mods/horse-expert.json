@@ -12,20 +12,15 @@
   "an access widener",
   "net.minecraft.client.renderer.entity.layers.EquipmentLayerRenderer.LayerTextureKey",
   "HumanoidModel.BABY_TRANSFORMER",
-  "LayerDefinition.apply()",
   "PlayerModel.createArmorMeshSet()",
-  "RenderPipelines.GLINT_SNIPPET",
-  "ArmorModelSet.map()",
-  "EquipmentLayerRenderer.layerTextureLookup",
-  "ItemFeatureRenderer.ENCHANTED_GLINT_ARMOR",
-  "TextureTransform.ARMOR_ENTITY_GLINT_TEXTURING"
+  "EquipmentLayerRenderer.layerTextureLookup"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "horseexpert-v26.3.1-mc26.3.x+fabric.jar",
   "published": "2026-10-07"
  },
@@ -59,5 +54,5 @@
   "class": "partial",
   "why": "data pack files (recipes, loot, tags) stay"
  },
- "lacks": 9
+ "lacks": 4
 }

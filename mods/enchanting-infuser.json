@@ -2,22 +2,19 @@
  "id": "enchanting-infuser",
  "name": "Enchanting Infuser",
  "version": "26.3.1",
- "status": "planned",
- "statusLabel": "Planned",
- "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "status": "works",
+ "statusLabel": "Works",
+ "statusMeaning": "Tried in the game with Kiln.",
  "url": "https://modrinth.com/mod/enchanting-infuser",
  "author": "Fuzs",
  "description": "An all-new enchanting table for choosing your enchantments at fair prices without the randomness.",
- "needs": [
-  "an access widener",
-  "InputConstants.Key.getNumericKeyValue()"
- ],
- "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
- "evidence": "Not run: Java did not start.",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "enchantinginfuser-v26.3.1-mc26.3.x+fabric.jar",
   "published": "2026-11-12"
  },
@@ -51,5 +48,14 @@
   "class": "partial",
   "why": "data pack files (recipes, loot, tags) stay"
  },
- "lacks": 1
+ "lacks": 0,
+ "works": "Its block is placed and opens its menu with the item slot; the list of enchantments to choose is not drawn yet.",
+ "note": "From Modrinth, unchanged",
+ "checked": {
+  "kiln": "main",
+  "commit": "922e47e89da0032b87054979a5cce34b17c261fa",
+  "date": "2026-11-27",
+  "horizon": "Nightly 2026-11-04 · 3fb4c31",
+  "by": "kiln/proof.py on the Linux PC"
+ }
 }

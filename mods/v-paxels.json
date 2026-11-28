@@ -6,15 +6,15 @@
  "statusLabel": "Works",
  "statusMeaning": "Tried in the game with Kiln.",
  "url": "https://modrinth.com/mod/v-paxels",
- "author": "VincPlyz",
+ "author": "ViaPlyz",
  "description": "Multitool Combination of Pickaxe, Axe, Shovel and Hoe",
  "needs": [],
  "roadmap": "",
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "v-paxels-v3.0.jar",
   "published": "2026-09-20"
  },

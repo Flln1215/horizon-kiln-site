@@ -11,11 +11,7 @@
  "needs": [
   "an access widener",
   "Mixin: 27 points inside the game's methods",
-  "net.minecraft.client.model.animal.golem.CopperGolemModel",
-  "net.minecraft.client.model.object.cart.MinecartModel",
   "net.minecraft.client.renderer.entity.CopperGolemRenderer",
-  "net.minecraft.client.renderer.entity.MinecartRenderer",
-  "net.minecraft.client.renderer.entity.state.CopperGolemRenderState",
   "net.minecraft.client.resources.sounds.MinecartSoundInstance",
   "net.minecraft.client.resources.sounds.RidingEntitySoundInstance",
   "net.minecraft.client.resources.sounds.RidingMinecartSoundInstance",
@@ -41,6 +37,7 @@
   "TextureSlot.LANTERN",
   "TexturedModel.Provider.createWithSuffix()",
   "TexturedModel.Provider.updateTexture()",
+  "MinecartModel.createBodyLayer()",
   "ChestRenderer.xmasTextures()",
   "ChestRenderState.material",
   "AbstractMinecartRenderer.BLOCK_DISPLAY_CONTEXT",
@@ -51,14 +48,17 @@
   "MinecartRenderState.frontPos",
   "MinecartRenderState.frozenLib$getData()",
   "MinecartRenderState.frozenLib$setData()",
-  "and 36 more"
+  "MinecartRenderState.isNewRender",
+  "MinecartRenderState.posOnRail",
+  "MinecartRenderState.yRot",
+  "and 32 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "TheCopperierAge-1.2.1-mc26.3-fabric.jar",
   "published": "2026-10-15"
  },
@@ -93,5 +93,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; generates in the world"
  },
- "lacks": 91
+ "lacks": 87
 }

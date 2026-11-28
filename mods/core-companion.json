@@ -11,19 +11,12 @@
  "needs": [
   "Mixin: 13 points inside the game's methods",
   "net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents.BeforeSave",
-  "PoseStack.Pose.mulPose()",
   "ServerLifecycleEvents.BEFORE_SAVE",
   "KeyMapping.get()",
   "ShieldModel.handle()",
   "SubmitNodeCollector.submitModelPart()",
   "AvatarRenderState.getData()",
   "AvatarRenderState.setData()",
-  "EntityRenderState.LeashState.end",
-  "EntityRenderState.LeashState.endBlockLight",
-  "EntityRenderState.LeashState.endSkyLight",
-  "EntityRenderState.LeashState.slack",
-  "EntityRenderState.LeashState.startBlockLight",
-  "EntityRenderState.LeashState.startSkyLight",
   "LivingEntityRenderState.addGeckolibData()",
   "LivingEntityRenderState.getData()",
   "LivingEntityRenderState.getOrDefaultGeckolibData()",
@@ -50,14 +43,21 @@
   "PathfinderMob.jumpInLiquid()",
   "PathfinderMob.maybeBackOffFromEdge()",
   "PathfinderMob.removeLeash()",
-  "and 13 more"
+  "PathfinderMob.syncPosition",
+  "PathfinderMob.updateSwimming()",
+  "AttributeInstance.<init>()",
+  "AttributeInstance.replaceFrom()",
+  "JumpControl.jump",
+  "LookControl.isLookingAtTarget()",
+  "WaterAvoidingRandomStrollGoal.trigger()",
+  "and 6 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "core-companion-1.4.29-mc26.3.jar",
   "published": "2026-11-26"
  },
@@ -92,5 +92,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 53
+ "lacks": 46
 }

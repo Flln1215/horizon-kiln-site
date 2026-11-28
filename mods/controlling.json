@@ -2,22 +2,19 @@
  "id": "controlling",
  "name": "Controlling",
  "version": "26.3.4",
- "status": "planned",
- "statusLabel": "Planned",
- "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "status": "works",
+ "statusLabel": "Works",
+ "statusMeaning": "Tried in the game with Kiln.",
  "url": "https://modrinth.com/mod/controlling",
  "author": "jaredlll08",
  "description": "Adds a search bar to the Key-Bindings menu",
- "needs": [
-  "an access widener",
-  "org.lwjgl.sdl.SDLScancode"
- ],
- "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
+ "needs": [],
+ "roadmap": "",
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "Controlling-fabric-26.3-26.3.4.jar",
   "published": "2026-10-09"
  },
@@ -40,5 +37,14 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 1
+ "lacks": 1,
+ "works": "Controlling's Key Binds screen opens in place of the game's, and its search box filters the key binds as you type (partial: rebinding a key there and its sort and filter buttons are not checked).",
+ "note": "From Modrinth, unchanged",
+ "checked": {
+  "kiln": "main",
+  "commit": "c927fd2ac1316efc8f978b6953e81793cf992bec",
+  "date": "2026-11-27",
+  "horizon": "Nightly 2026-11-04 · 3fb4c31",
+  "by": "kiln/proof.py on the Linux PC"
+ }
 }

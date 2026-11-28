@@ -10,9 +10,9 @@
  "description": "A client-side health indicator mod providing clear, configurable visual feedback for entity health changes. Actively maintained fork of ToroHealth Damage Indicators",
  "needs": [
   "Mixin: 3 points inside the game's methods",
-  "net.minecraft.client.renderer.state.level.ParticlesRenderState",
   "LevelRenderer.entityRenderDispatcher()",
   "LevelRenderState.particlesRenderState",
+  "ParticlesRenderState.add()",
   "LivingEntity.getArmorCoverPercentage()",
   "Parrot.isFlying()",
   "EnderDragon.nearestCrystal",
@@ -22,8 +22,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "torohealth-continued-fabric-26.3-1.5.2.jar",
   "published": "2026-09-15"
  },

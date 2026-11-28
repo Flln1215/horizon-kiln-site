@@ -11,11 +11,7 @@
  "needs": [
   "an access widener",
   "net.minecraft.client.model.BabyModelTransform",
-  "net.minecraft.client.model.animal.feline.AdultFelineModel",
   "net.minecraft.client.model.animal.feline.AdultOcelotModel",
-  "net.minecraft.client.model.animal.wolf.AdultWolfModel",
-  "net.minecraft.client.model.geom.builders.MeshTransformer",
-  "net.minecraft.client.model.monster.witch.WitchModel",
   "net.minecraft.client.renderer.entity.TntRenderer",
   "net.minecraft.client.renderer.entity.layers.EnderEyesLayer",
   "net.minecraft.world.entity.ai.goal.BreakDoorGoal",
@@ -26,21 +22,16 @@
   "HumanoidModel.BABY_TRANSFORMER",
   "HumanoidModel.createArmorMeshSet()",
   "AbstractEquineModel.createBodyMesh()",
-  "LayerDefinition.apply()",
   "CreeperModel.createBodyLayer()",
   "EndermanModel.createBodyLayer()",
-  "SkeletonModel.createBodyLayer()",
+  "WitchModel.createBodyLayer()",
   "AbstractHorseRenderer.<init>()",
   "AbstractHorseRenderer.isShaking()",
   "AbstractSkeletonRenderer.<init>()",
   "AgeableMobRenderer.<init>()",
-  "ArmorModelSet.map()",
   "WolfRenderer.extractRenderState()",
   "ZombieRenderer.<init>()",
   "WolfRenderState.headRollAngle",
-  "FirstPersonHandsAndItemsRenderState.mainHandItem",
-  "FirstPersonHandsAndItemsRenderState.offHandItem",
-  "PlayerRenderState.avatarRenderState",
   "Registries.ENCHANTMENT_ENTITY_EFFECT_TYPE",
   "SoundEvents.CHICKEN_STEP",
   "BlockTags.ENDERMAN_DOES_NOT_TELEPORT_TO",
@@ -50,14 +41,23 @@
   "RangedBowAttackGoal.setMinAttackInterval()",
   "VillagerHostilesSensor.ACCEPTABLE_DISTANCE_FROM_HOSTILES",
   "AbstractHorse.convertTo()",
-  "and 13 more"
+  "AbstractHorse.playSwimSound()",
+  "AbstractHorse.setOwner()",
+  "PrimedTnt.addAdditionalSaveData()",
+  "AbstractSkeleton.enchantSpawnedWeapon()",
+  "AbstractSkeleton.getArrow()",
+  "Projectile.mayInteract()",
+  "Projectile.spawnProjectileUsingShoot()",
+  "ItemStack.canBreakBlockInAdventureMode()",
+  "Enchantment.Builder.withEffect()",
+  "and 4 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "enderzoology-v26.3.1-mc26.3.x+fabric.jar",
   "published": "2026-09-28"
  },
@@ -91,5 +91,5 @@
   "class": "partial",
   "why": "data pack files (recipes, loot, tags) stay"
  },
- "lacks": 53
+ "lacks": 44
 }

@@ -11,7 +11,6 @@
  "needs": [
   "an access widener",
   "Mixin: 25 points inside the game's methods",
-  "com.mojang.blaze3d.vertex.VertexSorting.DistanceFunction",
   "com.mojang.jtracy.TracyClient",
   "com.mojang.jtracy.Zone",
   "com.mojang.renderpearl.backend.opengl.GlSurface",
@@ -19,13 +18,6 @@
   "net.minecraft.client.gui.components.debug.DebugEntryMemory",
   "net.minecraft.client.gui.components.debug.DebugEntrySimplePerformanceImpactors",
   "net.minecraft.client.gui.font.AtlasGlyphProvider.Instance",
-  "net.minecraft.client.renderer.chunk.ChunkSectionLayerGroup",
-  "net.minecraft.client.renderer.chunk.SectionRenderDispatcher.RenderSectionBufferSlice",
-  "net.minecraft.client.renderer.chunk.VisibilitySet",
-  "net.minecraft.client.renderer.feature.ShadowFeatureRenderer",
-  "net.minecraft.client.renderer.feature.ShadowFeatureRenderer.Submit",
-  "net.minecraft.client.renderer.oit.OitRenderPassProvider",
-  "net.minecraft.client.renderer.oit.OitRenderPassProvider.Parameters",
   "org.apache.commons.codec.binary.Hex",
   "org.lwjgl.PointerBuffer",
   "org.lwjgl.opengl.GL",
@@ -51,14 +43,22 @@
   "org.lwjgl.system.Struct.Member",
   "org.lwjgl.system.StructBuffer",
   "org.lwjgl.vulkan.VkDrawIndexedIndirectCommand",
-  "and 61 more"
+  "org.lwjgl.vulkan.VkMultiDrawIndexedInfoEXT",
+  "RenderPass.multiDrawIndexed()",
+  "Renderable.getCenterX()",
+  "Renderable.getCenterY()",
+  "Renderable.getHeight()",
+  "Renderable.getLimitX()",
+  "Renderable.getLimitY()",
+  "Renderable.getWidth()",
+  "and 19 more"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
+ "roadmap": "Minecraft's libraries and client API (0.2), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "sodium-fabric-0.9.4-beta.2+mc26.3.jar",
   "published": "2026-11-24"
  },
@@ -92,5 +92,5 @@
   "class": "restart",
   "why": "@overwrite and @redirect and @wrap-method and @wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 104
+ "lacks": 59
 }

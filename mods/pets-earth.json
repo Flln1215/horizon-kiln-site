@@ -9,17 +9,14 @@
  "author": "downloadableduck",
  "description": "Adds all of the Minecraft Earth mobs into PetsMod!",
  "needs": [
-  "net.minecraft.client.renderer.entity.state.RabbitRenderState",
   "net.minecraft.world.entity.animal.cow.CowSoundVariants",
   "net.minecraft.world.entity.animal.cow.CowSoundVariants.SoundSet",
   "PoseStack.mulPose()",
-  "AdultChickenModel.createBodyLayer()",
   "IronGolemModel.createBodyLayer()",
   "SnowGolemModel.createBodyLayer()",
   "ModelLayers.CAT",
   "ModelLayers.IRON_GOLEM",
   "ModelLayers.SHEEP_WOOL",
-  "ModelLayers.WOLF",
   "SlimeModel.createInnerBodyLayer()",
   "SlimeModel.createOuterBodyLayer()",
   "SpiderModel.createSpiderBodyLayer()",
@@ -34,8 +31,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "pets-earth-1.0.3-26.2.jar",
   "published": "2026-10-28"
  },
@@ -69,5 +66,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert)"
  },
- "lacks": 20
+ "lacks": 17
 }

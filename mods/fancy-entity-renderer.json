@@ -16,16 +16,10 @@
   "net.minecraft.core.component.DataComponentInitializers.InitializerEntry",
   "net.minecraft.core.component.DataComponentInitializers.PendingComponentBuilders",
   "OptionsList.Entry.<init>()",
-  "ModelLayers.PLAYER_ARMOR",
   "ModelLayers.PLAYER_CAPE",
-  "ModelLayers.PLAYER_SLIM",
-  "ModelLayers.PLAYER_SLIM_ARMOR",
   "ModelPart.offsetRotation()",
-  "LayerDefinition.apply()",
   "PlayerModel.createArmorMeshSet()",
   "PlayerModel.setupAnim()",
-  "ArmorModelSet.bake()",
-  "ArmorModelSet.map()",
   "AvatarRenderer.<init>()",
   "AvatarRenderer.extractRenderState()",
   "AvatarRenderer.setupRotations()",
@@ -41,8 +35,8 @@
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "fancy-entity-renderer-fabric-26.3-0.6.1.jar",
   "published": "2026-11-20"
  },
@@ -74,5 +68,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes"
  },
- "lacks": 25
+ "lacks": 19
 }

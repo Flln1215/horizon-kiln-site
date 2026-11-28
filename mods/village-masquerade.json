@@ -10,18 +10,11 @@
  "description": "Dress like a villager, trade like a pro, and look fabulous doing it.",
  "needs": [
   "an access widener",
-  "net.minecraft.client.model.geom.builders.MeshTransformer",
-  "net.minecraft.client.model.object.armorstand.ArmorStandArmorModel",
-  "net.minecraft.client.model.object.skull.SkullModel",
   "net.minecraft.client.renderer.entity.HuskRenderer",
-  "net.minecraft.client.renderer.special.SkullSpecialRenderer",
   "net.minecraft.client.renderer.special.SkullSpecialRenderer.Unbaked",
   "HumanoidModel.BABY_TRANSFORMER",
   "HumanoidModel.translateToHead()",
-  "LayerDefinition.apply()",
   "SkullBlockRenderer.TRANSFORMATIONS",
-  "ArmorModelSet.bake()",
-  "ArmorModelSet.map()",
   "NearestAttackableTargetGoal.targetType",
   "TargetingConditions.selector",
   "Creeper.droppedSkulls",
@@ -32,8 +25,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "villagemasquerade-v26.3.0-mc26.3.x+fabric.jar",
   "published": "2026-09-28"
  },
@@ -67,5 +60,5 @@
   "class": "partial",
   "why": "data pack files (recipes, loot, tags) stay"
  },
- "lacks": 17
+ "lacks": 10
 }

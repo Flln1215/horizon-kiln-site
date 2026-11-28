@@ -10,17 +10,14 @@
  "description": "Creating smoother animations for players",
  "needs": [
   "Mixin: 4 points inside the game's methods",
-  "ModelLayers.PLAYER_ARMOR",
-  "ModelLayers.PLAYER_SLIM",
-  "ModelLayers.PLAYER_SLIM_ARMOR",
   "PlayerModel.setupAnim()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "SmoothPlayerAnimations_Fabric_26.3_2.1.0.jar",
   "published": "2026-11-10"
  },
@@ -53,5 +50,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes"
  },
- "lacks": 4
+ "lacks": 1
 }

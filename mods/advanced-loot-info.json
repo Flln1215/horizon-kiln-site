@@ -9,18 +9,14 @@
  "author": "lalis.jan",
  "description": "EMI/JEI/REI plugin for displaying advanced information about loot tables and villager trades",
  "needs": [
-  "an access widener",
-  "LootPool.rolls",
-  "LootItem.item",
-  "LootItemFunction.apply()",
-  "SetItemCountFunction.count"
+  "an access widener"
  ],
- "roadmap": "Code next to data (0.3), Mixin (0.5)",
+ "roadmap": "Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "AdvancedLootInfo-fabric-26.3-2.6.0.jar",
   "published": "2026-11-25"
  },
@@ -58,5 +54,5 @@
   "class": "partial",
   "why": "has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 4
+ "lacks": 0
 }

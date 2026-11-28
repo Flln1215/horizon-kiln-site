@@ -13,17 +13,10 @@
   "net.fabricmc.fabric.api.client.rendering.v1.AtlasRegistry",
   "net.minecraft.world.entity.InterpolationHandler.NoOpInterpolationHandler",
   "net.minecraft.world.level.levelgen.placement.FeaturePlacer",
-  "GraphicsResourceAllocator.UNPOOLED",
-  "RenderSystem.setGlobalSettingsUniform()",
   "FabricBlockStateModel.materialFlags()",
-  "GameRenderer.mainCamera",
-  "LevelRenderer.clearVisibleSections()",
   "LevelRenderer.nearbyVisibleSections()",
   "LevelRenderer.render()",
   "LevelRenderer.skyRenderer()",
-  "LevelRenderer.viewArea()",
-  "RenderBuffers.endFrame()",
-  "RenderPipelines.ENTITY_NO_LIGHTMAP_SNIPPET",
   "RenderPipelines.OIT_DEBUG_QUADS",
   "SkyRenderer.renderTarget",
   "ViewArea.getRenderSectionAt()",
@@ -33,9 +26,6 @@
   "SectionRenderDispatcher.RenderSection.getBoundingBox()",
   "LevelExtractor.extract()",
   "LevelExtractor.levelRenderState",
-  "CameraRenderState.depthFar",
-  "CameraRenderState.fogType",
-  "CameraRenderState.hudFov",
   "TextureAtlas.spriteFinder()",
   "ModelManager.getModel()",
   "ListTag.getIntArray()",
@@ -43,15 +33,14 @@
   "EnvironmentAttributeProbe.tick()",
   "Entity.canTeleport()",
   "ItemAttributeModifiers.forEach()",
-  "Level.explode()",
-  "Level.recipeAccess()"
+  "Level.explode()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "ariente-fabric-26.3-5.0.2-fabric.jar",
   "published": "2026-11-14"
  },
@@ -91,5 +80,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; generates in the world"
  },
- "lacks": 35
+ "lacks": 24
 }

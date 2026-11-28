@@ -10,12 +10,6 @@
  "description": "Minecart Plus turns minecarts into real trains: chain carts together, upgrade their speed, and build better rail lines without leaving the vanilla Minecraft feel behind.",
  "needs": [
   "Mixin: 1 point inside the game's methods",
-  "net.minecraft.client.renderer.entity.MinecartRenderer",
-  "ModelLayers.MINECART",
-  "FirstPersonHandsAndItemsRenderState.mainHandItem",
-  "FirstPersonHandsAndItemsRenderState.mainHandRenderState",
-  "FirstPersonHandsAndItemsRenderState.offHandItem",
-  "FirstPersonHandsAndItemsRenderState.offHandRenderState",
   "ServerLevel.getEntityInAnyDimension()",
   "ServerLevel.getPlayerInAnyDimension()",
   "ServerLevel.noBlockCollision()",
@@ -24,12 +18,12 @@
   "BaseRailBlock.isRail()",
   "GameRules.MAX_MINECART_SPEED"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
+ "roadmap": "Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "minecart-plus-0.1.0.jar",
   "published": "2026-10-03"
  },
@@ -63,5 +57,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); data pack files (recipes, loot, tags) stay"
  },
- "lacks": 13
+ "lacks": 7
 }

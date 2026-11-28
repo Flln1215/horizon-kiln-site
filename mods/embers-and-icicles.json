@@ -12,18 +12,13 @@
   "Mixin: 8 points inside the game's methods",
   "net.fabricmc.fabric.api.advancement.v1.AdvancementEvents",
   "net.fabricmc.fabric.api.advancement.v1.AdvancementEvents.Modify",
-  "net.minecraft.client.model.monster.zombie.BabyZombieModel",
   "net.minecraft.data.advancements.packs.VanillaAdventureAdvancements",
   "net.minecraft.util.valueproviders.ClampedNormalFloat",
   "net.minecraft.world.entity.ai.goal.ZombieAttackGoal",
   "Advancement.Builder.requireCriterion()",
-  "ModelLayers.ZOMBIE_ARMOR",
   "ModelLayers.ZOMBIE_BABY",
-  "ModelLayers.ZOMBIE_BABY_ARMOR",
   "DrownedModel.createBodyLayer()",
   "AbstractZombieRenderer.<init>()",
-  "ArmorModelSet.bake()",
-  "ZombieRenderState.isConverting",
   "DamageSources.fallingStalactite()",
   "DamageSources.stalagmite()",
   "ConversionParams.single()",
@@ -45,8 +40,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "embers_and_icicles-1.0.9+26.3-fabric.jar",
   "published": "2026-11-06"
  },
@@ -78,5 +73,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); generates in the world"
  },
- "lacks": 30
+ "lacks": 25
 }

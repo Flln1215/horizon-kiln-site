@@ -10,7 +10,6 @@
  "description": "Be sturdy in Style! (Armor Decoration Mod)",
  "needs": [
   "Mixin: 1 point inside the game's methods",
-  "net.minecraft.client.model.object.armorstand.ArmorStandModel",
   "net.minecraft.client.renderer.entity.HuskRenderer",
   "AgeableMobRenderer.<init>()"
  ],
@@ -18,8 +17,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "sturdy_styles-1.2.0.jar",
   "published": "2026-09-25"
  },
@@ -52,5 +51,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); data pack files (recipes, loot, tags) stay"
  },
- "lacks": 3
+ "lacks": 2
 }

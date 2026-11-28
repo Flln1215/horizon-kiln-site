@@ -2,21 +2,19 @@
  "id": "ironsigns",
  "name": "Iron Signs",
  "version": "1.2.4+fabric+mc26.3",
- "status": "planned",
- "statusLabel": "Planned",
- "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "status": "works",
+ "statusLabel": "Works",
+ "statusMeaning": "Tried in the game with Kiln.",
  "url": "https://modrinth.com/mod/ironsigns",
  "author": "pinter.gabor",
  "description": "Create signs in all colors of Minecraft.",
- "needs": [
-  "Mixin: 2 points inside the game's methods"
- ],
- "roadmap": "Mixin (0.5)",
- "evidence": "Not run: Java did not start.",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "ironsigns-1.2.4+fabric+mc26.3.jar",
   "published": "2026-11-25"
  },
@@ -52,5 +50,14 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); data pack files (recipes, loot, tags) stay"
  },
- "lacks": 0
+ "lacks": 0,
+ "works": "Its blocks (ironsigns:black_sign, ironsigns:wall_brown_sign, ironsigns:yellow_sign), given and placed in the world.",
+ "note": "From Modrinth, unchanged",
+ "checked": {
+  "kiln": "main",
+  "commit": "d9223054462fb31df883f00ac3b2356e0c621827",
+  "date": "2026-11-28",
+  "horizon": "Nightly 2026-11-04 · 3fb4c31",
+  "by": "kiln/proof.py on the Linux PC"
+ }
 }

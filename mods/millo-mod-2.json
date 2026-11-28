@@ -14,7 +14,6 @@
   "org.lwjgl.system.MemoryUtil",
   "MultiPlayerGameMode.handlePickItemFromBlock()",
   "LocalPlayer.getLastSentInput()",
-  "MappableRingBuffer.currentBuffer()",
   "MappableRingBuffer.size()",
   "NbtAccounter.uncompressedQuota()",
   "ClientboundClearTitlesPacket.shouldResetTimes()"
@@ -23,8 +22,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "MilloMod2-1.7.4.jar",
   "published": "2026-10-30"
  },
@@ -56,5 +55,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes; runs threads of its own; has network channels"
  },
- "lacks": 8
+ "lacks": 7
 }

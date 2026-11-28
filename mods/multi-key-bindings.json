@@ -11,7 +11,6 @@
  "needs": [
   "an access widener",
   "Mixin: 7 points inside the game's methods",
-  "net.minecraft.client.gui.screens.options.controls.KeyBindsList.CategoryEntry",
   "KeyMapping.get()",
   "Options.autoJump()",
   "Options.debugKeys",
@@ -22,8 +21,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "multi-key-bindings-1.4.1+26.3.jar",
   "published": "2026-11-16"
  },
@@ -55,5 +54,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes"
  },
- "lacks": 6
+ "lacks": 5
 }

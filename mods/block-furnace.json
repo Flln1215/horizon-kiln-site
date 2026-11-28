@@ -9,7 +9,6 @@
  "author": "Dax226",
  "description": "A faster furnace designed specifically for smelting building blocks!",
  "needs": [
-  "FurnaceMenu.<init>()",
   "FurnaceMenu.canSmelt()",
   "FurnaceMenu.handlePlacement()"
  ],
@@ -17,8 +16,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "blockfurnace-1.1.0.jar",
   "published": "2026-10-09"
  },
@@ -50,5 +49,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); data pack files (recipes, loot, tags) stay"
  },
- "lacks": 3
+ "lacks": 2
 }

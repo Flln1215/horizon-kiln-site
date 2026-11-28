@@ -9,8 +9,6 @@
  "author": "rndmaccess",
  "description": "Experience Minecraft like never before with over 90 new plushies! As well as many other new vanilla style blocks, food, and much much more with Assorted Discoveries!",
  "needs": [
-  "net.minecraft.client.particle.FlameParticle",
-  "net.minecraft.client.particle.FlameParticle.Provider",
   "net.minecraft.client.renderer.blockentity.state.CampfireRenderState",
   "LandPathTypeRegistry.register()",
   "BlockTintSources.grassBlock()",
@@ -37,8 +35,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "assorted-discoveries-fabric-4.6.1+26.3.jar",
   "published": "2026-11-24"
  },
@@ -72,5 +70,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
  },
- "lacks": 23
+ "lacks": 21
 }

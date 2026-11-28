@@ -20,15 +20,14 @@
   "ProfileResolver.fetchByNameOrId()",
   "UserWhiteList.getEntries()",
   "UserWhiteList.remove()",
-  "ItemStackTemplate.getMaxStackSize()",
-  "CookingFuel.<init>()"
+  "ItemStackTemplate.getMaxStackSize()"
  ],
  "roadmap": "Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "lpcCarpetAddition-0.0.22+mc26.3.jar",
   "published": "2026-09-27"
  },
@@ -62,5 +61,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 11
+ "lacks": 10
 }

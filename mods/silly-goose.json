@@ -9,7 +9,6 @@
  "author": "PotatoWolfie",
  "description": "A silly mod that adds silly geese to Minecraft that are slightly annoying.",
  "needs": [
-  "net.minecraft.client.model.AdultAndBabyModelPair",
   "net.minecraft.world.entity.animal.TemperatureVariants",
   "net.minecraft.world.entity.variant.BiomeCheck",
   "BiomeSelectors.excludeByKey()",
@@ -17,7 +16,6 @@
   "BiomeTags.SPAWNS_COLD_VARIANT_FARM_ANIMALS",
   "BiomeTags.SPAWNS_WARM_VARIANT_FARM_ANIMALS",
   "Animal.applyImplicitComponent()",
-  "ModelAndTexture.<init>()",
   "ModelAndTexture.codec()",
   "VariantUtils.selectVariantToSpawn()"
  ],
@@ -25,8 +23,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "silly-goose-1.1.0-26.3.jar",
   "published": "2026-09-28"
  },
@@ -60,5 +58,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); generates in the world"
  },
- "lacks": 11
+ "lacks": 9
 }

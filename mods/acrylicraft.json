@@ -19,12 +19,6 @@
   "org.lwjgl.system.MemoryUtil",
   "org.lwjgl.system.Platform",
   "org.lwjgl.vulkan.VkSurfaceCapabilitiesKHR",
-  "FrameBufferCache.getFbo()",
-  "GlStateManager._clear()",
-  "GlStateManager._colorMask()",
-  "GlStateManager._depthMask()",
-  "GlStateManager._disableScissorTest()",
-  "FrontendCommandEncoder.backend()",
   "Settings.MutableValue.update()",
   "SDLVideo.SDL_GetCurrentVideoDriver()",
   "SDLVideo.SDL_GetNumVideoDrivers()",
@@ -35,8 +29,8 @@
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "acrylic-fabric-1.9.0+26.3.jar",
   "published": "2026-10-18"
  },
@@ -58,5 +52,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 20
+ "lacks": 14
 }

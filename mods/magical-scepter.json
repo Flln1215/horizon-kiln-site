@@ -14,7 +14,6 @@
   "net.minecraft.client.gui.contextualbar.ContextualBar",
   "net.minecraft.client.gui.contextualbar.ExperienceBar",
   "net.minecraft.client.model.AnimationUtils",
-  "net.minecraft.client.model.object.skull.SkullModel",
   "net.minecraft.world.level.SimpleExplosionDamageCalculator",
   "net.minecraft.world.level.timers.TimerCallback",
   "net.minecraft.world.level.timers.TimerCallbacks",
@@ -22,16 +21,10 @@
   "DamageSourcePredicate.Builder.source()",
   "HumanoidModel.getArm()",
   "HumanoidModel.setupAttackAnimation()",
-  "IllagerModel.createBodyLayer()",
-  "IllagerModel.getHat()",
   "IllagerModel.setupAnim()",
   "SkullModelBase.State.xRot",
   "SkullModelBase.State.yRot",
-  "EntityRenderer.shouldRender()",
   "IllagerRenderer.<init>()",
-  "ItemInHandLayer.submit()",
-  "IllagerRenderState.armPose",
-  "IllagerRenderState.isAggressive",
   "ResourceKey.dependent()",
   "MinecraftServer.getScheduledEvents()",
   "ServerLevel.containsAnyLiquid()",
@@ -51,14 +44,15 @@
   "ItemStack.update()",
   "SwingAnimationType.MAGICALSCEPTER_SWIRL",
   "MapDecorations.EMPTY",
-  "and 2 more"
+  "Level.ExplosionInteraction.CODEC",
+  "Biomes.SULFUR_CAVES"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "magicalscepter-1.2.2+26.3.jar",
   "published": "2026-11-21"
  },
@@ -93,5 +87,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
  },
- "lacks": 42
+ "lacks": 35
 }

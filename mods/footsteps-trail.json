@@ -11,11 +11,6 @@
  "needs": [
   "Mixin: 1 point inside the game's methods",
   "net.fabricmc.fabric.impl.client.indigo.renderer.render.AltModelBlockRendererImpl",
-  "QuadInstance.getColor()",
-  "QuadInstance.getLightCoords()",
-  "QuadInstance.overlayCoords()",
-  "QuadInstance.setColor()",
-  "QuadInstance.setLightCoords()",
   "QuadEmitter.normal()",
   "ClientLevel.setSectionRangeDirty()"
  ],
@@ -23,8 +18,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "footsteps-trail 1.5.5 26.3-fabric.jar",
   "published": "2026-11-25"
  },
@@ -57,5 +52,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes"
  },
- "lacks": 8
+ "lacks": 3
 }

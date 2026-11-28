@@ -1,0 +1,25 @@
+{
+ "id": "saros-construction-mod",
+ "name": "Saro´s Construction Mod",
+ "version": "2.6",
+ "status": "works",
+ "statusLabel": "Works",
+ "statusMeaning": "Tried in the game with Kiln.",
+ "needs": [],
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "works": "Its blocks (saros_construction_mod:barke, saros_construction_mod:cone, saros_construction_mod:wheelbarrow), given and placed in the world.",
+ "note": "From Modrinth, unchanged",
+ "url": "https://modrinth.com/mod/saros_construction_mod",
+ "checked": {
+  "kiln": "main",
+  "commit": "90fcc9da6fb6f9fd2fe3f20eb6648774aaa5b913",
+  "date": "2026-11-27",
+  "horizon": "Nightly 2026-11-04 · 3fb4c31",
+  "by": "kiln/proof.py on the Linux PC"
+ }
+}

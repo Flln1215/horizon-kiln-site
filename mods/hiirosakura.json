@@ -14,7 +14,6 @@
   "net.minecraft.client.renderer.LightmapRenderStateExtractor",
   "net.minecraft.client.renderer.entity.ExperienceOrbRenderer",
   "net.minecraft.client.renderer.entity.TntRenderer",
-  "net.minecraft.client.renderer.entity.state.ExperienceOrbRenderState",
   "net.minecraft.nbt.StringTagVisitor",
   "org.apache.commons.jexl3.JexlArithmetic",
   "org.apache.commons.jexl3.JexlBuilder",
@@ -43,7 +42,6 @@
   "Style.underlined",
   "SoundEvents.SPEAR_HIT",
   "SoundEvents.SPEAR_USE",
-  "InteractionResult.SwingSource.PREDICTED",
   "EntityEquipment.items",
   "Foods.MELON_SLICE",
   "AdventureModePredicate.CAN_BREAK_HEADER",
@@ -51,14 +49,16 @@
   "Item.shouldPrintOpWarning()",
   "ItemStack.DISABLED_ITEM_TOOLTIP",
   "ItemStack.OP_NBT_WARNING",
-  "and 15 more"
+  "ItemStack.addAttributeTooltips()",
+  "FireworkExplosion.addToTooltip()",
+  "and 12 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "hiirosakura-fabric-26.3-4.1.1+alpha.jar",
   "published": "2026-10-27"
  },
@@ -94,5 +94,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes"
  },
- "lacks": 55
+ "lacks": 52
 }

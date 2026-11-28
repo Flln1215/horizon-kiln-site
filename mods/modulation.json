@@ -11,12 +11,9 @@
  "needs": [
   "an access widener",
   "Mixin: 13 points inside the game's methods",
-  "net.minecraft.client.particle.FallingParticle",
   "net.minecraft.client.renderer.ScreenEffectRenderer",
-  "net.minecraft.client.renderer.state.level.CameraEntityRenderState",
   "net.minecraft.world.entity.ai.behavior.EraseMemoryIf",
   "net.minecraft.world.level.pathfinder.FlyNodeEvaluator",
-  "DefaultVertexFormat.CHUNK_DATA_INSTANCED",
   "Screenshot.grab()",
   "MultiPlayerGameMode.handleCreativeModeItemDrop()",
   "BindGroupLayouts.CHUNK_SECTION",
@@ -24,20 +21,14 @@
   "CloudRenderer.prepare()",
   "CloudRenderer.render()",
   "GameRenderer.setRenderBlockOutline()",
-  "RenderPipelines.CUTOUT_TERRAIN",
   "RenderPipelines.CUTOUT_TERRAIN_MULTIDRAW",
   "RenderPipelines.OIT_TERRAIN",
   "RenderPipelines.OIT_TERRAIN_MULTIDRAW",
-  "RenderPipelines.SOLID_TERRAIN",
   "RenderPipelines.SOLID_TERRAIN_MULTIDRAW",
-  "RenderPipelines.TRANSLUCENT_TERRAIN",
   "RenderPipelines.TRANSLUCENT_TERRAIN_MULTIDRAW",
   "SkyRenderer.render()",
-  "ChunkSectionLayer.pipeline()",
   "OptionsRenderState.cloudRange",
   "OptionsRenderState.cloudStatus",
-  "CameraRenderState.entityRenderState",
-  "CameraRenderState.fogType",
   "LevelRenderState.cloudColor",
   "LevelRenderState.cloudHeight",
   "SkyRenderState.skybox",
@@ -51,14 +42,17 @@
   "Bee.hasStung()",
   "Creeper.ignite()",
   "Activity.CELEBRATE",
-  "and 4 more"
+  "BeehiveBlockEntity.addOccupant()",
+  "BeehiveBlockEntity.isFireNearby()",
+  "LightEngine.getOcclusionShape()",
+  "Path.sameAs()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "modulation-4.4.0+26.3-fabric.jar",
   "published": "2026-11-23"
  },
@@ -92,5 +86,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); data pack files (recipes, loot, tags) stay"
  },
- "lacks": 44
+ "lacks": 35
 }

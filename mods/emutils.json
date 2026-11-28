@@ -17,7 +17,6 @@
   "net.minecraft.client.renderer.ScreenEffectRenderer",
   "net.minecraft.client.renderer.state.gui.ColoredRectangleRenderState",
   "net.minecraft.client.renderer.state.gui.TiledBlitRenderState",
-  "net.minecraft.client.renderer.state.level.PlayerRenderState.WaterOverlay",
   "net.minecraft.client.renderer.state.level.WeatherRenderState",
   "org.lwjgl.CLongBuffer",
   "org.lwjgl.PointerBuffer",
@@ -35,30 +34,31 @@
   "org.lwjgl.util.freetype.FT_Vector",
   "org.lwjgl.util.freetype.FreeType",
   "org.lwjgl.util.freetype.TT_OS2",
-  "InputConstants.releaseMouse()",
   "ConventionalBlockTags.BOOKSHELVES",
   "ConventionalBlockTags.GLASS_PANES",
   "KeyMapping.get()",
   "Screenshot.grab()",
   "PlayerFaceExtractor.extractRenderState()",
-  "CreativeModeInventoryScreen.<init>()",
   "WorldCreationUiState.setSeed()",
   "FogRenderer.FOG_UBO_SIZE",
   "LightmapRenderState.brightness",
   "LightmapRenderState.skyLightColor",
-  "CameraRenderState.smartCull",
   "Tutorial.setStep()",
   "FontDescription.DEFAULT",
   "StyledFormat.SIDEBAR_DEFAULT",
   "SoundEvents.NOTE_BLOCK_HARP",
-  "and 5 more"
+  "SoundEvents.NOTE_BLOCK_XYLOPHONE",
+  "BeaconMenu.getLevels()",
+  "ChunkGenerator.getTypeNameForDataFixer()",
+  "PlayerScoreEntry.formatValue()",
+  "and 1 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "EMUtils-26.3.jar",
   "published": "2026-11-22"
  },
@@ -91,5 +91,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-method and @wrap-operation into the game's classes; @modify-arg Kiln doesn't guard; runs threads of its own; has network channels"
  },
- "lacks": 45
+ "lacks": 41
 }

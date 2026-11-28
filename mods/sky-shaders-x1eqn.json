@@ -16,31 +16,14 @@
   "org.lwjgl.opengl.GL30",
   "org.lwjgl.opengl.GL33",
   "org.lwjgl.system.MemoryUtil",
-  "GlStateManager._blendEquationSeparate()",
-  "GlStateManager._blendFuncSeparate()",
-  "GlStateManager._colorMask()",
-  "GlStateManager._depthFunc()",
-  "GlStateManager._depthMask()",
-  "GlStateManager._disableBlend()",
-  "GlStateManager._disableCull()",
-  "GlStateManager._disableDepthTest()",
-  "GlStateManager._disableScissorTest()",
-  "GlStateManager._enableBlend()",
-  "GlStateManager._enableCull()",
-  "GlStateManager._enableDepthTest()",
-  "GlStateManager._enableScissorTest()",
-  "GlStateManager._scissorBox()",
-  "GlStateManager._viewport()",
-  "Projection.getMatrix()",
-  "CameraRenderState.fogType",
   "SkyRenderState.skybox"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "sky-shaders-1.1.0+26.3.jar",
   "published": "2026-11-04"
  },
@@ -73,5 +56,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 25
+ "lacks": 8
 }

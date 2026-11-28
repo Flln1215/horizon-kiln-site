@@ -10,7 +10,6 @@
  "description": "Explore a freezing polar biome, meet the Avali, those nomadic space chickens, earn their trust, trade with their villages and survive the cold with their tech.",
  "needs": [
   "Mixin: 2 points inside the game's methods",
-  "net.minecraft.client.particle.BubbleParticle.Provider",
   "net.minecraft.client.renderer.entity.CushionRenderer",
   "net.minecraft.client.renderer.entity.state.CushionRenderState",
   "LivingEntityRenderState.addGeckolibData()",
@@ -47,15 +46,14 @@
   "Block.dropFromBlockInteractLootTable()",
   "NoteBlock.getPitchFromNote()",
   "NoteBlockInstrument.getSoundEvent()",
-  "FluidState.getValue()",
   "Vec3.atCenterOfWithY()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "avalinexus-fabric-1.0.0.jar",
   "published": "2026-10-23"
  },
@@ -92,5 +90,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
  },
- "lacks": 39
+ "lacks": 37
 }

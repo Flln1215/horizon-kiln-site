@@ -9,7 +9,6 @@
  "author": "Jong",
  "description": "Use blocks like shulkers directly in your inventory!",
  "needs": [
-  "ServerLevel.<init>()",
   "ServerLevel.addBlockEntityTicker()",
   "ServerLevel.addDuringTeleport()",
   "ServerLevel.addLegacyChunkEntities()",
@@ -49,14 +48,15 @@
   "ServerLevel.isVillage()",
   "ServerLevel.isVillage()",
   "ServerLevel.loadedAndEntityCanStandOn()",
-  "and 19 more"
+  "ServerLevel.loadedAndEntityCanStandOnFace()",
+  "and 18 more"
  ],
  "roadmap": "Code next to data (0.3)",
  "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "clickopener-1.0.6+26.3.jar",
   "published": "2026-10-14"
  },
@@ -73,5 +73,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 59
+ "lacks": 58
 }

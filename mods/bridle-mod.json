@@ -18,15 +18,8 @@
   "net.minecraft.client.renderer.entity.DonkeyRenderer",
   "net.minecraft.client.renderer.entity.DonkeyRenderer.Type",
   "net.minecraft.client.renderer.entity.HappyGhastRenderer",
-  "net.minecraft.client.renderer.entity.HorseRenderer",
-  "net.minecraft.client.renderer.entity.LlamaRenderer",
   "net.minecraft.client.renderer.entity.NautilusRenderer",
-  "net.minecraft.client.renderer.entity.UndeadHorseRenderer",
-  "net.minecraft.client.renderer.entity.UndeadHorseRenderer.Type",
   "net.minecraft.client.renderer.entity.ZombieNautilusRenderer",
-  "net.minecraft.client.renderer.entity.state.CamelRenderState",
-  "net.minecraft.client.renderer.entity.state.HappyGhastRenderState",
-  "net.minecraft.client.renderer.entity.state.NautilusRenderState",
   "AbstractMountInventoryScreen.<init>()",
   "ModelLayers.CAMEL_SADDLE",
   "ModelLayers.HAPPY_GHAST_BABY_HARNESS",
@@ -34,6 +27,7 @@
   "ModelLayers.LLAMA_BABY_DECOR",
   "ModelLayers.LLAMA_DECOR",
   "ModelLayers.NAUTILUS",
+  "HappyGhastRenderState.bodyItem",
   "ServerboundPlayerCommandPacket.getAction()",
   "ServerPlayer.isWithinEntityInteractionRange()",
   "AbstractNautilus.setDashing()",
@@ -43,8 +37,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "bridle-0.1.3.jar",
   "published": "2026-10-13"
  },
@@ -77,5 +71,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 27
+ "lacks": 21
 }

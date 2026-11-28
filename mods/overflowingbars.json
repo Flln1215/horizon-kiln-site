@@ -1,0 +1,25 @@
+{
+ "id": "overflowingbars",
+ "name": "Overflowing Bars",
+ "version": "26.3.0",
+ "status": "works",
+ "statusLabel": "Works",
+ "statusMeaning": "Tried in the game with Kiln.",
+ "needs": [],
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "works": "Health and armour past ten hearts are drawn as one coloured row with a count; it is drawn too low (over the hotbar) and the game's own rows stay.",
+ "note": "From Modrinth, unchanged",
+ "url": "https://modrinth.com/mod/overflowingbars",
+ "checked": {
+  "kiln": "main",
+  "commit": "15462fc3bc7d75b063d4d8fa109dba18bb0b5250",
+  "date": "2026-11-27",
+  "horizon": "Nightly 2026-11-04 · 3fb4c31",
+  "by": "kiln/proof.py on the Linux PC"
+ }
+}

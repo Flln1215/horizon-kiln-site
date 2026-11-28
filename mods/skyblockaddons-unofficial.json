@@ -13,21 +13,18 @@
   "Mixin: 30 points inside the game's methods",
   "net.fabricmc.fabric.api.client.message.v1.ClientReceiveMessageEvents.GameCanceled",
   "net.fabricmc.loader.impl.util.version.VersionParser",
-  "net.minecraft.client.particle.SuspendedTownParticle",
   "net.minecraft.client.particle.WakeParticle",
   "org.lwjgl.Version",
   "org.lwjgl.opengl.GL11",
   "org.lwjgl.sdl.SDLClipboard",
   "org.lwjgl.system.MemoryStack",
   "org.lwjgl.system.MemoryUtil",
-  "Std140Builder.intoBuffer()",
   "ClientReceiveMessageEvents.GAME_CANCELED",
   "Hud.SCORE_DISPLAY_ORDER",
   "ClientLevel.destroyingBlocks",
   "LocalPlayer.xLast",
   "LocalPlayer.zLast",
   "LevelRenderer.targets",
-  "LevelTargetBundle.entityOutline",
   "MapRenderer.decorationSprites",
   "RenderPipelines.OIT_DEBUG_QUADS",
   "RenderPipelines.OIT_TEXT",
@@ -36,16 +33,14 @@
   "SoundEvents.CHICKEN_STEP",
   "SoundEvents.HORSE_ARMOR",
   "Blaze.setCharged()",
-  "MapDecorationTypes.BLUE_MARKER",
-  "MapDecorationTypes.FRAME",
   "MapItemSavedData.decorations"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "SkyblockAddons-2.5.3+1244-for-MC-26.3.jar",
   "published": "2026-10-25"
  },
@@ -81,5 +76,5 @@
   "class": "restart",
   "why": "@modify-args and @redirect and @wrap-method and @wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 28
+ "lacks": 23
 }

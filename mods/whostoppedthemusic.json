@@ -16,9 +16,6 @@
   "net.minecraft.client.sounds.SoundManager.Preparations.1",
   "net.minecraft.util.valueproviders.MultipliedFloats",
   "Channel.destroy()",
-  "Channel.pause()",
-  "Channel.stop()",
-  "Channel.unpause()",
   "Minecraft.getMusicVolume()",
   "Options.musicFrequency()",
   "SimpleSoundInstance.forMusic()",
@@ -38,8 +35,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "whostoppedthemusic-1.2.0.jar",
   "published": "2026-11-07"
  },
@@ -71,5 +68,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes; runs threads of its own"
  },
- "lacks": 23
+ "lacks": 20
 }

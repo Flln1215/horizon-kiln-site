@@ -25,7 +25,6 @@
   "net.minecraft.world.entity.monster.spider.Spider.SpiderTargetGoal",
   "net.minecraft.world.level.levelgen.PatrolSpawner",
   "BiomeSelectors.spawnsOneOf()",
-  "KilledTrigger.createCriterion()",
   "OrePlacements.ORE_INFESTED",
   "ServerLevel.noCollision()",
   "BlockTags.CONSUMABLE_DOES_NOT_TELEPORT_TO",
@@ -56,8 +55,8 @@
  "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "sihywtcamd-1.11.2+26.3.jar",
   "published": "2026-10-31"
  },
@@ -92,5 +91,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; generates in the world"
  },
- "lacks": 40
+ "lacks": 39
 }

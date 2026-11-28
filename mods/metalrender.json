@@ -10,11 +10,6 @@
  "description": "macOS Minecraft mod that makes increases FPS (if works as intended). NOT compatible with Sodium.",
  "needs": [
   "Mixin: 10 points inside the game's methods",
-  "com.mojang.renderpearl.api.device.BackendCreationException",
-  "com.mojang.renderpearl.api.device.BackendCreationException.Reason",
-  "com.mojang.renderpearl.backend.common.BaseGpuTextureView",
-  "com.mojang.renderpearl.util.TextureViewAndSampler",
-  "net.minecraft.client.renderer.WeatherEffectRenderer.ColumnInstance",
   "net.minecraft.client.renderer.block.dispatch.WeightedVariants",
   "net.minecraft.client.renderer.chunk.SectionRenderDispatcher.RenderSection.CompileTask",
   "net.minecraft.client.renderer.chunk.SectionRenderDispatcher.RenderSection.ResortTransparencyTask",
@@ -44,20 +39,25 @@
   "PreferredGraphicsApi.getBackendsToTry()",
   "OptionsList.addBig()",
   "ScreenRectangle.intersects()",
-  "GameRenderer.levelLightmap()",
   "RenderPipelines.ENTITY_OUTLINE_BLIT",
   "RenderPipelines.optionalPipelines()",
   "RenderPipelines.requiredPipelines()",
   "ShaderDefines.EMPTY",
   "WeatherEffectRenderer.extractRenderState()",
-  "and 11 more"
+  "FeatureRenderDispatcher.PreparedFrame.hasAnyOutline()",
+  "LevelRenderState.blockBreakingRenderStates",
+  "ChunkTrackingView.isInViewDistance()",
+  "ARGB.srgbToLinearChannel()",
+  "ChunkGeneratorStructureState.possibleStructureSets()",
+  "TemplateStructurePiece.template()",
+  "and 3 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "metalrender-v2.1.jar",
   "published": "2026-11-24"
  },
@@ -90,5 +90,5 @@
   "class": "restart",
   "why": "@overwrite and @redirect into the game's classes; runs threads of its own"
  },
- "lacks": 51
+ "lacks": 43
 }

@@ -10,7 +10,6 @@
  "description": "New sheep models and textures for every climate – a biome-based glow-up awaits!",
  "needs": [
   "an access widener",
-  "net.minecraft.client.model.AdultAndBabyModelPair",
   "net.minecraft.client.model.BabyModelTransform",
   "net.minecraft.client.model.animal.sheep.SheepFurModel",
   "net.minecraft.client.renderer.entity.SheepRenderer",
@@ -23,7 +22,6 @@
   "ModelLayers.SHEEP_BABY_WOOL",
   "ModelLayers.SHEEP_WOOL",
   "ModelLayers.SHEEP_WOOL_UNDERCOAT",
-  "LayerDefinition.apply()",
   "SheepWoolLayer.submit()",
   "SheepRenderState.getWoolColor()",
   "SheepRenderState.isJebSheep",
@@ -37,8 +35,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "sheepvariety-v26.3.0-mc26.3.x+fabric.jar",
   "published": "2026-09-26"
  },
@@ -72,5 +70,5 @@
   "class": "partial",
   "why": "data pack files (recipes, loot, tags) stay"
  },
- "lacks": 22
+ "lacks": 20
 }

@@ -10,15 +10,8 @@
  "description": "This mod adds the long-awaited (Since 2016) Fluid, Sand & Slime Physics!",
  "needs": [
   "Mixin: 11 points inside the game's methods",
-  "com.mojang.renderpearl.backend.vulkan.VulkanConst",
-  "com.mojang.renderpearl.backend.vulkan.VulkanGpuTexture",
-  "com.mojang.renderpearl.backend.vulkan.VulkanGpuTextureView",
-  "com.mojang.renderpearl.frontend.FrontendRenderPipeline",
   "com.mojang.renderpearl.frontend.shaders.GlslCompiler",
   "com.mojang.renderpearl.util.ShaderCompileException",
-  "net.minecraft.client.renderer.block.BlockModelLighter",
-  "net.minecraft.client.renderer.chunk.SectionMesh.SectionDraw",
-  "net.minecraft.client.renderer.chunk.SectionRenderDispatcher.RenderSectionBufferSlice",
   "org.lwjgl.PointerBuffer",
   "org.lwjgl.sdl.SDLKeyboard",
   "org.lwjgl.system.MemoryStack",
@@ -50,14 +43,21 @@
   "org.lwjgl.vulkan.VkDevice",
   "org.lwjgl.vulkan.VkExtent2D",
   "org.lwjgl.vulkan.VkExtent3D",
-  "and 80 more"
+  "org.lwjgl.vulkan.VkFormatProperties",
+  "org.lwjgl.vulkan.VkGraphicsPipelineCreateInfo",
+  "org.lwjgl.vulkan.VkGraphicsPipelineCreateInfo.Buffer",
+  "org.lwjgl.vulkan.VkImageCopy",
+  "org.lwjgl.vulkan.VkImageCopy.Buffer",
+  "org.lwjgl.vulkan.VkImageCreateInfo",
+  "org.lwjgl.vulkan.VkImageMemoryBarrier",
+  "and 56 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "watery-1.2.2.jar",
   "published": "2026-10-23"
  },
@@ -90,5 +90,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 142
+ "lacks": 109
 }

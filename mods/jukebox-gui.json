@@ -10,8 +10,6 @@
  "description": "This mod lets you manage your jukeboxes with a dedicated GUI.",
  "needs": [
   "net.minecraft.client.renderer.LevelEventHandler",
-  "Channel.pause()",
-  "Channel.unpause()",
   "JukeboxSongPlayer.getTicksSinceSongStarted()",
   "JukeboxSongPlayer.stop()"
  ],
@@ -19,8 +17,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "jukeboxgui-26.3-4.3.0.jar",
   "published": "2026-11-12"
  },
@@ -53,5 +51,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); has network channels"
  },
- "lacks": 5
+ "lacks": 3
 }

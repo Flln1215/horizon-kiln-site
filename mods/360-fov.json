@@ -15,25 +15,19 @@
   "net.minecraft.client.renderer.entity.DragonFireballRenderer",
   "net.minecraft.client.renderer.entity.ExperienceOrbRenderer",
   "net.minecraft.client.renderer.entity.FireworkEntityRenderer",
-  "net.minecraft.client.renderer.state.level.PlayerRenderState.BlockOverlay",
   "org.lwjgl.system.MemoryStack",
-  "Std140Builder.intoBuffer()",
   "Std140Builder.onStack()",
   "RenderTarget.blitAndBlendToTexture()",
-  "InputConstants.releaseMouse()",
-  "RenderSystem.PROJECTION_MATRIX_UBO_SIZE",
   "OptionsList.addBig()",
   "MappableRingBuffer.size()",
-  "Frustum.prepare()",
-  "LevelExtractor.extract()",
-  "PlayerRenderState.blockOverlay"
+  "LevelExtractor.extract()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "fov360-1.2.4.jar",
   "published": "2026-10-19"
  },
@@ -63,5 +57,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes"
  },
- "lacks": 17
+ "lacks": 11
 }

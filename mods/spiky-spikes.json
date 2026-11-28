@@ -12,15 +12,13 @@
   "an access widener",
   "Mixin: 2 points inside the game's methods",
   "net.fabricmc.fabric.api.client.model.loading.v1.wrapper.WrapperUnbakedModel",
-  "net.minecraft.client.renderer.feature.BlockModelFeatureRenderer",
   "LandPathTypeRegistry.register()",
-  "RenderPipelines.GLINT",
   "BlockModelRenderState.modelParts",
   "BlockModelRenderState.renderType",
   "BlockModelRenderState.tintLayers",
   "BlockStateModelWrapper.tints",
   "BlockStateModelWrapper.transformation",
-  "ItemFeatureRenderer.ENCHANTED_GLINT_ITEM",
+  "BlockModelFeatureRenderer.putPartQuads()",
   "TextureTransform.GLINT_TEXTURING",
   "LivingEntity.dropExperience()",
   "LivingEntity.skipDropExperience()",
@@ -34,8 +32,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "spikyspikes-v26.3.1-mc26.3.x+fabric.jar",
   "published": "2026-10-21"
  },
@@ -69,5 +67,5 @@
   "class": "partial",
   "why": "data pack files (recipes, loot, tags) stay"
  },
- "lacks": 18
+ "lacks": 16
 }

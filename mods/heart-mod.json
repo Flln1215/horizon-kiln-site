@@ -2,21 +2,19 @@
  "id": "heart-mod",
  "name": "Heart Mod",
  "version": "3.2-26.3",
- "status": "planned",
- "statusLabel": "Planned",
- "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "status": "not-checked",
+ "statusLabel": "Not checked",
+ "statusMeaning": "In the catalogue, not checked yet.",
  "url": "https://modrinth.com/mod/heart-mod",
  "author": "Hejko",
  "description": "Rebalanced health progression. You start with only 5 hearts. Find more through exploration, and with no auto-regen, every hit counts.",
- "needs": [
-  "UniformContainerBase.Builder.when()"
- ],
- "roadmap": "Code next to data (0.3)",
- "evidence": "",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-11-28 (fa6bd802) (126 classes, 190 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "HeartMod 3.2 26.3.jar",
   "published": "2026-09-17"
  },
@@ -33,5 +31,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
  },
- "lacks": 1
+ "lacks": 0
 }

@@ -12,7 +12,6 @@
   "Mixin: 2 points inside the game's methods",
   "OptionsList.addSmall()",
   "AvatarRenderState.getMainHandItemStack()",
-  "PlayerRenderState.avatarRenderState",
   "DamageSources.explosion()",
   "ProjectileUtil.getEntityHitResult()",
   "Level.explode()"
@@ -21,8 +20,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "weapons-pre-release-1.0.0.jar",
   "published": "2026-11-19"
  },
@@ -57,5 +56,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); has network channels"
  },
- "lacks": 6
+ "lacks": 5
 }

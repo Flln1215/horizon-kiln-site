@@ -11,7 +11,6 @@
  "needs": [
   "an access widener",
   "Mixin: 1 point inside the game's methods",
-  "GlobalPos.MAP_CODEC",
   "PacketSendListener.exceptionallySend()",
   "Team.getDeathMessageVisibility()",
   "Team.getPlayers()"
@@ -20,8 +19,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "deathfinder-v26.3.0-mc26.3.x+fabric.jar",
   "published": "2026-09-23"
  },
@@ -55,5 +54,5 @@
   "class": "partial",
   "why": "data pack files (recipes, loot, tags) stay"
  },
- "lacks": 4
+ "lacks": 3
 }

@@ -11,7 +11,6 @@
  "needs": [
   "RenderPipelines.DEBUG_QUADS",
   "RenderPipelines.DEBUG_TRIANGLE_FAN",
-  "RenderPipelines.LINES",
   "RenderPipelines.OIT_DEBUG_QUADS",
   "RenderPipelines.OIT_DEBUG_TRIANGLE_FAN",
   "RenderPipelines.OIT_LINES_TRANSLUCENT"
@@ -20,8 +19,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "hitrange-fabric-1.9.1+mc26.3.jar",
   "published": "2026-10-08"
  },
@@ -53,5 +52,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 6
+ "lacks": 5
 }

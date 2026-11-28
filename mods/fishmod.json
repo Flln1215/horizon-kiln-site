@@ -10,7 +10,6 @@
  "description": "All-in-one Hypixel SkyBlock mod: dungeons, Kuudra, farming, mining, Rift, Diana, profile viewer, cosmetics and more. Open source.",
  "needs": [
   "Mixin: 24 points inside the game's methods",
-  "net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderEvents.BeforeGizmos",
   "net.minecraft.client.gui.contextualbar.ExperienceBar",
   "net.minecraft.client.renderer.ScreenEffectRenderer",
   "net.minecraft.client.renderer.fog.environment.LavaFogEnvironment",
@@ -21,7 +20,6 @@
   "org.lwjgl.stb.STBTruetype",
   "org.lwjgl.system.MemoryStack",
   "org.lwjgl.system.MemoryUtil",
-  "LevelRenderEvents.BEFORE_GIZMOS",
   "Screenshot.grab()",
   "BlockTintSources.constant()",
   "ClientMannequin.setComponent()",
@@ -32,9 +30,7 @@
   "LightmapRenderState.blockLightTint",
   "LightmapRenderState.bossOverlayWorldDarkening",
   "LightmapRenderState.brightness",
-  "LightmapRenderState.needsUpdate",
   "LightmapRenderState.nightVisionColor",
-  "LightmapRenderState.nightVisionEffectIntensity",
   "LightmapRenderState.skyFactor",
   "LightmapRenderState.skyLightColor",
   "ChannelAccess.executeOnChannels()",
@@ -50,8 +46,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "FishModDungeons-1.8.115-26.3.jar",
   "published": "2026-11-26"
  },
@@ -86,5 +82,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes; runs threads of its own; has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 35
+ "lacks": 31
 }

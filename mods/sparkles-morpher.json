@@ -11,15 +11,11 @@
  "needs": [
   "an access widener",
   "Mixin: 3 points inside the game's methods",
-  "com.mojang.renderpearl.backend.opengl.GlSampler",
-  "com.mojang.renderpearl.backend.opengl.GlTextureView",
-  "com.mojang.renderpearl.backend.vulkan.VulkanConst",
   "com.mojang.renderpearl.backend.vulkan.VulkanRenderPass",
   "com.mojang.renderpearl.backend.vulkan.VulkanRenderPipeline",
   "com.mojang.renderpearl.frontend.shaders.SPIRVModule",
   "net.minecraft.client.gui.font.glyphs.EmptyGlyph",
   "net.minecraft.client.gui.render.pip.GuiEntityRenderer",
-  "net.minecraft.client.renderer.entity.ParrotRenderer",
   "org.lwjgl.BufferUtils",
   "org.lwjgl.PointerBuffer",
   "org.lwjgl.opengl.GL",
@@ -51,14 +47,18 @@
   "org.lwjgl.vulkan.VK10",
   "org.lwjgl.vulkan.VK12",
   "org.lwjgl.vulkan.VkDescriptorBufferInfo",
-  "and 45 more"
+  "org.lwjgl.vulkan.VkDescriptorBufferInfo.Buffer",
+  "org.lwjgl.vulkan.VkDescriptorSetLayoutBinding",
+  "org.lwjgl.vulkan.VkDescriptorSetLayoutBinding.Buffer",
+  "org.lwjgl.vulkan.VkDescriptorSetLayoutCreateInfo",
+  "and 26 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "sparkle-morpher-2.3.2-fa26.3.jar",
   "published": "2026-11-01"
  },
@@ -93,5 +93,5 @@
   "class": "partial",
   "why": "runs threads of its own; has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 85
+ "lacks": 66
 }

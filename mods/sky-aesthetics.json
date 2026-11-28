@@ -11,10 +11,7 @@
  "needs": [
   "an access widener",
   "net.minecraft.client.renderer.LightmapRenderStateExtractor",
-  "net.minecraft.client.renderer.state.level.CameraEntityRenderState",
   "net.minecraft.client.renderer.state.level.WeatherRenderState",
-  "Std140Builder.intoBuffer()",
-  "RenderPipelines.CELESTIAL",
   "SkyRenderer.buildCelestialQuad()",
   "SkyRenderer.renderMoon()",
   "SkyRenderer.renderSun()",
@@ -23,8 +20,6 @@
   "LightmapRenderState.blockFactor",
   "LightmapRenderState.brightness",
   "LightmapRenderState.skyFactor",
-  "CameraRenderState.entityRenderState",
-  "CameraRenderState.fogType",
   "LevelRenderState.cloudColor",
   "LevelRenderState.cloudHeight",
   "SkyRenderState.moonAngle",
@@ -32,15 +27,14 @@
   "SkyRenderState.shouldRenderDarkDisc",
   "SkyRenderState.skybox",
   "SkyRenderState.starAngle",
-  "SkyRenderState.starBrightness",
-  "SkyRenderState.sunAngle"
+  "SkyRenderState.starBrightness"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "sky_aesthetics-fabric-2.1.4.jar",
   "published": "2026-09-30"
  },
@@ -74,5 +68,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 24
+ "lacks": 18
 }

@@ -10,24 +10,23 @@
  "description": "The ultimate fix for builders! Decorative replicas of vanilla workstations, beds, and bells with original animations. No menus, no annoying villager AI.",
  "needs": [
   "Mixin: 1 point inside the game's methods",
-  "net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderEvents.BeforeGizmos",
   "net.minecraft.client.model.object.bell.BellModel",
   "net.minecraft.client.model.object.bell.BellModel.State",
-  "net.minecraft.client.renderer.blockentity.state.BellRenderState",
   "net.minecraft.client.renderer.blockentity.state.LecternRenderState",
   "net.minecraft.gizmos.CuboidGizmo",
   "net.minecraft.gizmos.SimpleGizmoCollector",
-  "LevelRenderEvents.BEFORE_GIZMOS",
   "LevelRenderer.addMainThreadGizmos()",
   "SpriteMapper.defaultNamespaceApply()",
-  "EnchantTableRenderer.BOOK_TEXTURE"
+  "EnchantTableRenderer.BOOK_TEXTURE",
+  "BellRenderState.shakeDirection",
+  "BellRenderState.ticks"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "decorative-workstation-1.2.1+mc26.3.jar",
   "published": "2026-10-29"
  },
@@ -61,5 +60,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); data pack files (recipes, loot, tags) stay"
  },
- "lacks": 11
+ "lacks": 10
 }

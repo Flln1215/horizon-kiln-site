@@ -1,7 +1,7 @@
 {
  "id": "vibrant-parrots",
  "name": "Vibrant Parrots",
- "version": "26.3.2",
+ "version": "26.3.4",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -11,18 +11,15 @@
  "needs": [
   "an access widener",
   "Mixin: 4 points inside the game's methods",
-  "net.minecraft.client.model.AdultAndBabyModelPair",
-  "net.minecraft.client.model.geom.builders.MeshTransformer",
-  "net.minecraft.client.renderer.entity.ParrotRenderer",
   "net.minecraft.world.entity.ai.goal.LandOnOwnersShoulderGoal",
-  "LayerDefinition.apply()",
+  "ParrotRenderer.extractRenderState()",
   "ExtraCodecs.optionalEmptyMap()",
   "TimeUtil.SECONDS_PER_MINUTE",
   "ConversionParams.single()",
   "EntityReference.codec()",
-  "Mob.convertTo()",
   "TamableAnimal.fudgePositionAfterSizeChange()",
   "Parrot.applyImplicitComponent()",
+  "Parrot.convertTo()",
   "Parrot.createAttributes()",
   "Parrot.setComponent()",
   "Parrot.Variant.CODEC",
@@ -36,10 +33,10 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
-  "file": "vibrantparrots-v26.3.2-mc26.3.x+fabric.jar",
-  "published": "2026-11-27"
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "file": "vibrantparrots-v26.3.4-mc26.3.x+fabric.jar",
+  "published": "2026-11-28"
  },
  "reports": {
   "works": 0,
@@ -49,8 +46,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -71,5 +68,5 @@
   "class": "partial",
   "why": "data pack files (recipes, loot, tags) stay"
  },
- "lacks": 20
+ "lacks": 17
 }

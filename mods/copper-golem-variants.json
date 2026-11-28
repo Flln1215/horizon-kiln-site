@@ -10,9 +10,9 @@
  "description": "New variants of copper golems!",
  "needs": [
   "net.minecraft.client.model.object.statue.CopperGolemStatueModel",
-  "net.minecraft.client.renderer.blockentity.state.CopperGolemStatueRenderState",
   "net.minecraft.client.renderer.entity.CopperGolemRenderer",
-  "net.minecraft.client.renderer.entity.state.CopperGolemRenderState",
+  "CopperGolemStatueRenderState.direction",
+  "CopperGolemStatueRenderState.pose",
   "CopperGolem.createAttributes()",
   "CopperGolem.dropPreservedEquipment()",
   "CopperGolem.removeLeash()",
@@ -25,8 +25,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "copper_golem-1.4.0-26.3.jar",
   "published": "2026-09-15"
  },

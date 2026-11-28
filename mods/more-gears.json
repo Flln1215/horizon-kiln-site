@@ -16,7 +16,6 @@
   "ThrownTridentRenderState.xRot",
   "ThrownTridentRenderState.yRot",
   "RenderTypes.entitySolidGlint()",
-  "RenderTypes.patternedShieldGlint()",
   "ItemStack.consumeAndReturn()",
   "ItemStack.immutableComponents()"
  ],
@@ -24,8 +23,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "moregears-fabric-26.3-26.3.0.3.jar",
   "published": "2026-11-15"
  },
@@ -60,5 +59,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); generates in the world"
  },
- "lacks": 9
+ "lacks": 8
 }

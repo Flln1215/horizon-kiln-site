@@ -12,7 +12,6 @@
   "an access widener",
   "Mixin: 28 points inside the game's methods",
   "net.minecraft.client.renderer.entity.SnowGolemRenderer",
-  "net.minecraft.client.renderer.state.level.ParticlesRenderState",
   "net.minecraft.network.chat.ResolutionContext.Builder",
   "net.minecraft.server.commands.GameRuleCommand",
   "net.minecraft.server.commands.WorldBorderCommand",
@@ -22,6 +21,7 @@
   "net.minecraft.world.level.SimpleExplosionDamageCalculator",
   "net.minecraft.world.level.chunk.status.ChunkStatusTasks",
   "AgeableMobRenderer.<init>()",
+  "ParticlesRenderState.add()",
   "EntityBoundSoundInstance.entity",
   "ChatType.bind()",
   "RemoteChatSession.asData()",
@@ -57,8 +57,8 @@
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "lifeseries-1.5.11+26.3-fabric.jar",
   "published": "2026-11-14"
  },

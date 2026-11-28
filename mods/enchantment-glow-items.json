@@ -9,17 +9,14 @@
  "author": "j4nn1k",
  "description": "Enchantment Glow is an addon for the NoRisk Client that makes your items glow in your chosen color.",
  "needs": [
-  "ItemFeatureRenderer.ENCHANTED_GLINT_ARMOR",
-  "ItemFeatureRenderer.ENCHANTED_GLINT_ITEM",
-  "TextureTransform.ARMOR_ENTITY_GLINT_TEXTURING",
   "TextureTransform.ENTITY_GLINT_TEXTURING"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "enchantment-glow-nrc-addon-1.0.0.jar",
   "published": "2026-11-06"
  },
@@ -51,5 +48,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 4
+ "lacks": 1
 }

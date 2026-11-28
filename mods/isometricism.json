@@ -11,13 +11,8 @@
  "needs": [
   "Mixin: 5 points inside the game's methods",
   "net.minecraft.client.renderer.DynamicGpuData.TerrainTransform",
-  "net.minecraft.client.renderer.state.level.PlayerRenderState.BlockOverlay",
   "RenderTypes.entityCutout()",
-  "OptionsRenderState.cameraType",
-  "GuiRenderState.isHudHidden",
   "CameraRenderState.isFirstPerson",
-  "CameraRenderState.smartCull",
-  "PlayerRenderState.blockOverlay",
   "BucketItem.getFluidContext()",
   "AttackRange.isInRange()",
   "AABB.collidedAlongVector()"
@@ -26,8 +21,8 @@
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "isometricism-fabric-26.3-26.3.0.0.jar",
   "published": "2026-11-01"
  },
@@ -49,5 +44,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes"
  },
- "lacks": 11
+ "lacks": 6
 }

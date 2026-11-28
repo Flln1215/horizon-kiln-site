@@ -9,19 +9,16 @@
  "author": "Salt_and_Fries",
  "description": "Idea was created by Reddit user u/Axoladdy. Adds richer farm animal behavior with comfort tasks, weather reactions, fear responses, weight-based loot, and debug tools.",
  "needs": [
-  "ChickenRenderState.variant",
-  "CowRenderState.variant",
-  "PigRenderState.variant",
   "LivingEntity.getLootTableSeed()",
   "PathNavigation.isStableDestination()",
   "Level.hasEntities()"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3)",
+ "roadmap": "Code next to data (0.3)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "salts_animal_farm-26.3-Fabric-0.3.1.jar",
   "published": "2026-10-30"
  },
@@ -56,5 +53,5 @@
   "class": "partial",
   "why": "runs threads of its own; has network channels"
  },
- "lacks": 6
+ "lacks": 3
 }

@@ -12,16 +12,14 @@
   "org.lwjgl.BufferUtils",
   "org.lwjgl.system.MemoryStack",
   "Std140Builder.onStack()",
-  "Std140Builder.putIVec4()",
-  "GraphicsResourceAllocator.UNPOOLED",
   "Minecraft.getShaderManager()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2)",
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "cascade-fabric-1.0.0+26.3.jar",
   "published": "2026-10-20"
  },
@@ -54,5 +52,5 @@
   "class": "partial",
   "why": "has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 6
+ "lacks": 4
 }

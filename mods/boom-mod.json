@@ -10,9 +10,8 @@
  "description": "Fabric client for BoomSMP. Terrain claim map, translucent borders, prices, HUD and permission-based tools. Requires the compatible server bridge.",
  "needs": [
   "Mixin: 7 points inside the game's methods",
-  "net.minecraft.client.renderer.entity.state.BeeRenderState",
-  "net.minecraft.client.renderer.entity.state.PhantomRenderState",
   "org.lwjgl.opengl.GL11",
+  "BeeRenderState.isOnGround",
   "DisplayEntityRenderState.entityXRot",
   "DisplayEntityRenderState.entityYRot",
   "DolphinRenderState.isMoving",
@@ -23,6 +22,7 @@
   "EnderDragonRenderState.isLandingOrTakingOff",
   "EnderDragonRenderState.isSitting",
   "EnderDragonRenderState.partialTicks",
+  "PhantomRenderState.flapTime",
   "SquidRenderState.xBodyRot",
   "SquidRenderState.zBodyRot",
   "FontDescription.DEFAULT",
@@ -34,8 +34,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "boommod-0.2.0+26.3.jar",
   "published": "2026-10-26"
  },

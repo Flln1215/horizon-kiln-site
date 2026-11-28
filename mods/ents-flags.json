@@ -9,9 +9,7 @@
  "author": "TheFlyingEnt",
  "description": "Ever wanted more Banner Types into Minecraft?\nThis mod add that feature Horizontal (Flag) & Hanging Banners",
  "needs": [
-  "net.minecraft.client.model.geom.builders.MeshTransformer",
   "FabricCreativeModeTabOutput.insertAfter()",
-  "LayerDefinition.apply()",
   "MeshDefinition.transformed()",
   "Sheets.BANNER_PATTERN_BASE",
   "RenderTypes.bannerPattern()",
@@ -24,8 +22,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "entflags-fabric-26.3-1.2.0.jar",
   "published": "2026-10-03"
  },
@@ -58,5 +56,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); data pack files (recipes, loot, tags) stay"
  },
- "lacks": 10
+ "lacks": 8
 }

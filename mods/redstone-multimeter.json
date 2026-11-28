@@ -15,7 +15,6 @@
   "org.lwjgl.sdl.SDLKeyboard",
   "org.lwjgl.sdl.SDLKeycode",
   "org.lwjgl.sdl.SDLScancode",
-  "RenderPipelines.GUI_INVERT",
   "BellBlock.POWERED",
   "CopperBulbBlock.LIT",
   "CrafterBlock.TRIGGERED",
@@ -38,8 +37,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "redstone-multimeter-fabric-mc26.3-1.17.0.jar",
   "published": "2026-10-18"
  },
@@ -69,5 +68,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 23
+ "lacks": 22
 }

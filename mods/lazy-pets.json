@@ -9,9 +9,7 @@
  "author": "inatorcreator",
  "description": "let your pets lay down after sitting for a bit.",
  "needs": [
-  "net.minecraft.client.model.animal.feline.AdultFelineModel",
   "net.minecraft.client.model.animal.feline.BabyFelineModel",
-  "net.minecraft.client.model.animal.wolf.BabyWolfModel",
   "CatRenderState.isLyingOnTopOfSleepingPlayer",
   "CatRenderState.lieDownAmount",
   "CatRenderState.lieDownAmountTail",
@@ -23,8 +21,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "lazypets-1.0.0.jar",
   "published": "2026-11-09"
  },
@@ -56,5 +54,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 9
+ "lacks": 7
 }

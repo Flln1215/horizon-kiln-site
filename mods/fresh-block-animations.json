@@ -12,14 +12,11 @@
   "Mixin: 13 points inside the game's methods",
   "net.fabricmc.fabric.api.client.renderer.v1.render.FabricOrderedSubmitNodeCollector",
   "net.minecraft.client.renderer.chunk.SectionRenderDispatcher.RenderSection.CompileTask",
-  "net.minecraft.client.renderer.chunk.VisGraph",
   "net.minecraft.client.renderer.entity.DisplayRenderer.BlockDisplayRenderer",
-  "Std140Builder.intoBuffer()",
   "FabricBlockStateModel.createGeometryKey()",
   "FabricBlockStateModel.materialFlags()",
   "FabricBlockStateModel.particleMaterial()",
   "FabricRenderState.getDataOrDefault()",
-  "CompiledSectionMesh.EMPTY",
   "DisplayRenderer.BLOCK_DISPLAY_CONTEXT",
   "RenderSetup.affectsCrumbling",
   "RenderSetup.forceSolidModelPhase",
@@ -39,8 +36,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "FBA-1.4-RC3-Hotfix1-MC26.3.jar",
   "published": "2026-10-25"
  },
@@ -73,5 +70,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 24
+ "lacks": 21
 }

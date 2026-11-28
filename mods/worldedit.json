@@ -2,22 +2,19 @@
  "id": "worldedit",
  "name": "WorldEdit",
  "version": "7.4.6",
- "status": "planned",
- "statusLabel": "Planned",
- "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "status": "works",
+ "statusLabel": "Works",
+ "statusMeaning": "Tried in the game with Kiln.",
  "url": "https://modrinth.com/mod/worldedit",
  "author": "me4502",
  "description": "A Minecraft Map Editor... that runs in-game!\nWith selections, schematics, copy and paste, brushes, and scripting.\nUse it in creative, or use it temporarily in survival.",
- "needs": [
-  "Mixin: 2 points inside the game's methods",
-  "ServerLevel.<init>()"
- ],
- "roadmap": "Code next to data (0.3), Mixin (0.5)",
- "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers.",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "",
  "library": true,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "worldedit-mod-7.4.6.jar",
   "published": "2026-10-15"
  },
@@ -53,5 +50,14 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels"
  },
- "lacks": 1
+ "lacks": 0,
+ "works": "WorldEdit's commands without slashes edit the blocks around the player (/replacenear here); the //-commands and the wand are not there yet.",
+ "note": "From Modrinth, unchanged",
+ "checked": {
+  "kiln": "main",
+  "commit": "ce8ff48e5a690f840c44907d526b75774806655a",
+  "date": "2026-11-27",
+  "horizon": "Nightly 2026-11-04 · 3fb4c31",
+  "by": "kiln/proof.py on the Linux PC"
+ }
 }

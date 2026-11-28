@@ -1,0 +1,25 @@
+{
+ "id": "nether-ores-reborn",
+ "name": "Nether Ores Reborn",
+ "version": "1.2.0-26.3-Fabric",
+ "status": "works",
+ "statusLabel": "Works",
+ "statusMeaning": "Tried in the game with Kiln.",
+ "needs": [],
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "works": "Its blocks (nether_ores_reborn:coal_ore, nether_ores_reborn:end_gold_ore, nether_ores_reborn:redstone_ore), given and placed in the world.",
+ "note": "From Modrinth, unchanged",
+ "url": "https://modrinth.com/mod/nether_ores_reborn",
+ "checked": {
+  "kiln": "main",
+  "commit": "90fcc9da6fb6f9fd2fe3f20eb6648774aaa5b913",
+  "date": "2026-11-27",
+  "horizon": "Nightly 2026-11-04 · 3fb4c31",
+  "by": "kiln/proof.py on the Linux PC"
+ }
+}

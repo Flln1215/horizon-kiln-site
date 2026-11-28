@@ -9,15 +9,11 @@
  "author": "BlayTheNinth",
  "description": "Research tech, unlock gadgets, and fabricate the sun - in traditional Blockheads flavor.",
  "needs": [
-  "net.minecraft.client.renderer.entity.MinecartRenderer",
   "net.minecraft.core.dispenser.MinecartDispenseItemBehavior",
-  "ModelLayers.MINECART",
   "FriendlyByteBuf.readUUID()",
   "FriendlyByteBuf.writeUUID()",
   "RegistryFriendlyByteBuf.readLenientJsonWithCodec()",
-  "RegistryFriendlyByteBuf.readNullable()",
   "RegistryFriendlyByteBuf.writeJsonWithCodec()",
-  "RegistryFriendlyByteBuf.writeNullable()",
   "ServerLevel.explode()",
   "SoundEvents.NOTE_BLOCK_COW_BELL",
   "AbstractMinecart.addAdditionalSaveData()",
@@ -26,12 +22,12 @@
   "PlacementInfo.create()",
   "Level.explode()"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3)",
+ "roadmap": "Code next to data (0.3)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "replikaentropie-fabric-26.3-26.3.0.1.jar",
   "published": "2026-09-16"
  },
@@ -66,5 +62,5 @@
   "class": "partial",
   "why": "data pack files (recipes, loot, tags) stay"
  },
- "lacks": 16
+ "lacks": 12
 }

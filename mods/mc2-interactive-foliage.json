@@ -11,33 +11,19 @@
  "needs": [
   "an access widener",
   "Mixin: 1 point inside the game's methods",
-  "com.mojang.renderpearl.frontend.FrontendRenderPipeline",
   "org.lwjgl.opengl.GL",
   "org.lwjgl.opengl.GL31",
   "org.lwjgl.opengl.GL33C",
   "org.lwjgl.system.MemoryStack",
   "org.lwjgl.system.MemoryUtil",
-  "Std140Builder.intoBuffer()",
   "Std140Builder.onStack()",
-  "Std140Builder.putIVec3()",
-  "Std140Builder.putInt()",
-  "Std140Builder.putVec4()",
-  "Std140SizeCalculator.putInt()",
   "RenderSystem.AutoStorageIndexBuffer.getBuffer()",
   "RenderSystem.AutoStorageIndexBuffer.hasStorage()",
   "RenderSystem.AutoStorageIndexBuffer.requestIndexCount()",
-  "BufferBuilder.putBlockBakedQuad()",
-  "ByteBufferBuilder.clear()",
-  "VertexFormat.getStepRate()",
-  "GlBuffer.handle()",
-  "GlProgram.getProgramId()",
   "VertexArray.createSource()",
   "BindGroupLayouts.CHUNK_SECTION",
   "BindGroupLayouts.TERRAIN_INFO",
   "DynamicGpuData.CHUNK_SECTION_UBO_SIZE",
-  "DynamicGpuData.writeTerrainTransform()",
-  "DynamicGpuData.writeTransforms()",
-  "RenderPipelines.SOLID_TERRAIN",
   "ModelBlockRenderer.tesselateBlock()",
   "Frustum.cubeInFrustum()"
  ],
@@ -45,8 +31,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "mc2_interactivefoliage-2.2.1-fabric+26.3.jar",
   "published": "2026-10-19"
  },
@@ -82,5 +68,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 29
+ "lacks": 15
 }

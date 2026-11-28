@@ -10,19 +10,15 @@
  "description": "some legit qol features for dungeons like lever hitbox, lb release timer for py, and a few more.",
  "needs": [
   "Mixin: 5 points inside the game's methods",
-  "net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderEvents.BeforeGizmos",
-  "PoseStack.Pose.mulPose()",
-  "LevelRenderEvents.BEFORE_GIZMOS",
   "ItemEntityRenderState.getData()",
-  "ItemEntityRenderState.setData()",
-  "PlayerRenderState.avatarRenderState"
+  "ItemEntityRenderState.setData()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "ziyno-addons-1.4.jar",
   "published": "2026-10-20"
  },
@@ -54,5 +50,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes"
  },
- "lacks": 6
+ "lacks": 2
 }

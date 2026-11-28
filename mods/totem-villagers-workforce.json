@@ -10,7 +10,6 @@
  "description": "Build a working village economy with stocked trades, material-backed professions, woodcutters, builders, guard posts, and mangrove villages.",
  "needs": [
   "Mixin: 2 points inside the game's methods",
-  "net.minecraft.client.model.npc.VillagerModel",
   "net.minecraft.world.entity.ai.behavior.AssignProfessionFromJobSite",
   "net.minecraft.world.entity.ai.behavior.HarvestFarmland",
   "VillagerRenderState.heldItem",
@@ -43,21 +42,21 @@
   "MerchantMenu.getTraderXp()",
   "MapDecorations.EMPTY",
   "MerchantOffer.setToOutOfStock()",
-  "Level.recipeAccess()",
   "ComposterBlock.insertItem()",
   "FurnaceBlockEntity.isLocked()",
   "JigsawBlockEntity.EMPTY_ID",
   "JigsawBlockEntity.POOL_CODEC",
   "JigsawBlockEntity.JointType.CODEC",
   "Path.getEntityPosAtNode()",
-  "and 3 more"
+  "LootContextParamSets.VILLAGER_TRADE",
+  "LootContextParams.ADDITIONAL_COST_COMPONENT_ALLOWED"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "totem-villagers-0.1.40.jar",
   "published": "2026-11-23"
  },
@@ -92,5 +91,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
  },
- "lacks": 43
+ "lacks": 40
 }

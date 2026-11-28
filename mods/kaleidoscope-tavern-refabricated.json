@@ -19,8 +19,6 @@
   "BlockStateModel.emitQuads()",
   "HumanoidRenderState.getUseItemStackForArm()",
   "HumanoidRenderState.ticksUsingItem()",
-  "FirstPersonHandsAndItemsRenderState.mainHandRenderState",
-  "FirstPersonHandsAndItemsRenderState.offHandRenderState",
   "TreeFeatures.BIRCH_BEES_0002",
   "TreeFeatures.BIRCH_BEES_002",
   "TreeFeatures.BIRCH_BEES_005",
@@ -47,16 +45,14 @@
   "ZombieVillager.startConverting()",
   "Projectile.mayInteract()",
   "RotationSegment.getMaxSegmentIndex()",
-  "FluidState.getValue()",
-  "ValueInput.contains()",
   "Vec3.atLowerCornerWithOffset()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "kaleidoscope_tavern-1.2.0.15-fabric+mc26.3.jar",
   "published": "2026-11-15"
  },
@@ -95,5 +91,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 39
+ "lacks": 35
 }

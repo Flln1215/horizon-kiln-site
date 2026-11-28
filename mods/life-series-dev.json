@@ -12,7 +12,6 @@
   "an access widener",
   "Mixin: 35 points inside the game's methods",
   "net.minecraft.client.renderer.entity.SnowGolemRenderer",
-  "net.minecraft.client.renderer.state.level.ParticlesRenderState",
   "net.minecraft.network.chat.ResolutionContext.Builder",
   "net.minecraft.server.commands.GameRuleCommand",
   "net.minecraft.server.commands.MsgCommand",
@@ -22,8 +21,8 @@
   "net.minecraft.world.level.EntityBasedExplosionDamageCalculator",
   "net.minecraft.world.level.SimpleExplosionDamageCalculator",
   "net.minecraft.world.level.chunk.status.ChunkStatusTasks",
-  "FrontendCommandEncoder.backend()",
   "AgeableMobRenderer.<init>()",
+  "ParticlesRenderState.add()",
   "AbstractSoundInstance.soundEvent",
   "EntityBoundSoundInstance.entity",
   "ChatType.bind()",
@@ -51,14 +50,15 @@
   "DamageTypes.OUTSIDE_BORDER",
   "Entity.canBeHitByProjectile()",
   "EntityFluidInteraction.isInFluid()",
-  "and 23 more"
+  "EntityType.Builder.immuneTo()",
+  "and 22 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "lifeseries-1.5.11.3+finallife-beta1+26.3-fabric.jar",
   "published": "2026-11-26"
  },
@@ -82,5 +82,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own"
  },
- "lacks": 63
+ "lacks": 62
 }

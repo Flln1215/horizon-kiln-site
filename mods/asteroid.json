@@ -23,12 +23,9 @@
   "net.minecraft.client.multiplayer.resolver.AddressCheck",
   "net.minecraft.client.renderer.ScreenEffectRenderer",
   "net.minecraft.client.renderer.blockentity.SpawnerRenderer",
-  "net.minecraft.client.renderer.blockentity.state.BannerRenderState",
-  "net.minecraft.client.renderer.chunk.VisGraph",
   "net.minecraft.client.renderer.debug.ChunkBorderRenderer",
   "net.minecraft.client.renderer.fog.environment.MobEffectFogEnvironment",
   "net.minecraft.client.renderer.item.properties.numeric.CompassAngleState",
-  "net.minecraft.client.renderer.state.level.PlayerRenderState.WaterOverlay",
   "net.minecraft.client.renderer.state.level.WeatherRenderState",
   "net.minecraft.client.renderer.state.level.WorldBorderRenderState",
   "net.minecraft.client.resources.MapTextureManager.MapInstance",
@@ -51,14 +48,17 @@
   "org.lwjgl.sdl.SDLDialog",
   "org.lwjgl.sdl.SDLError",
   "org.lwjgl.sdl.SDLKeycode",
-  "and 73 more"
+  "org.lwjgl.sdl.SDL_DialogFileFilter",
+  "org.lwjgl.sdl.SDL_DialogFileFilter.Buffer",
+  "org.lwjgl.stb.STBImage",
+  "and 70 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "asteroid-0.4.2.jar",
   "published": "2026-10-18"
  },
@@ -90,5 +90,5 @@
   "class": "restart",
   "why": "@modify-args and @redirect and @wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 329
+ "lacks": 312
 }

@@ -11,8 +11,6 @@
  "needs": [
   "Mixin: 11 points inside the game's methods",
   "net.minecraft.client.renderer.blockentity.state.SpawnerRenderState",
-  "net.minecraft.client.renderer.state.level.CameraEntityRenderState",
-  "net.minecraft.client.renderer.state.level.ParticlesRenderState",
   "net.minecraft.client.renderer.state.level.WeatherRenderState",
   "net.minecraft.client.renderer.state.level.WorldBorderRenderState",
   "org.lwjgl.sdl.SDLClipboard",
@@ -27,8 +25,6 @@
   "Options.invertMouseX()",
   "ClientAvatarState.resetBob()",
   "ClientAvatarState.tick()",
-  "CreativeModeInventoryScreen.<init>()",
-  "ModelLayers.PLAYER_SLIM",
   "PlayerModel.setupAnim()",
   "ClientLevel.getPrecipitationAt()",
   "ParticleResources.onReload()",
@@ -37,12 +33,11 @@
   "ArmedEntityRenderState.rightHandItemStack",
   "EnderDragonRenderState.hasRedOverlay",
   "GuiRenderState.reset()",
-  "CameraRenderState.entityRenderState",
-  "CameraRenderState.smartCull",
+  "CameraEntityRenderState.isLiving",
+  "CameraEntityRenderState.isPlayer",
   "LevelRenderState.blockBreakingRenderStates",
   "LevelRenderState.cloudColor",
   "LevelRenderState.particlesRenderState",
-  "LevelRenderState.render3dCrosshair",
   "LevelRenderState.weatherRenderState",
   "LevelRenderState.worldBorderRenderState",
   "ModelBakery.FIRE_0",
@@ -50,14 +45,19 @@
   "ServerTickRateManager.stopStepping()",
   "EntityTypeTags.CAN_EQUIP_HARNESS",
   "EntityTypeTags.CAN_EQUIP_SADDLE",
-  "and 9 more"
+  "ServerClockManager.createFullSyncPacket()",
+  "MobEffectInstance.getParticleOptions()",
+  "Avatar.addAdditionalSaveData()",
+  "Avatar.tickEffects()",
+  "LivingEntity.setComponent()",
+  "and 4 more"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
+ "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "KastNPC-1.0.2.jar",
   "published": "2026-10-29"
  },
@@ -90,5 +90,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels"
  },
- "lacks": 49
+ "lacks": 44
 }

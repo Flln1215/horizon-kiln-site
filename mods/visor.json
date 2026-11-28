@@ -12,11 +12,9 @@
   "an access widener",
   "Mixin: 83 points inside the game's methods",
   "com.mojang.blaze3d.pipeline.MainTarget",
-  "net.minecraft.client.particle.ItemPickupParticle",
   "net.minecraft.client.renderer.LevelEventHandler",
   "net.minecraft.client.renderer.ScreenEffectRenderer",
   "net.minecraft.client.renderer.blockentity.TheEndGatewayRenderer",
-  "net.minecraft.client.renderer.blockentity.TheEndPortalRenderer",
   "net.minecraft.world.entity.monster.Enderman.EndermanFreezeWhenLookedAt",
   "net.minecraft.world.item.DebugStickItem",
   "org.lwjgl.PointerBuffer",
@@ -51,14 +49,16 @@
   "org.lwjgl.openxr.EXTHPMixedRealityController",
   "org.lwjgl.openxr.EXTHandTracking",
   "org.lwjgl.openxr.EXTHandTrackingDataSource",
-  "and 80 more"
+  "org.lwjgl.openxr.EXTPerformanceSettings",
+  "org.lwjgl.openxr.EXTXOverlay",
+  "and 70 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "Visor-0.6.1+mc26.3-fabric.jar",
   "published": "2026-10-31"
  },
@@ -91,5 +91,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 321
+ "lacks": 287
 }

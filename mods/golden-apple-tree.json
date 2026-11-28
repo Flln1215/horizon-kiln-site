@@ -2,51 +2,24 @@
  "id": "golden-apple-tree",
  "name": "Golden Apple Tree",
  "version": "1.2.6-26.3-Fabric",
- "status": "not-checked",
- "statusLabel": "Not checked",
- "statusMeaning": "In the catalogue, not checked yet.",
- "url": "https://modrinth.com/mod/golden-apple-tree",
- "author": "skniro",
- "description": "Add a tree which can grow golden apple.",
+ "status": "works",
+ "statusLabel": "Works",
+ "statusMeaning": "Tried in the game with Kiln.",
  "needs": [],
- "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-27 (90fcc9da) (90 classes, 150 members). Not run yet.",
- "library": false,
- "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
-  "file": "GoldenAppleTree-1.2.6-26.3-Fabric.jar",
-  "published": "2026-09-16"
- },
  "reports": {
   "works": 0,
   "partly": 0,
   "broken": 0,
   "latest": []
  },
- "run": {
-  "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
-  "ticks": 0,
-  "hud": false,
-  "why": "Java did not start"
- },
- "entrypoints": {
-  "client": 1,
-  "main": 1,
-  "fabric-datagen": 1,
-  "jade": 1
- },
- "mixins": true,
- "depends": [
-  "fabric-api",
-  "fabricloader",
-  "minecraft"
- ],
- "softOff": {
-  "class": "partial",
-  "why": "registers blocks, items or entities (they stay, inert); generates in the world"
- },
- "lacks": 0
+ "works": "Its blocks (golden_apple_tree:apple_leave, golden_apple_tree:enchanted_golden_apple_leave, golden_apple_tree:golden_apple_leave), given and placed in the world.",
+ "note": "From Modrinth, unchanged",
+ "url": "https://modrinth.com/mod/golden_apple_tree",
+ "checked": {
+  "kiln": "main",
+  "commit": "90fcc9da6fb6f9fd2fe3f20eb6648774aaa5b913",
+  "date": "2026-11-27",
+  "horizon": "Nightly 2026-11-04 · 3fb4c31",
+  "by": "kiln/proof.py on the Linux PC"
+ }
 }

@@ -21,7 +21,6 @@
   "net.minecraft.world.entity.ai.behavior.Croak",
   "net.minecraft.world.entity.ai.behavior.CrossbowAttack",
   "net.minecraft.world.entity.ai.behavior.DismountOrSkipMounting",
-  "net.minecraft.world.entity.ai.behavior.GiveGiftToHero",
   "net.minecraft.world.entity.ai.behavior.GoAndGiveItemsToTarget",
   "net.minecraft.world.entity.ai.behavior.GoToClosestVillage",
   "net.minecraft.world.entity.ai.behavior.GoToPotentialJobSite",
@@ -51,14 +50,15 @@
   "net.minecraft.world.entity.ai.behavior.SetLookAndInteract",
   "net.minecraft.world.entity.ai.behavior.SetRaidStatus",
   "net.minecraft.world.entity.ai.behavior.SetWalkTargetFromBlockMemory",
+  "net.minecraft.world.entity.ai.behavior.ShowTradesToPlayer",
   "and 37 more"
  ],
  "roadmap": "Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "REMS-Carpet-Addition-mc26.3-v1.3.35.jar",
   "published": "2026-10-17"
  },
@@ -91,5 +91,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-method and @wrap-operation into the game's classes"
  },
- "lacks": 215
+ "lacks": 214
 }

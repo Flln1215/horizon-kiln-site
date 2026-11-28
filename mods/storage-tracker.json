@@ -2,22 +2,19 @@
  "id": "storage-tracker",
  "name": "Storage Tracker",
  "version": "1.2.1+26.3",
- "status": "planned",
- "statusLabel": "Planned",
- "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "status": "not-checked",
+ "statusLabel": "Not checked",
+ "statusMeaning": "In the catalogue, not checked yet.",
  "url": "https://modrinth.com/mod/storage-tracker",
  "author": "ElmerLion",
  "description": "Client-side chest and container search for Minecraft. Track storage and find exact item locations",
- "needs": [
-  "net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderEvents.BeforeGizmos",
-  "LevelRenderEvents.BEFORE_GIZMOS"
- ],
- "roadmap": "Minecraft's libraries and client API (0.2)",
- "evidence": "Not run: Java did not start.",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-11-28 (fa6bd802) (100 classes, 190 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "storage-logger-1.2.1+26.3.jar",
   "published": "2026-10-02"
  },
@@ -50,5 +47,5 @@
   "class": "partial",
   "why": "runs threads of its own"
  },
- "lacks": 2
+ "lacks": 0
 }

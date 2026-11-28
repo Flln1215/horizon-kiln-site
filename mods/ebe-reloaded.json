@@ -18,12 +18,10 @@
   "BlockEntityRenderDispatcher.getRenderer()",
   "ChestRenderer.xmasTextures()",
   "SignRenderState.transformations",
-  "SectionRenderDispatcher.RenderSection.getRenderOrigin()",
   "ModelManager.getModel()",
   "MetadataSectionType.withValue()",
   "MetadataSectionType.WithValue.unwrapToType()",
   "PackMetadataSection.CLIENT_TYPE",
-  "InclusiveRange.<init>()",
   "BellBlockEntity.clickDirection",
   "BellBlockEntity.ticks",
   "DecoratedPotBlockEntity.getDirection()",
@@ -33,8 +31,8 @@
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "enhancedblockentities-0.13.3+26.3-fabric.jar",
   "published": "2026-10-22"
  },
@@ -59,5 +57,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 17
+ "lacks": 15
 }

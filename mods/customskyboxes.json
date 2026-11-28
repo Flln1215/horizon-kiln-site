@@ -10,17 +10,15 @@
  "description": "Custom Skyboxes is a mod that allows you to change the sky,clouds, sun, moon, rain, snow, and stars and custom rifts or Geckolib Models in the sky in real time with a texture or GIF with Commands!",
  "needs": [
   "Mixin: 3 points inside the game's methods",
-  "ByteBufferBuilder.clear()",
   "SkyRenderState.shouldRenderDarkDisc",
-  "SkyRenderState.skybox",
-  "SkyRenderState.sunAngle"
+  "SkyRenderState.skybox"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "customskyboxes-mc26.3-1.0.4.2.jar",
   "published": "2026-10-31"
  },
@@ -52,5 +50,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; runs threads of its own; has network channels"
  },
- "lacks": 4
+ "lacks": 2
 }

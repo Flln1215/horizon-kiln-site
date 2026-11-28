@@ -13,8 +13,8 @@
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "travelersbackpack-fabric-26.3-11.4.6.jar",
   "published": "2026-11-16"
  },
@@ -51,7 +51,7 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 16,
+ "lacks": 13,
  "works": "Wearable backpacks: its backpack items are in the game.",
  "note": "From Modrinth, unchanged",
  "checked": {

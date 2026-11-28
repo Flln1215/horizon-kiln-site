@@ -12,18 +12,15 @@
   "BlockIds.COPPER_WALL_TORCH",
   "BlockIds.SOUL_WALL_TORCH",
   "ChunkHolder.getTickingChunk()",
-  "PackResources.location()",
   "BlockBehaviour.Properties.blockId()",
-  "ChunkAccess.getAttached()",
-  "ChunkAccess.setAttached()",
   "DimensionType.infiniburn()"
  ],
  "roadmap": "Code next to data (0.3)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "realistic-torches-6.0.1+26.3.jar",
   "published": "2026-09-19"
  },
@@ -57,5 +54,5 @@
   "class": "partial",
   "why": "data pack files (recipes, loot, tags) stay"
  },
- "lacks": 8
+ "lacks": 5
 }

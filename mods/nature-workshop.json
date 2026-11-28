@@ -11,15 +11,10 @@
  "needs": [
   "Mixin: 8 points inside the game's methods",
   "net.fabricmc.fabric.impl.client.indigo.renderer.aocalc.AoCalculator",
-  "net.minecraft.client.renderer.block.BlockModelLighter",
   "net.minecraft.world.entity.animal.fox.Fox.FoxBreedGoal",
   "net.minecraft.world.level.levelgen.feature.AbstractHugeMushroomFeature",
   "net.minecraft.world.level.levelgen.feature.HugeFungusFeature",
   "org.lwjgl.opengl.GL11",
-  "FirstPersonHandsAndItemsRenderState.isScoping",
-  "FirstPersonHandsAndItemsRenderState.mainHandRenderState",
-  "FirstPersonHandsAndItemsRenderState.offHandRenderState",
-  "PlayerRenderState.avatarRenderState",
   "RegistryFriendlyByteBuf.readVarIntArray()",
   "ServerChunkCache.addEntity()",
   "ServerChunkCache.removeEntity()",
@@ -30,8 +25,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "nature-workshop-1.0.1-26.3-fabric.jar",
   "published": "2026-10-27"
  },
@@ -67,5 +62,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 15
+ "lacks": 10
 }

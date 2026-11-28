@@ -20,14 +20,10 @@
   "org.lwjgl.sdl.SDL_DialogFileFilter.Buffer",
   "org.lwjgl.system.MemoryUtil",
   "org.lwjgl.system.Pointer",
-  "PipelineCache.get()",
-  "GraphicsResourceAllocator.UNPOOLED",
   "RenderSystem.fallbackPipelineCache",
   "BindGroupLayout.flattenUniforms()",
   "SubmitRenderPhases.AFTER_TERRAIN",
   "Minecraft.getShaderManager()",
-  "LevelTargetBundle.MAIN_TARGETS",
-  "RenderPipelines.DRAGON_RAYS",
   "TropicalFishRenderState.baseColor",
   "TropicalFishRenderState.pattern",
   "TropicalFishRenderState.patternColor",
@@ -43,8 +39,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "confluxmap-26.3-0.1.18.jar",
   "published": "2026-11-25"
  },
@@ -77,5 +73,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-method into the game's classes; runs threads of its own; has network channels"
  },
- "lacks": 27
+ "lacks": 23
 }

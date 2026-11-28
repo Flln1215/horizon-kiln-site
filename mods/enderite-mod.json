@@ -20,7 +20,6 @@
   "Sheets.SHIELD_SHEET",
   "RenderTypes.endPortal()",
   "RenderTypes.entitySolidGlint()",
-  "RenderTypes.patternedShieldGlint()",
   "SoundEvents.CROSSBOW_LOADING_END",
   "SoundEvents.CROSSBOW_LOADING_START",
   "BlockTags.CONSUMABLE_DOES_NOT_TELEPORT_TO",
@@ -42,8 +41,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "enderitemod-fabric-26.3-1.10.0.jar",
   "published": "2026-10-11"
  },
@@ -81,5 +80,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; generates in the world"
  },
- "lacks": 26
+ "lacks": 25
 }

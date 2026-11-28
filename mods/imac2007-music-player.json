@@ -16,12 +16,7 @@
   "org.lwjgl.sdl.SDL_DialogFileFilter.Buffer",
   "org.lwjgl.system.MemoryUtil",
   "Channel.attachBufferStream()",
-  "Channel.pause()",
-  "Channel.play()",
-  "Channel.setVolume()",
   "Channel.stopped()",
-  "Channel.unpause()",
-  "Window.isFocused()",
   "CursorType.select()",
   "Sound.getType()"
  ],
@@ -29,8 +24,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "melodix-3.1.1.jar",
   "published": "2026-11-16"
  },
@@ -62,5 +57,5 @@
   "class": "partial",
   "why": "runs threads of its own"
  },
- "lacks": 15
+ "lacks": 10
 }

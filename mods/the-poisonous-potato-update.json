@@ -13,7 +13,6 @@
   "Mixin: 14 points inside the game's methods",
   "net.minecraft.client.model.BabyModelTransform",
   "net.minecraft.client.renderer.blockentity.state.CampfireRenderState",
-  "net.minecraft.client.renderer.entity.CowRenderer",
   "net.minecraft.client.renderer.entity.layers.SheepWoolUndercoatLayer",
   "net.minecraft.client.renderer.item.properties.conditional.FishingRodCast",
   "net.minecraft.core.dispenser.EquipmentDispenseItemBehavior",
@@ -24,8 +23,6 @@
   "Minecraft.isTextFilteringEnabled()",
   "GuiGraphicsExtractor.fill()",
   "LogoRenderer.extractRenderState()",
-  "LayerDefinition.apply()",
-  "RenderPipelines.END_PORTAL",
   "EntityRenderDispatcher.options",
   "MobRenderer.scale()",
   "SheepRenderState.getWoolColor()",
@@ -51,14 +48,17 @@
   "ConversionParams.single()",
   "Entity.onClientRemoval()",
   "ExperienceOrb.followingPlayer",
-  "and 29 more"
+  "LinearInterpolationHandler.create()",
+  "PathfinderMob.dropFromLootTable()",
+  "PortalProcessor.getEntryPosition()",
+  "and 28 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "poisonous_potato_update-2.0.2.jar",
   "published": "2026-11-19"
  },
@@ -93,5 +93,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
  },
- "lacks": 83
+ "lacks": 77
 }

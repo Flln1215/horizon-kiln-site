@@ -2,19 +2,19 @@
  "id": "towns-and-towers",
  "name": "Towns and Towers",
  "version": "1.13.13",
- "status": "may-work",
- "statusLabel": "Should work",
- "statusMeaning": "Its content is data; Kiln 0.2.0 generates its structures in Horizon's worlds. Not tried in the game.",
+ "status": "works",
+ "statusLabel": "Works",
+ "statusMeaning": "Tried in the game with Kiln.",
  "url": "https://modrinth.com/mod/towns-and-towers",
  "author": "Biban_Auriu",
  "description": "Spice up your world with new villages, pillager outposts, and even new ships!",
  "needs": [],
  "roadmap": "",
- "evidence": "Data only, with 897 structure files: Kiln 0.2.0 generates structures from data in Horizon's worlds. Not tried in the game.",
+ "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "t_and_t-fabric-neoforge-1.13.13.jar",
   "published": "2026-10-27"
  },
@@ -36,5 +36,14 @@
   "class": "partial",
   "why": "generates in the world"
  },
- "lacks": 0
+ "lacks": 0,
+ "works": "Its villages and pillager outposts are placed in the world; its config of them isn't checked.",
+ "note": "From Modrinth, unchanged; a new world needed (structures generate with new chunks)",
+ "checked": {
+  "kiln": "main",
+  "commit": "15462fc3bc7d75b063d4d8fa109dba18bb0b5250",
+  "date": "2026-11-27",
+  "horizon": "Nightly 2026-11-04 · 3fb4c31",
+  "by": "kiln/proof.py on the Linux PC"
+ }
 }

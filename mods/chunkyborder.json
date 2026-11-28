@@ -15,7 +15,6 @@
   "RenderSystem.AutoStorageIndexBuffer.getBuffer()",
   "RenderSystem.AutoStorageIndexBuffer.requestIndexCount()",
   "RenderPipelines.OIT_WORLD_BORDER",
-  "RenderPipelines.WORLD_BORDER",
   "WorldBorder.getMaxX()",
   "WorldBorder.getMaxZ()",
   "WorldBorder.getMinX()",
@@ -25,8 +24,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "ChunkyBorder-Fabric-1.2.75.jar",
   "published": "2026-11-04"
  },
@@ -61,5 +60,5 @@
   "class": "partial",
   "why": "has network channels"
  },
- "lacks": 10
+ "lacks": 9
 }

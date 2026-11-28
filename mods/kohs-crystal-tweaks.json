@@ -10,11 +10,9 @@
  "description": "Customize crystal glow, colors, sounds, and other-player crystal profiles.",
  "needs": [
   "Mixin: 4 points inside the game's methods",
-  "com.mojang.blaze3d.audio.SoundBuffer",
   "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
   "net.minecraft.client.gui.font.providers.FreeTypeUtil",
   "net.minecraft.client.model.object.crystal.EndCrystalModel",
-  "net.minecraft.client.renderer.entity.EndCrystalRenderer",
   "net.minecraft.network.PacketProcessor.ListenerAndPacket",
   "org.lwjgl.BufferUtils",
   "org.lwjgl.CLongBuffer",
@@ -24,9 +22,7 @@
   "org.lwjgl.system.MemoryUtil",
   "org.lwjgl.util.freetype.FT_Face",
   "org.lwjgl.util.freetype.FreeType",
-  "TextureUtil.readResource()",
   "Minecraft.clearDownloadedResourcePacks()",
-  "Minecraft.getPlayerSocialManager()",
   "FontOption.Filter.ALWAYS_PASS",
   "PlayerSocialManager.startOnlineMode()",
   "WorldOpenFlows.createFreshLevel()",
@@ -37,10 +33,9 @@
   "ClientPacketListener.clearLevel()",
   "ClientPacketListener.close()",
   "MultiPlayerGameMode.tick()",
-  "RenderPipelines.DRAGON_RAYS",
-  "RenderPipelines.ENERGY_SWIRL",
   "RenderPipelines.OIT_DRAGON_RAYS",
   "RenderPipelines.OIT_ENERGY_SWIRL",
+  "EndCrystalRenderer.getY()",
   "EndCrystalRenderState.showsBottom",
   "RenderTypes.dragonRays()",
   "RenderTypes.energySwirl()",
@@ -50,14 +45,19 @@
   "ServerboundClientTickEndPacket.INSTANCE",
   "TickRateManager.tick()",
   "EndCrystal.setShowBottom()",
-  "and 11 more"
+  "EndCrystal.time",
+  "Mannequin.setSpeed()",
+  "WorldDataConfiguration.DEFAULT",
+  "RespawnAnchorBlock.charge()",
+  "GameRules.IMMEDIATE_RESPAWN",
+  "and 6 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "crystal-tweaks-26.3-2.8.0.jar",
   "published": "2026-11-02"
  },
@@ -90,5 +90,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 51
+ "lacks": 46
 }

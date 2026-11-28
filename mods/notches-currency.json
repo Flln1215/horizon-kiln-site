@@ -9,10 +9,7 @@
  "author": "fugginbeenus",
  "description": "A comprehensive economy mod that introduces a customizable currency system, NPC system, bounties, trading, and so much more!",
  "needs": [
-  "ModelLayers.PLAYER_ARMOR",
-  "ModelLayers.PLAYER_SLIM",
   "PlayerModel.setupAnim()",
-  "ArmorModelSet.bake()",
   "LivingEntityRenderer.getModelTint()",
   "ListTag.getIntArray()",
   "ByteBufCodecs.TRUSTED_COMPOUND_TAG",
@@ -29,8 +26,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "notchcurrency-0.14.0+26.3-modrinth.jar",
   "published": "2026-11-23"
  },
@@ -64,5 +61,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 15
+ "lacks": 12
 }

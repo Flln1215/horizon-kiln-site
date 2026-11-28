@@ -12,7 +12,6 @@
   "an access widener",
   "Mixin: 72 points inside the game's methods",
   "com.mojang.authlib.services.MinecraftServicesUserApiService",
-  "com.mojang.blaze3d.platform.WindowEventHandler",
   "io.netty.channel.epoll.Epoll",
   "io.netty.channel.epoll.EpollDatagramChannel",
   "io.netty.channel.epoll.EpollEventLoopGroup",
@@ -45,20 +44,21 @@
   "net.minecraft.client.renderer.ScreenEffectRenderer",
   "net.minecraft.client.renderer.entity.DisplayRenderer.TextDisplayRenderer",
   "net.minecraft.client.renderer.state.gui.ColoredRectangleRenderState",
-  "net.minecraft.client.renderer.state.level.PlayerRenderState.WaterOverlay",
   "net.minecraft.client.telemetry.ClientTelemetryManager",
   "net.minecraft.client.waypoints.ClientWaypointManager",
   "net.minecraft.network.Connection.1",
   "net.minecraft.network.PacketProcessor.ListenerAndPacket",
   "net.minecraft.network.chat.FontDescription.AtlasSprite",
-  "and 71 more"
+  "net.minecraft.network.protocol.configuration.ConfigurationPacketTypes",
+  "net.minecraft.network.protocol.cookie.CookiePacketTypes",
+  "and 69 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "NiceWurst-v7.56.1-CevAPI-MC26.3_v0.62.jar",
   "published": "2026-10-20"
  },
@@ -91,5 +91,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own"
  },
- "lacks": 210
+ "lacks": 197
 }

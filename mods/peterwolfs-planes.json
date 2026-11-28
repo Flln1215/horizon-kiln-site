@@ -10,8 +10,8 @@
  "description": "Peter Wolf’s Planes adds a fully‑steerable biplane to Minecraft, bringing a lightweight, vintage‑style aviation experience to the game.",
  "needs": [
   "Mixin: 2 points inside the game's methods",
-  "net.minecraft.client.model.npc.VillagerModel",
   "ModelLayers.VILLAGER",
+  "VillagerModel.setupAnim()",
   "SubmitNodeCollector.submitModelPart()",
   "SoundEvents.RAID_HORN",
   "Entity.addPassenger()",
@@ -24,10 +24,10 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "peterwolfs-planes-1.6.1.jar",
-  "published": "2026-11-15"
+  "published": "2026-11-28"
  },
  "reports": {
   "works": 0,

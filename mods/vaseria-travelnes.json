@@ -12,8 +12,6 @@
   "an access widener",
   "Mixin: 1 point inside the game's methods",
   "FakePlayer.get()",
-  "ModelLayers.PLAYER_ARMOR",
-  "ArmorModelSet.bake()",
   "HumanoidMobRenderer.<init>()",
   "LivingEntity.shouldDropExperience()",
   "LivingEntity.wasExperienceConsumed()",
@@ -24,8 +22,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "vaseria_travelnes_mod-1.2-fabric-26.3.jar",
   "published": "2026-10-12"
  },
@@ -58,5 +56,5 @@
   "class": "restart",
   "why": "@wrap-method into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
  },
- "lacks": 8
+ "lacks": 6
 }

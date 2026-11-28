@@ -12,20 +12,15 @@
   "an access widener",
   "Mixin: 11 points inside the game's methods",
   "net.minecraft.client.gui.contextualbar.ExperienceBar",
-  "net.minecraft.client.renderer.entity.MinecartRenderer",
-  "net.minecraft.client.renderer.state.level.CameraEntityRenderState",
-  "net.minecraft.client.resources.model.cuboid.CuboidModelElement.Deserializer",
   "net.minecraft.world.level.EntityBasedExplosionDamageCalculator",
   "ResourceManagerHelper.registerBuiltinResourcePack()",
-  "ModelLayers.MINECART",
   "ModelPart.offsetPos()",
   "ModelPart.offsetScale()",
   "ClientChunkCache.Storage.viewCenterX",
   "ClientChunkCache.Storage.viewCenterZ",
-  "RenderPipelines.CUTOUT_BLOCK",
-  "RenderPipelines.ENTITY_CUTOUT",
   "BlockStateModel.Unbaked.asRoot()",
-  "CameraRenderState.entityRenderState",
+  "CameraEntityRenderState.backwardsInterpolatedWalkDistance",
+  "CameraEntityRenderState.bob",
   "QuadCollection.hasMaterialFlag()",
   "Direction.getNearest()",
   "FriendlyByteBuf.readWithCodecTrusted()",
@@ -55,8 +50,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "Steam_Rails-1.7.3.4+fly-mc26.3.jar",
   "published": "2026-11-17"
  },
@@ -93,5 +88,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; generates in the world"
  },
- "lacks": 39
+ "lacks": 34
 }

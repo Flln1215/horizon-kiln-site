@@ -10,15 +10,14 @@
  "description": "This is the Unofficial Fabric version of Create: Blocks & Bogies. For Create Fly",
  "needs": [
   "InputConstants.grabMouse()",
-  "InputConstants.releaseMouse()",
   "ResourceManagerHelper.registerBuiltinResourcePack()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "BlocksAndBogies-1.0.8.3+fly-mc26.3.jar",
   "published": "2026-11-19"
  },
@@ -53,5 +52,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 3
+ "lacks": 2
 }

@@ -11,19 +11,16 @@
  "needs": [
   "an access widener",
   "Mixin: 8 points inside the game's methods",
-  "net.minecraft.client.renderer.blockentity.AbstractEndPortalRenderer",
-  "net.minecraft.client.renderer.state.level.ParticlesRenderState",
   "net.minecraft.world.entity.ai.sensing.AxolotlAttackablesSensor",
   "net.minecraft.world.entity.ai.sensing.FrogAttackablesSensor",
   "net.minecraft.world.entity.animal.frog.FrogAi",
   "net.minecraft.world.entity.animal.frog.ShootTongue",
   "Camera.NearPlane.getPointOnPlane()",
-  "RenderPipelines.END_PORTAL",
   "RenderPipelines.ENERGY_SWIRL_SNIPPET",
-  "RenderPipelines.GLINT",
+  "AbstractEndPortalRenderer.END_SKY_LOCATION",
   "Frustum.pointInFrustum()",
-  "EntityRenderer.shouldRender()",
   "RenderTypes.leash()",
+  "ParticlesRenderState.add()",
   "ByteBufCodecs.TRUSTED_COMPOUND_TAG",
   "ServerChunkCache.updateChunkForced()",
   "ServerLevel.addDuringTeleport()",
@@ -55,8 +52,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "pet_home-1.2.0-beta.2-fabric-26.3.jar",
   "published": "2026-11-19"
  },
@@ -92,5 +89,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
  },
- "lacks": 39
+ "lacks": 36
 }

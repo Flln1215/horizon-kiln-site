@@ -13,7 +13,6 @@
   "Mixin: 2 points inside the game's methods",
   "net.minecraft.client.gui.render.pip.GuiEntityRenderer",
   "net.minecraft.client.model.animal.llama.LlamaSpitModel",
-  "net.minecraft.client.model.npc.VillagerModel",
   "net.minecraft.world.entity.ai.goal.FollowPlayerRiddenEntityGoal",
   "net.minecraft.world.entity.ai.goal.JumpGoal",
   "net.minecraft.world.entity.ai.goal.TryFindLiquidGoal",
@@ -26,14 +25,13 @@
   "net.minecraft.world.level.pathfinder.SwimNodeEvaluator",
   "Camera.move()",
   "Camera.NearPlane.getPointOnPlane()",
-  "ModelLayers.ARMOR_STAND_ARMOR",
   "ModelLayers.LLAMA_SPIT",
+  "VillagerModel.setupAnim()",
   "ClientLevel.setSectionRangeDirty()",
   "EntityRenderDispatcher.options",
   "RenderLayer.submit()",
   "RenderTypes.endPortal()",
   "RenderTypes.leash()",
-  "RenderTypes.patternedShieldGlint()",
   "SkyRenderState.starBrightness",
   "ByteBufCodecs.TRUSTED_COMPOUND_TAG",
   "EntityDataSerializers.OPTIONAL_BLOCK_POS",
@@ -51,14 +49,16 @@
   "DamageSources.arrow()",
   "DamageSources.dryOut()",
   "DamageSources.inWall()",
-  "and 33 more"
+  "DamageSources.mobProjectile()",
+  "ConversionParams.single()",
+  "and 32 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "alexsmobs-2.3.0-fabric+26.3.jar",
   "published": "2026-11-07"
  },
@@ -92,5 +92,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; generates in the world"
  },
- "lacks": 116
+ "lacks": 113
 }

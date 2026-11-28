@@ -2,19 +2,19 @@
  "id": "cyansethome",
  "name": "CyanSetHome",
  "version": "2.1.0-beta.2+26.3.x",
- "status": "not-checked",
- "statusLabel": "Not checked",
- "statusMeaning": "In the catalogue, not checked yet.",
+ "status": "works",
+ "statusLabel": "Works",
+ "statusMeaning": "Tried in the game with Kiln.",
  "url": "https://modrinth.com/mod/cyansethome",
  "author": "Aeldit",
  "description": "Adds the /sethome command and a system of trust between player to allow them to teleport to their respective homes",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-27 (90fcc9da) (51 classes, 88 members). Not run yet.",
+ "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "cyansethome-2.1.0-beta.2+26.3.x.jar",
   "published": "2026-09-23"
  },
@@ -51,5 +51,14 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 0
+ "lacks": 0,
+ "works": "/sethome saves a home and /home takes the player back to it.",
+ "note": "From Modrinth, unchanged",
+ "checked": {
+  "kiln": "main",
+  "commit": "d9223054462fb31df883f00ac3b2356e0c621827",
+  "date": "2026-11-28",
+  "horizon": "Nightly 2026-11-04 · 3fb4c31",
+  "by": "kiln/proof.py on the Linux PC"
+ }
 }

@@ -10,11 +10,11 @@
  "description": "A new worldmap mod that adds a worldmap to the game thats client side",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-27 (90fcc9da) (93 classes, 191 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-11-28 (fa6bd802) (93 classes, 191 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "B - Simply Worldmap 1.0.4.jar",
   "published": "2026-09-17"
  },

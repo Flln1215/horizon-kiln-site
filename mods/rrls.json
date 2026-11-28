@@ -13,21 +13,21 @@
   "Mixin: 25 points inside the game's methods",
   "net.fabricmc.fabric.impl.resource.ResourceLoaderImpl",
   "net.minecraft.client.renderer.CubeMap",
-  "net.minecraft.client.renderer.item.EmptyModel",
   "Gui.overlay",
   "LoadingOverlay.rrls$resetProgress()",
   "Overlay.rrls$getState()",
   "Overlay.rrls$miniRender()",
   "Overlay.rrls$setState()",
   "GameRenderer.registerPanoramaTextures()",
-  "ShaderManager.Configs.EMPTY"
+  "ShaderManager.Configs.EMPTY",
+  "EmptyModel.INSTANCE"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "rrls-5.3.0+mc.26.3.jar",
   "published": "2026-11-22"
  },

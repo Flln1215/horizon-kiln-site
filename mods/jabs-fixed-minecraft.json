@@ -13,20 +13,12 @@
   "Mixin: 328 points inside the game's methods",
   "net.minecraft.client.StringSplitter.LineBreakFinder",
   "net.minecraft.client.gui.contextualbar.LocatorBar",
-  "net.minecraft.client.model.geom.builders.MeshTransformer",
   "net.minecraft.client.model.monster.guardian.GuardianParticleModel",
-  "net.minecraft.client.model.monster.zombie.BabyZombieVillagerModel",
-  "net.minecraft.client.model.npc.BabyVillagerModel",
-  "net.minecraft.client.model.npc.VillagerModel",
-  "net.minecraft.client.model.object.cart.MinecartModel",
   "net.minecraft.client.particle.ElderGuardianParticle",
   "net.minecraft.client.particle.ElderGuardianParticleGroup",
   "net.minecraft.client.particle.ElderGuardianParticleGroup.ElderGuardianParticleRenderState",
-  "net.minecraft.client.particle.FlyTowardsPositionParticle.EnchantProvider",
   "net.minecraft.client.renderer.entity.DonkeyRenderer",
   "net.minecraft.client.renderer.entity.DonkeyRenderer.Type",
-  "net.minecraft.client.renderer.entity.MinecartRenderer",
-  "net.minecraft.client.renderer.entity.state.DonkeyRenderState",
   "net.minecraft.client.renderer.fog.environment.LavaFogEnvironment",
   "net.minecraft.client.resources.WaypointStyle",
   "net.minecraft.client.resources.WaypointStyleManager",
@@ -51,14 +43,22 @@
   "net.minecraft.world.entity.boss.enderdragon.phases.DragonPhaseInstance",
   "net.minecraft.world.entity.boss.enderdragon.phases.DragonSittingAttackingPhase",
   "net.minecraft.world.entity.boss.enderdragon.phases.DragonSittingFlamingPhase",
-  "and 80 more"
+  "net.minecraft.world.entity.boss.enderdragon.phases.DragonSittingScanningPhase",
+  "net.minecraft.world.entity.boss.enderdragon.phases.DragonStrafePlayerPhase",
+  "net.minecraft.world.entity.boss.enderdragon.phases.EnderDragonPhase",
+  "net.minecraft.world.entity.boss.enderdragon.phases.EnderDragonPhaseManager",
+  "net.minecraft.world.entity.monster.Phantom.PhantomAttackStrategyGoal",
+  "net.minecraft.world.entity.monster.Phantom.PhantomCircleAroundAnchorGoal",
+  "net.minecraft.world.entity.monster.Phantom.PhantomMoveControl",
+  "net.minecraft.world.entity.monster.Phantom.PhantomSweepAttackGoal",
+  "and 78 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "fixedminecraft-26.3-v4.jar",
   "published": "2026-11-23"
  },
@@ -94,5 +94,5 @@
   "class": "restart",
   "why": "@modify-args and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
  },
- "lacks": 324
+ "lacks": 266
 }

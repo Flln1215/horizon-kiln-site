@@ -14,7 +14,6 @@
   "net.fabricmc.fabric.api.tag.convention.v2.ConventionalFluidTags",
   "net.fabricmc.fabric.api.transfer.v1.fluid.CauldronFluidContent",
   "net.fabricmc.fabric.api.transfer.v1.item.base.SingleItemStorage",
-  "net.minecraft.client.renderer.entity.MinecartRenderer",
   "FluidRenderingRegistry.setBlockTransparency()",
   "ContainerItemContext.ofPlayerHand()",
   "BlockSource.center()",
@@ -22,20 +21,18 @@
   "ParticleUtils.spawnParticlesOnBlockFaces()",
   "AbstractMinecart.addAdditionalSaveData()",
   "Item.CODEC_WITH_BOUND_COMPONENTS",
-  "ItemStack.getCraftingRemainder()",
   "RecipeManager.getAllOfType()",
   "Level.neighborChanged()",
   "LecternBlock.resetBookState()",
   "LecternBlockEntity.setBook()",
-  "FluidState.getValue()",
   "LootContextParamSets.ENTITY_INTERACT"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "energizedpower-3.0.11+26.3.x-fabric.jar",
   "published": "2026-11-16"
  },
@@ -75,5 +72,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
  },
- "lacks": 18
+ "lacks": 15
 }

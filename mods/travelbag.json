@@ -10,11 +10,11 @@
  "description": "A reliable backpack mod with configurable sizes and shortcut support.",
  "needs": [],
  "roadmap": "",
- "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers. Everything its code calls is covered by Kiln development build 2026-11-27 (90fcc9da) (102 classes, 222 members). Not run yet.",
+ "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers. Everything its code calls is covered by Kiln development build 2026-11-28 (fa6bd802) (102 classes, 222 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "TravelBag-1.0.4.jar",
   "published": "2026-10-18"
  },

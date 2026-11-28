@@ -35,30 +35,30 @@
   "org.lwjgl.system.MemoryUtil",
   "UserApiService.OFFLINE_PROPERTIES",
   "MinecraftServicesDiscoveryService.create()",
-  "Std140Builder.intoBuffer()",
-  "Std140Builder.putInt()",
-  "Window.isFocused()",
-  "Window.isIconified()",
   "Window.setExclusiveFullscreen()",
   "Window.setFullscreen()",
   "Window.setWindowed()",
-  "FrameBufferCache.getFbo()",
-  "GlStateManager._disableCull()",
-  "GlStateManager._enableCull()",
   "Minecraft.getShaderManager()",
   "Options.chatLineSpacing()",
   "PlayerFaceExtractor.extractRenderState()",
   "DebugScreenEntries.allEntries()",
   "ServerData.getResourcePackStatus()",
   "ServerData.players",
-  "and 32 more"
+  "ServerData.setResourcePackStatus()",
+  "ServerList.remove()",
+  "ServerList.saveSingleServer()",
+  "ServerList.swap()",
+  "ReportEnvironment.local()",
+  "GameRenderer.getRequestedPostEffects()",
+  "RenderPipelines.DEBUG_QUADS",
+  "and 22 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "atlas-client-3.0.3-mc26.3.jar",
   "published": "2026-10-05"
  },
@@ -91,5 +91,5 @@
   "class": "restart",
   "why": "@modify-args and @redirect and @wrap-method and @wrap-operation into the game's classes; runs threads of its own; has network channels"
  },
- "lacks": 72
+ "lacks": 62
 }

@@ -13,7 +13,6 @@
   "RenderSystem.AutoStorageIndexBuffer.getBuffer()",
   "RenderSystem.AutoStorageIndexBuffer.hasStorage()",
   "RenderSystem.AutoStorageIndexBuffer.requestIndexCount()",
-  "DynamicGpuData.writeTransforms()",
   "SectionPos.offset()",
   "BlockTags.PREVENT_MOB_SPAWNING_INSIDE"
  ],
@@ -21,8 +20,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "lightlevelsimple-fabric-26.3-1.0.0.jar",
   "published": "2026-09-30"
  },
@@ -57,5 +56,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 6
+ "lacks": 5
 }

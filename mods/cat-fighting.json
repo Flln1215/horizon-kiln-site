@@ -9,7 +9,6 @@
  "author": "XiaoCraft",
  "description": "Cat fighting adds cat quarrels and fighting added into Minecraft. Watch them argue and fight!",
  "needs": [
-  "net.minecraft.client.model.animal.feline.AdultFelineModel",
   "net.minecraft.client.model.animal.feline.BabyFelineModel",
   "Cat.isFree()",
   "Cat.setLying()"
@@ -18,8 +17,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "catfighting-fabric-26.3-1.2.2.jar",
   "published": "2026-10-10"
  },
@@ -53,5 +52,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); has network channels"
  },
- "lacks": 4
+ "lacks": 3
 }

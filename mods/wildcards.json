@@ -20,14 +20,11 @@
   "net.minecraft.world.entity.boss.enderdragon.phases.DragonSittingScanningPhase",
   "net.minecraft.world.entity.boss.enderdragon.phases.DragonStrafePlayerPhase",
   "net.minecraft.world.entity.boss.enderdragon.phases.EnderDragonPhaseManager",
-  "InputConstants.releaseMouse()",
   "EntitySleepEvents.START_SLEEPING",
   "DefaultItemComponentEvents.ModifyContext.modify()",
   "Options.autoJump()",
   "WorldCreationUiState.getTargetFolder()",
   "PlayerModel.translateToHand()",
-  "FirstPersonHandsAndItemsRenderState.mainHandRenderState",
-  "FirstPersonHandsAndItemsRenderState.offHandRenderState",
   "ModelBakery.FIRE_0",
   "FontDescription.DEFAULT",
   "ServerPlayer.addPostEffect()",
@@ -50,14 +47,17 @@
   "WitherBoss.canDestroy()",
   "WitherBoss.setAlternativeTarget()",
   "Inventory.removeFromSelected()",
-  "and 7 more"
+  "Item.getAttackDamageBonus()",
+  "MaceItem.canSmashAttack()",
+  "MaceItem.hurtEnemy()",
+  "and 4 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "wildcards-1.0.0.jar",
   "published": "2026-10-30"
  },
@@ -90,5 +90,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes; has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 47
+ "lacks": 44
 }

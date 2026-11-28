@@ -10,17 +10,15 @@
  "description": "Adds more advanced logistic items, like copper pipes, for farms and automation. Sort, prevent overflow, and destroy unwanted items.",
  "needs": [
   "an access widener",
-  "net.minecraft.client.renderer.entity.MinecartRenderer",
   "net.minecraft.core.dispenser.MinecartDispenseItemBehavior",
-  "ModelLayers.MINECART",
   "AbstractMinecart.addAdditionalSaveData()"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
+ "roadmap": "Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "advancedlogistics-fabric-0.1.1+26.3.jar",
   "published": "2026-09-27"
  },
@@ -54,5 +52,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 4
+ "lacks": 2
 }

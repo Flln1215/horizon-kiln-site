@@ -16,26 +16,13 @@
   "org.lwjgl.sdl.SDL_DialogFileFilter.Buffer",
   "org.lwjgl.system.MemoryStack",
   "org.lwjgl.system.MemoryUtil",
-  "Std140Builder.intoBuffer()",
   "Std140Builder.onStack()",
-  "Std140Builder.putIVec2()",
-  "Std140Builder.putVec3()",
-  "Std140SizeCalculator.putIVec2()",
   "Lighting.UBO_SIZE",
   "CursorType.createStandardCursor()",
-  "BufferBuilder.putBlockBakedQuad()",
-  "VertexSorting.DISTANCE_TO_ORIGIN",
-  "StringSplitter.<init>()",
   "GlyphRenderTypes.createForColorTexture()",
-  "MappableRingBuffer.currentBuffer()",
-  "MappableRingBuffer.rotate()",
   "PlayerSkinRenderCache.lookup()",
-  "Projection.setupPerspective()",
   "SpriteMapper.defaultNamespaceApply()",
-  "FluidRenderer.tesselate()",
   "ModelBlockRenderer.tesselateBlock()",
-  "ChunkSectionLayer.label()",
-  "ChunkSectionLayer.vertexFormat()",
   "FontDescription.DEFAULT",
   "SoundEvents.NOTE_BLOCK_BIT",
   "MapColor.Brightness.byId()",
@@ -45,8 +32,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "schematicindex-0.8.5+26.3.jar",
   "published": "2026-11-14"
  },
@@ -81,5 +68,5 @@
   "class": "partial",
   "why": "runs threads of its own"
  },
- "lacks": 31
+ "lacks": 18
 }

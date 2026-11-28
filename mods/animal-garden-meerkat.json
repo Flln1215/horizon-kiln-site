@@ -10,7 +10,6 @@
  "description": "Adds tamable meerkat into the game, that will fight and protect you.",
  "needs": [
   "net.minecraft.client.model.BabyModelTransform",
-  "LayerDefinition.apply()",
   "AgeableMobRenderer.<init>()",
   "AgeableMobRenderer.scale()",
   "AnimationState.ifStarted()"
@@ -19,8 +18,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "animalgarden-meerkat-1.0.6-fabric-26.3-0.161.0.jar",
   "published": "2026-09-22"
  },
@@ -51,5 +50,5 @@
   "class": "partial",
   "why": "generates in the world"
  },
- "lacks": 5
+ "lacks": 4
 }

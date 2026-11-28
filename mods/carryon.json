@@ -1,0 +1,25 @@
+{
+ "id": "carryon",
+ "name": "Carry On",
+ "version": "2.12.2",
+ "status": "works",
+ "statusLabel": "Works",
+ "statusMeaning": "Tried in the game with Kiln.",
+ "needs": [],
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "works": "Shift and right-click a chest with an empty hand to pick it up with its contents, right-click to put it down; the carried block is not drawn in the hands.",
+ "note": "From Modrinth, unchanged",
+ "url": "https://modrinth.com/mod/carryon",
+ "checked": {
+  "kiln": "main",
+  "commit": "7421959670ccd0674673e3d72f886da10cd20cc0",
+  "date": "2026-11-27",
+  "horizon": "Nightly 2026-11-04 · 3fb4c31",
+  "by": "kiln/proof.py on the Linux PC"
+ }
+}

@@ -10,11 +10,8 @@
  "description": "Top pick for upscaling and frame generation with shaders! Boosts FPS even on low-end PCs.",
  "needs": [
   "Mixin: 5 points inside the game's methods",
-  "com.mojang.renderpearl.api.device.SurfaceException",
-  "com.mojang.renderpearl.backend.opengl.GlSampler",
   "com.mojang.renderpearl.frontend.FrontendGpuSurface",
   "net.minecraft.client.gui.components.debug.DebugEntryFps",
-  "net.minecraft.client.renderer.chunk.ChunkSectionLayerGroup",
   "org.lwjgl.BufferUtils",
   "org.lwjgl.opengl.GL",
   "org.lwjgl.opengl.GL11",
@@ -36,15 +33,6 @@
   "org.lwjgl.system.MemoryUtil",
   "org.lwjgl.system.Platform",
   "org.lwjgl.system.windows.WindowsLibrary",
-  "Std140Builder.intoBuffer()",
-  "Window.isExclusiveFullscreen()",
-  "Window.isIconified()",
-  "GlStateManager._colorMask()",
-  "GlStateManager._depthMask()",
-  "GlStateManager._disableScissorTest()",
-  "GlStateManager._enableScissorTest()",
-  "GlStateManager._scissorBox()",
-  "GlStateManager._viewport()",
   "Minecraft.windowSurface()",
   "SDLVideo.SDL_GetCurrentDisplayMode()",
   "SDLVideo.SDL_GetPrimaryDisplay()"
@@ -53,8 +41,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "NeoGGTU-1.2.3+mc26.3.jar",
   "published": "2026-11-21"
  },
@@ -89,5 +77,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes; runs threads of its own"
  },
- "lacks": 38
+ "lacks": 26
 }

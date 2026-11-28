@@ -11,9 +11,6 @@
  "needs": [
   "an access widener",
   "Mixin: 2 points inside the game's methods",
-  "net.minecraft.client.renderer.state.level.PlayerRenderState.BlockOverlay",
-  "net.minecraft.client.renderer.state.level.PlayerRenderState.WaterOverlay",
-  "Window.isExclusiveFullscreen()",
   "OptionInstance.createBoolean()",
   "ItemActivation.isActive()",
   "ItemActivation.item()",
@@ -32,26 +29,14 @@
   "EntityRenderDispatcher.mapRenderer",
   "EntityRenderDispatcher.playerSkinRenderCache",
   "AvatarRenderState.ticksSinceKineticHitFeedback",
-  "FirstPersonHandsAndItemsRenderState.attackHand",
-  "FirstPersonHandsAndItemsRenderState.mainHandItem",
-  "PlayerRenderState.avatarRenderState",
-  "PlayerRenderState.blockOverlay",
-  "PlayerRenderState.eyePositionY",
-  "PlayerRenderState.firstPersonHandsAndItems",
-  "PlayerRenderState.hasPlayer",
-  "PlayerRenderState.isEyeInWater",
-  "PlayerRenderState.isOnFire",
-  "PlayerRenderState.isUnderWater",
-  "PlayerRenderState.reset()",
-  "PlayerRenderState.waterOverlay",
   "PlayerRenderState.ItemActivationRenderState.itemState"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "protomod-fabric-1.0.6-26.3.jar",
   "published": "2026-10-26"
  },
@@ -86,5 +71,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes"
  },
- "lacks": 34
+ "lacks": 19
 }

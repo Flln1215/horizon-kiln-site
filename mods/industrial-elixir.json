@@ -20,23 +20,19 @@
   "SingleVariantStorage.writeValue()",
   "BlockAndTintGetter.getBlockEntityRenderData()",
   "VillagerData.getMinXpPerLevel()",
-  "FurnaceMenu.<init>()",
   "MerchantContainer.getFutureXp()",
-  "ItemStack.getCraftingRemainder()",
   "PlacementInfo.create()",
   "BlockAndLightGetter.getBlockEntityRenderData()",
   "Level.explode()",
   "BaseEntityBlock.getAppearance()",
-  "StairBlock.getAppearance()",
-  "FluidState.getValue()",
-  "ValueInput.contains()"
+  "StairBlock.getAppearance()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "IndustrialElixir-1.0.3-26.3-Fabric.jar",
   "published": "2026-11-08"
  },
@@ -72,5 +68,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
  },
- "lacks": 20
+ "lacks": 16
 }

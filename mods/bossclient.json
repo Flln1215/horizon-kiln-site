@@ -17,7 +17,6 @@
   "net.minecraft.client.renderer.ScreenEffectRenderer",
   "net.minecraft.client.renderer.fog.environment.LavaFogEnvironment",
   "net.minecraft.client.renderer.fog.environment.WaterFogEnvironment",
-  "net.minecraft.client.renderer.state.level.PlayerRenderState.WaterOverlay",
   "org.lwjgl.PointerBuffer",
   "org.lwjgl.sdl.SDLDialog",
   "org.lwjgl.sdl.SDL_DialogFileCallback",
@@ -31,8 +30,6 @@
   "Minecraft.getShaderManager()",
   "PlayerFaceExtractor.extractRenderState()",
   "TextureSetup.singleTextureWithLightmap()",
-  "LevelTargetBundle.MAIN_TARGETS",
-  "ItemEntityRenderState.count",
   "RenderTypes.energySwirl()",
   "SkyRenderState.rainBrightness",
   "SkyRenderState.skybox",
@@ -53,8 +50,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "BossClient-2.2.4+26.3.jar",
   "published": "2026-11-25"
  },
@@ -90,5 +87,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own"
  },
- "lacks": 38
+ "lacks": 35
 }

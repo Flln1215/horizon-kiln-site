@@ -23,11 +23,7 @@
   "SpriteContents.<init>()",
   "SpriteContents.<init>()",
   "TextureAtlas.clearTextureData()",
-  "ModelDiscovery.addSpecialModel()",
-  "ModelDiscovery.resolve()",
-  "ItemModelGenerator.GENERATED_ITEM_MODEL_ID",
   "ServerLevel.custompaintings$getPaintingManager()",
-  "PackResources.getRootResource()",
   "Entity.getViewScale()",
   "Painting.custompaintings$getData()",
   "Painting.custompaintings$getEditor()",
@@ -42,8 +38,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "custompaintings-fabric-4.0.2+26.3.jar",
   "published": "2026-09-18"
  },
@@ -76,5 +72,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; runs threads of its own; has network channels"
  },
- "lacks": 26
+ "lacks": 22
 }

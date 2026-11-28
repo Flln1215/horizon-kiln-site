@@ -13,13 +13,7 @@
   "net.minecraft.client.model.effects.SpearAnimations",
   "net.minecraft.client.model.object.bell.BellModel",
   "net.minecraft.client.model.object.bell.BellModel.State",
-  "net.minecraft.client.renderer.block.BlockModelLighter",
   "net.minecraft.client.renderer.blockentity.ShulkerBoxRenderer.ShulkerBoxModel",
-  "net.minecraft.client.renderer.blockentity.state.BellRenderState",
-  "net.minecraft.client.renderer.chunk.VisGraph",
-  "Window.shouldClose()",
-  "RenderSystem.pollEvents()",
-  "QuadInstance.getColor()",
   "BlockColors.getColoringProperties()",
   "HumanoidModel.ArmPose.animateUseItem()",
   "BookModel.setupAnim()",
@@ -27,9 +21,11 @@
   "ElytraModel.setupAnim()",
   "SkullModelBase.State.animationPos",
   "MultiblockChestResources.select()",
-  "FluidRenderer.tesselate()",
+  "BlockModelLighter.enableCaching()",
   "ModelBlockRenderer.tesselateBlock()",
   "EnchantTableRenderer.BOOK_TEXTURE",
+  "BellRenderState.shakeDirection",
+  "BellRenderState.ticks",
   "ChestRenderState.material",
   "SkullBlockRenderState.animationProgress",
   "SkullBlockRenderState.skullType",
@@ -37,9 +33,7 @@
   "ArmedEntityRenderState.leftHandItemStack",
   "ArmedEntityRenderState.rightHandItemStack",
   "ArmedEntityRenderState.ticksUsingItem()",
-  "ItemEntityRenderState.count",
   "ItemEntityRenderState.seed",
-  "TextureContents.load()",
   "SpriteSource.TEXTURE_ID_CONVERTER",
   "ModelManager.getModel()",
   "ItemEntity.getSpin()",
@@ -50,8 +44,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "worldexport-1.5.1.jar",
   "published": "2026-10-20"
  },
@@ -83,5 +77,5 @@
   "class": "partial",
   "why": "runs threads of its own"
  },
- "lacks": 35
+ "lacks": 29
 }

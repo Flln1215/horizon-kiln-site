@@ -15,9 +15,7 @@
   "Screenshot.grab()",
   "ServerList.swap()",
   "RenderPipelines.OIT_DEBUG_QUADS",
-  "MobRenderer.shouldRender()",
   "AvatarRenderer.<init>()",
-  "AvatarRenderer.shouldRender()",
   "RenderTypes.linesTranslucent()",
   "RenderTypes.linesTranslucentNoDepthWrite()",
   "ClientboundSetEntityDataPacket.STREAM_CODEC",
@@ -37,8 +35,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "minehop-fabric-26.3-1.1.8.jar",
   "published": "2026-10-17"
  },
@@ -74,5 +72,5 @@
   "class": "restart",
   "why": "@overwrite into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; generates in the world"
  },
- "lacks": 22
+ "lacks": 20
 }

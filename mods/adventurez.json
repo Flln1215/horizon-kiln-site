@@ -15,7 +15,6 @@
   "net.minecraft.client.model.animal.equine.BabyHorseModel",
   "net.minecraft.client.renderer.ScreenEffectRenderer",
   "net.minecraft.world.entity.ItemBasedSteering",
-  "net.minecraft.world.entity.ai.behavior.GiveGiftToHero",
   "net.minecraft.world.level.block.DoubleBlockCombiner",
   "net.minecraft.world.level.block.DoubleBlockCombiner.Combiner",
   "net.minecraft.world.level.block.DoubleBlockCombiner.NeighborCombineResult",
@@ -23,7 +22,6 @@
   "net.minecraft.world.level.levelgen.feature.TemplateFeature",
   "net.minecraft.world.level.levelgen.feature.TemplateFeature.TemplateEntry",
   "net.minecraft.world.level.pathfinder.PathFinder",
-  "LayerDefinition.apply()",
   "SpriteMapper.defaultNamespaceApply()",
   "AbstractHorseRenderer.<init>()",
   "AgeableMobRenderer.<init>()",
@@ -50,14 +48,16 @@
   "Monster.populateDefaultEquipmentSlots()",
   "DismountHelper.offsetsForDirection()",
   "ItemStack.interactLivingEntity()",
-  "and 11 more"
+  "ItemStack.is()",
+  "MerchantOffer.addToSpecialPriceDiff()",
+  "and 9 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "adventurez-fabric-1.6.0+26.3.jar",
   "published": "2026-11-20"
  },
@@ -92,5 +92,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
  },
- "lacks": 51
+ "lacks": 49
 }

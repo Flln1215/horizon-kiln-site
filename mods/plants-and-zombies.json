@@ -34,30 +34,30 @@
   "BookViewScreen.EMPTY_ACCESS",
   "BookViewScreen.BookAccess.getPageCount()",
   "QuadrupedModel.setupAnim()",
-  "ModelLayers.MINECART",
-  "ModelLayers.ZOMBIE_ARMOR",
   "ModelLayers.ZOMBIE_BABY",
-  "ModelLayers.ZOMBIE_BABY_ARMOR",
   "ModelPart.rotateBy()",
-  "RenderPipelines.BEACON_BEAM_TRANSLUCENT",
   "BlockStateModel.emitQuads()",
   "AbstractZombieRenderer.<init>()",
   "AbstractZombieRenderer.extractRenderState()",
   "AbstractZombieRenderer.shouldRenderLayers()",
-  "ArmorModelSet.bake()",
   "MobRenderer.getModelTint()",
   "MobRenderer.scale()",
   "RenderLayer.submit()",
   "ArmedEntityRenderState.extractArmedEntityRenderState()",
   "EntityRenderState.setData()",
+  "HumanoidRenderState.getDataOrDefault()",
+  "HumanoidRenderState.leftHandItemStack",
+  "HumanoidRenderState.rightHandItemStack",
+  "LivingEntityRenderState.getDataOrDefault()",
+  "LivingEntityRenderState.setData()",
   "and 35 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "plants-and-zombies-1.5.2.jar",
   "published": "2026-11-25"
  },
@@ -93,5 +93,5 @@
   "class": "restart",
   "why": "@modify-args and @redirect and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
  },
- "lacks": 187
+ "lacks": 180
 }

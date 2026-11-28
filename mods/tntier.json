@@ -12,7 +12,6 @@
   "net.minecraft.client.particle.ExplodeParticle.Provider",
   "net.minecraft.client.particle.PlayerCloudParticle",
   "net.minecraft.client.particle.PlayerCloudParticle.Provider",
-  "net.minecraft.client.particle.SmokeParticle.Provider",
   "net.minecraft.client.renderer.entity.TntRenderer",
   "Projectile.mayInteract()",
   "Explosion.getDefaultDamageSource()",
@@ -23,8 +22,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "tntier-0.1.0.jar",
   "published": "2026-10-03"
  },
@@ -58,5 +57,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); data pack files (recipes, loot, tags) stay"
  },
- "lacks": 9
+ "lacks": 8
 }

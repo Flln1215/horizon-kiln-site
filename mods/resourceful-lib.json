@@ -14,16 +14,14 @@
   "org.lwjgl.opengl.GL11",
   "PlayerRenderState.getData()",
   "PlayerRenderState.setData()",
-  "MinecraftServer.<init>()",
-  "FluidState.getValue()",
-  "FluidState.setValue()"
+  "MinecraftServer.<init>()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "ResourcefulLib-6.0.1.jar",
   "published": "2026-09-27"
  },
@@ -55,5 +53,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels"
  },
- "lacks": 7
+ "lacks": 5
 }

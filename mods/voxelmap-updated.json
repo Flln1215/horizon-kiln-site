@@ -12,18 +12,14 @@
   "an access widener",
   "Mixin: 1 point inside the game's methods",
   "com.mojang.realmsclient.dto.RealmsServerList",
-  "net.minecraft.client.model.npc.VillagerModel",
   "net.minecraft.client.renderer.texture.MipmapGenerator",
   "net.minecraft.client.tutorial.TutorialStepInstance",
   "org.lwjgl.sdl.SDLScancode",
   "org.lwjgl.system.MemoryStack",
   "org.lwjgl.system.MemoryUtil",
   "Std140Builder.onStack()",
-  "Std140Builder.putVec3()",
-  "RenderTarget.createBuffers()",
   "Lighting.UBO_SIZE",
   "Transparency.TRANSPARENT_AND_TRANSLUCENT",
-  "ScissorState.enable()",
   "RealmsClient.getOrCreate()",
   "RealmsClient.listRealms()",
   "Camera.depthFar",
@@ -32,10 +28,6 @@
   "ModelLayers.SLIME_OUTER",
   "ModelLayers.SULFUR_CUBE_INNER",
   "ClientLevel.getSkyFlashTime()",
-  "GameRenderer.bossOverlayWorldDarkening()",
-  "Projection.setupPerspective()",
-  "RenderPipelines.CROSSHAIR",
-  "TextureContents.load()",
   "Tutorial.getMinecraft()",
   "Tutorial.setStep()",
   "ChunkMap.upgradeChunkTag()",
@@ -46,8 +38,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "voxelmap-fabric-26.3-1.16.14.jar",
   "published": "2026-11-08"
  },
@@ -80,5 +72,5 @@
   "class": "partial",
   "why": "runs threads of its own; has network channels"
  },
- "lacks": 30
+ "lacks": 22
 }

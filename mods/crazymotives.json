@@ -10,10 +10,8 @@
  "description": "A Minecraft Mod that adds way more stuff to do with Minecarts",
  "needs": [
   "Mixin: 5 points inside the game's methods",
-  "net.minecraft.client.model.object.cart.MinecartModel",
   "net.minecraft.core.dispenser.MinecartDispenseItemBehavior",
   "net.minecraft.world.entity.vehicle.minecart.OldMinecartBehavior",
-  "ModelLayers.MINECART",
   "MinecartRenderState.backPos",
   "MinecartRenderState.damageTime",
   "MinecartRenderState.displayBlockModel",
@@ -43,8 +41,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "crazymotives-2.0.0.jar",
   "published": "2026-11-18"
  },
@@ -78,5 +76,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 28
+ "lacks": 26
 }

@@ -12,7 +12,6 @@
   "an access widener",
   "Mixin: 23 points inside the game's methods",
   "net.minecraft.client.renderer.entity.layers.WolfArmorLayer",
-  "net.minecraft.client.renderer.state.level.CameraEntityRenderState",
   "Minecraft.cookeyMod$isHoldingDownOnBlock()",
   "EquipmentLayerRenderer.cookeyMod$setOverlayCoords()",
   "AvatarRenderer.cookeyMod$setOverlayCoords()",
@@ -26,20 +25,17 @@
   "HumanoidRenderState.cookeyMod$setUseItemDuration()",
   "HumanoidRenderState.cookeyMod$shouldPoseBothArms()",
   "HumanoidRenderState.cookeyMod$useItemDuration()",
-  "CameraRenderState.entityRenderState",
-  "FirstPersonHandsAndItemsRenderState.mainHandItem",
-  "FirstPersonHandsAndItemsRenderState.mainHandRenderState",
-  "FirstPersonHandsAndItemsRenderState.offHandItem",
-  "FirstPersonHandsAndItemsRenderState.offHandRenderState",
-  "PlayerRenderState.avatarRenderState",
+  "CameraEntityRenderState.backwardsInterpolatedWalkDistance",
+  "CameraEntityRenderState.bob",
+  "CameraEntityRenderState.isPlayer",
   "OverlayTexture.pack()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "cookeymod-vanilla-1.7.20+26.3.jar",
   "published": "2026-09-28"
  },
@@ -70,5 +66,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 22
+ "lacks": 18
 }

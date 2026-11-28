@@ -9,7 +9,6 @@
  "author": "tricube",
  "description": "Client-side mod to preview how blocks will be orientated when placed!",
  "needs": [
-  "QuadInstance.getColor()",
   "ModelBlockRenderer.tesselateBlock()",
   "RenderTypes.SECONDARY_BLOCK_OUTLINE",
   "CollisionContext.placementContext()"
@@ -18,8 +17,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "blocks_previewer-2.2.0+26.3-fabric.jar",
   "published": "2026-11-06"
  },
@@ -54,5 +53,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 4
+ "lacks": 3
 }

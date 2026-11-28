@@ -10,16 +10,15 @@
  "description": "Optimizes chunk rendering by merging identical adjacent block faces into larger quads, reducing the total number of quads the GPU needs to render.",
  "needs": [
   "Mixin: 1 point inside the game's methods",
-  "net.minecraft.client.renderer.ShaderDefines.Builder",
-  "net.minecraft.client.renderer.block.BlockModelLighter",
-  "org.lwjgl.system.MemoryUtil"
+  "org.lwjgl.system.MemoryUtil",
+  "BlockModelLighter.getLightCoords()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "greedy-meshing-0.6.3+26.3.jar",
   "published": "2026-11-19"
  },
@@ -53,5 +52,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes"
  },
- "lacks": 3
+ "lacks": 2
 }

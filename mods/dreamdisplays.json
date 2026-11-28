@@ -11,7 +11,6 @@
  "needs": [
   "an access widener",
   "Mixin: 1 point inside the game's methods",
-  "net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderEvents.BeforeGizmos",
   "net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderEvents.BeforeTranslucentTerrain",
   "org.lwjgl.opengl.ARBBufferStorage",
   "org.lwjgl.opengl.GL",
@@ -31,11 +30,7 @@
   "org.lwjgl.sdl.SDL_Texture",
   "org.lwjgl.system.MemoryStack",
   "org.lwjgl.system.MemoryUtil",
-  "Window.isIconified()",
-  "GlStateManager._glBindBuffer()",
-  "GlStateManager._pixelStore()",
   "GlStateManager._texSubImage2D()",
-  "LevelRenderEvents.BEFORE_GIZMOS",
   "LevelRenderEvents.BEFORE_TRANSLUCENT_TERRAIN",
   "SDLEvents.SDL_GetWindowFromEvent()",
   "SDLEvents.SDL_SetEventFilter()",
@@ -53,8 +48,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "dreamdisplays-fabric-26.3-1.10.10.jar",
   "published": "2026-11-21"
  },
@@ -88,5 +83,5 @@
   "class": "partial",
   "why": "runs threads of its own; has network channels"
  },
- "lacks": 37
+ "lacks": 32
 }

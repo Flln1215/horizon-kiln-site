@@ -1,20 +1,20 @@
 {
  "id": "avecoins",
- "name": "AVECOINS - Shop & Economy",
+ "name": "AVECOINS",
  "version": "3.0",
- "status": "not-checked",
- "statusLabel": "Not checked",
- "statusMeaning": "In the catalogue, not checked yet.",
+ "status": "works",
+ "statusLabel": "Works",
+ "statusMeaning": "Tried in the game with Kiln.",
  "url": "https://modrinth.com/mod/avecoins",
  "author": "SundGGs",
  "description": "A configurable currency, ticket and shop system for Minecraft.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-27 (90fcc9da) (157 classes, 394 members). Not run yet.",
+ "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "avecoins-fabric-26.3-3.0.jar",
   "published": "2026-11-15"
  },
@@ -47,5 +47,14 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 0
+ "lacks": 0,
+ "works": "Its items (avecoins:coppercoin, avecoins:goldticket, avecoins:netheriteticket), given: they sit in the hotbar.",
+ "note": "From Modrinth, unchanged",
+ "checked": {
+  "kiln": "main",
+  "commit": "d9223054462fb31df883f00ac3b2356e0c621827",
+  "date": "2026-11-28",
+  "horizon": "Nightly 2026-11-04 · 3fb4c31",
+  "by": "kiln/proof.py on the Linux PC"
+ }
 }

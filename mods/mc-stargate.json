@@ -13,8 +13,6 @@
   "net.minecraft.client.renderer.ScreenEffectRenderer",
   "net.minecraft.client.renderer.blockentity.LecternRenderer",
   "net.minecraft.client.renderer.blockentity.state.LecternRenderState",
-  "net.minecraft.client.renderer.entity.RabbitRenderer",
-  "net.minecraft.client.renderer.entity.state.RabbitRenderState",
   "net.minecraft.data.worldgen.TerrainProvider",
   "net.minecraft.data.worldgen.material.OverworldMaterialRules",
   "net.minecraft.world.attribute.modifier.ColorModifier.BlendToGray",
@@ -50,14 +48,16 @@
   "AttributeInstance.addOrReplacePermanentModifier()",
   "Rabbit.createAttributes()",
   "WitherSkeleton.getDefaultGravity()",
-  "and 39 more"
+  "Item.Properties.requiredFeatures()",
+  "ItemStack.consumeAndReturn()",
+  "and 37 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "stargate-1.11.0+26.3.jar",
   "published": "2026-11-09"
  },
@@ -90,5 +90,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); generates in the world"
  },
- "lacks": 111
+ "lacks": 106
 }

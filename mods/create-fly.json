@@ -13,19 +13,14 @@
   "Mixin: 140 points inside the game's methods",
   "com.mojang.blaze3d.platform.ClipboardManager",
   "com.mojang.jtracy.MemoryPool",
-  "com.mojang.renderpearl.backend.opengl.GlSampler",
   "net.fabricmc.fabric.impl.transfer.DebugMessages",
   "net.fabricmc.fabric.impl.transfer.item.ItemVariantImpl",
   "net.fabricmc.loader.impl.util.version.StringVersion",
   "net.minecraft.CrashReportCategory.Entry",
   "net.minecraft.client.gui.components.SubtitleOverlay",
-  "net.minecraft.client.particle.QuadParticleGroup",
   "net.minecraft.client.renderer.LevelEventHandler",
-  "net.minecraft.client.renderer.block.BlockModelLighter",
-  "net.minecraft.client.renderer.entity.ShulkerRenderer",
   "net.minecraft.client.renderer.fog.environment.LavaFogEnvironment",
   "net.minecraft.client.renderer.fog.environment.WaterFogEnvironment",
-  "net.minecraft.client.renderer.state.level.ParticlesRenderState",
   "net.minecraft.client.renderer.state.level.QuadParticleRenderState.Storage",
   "net.minecraft.client.renderer.state.level.WeatherRenderState",
   "net.minecraft.core.dispenser.ProjectileDispenseBehavior",
@@ -51,14 +46,19 @@
   "net.minecraft.world.level.entity.PersistentEntitySectionManager.Callback",
   "net.minecraft.world.level.levelgen.structure.templatesystem.HeightMatchTest",
   "net.minecraft.world.level.lighting.SkyLightSectionStorage",
+  "net.minecraft.world.level.lighting.SkyLightSectionStorage.SkyDataLayerStorageMap",
+  "net.minecraft.world.level.redstone.CollectingNeighborUpdater.MultiNeighborUpdate",
+  "org.lwjgl.PointerBuffer",
+  "org.lwjgl.opengl.ARBInstancedArrays",
+  "org.lwjgl.opengl.GL",
   "and 80 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "create-fly-26.3-6.0.9-2.jar",
   "published": "2026-11-07"
  },
@@ -96,5 +96,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; generates in the world"
  },
- "lacks": 465
+ "lacks": 416
 }

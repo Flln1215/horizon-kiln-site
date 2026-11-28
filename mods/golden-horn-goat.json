@@ -9,15 +9,14 @@
  "author": "MISTI",
  "description": "Gives screaming goats golden horns (and beards) so you can easily identify them",
  "needs": [
-  "net.minecraft.client.renderer.entity.GoatRenderer",
-  "net.minecraft.client.renderer.entity.state.GoatRenderState"
+  "net.minecraft.client.renderer.entity.GoatRenderer"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "golden-horn-goat-1.0.0+26.3.jar",
   "published": "2026-09-29"
  },
@@ -48,5 +47,5 @@
   "class": "partial",
   "why": "runs threads of its own"
  },
- "lacks": 2
+ "lacks": 1
 }

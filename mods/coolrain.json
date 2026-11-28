@@ -1,22 +1,20 @@
 {
  "id": "coolrain",
- "name": "Cool Rain",
+ "name": "CoolRain",
  "version": "1.4.0-26.3",
- "status": "planned",
- "statusLabel": "Planned",
- "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "status": "works",
+ "statusLabel": "Works",
+ "statusMeaning": "Tried in the game with Kiln.",
  "url": "https://modrinth.com/mod/coolrain",
  "author": "Jaiz",
  "description": "Creates ambient sounds for certain blocks during rain",
- "needs": [
-  "Mixin: 1 point inside the game's methods"
- ],
- "roadmap": "Mixin (0.5)",
- "evidence": "Not run: Java did not start.",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "coolrain-1.4.0-26.3.jar",
   "published": "2026-09-17"
  },
@@ -49,5 +47,14 @@
   "class": "restart",
   "why": "@redirect into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own"
  },
- "lacks": 0
+ "lacks": 0,
+ "works": "Rain plays CoolRain's own sounds for the surface it falls on (metal heard in the try), with its wind and rolling thunder.",
+ "note": "From Modrinth, unchanged",
+ "checked": {
+  "kiln": "main",
+  "commit": "29281e0d21d76f00c6e9fff1d1936d90f8bfc586",
+  "date": "2026-11-27",
+  "horizon": "Nightly 2026-11-04 · 3fb4c31",
+  "by": "kiln/proof.py on the Linux PC"
+ }
 }

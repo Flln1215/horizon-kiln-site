@@ -18,9 +18,7 @@
   "net.minecraft.client.renderer.debug.EntityHitboxDebugRenderer",
   "net.minecraft.server.players.SleepStatus",
   "Minecraft.getShaderManager()",
-  "ModelLayers.PLAYER_SLIM",
   "PlayerModel.setupAnim()",
-  "LevelTargetBundle.MAIN_TARGETS",
   "SubmitNodeCollector.submitModelPart()",
   "ClientboundTrackedWaypointPacket.addWaypointAzimuth()",
   "ClientboundTrackedWaypointPacket.removeWaypoint()",
@@ -40,8 +38,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "meccha_chameleon-fabric-26.3-1.4.0.jar",
   "published": "2026-11-19"
  },
@@ -76,5 +74,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes; @modify-arg Kiln doesn't guard; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; generates in the world"
  },
- "lacks": 24
+ "lacks": 22
 }

@@ -10,15 +10,14 @@
  "description": "A block that allows you to store and retrieve enchantments.",
  "needs": [
   "EnchantmentHelper.hasAnyEnchantments()",
-  "EnchantmentHelper.updateEnchantments()",
-  "ValueInput.contains()"
+  "EnchantmentHelper.updateEnchantments()"
  ],
  "roadmap": "Code next to data (0.3)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "magiclibrary-0.1.0-26.3.jar",
   "published": "2026-09-16"
  },
@@ -51,5 +50,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 3
+ "lacks": 2
 }

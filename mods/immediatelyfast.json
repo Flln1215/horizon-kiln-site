@@ -16,16 +16,14 @@
   "net.minecraft.client.renderer.feature.TextFeatureRenderer.GlyphRenderer",
   "net.minecraft.client.resources.MapTextureManager.MapInstance",
   "org.lwjgl.system.MathUtil",
-  "TextFeatureRenderer.getVertexBuilder()",
-  "PackResources.getMetadataSection()",
-  "PackResources.location()"
+  "TextFeatureRenderer.getVertexBuilder()"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
+ "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "ImmediatelyFast-Fabric-1.17.1+26.3.jar",
   "published": "2026-09-17"
  },
@@ -46,5 +44,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes"
  },
- "lacks": 8
+ "lacks": 6
 }

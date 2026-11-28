@@ -11,9 +11,10 @@
  "needs": [
   "an access widener",
   "Mixin: 5 points inside the game's methods",
-  "net.minecraft.client.renderer.entity.state.RabbitRenderState",
   "net.minecraft.world.entity.animal.rabbit.Rabbit.RabbitMoveControl",
   "net.minecraft.world.entity.animal.rabbit.Rabbit.RaidGardenGoal",
+  "RabbitRenderState.hopAnimationState",
+  "RabbitRenderState.idleHeadTiltAnimationState",
   "MoveToBlockGoal.findNearestBlock()",
   "PathNavigation.moveTo()",
   "Rabbit.setSpeedModifier()",
@@ -23,8 +24,8 @@
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "rabbit-pathfinding-fix-1.5.0.jar",
   "published": "2026-09-15"
  },
@@ -41,5 +42,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes"
  },
- "lacks": 7
+ "lacks": 8
 }

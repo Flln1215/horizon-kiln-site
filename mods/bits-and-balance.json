@@ -16,10 +16,8 @@
   "net.minecraft.client.gui.font.PlayerGlyphProvider.1.1",
   "net.minecraft.client.renderer.ItemBlockRenderTypes",
   "net.minecraft.client.renderer.ScreenEffectRenderer",
-  "net.minecraft.client.renderer.block.BlockModelLighter",
   "net.minecraft.client.renderer.block.BlockModelLighter.Cache",
   "net.minecraft.client.renderer.blockentity.PistonHeadRenderer",
-  "net.minecraft.client.renderer.blockentity.state.BellRenderState",
   "net.minecraft.client.renderer.entity.DisplayRenderer.BlockDisplayRenderer",
   "net.minecraft.client.renderer.entity.state.BlockDisplayEntityRenderState",
   "net.minecraft.core.dispenser.ProjectileDispenseBehavior",
@@ -31,8 +29,6 @@
   "net.minecraft.world.item.crafting.display.SlotDisplay.DyedSlotDemo",
   "net.minecraft.world.item.crafting.display.SlotDisplay.OnlyWithComponent",
   "net.minecraft.world.level.levelgen.material.rule.OreVeinRule",
-  "QuadInstance.getLightCoords()",
-  "QuadInstance.setLightCoords()",
   "SharedConstants.debugGenerateSquareTerrainWithoutNoise",
   "Options.autoJump()",
   "Screenshot.grab()",
@@ -50,14 +46,18 @@
   "RegistryFriendlyByteBuf.readLongArray()",
   "RegistryFriendlyByteBuf.writeLongArray()",
   "Style.withoutShadow()",
-  "and 33 more"
+  "ServerboundMovePlayerPacket.getX()",
+  "ServerboundMovePlayerPacket.getY()",
+  "ServerboundMovePlayerPacket.getZ()",
+  "MinecraftServer.configurePackRepository()",
+  "and 29 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "bitsandbalance-fabric-26.3-2.5.9.jar",
   "published": "2026-11-21"
  },
@@ -95,5 +95,5 @@
   "class": "restart",
   "why": "@modify-args and @redirect and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; generates in the world"
  },
- "lacks": 73
+ "lacks": 69
 }

@@ -12,21 +12,12 @@
   "Mixin: 1 point inside the game's methods",
   "net.minecraft.client.model.object.cushion.CushionModel",
   "net.minecraft.client.renderer.entity.state.CushionRenderState",
-  "net.minecraft.client.renderer.entity.state.HappyGhastRenderState",
   "ModelLayers.CUSHION",
   "ModelLayers.HAPPY_GHAST",
   "ModelBlockRenderer.tesselateBlock()",
   "EntityRendererProvider.Context.getAtlas()",
-  "EntityRenderState.LeashState.end",
-  "EntityRenderState.LeashState.endBlockLight",
-  "EntityRenderState.LeashState.endSkyLight",
   "EntityRenderState.LeashState.offset",
-  "EntityRenderState.LeashState.slack",
-  "EntityRenderState.LeashState.start",
-  "EntityRenderState.LeashState.startBlockLight",
-  "EntityRenderState.LeashState.startSkyLight",
   "LevelExtractor.setBlocksDirty()",
-  "RenderTypes.LINES",
   "ByteBufCodecs.TRUSTED_COMPOUND_TAG",
   "BlockTags.ALL_HANGING_SIGNS",
   "Entity.addPassenger()",
@@ -39,16 +30,14 @@
   "LightBlock.WATERLOGGED",
   "BannerPatternLayers.CODEC",
   "BrewingStandBlockEntity.serverTick()",
-  "BuiltinStructures.PILLAGER_OUTPOST",
-  "FluidState.getValue()",
-  "FluidState.hasProperty()"
+  "BuiltinStructures.PILLAGER_OUTPOST"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "sailsandairships-1.0.5+26.3.jar",
   "published": "2026-09-28"
  },
@@ -81,5 +70,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 32
+ "lacks": 21
 }

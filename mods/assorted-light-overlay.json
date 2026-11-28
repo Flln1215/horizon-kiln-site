@@ -10,7 +10,6 @@
  "description": "Adds a key to show the light level where mobs can spawn.",
  "needs": [
   "net.minecraft.client.renderer.SectionOcclusionGraph.Node",
-  "LevelRenderer.viewArea()",
   "SectionOcclusionGraph.getNode()",
   "ViewArea.getRenderSectionAt()",
   "BlockState.getBlockSupportShape()"
@@ -19,8 +18,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "assortedlightoverlay-fabric-26.3-2.0.1.jar",
   "published": "2026-11-25"
  },
@@ -53,5 +52,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 5
+ "lacks": 4
 }

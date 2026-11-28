@@ -10,11 +10,8 @@
  "description": "Transform into a mob!",
  "needs": [
   "Mixin: 15 points inside the game's methods",
-  "net.minecraft.client.model.animal.allay.AllayModel",
   "net.minecraft.client.model.animal.feline.AdultOcelotModel",
   "net.minecraft.client.model.animal.polarbear.PolarBearModel",
-  "net.minecraft.client.model.monster.vex.VexModel",
-  "net.minecraft.client.renderer.entity.state.PhantomRenderState",
   "net.minecraft.world.entity.ai.gossip.GossipContainer",
   "net.minecraft.world.entity.ai.sensing.AxolotlAttackablesSensor",
   "net.minecraft.world.entity.ai.sensing.PiglinSpecificSensor",
@@ -25,6 +22,7 @@
   "SubmitNodeCollector.submitModelPart()",
   "AvatarRenderState.passengerOffset",
   "EntityRenderState.passengerOffset",
+  "PhantomRenderState.flapTime",
   "ServerPlayer.doHurtTarget()",
   "SoundEvents.RAID_HORN",
   "SoundEvents.WOLF_SOUNDS",
@@ -50,14 +48,16 @@
   "Chicken.oFlap",
   "Chicken.oFlapSpeed",
   "AbstractHorse.clearStanding()",
-  "and 31 more"
+  "AbstractHorse.setStanding()",
+  "Llama.Variant.byId()",
+  "and 28 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "walkers-fabric-8.4.0.jar",
   "published": "2026-10-13"
  },
@@ -89,5 +89,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 92
+ "lacks": 90
 }

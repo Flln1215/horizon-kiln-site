@@ -10,9 +10,7 @@
  "description": "A training dummy that shows the real damage of every hit, wobbles when struck, tracks your DPS and comes in several variants and skins.",
  "needs": [
   "HumanoidModel.createArmorMeshSet()",
-  "ArmorModelSet.map()",
   "EntityRendererProvider.Context.getFont()",
-  "LivingEntity.actuallyHurt()",
   "LivingEntity.addAdditionalSaveData()",
   "AbstractMinecart.createMinecart()",
   "BaseRailBlock.isRail()"
@@ -21,8 +19,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "damage_tester-fabric-26.3-1.0.1.jar",
   "published": "2026-11-17"
  },
@@ -55,5 +53,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 7
+ "lacks": 5
 }

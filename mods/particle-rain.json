@@ -16,7 +16,6 @@
   "net.minecraft.client.particle.DripParticle.DripstoneWaterHangProvider",
   "net.minecraft.client.particle.DripParticle.WaterFallProvider",
   "net.minecraft.client.particle.DripParticle.WaterHangProvider",
-  "net.minecraft.client.renderer.WeatherEffectRenderer.ColumnInstance",
   "org.lwjgl.system.MemoryUtil",
   "SpriteContents.<init>()",
   "Stitcher.registerSprite()"
@@ -25,8 +24,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "particlerain-4.0.4+26.3-fabric.jar",
   "published": "2026-11-19"
  },
@@ -58,5 +57,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert)"
  },
- "lacks": 9
+ "lacks": 8
 }

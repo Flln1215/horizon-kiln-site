@@ -14,9 +14,7 @@
   "KeyboardHandler.textInput()",
   "Screenshot.grab()",
   "GuiRenderer.endFrame()",
-  "CreativeModeInventoryScreen.<init>()",
   "WorldCreationUiState.getNormalPresetList()",
-  "GuiRenderState.forEachPictureInPicture()",
   "GuiRenderState.reset()",
   "CameraRenderState.isFirstPerson",
   "AbstractFurnaceMenu.getBurnProgress()",
@@ -29,8 +27,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "floatory-1.0.4+mc26.3.jar",
   "published": "2026-11-20"
  },
@@ -63,5 +61,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes"
  },
- "lacks": 14
+ "lacks": 12
 }

@@ -11,9 +11,7 @@
  "needs": [
   "an access widener",
   "Mixin: 10 points inside the game's methods",
-  "net.minecraft.client.model.object.skull.SkullModel",
   "net.minecraft.client.renderer.ScreenEffectRenderer",
-  "net.minecraft.client.renderer.state.level.CameraEntityRenderState",
   "net.minecraft.world.entity.ai.behavior.CopyMemoryWithExpiry",
   "SkullModelBase.State.animationPos",
   "SkullModelBase.State.xRot",
@@ -23,9 +21,8 @@
   "EntityRenderState.getData()",
   "EntityRenderState.setData()",
   "LivingEntityRenderState.getData()",
-  "CameraRenderState.entityRenderState",
+  "CameraEntityRenderState.isSleeping",
   "CameraRenderState.isFirstPerson",
-  "PlayerRenderState.hasPlayer",
   "LightCoordsUtil.addSmoothBlockEmission()",
   "DamageSources.witherSkull()",
   "MobEffectInstance.onEffectStarted()",
@@ -33,15 +30,14 @@
   "EntityReference.getLivingEntity()",
   "WitherBoss.canDestroy()",
   "AbstractHurtingProjectile.getInertia()",
-  "Level.explode()",
-  "Level.recipeAccess()"
+  "Level.explode()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "ibarnoriginsaddon-1.7.1-fabric-26.3.jar",
   "published": "2026-11-07"
  },
@@ -74,5 +70,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes; registers blocks, items or entities (they stay, inert); data pack files (recipes, loot, tags) stay"
  },
- "lacks": 24
+ "lacks": 20
 }

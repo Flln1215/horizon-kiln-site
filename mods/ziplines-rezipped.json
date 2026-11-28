@@ -10,20 +10,14 @@
  "description": "Satisfactory inspired ziplines in Minecraft!",
  "needs": [
   "Mixin: 2 points inside the game's methods",
-  "HumanoidRenderState.getUseItemStackForArm()",
-  "FirstPersonHandsAndItemsRenderState.mainHandRenderState",
-  "FirstPersonHandsAndItemsRenderState.mainHandUseDuration",
-  "FirstPersonHandsAndItemsRenderState.offHandRenderState",
-  "FirstPersonHandsAndItemsRenderState.offHandUseDuration",
-  "FirstPersonHandsAndItemsRenderState.useItemRemainingTicks",
-  "PlayerRenderState.avatarRenderState"
+  "HumanoidRenderState.getUseItemStackForArm()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "zipline-1.5.3+26.3-fabric.jar",
   "published": "2026-09-26"
  },
@@ -57,5 +51,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 7
+ "lacks": 1
 }

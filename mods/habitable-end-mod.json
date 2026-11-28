@@ -9,7 +9,6 @@
  "author": "danjhop",
  "description": "adds a new type of leaves for my habitable end data pack and a version of iron ore for the end and a new type of fruit (apple values) not done yet with making the mod\nfabric mod first real mod got a few English sets in but not all if you want a translation",
  "needs": [
-  "net.minecraft.client.model.animal.pig.BabyPigModel",
   "net.minecraft.client.particle.EndRodParticle",
   "net.minecraft.client.particle.EndRodParticle.Provider",
   "net.minecraft.client.renderer.entity.state.PolarBearRenderState",
@@ -35,8 +34,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "habitable end mod-4.0.1.jar",
   "published": "2026-09-16"
  },
@@ -69,5 +68,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); generates in the world"
  },
- "lacks": 21
+ "lacks": 20
 }

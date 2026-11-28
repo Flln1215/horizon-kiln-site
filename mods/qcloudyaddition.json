@@ -12,7 +12,6 @@
   "Mixin: 8 points inside the game's methods",
   "net.fabricmc.fabric.api.client.message.v1.ClientReceiveMessageEvents.GameCanceled",
   "net.minecraft.client.multiplayer.ServerData.ServerPackStatus",
-  "InputConstants.releaseMouse()",
   "ClientReceiveMessageEvents.GAME_CANCELED",
   "Minecraft.allowsMultiplayer()",
   "ServerData.getResourcePackStatus()",
@@ -24,8 +23,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "QCloudy_Addition-0.3.12+26.3-Release.jar",
   "published": "2026-11-27"
  },
@@ -59,5 +58,5 @@
   "class": "restart",
   "why": "@modify-args into the game's classes; runs threads of its own; has network channels"
  },
- "lacks": 9
+ "lacks": 8
 }

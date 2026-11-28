@@ -13,8 +13,6 @@
   "Mixin: 5 points inside the game's methods",
   "RenderSystem.queueFencedTask()",
   "PoseStack.isEmpty()",
-  "PoseStack.Pose.mulPose()",
-  "ModelLayers.PLAYER_ARMOR",
   "RenderTypes.leash()",
   "RenderTypes.linesTranslucent()",
   "RenderTypes.linesTranslucentNoDepthWrite()",
@@ -25,8 +23,8 @@
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "azurelib-fabric-26.3-4.1.10.jar",
   "published": "2026-11-26"
  },
@@ -60,5 +58,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels"
  },
- "lacks": 9
+ "lacks": 7
 }

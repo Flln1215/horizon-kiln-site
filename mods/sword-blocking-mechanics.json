@@ -13,18 +13,15 @@
   "Mixin: 1 point inside the game's methods",
   "FirstPersonHandsAndItemsRenderer.applyItemArmAttackTransform()",
   "FirstPersonHandsAndItemsRenderer.applyItemArmTransform()",
-  "RenderPipelines.CROSSHAIR",
   "ItemStackRenderState.firstLayer()",
-  "ItemStackRenderState.LayerRenderState.itemTransform",
-  "FirstPersonHandsAndItemsRenderState.mainHandRenderState",
-  "FirstPersonHandsAndItemsRenderState.offHandRenderState"
+  "ItemStackRenderState.LayerRenderState.itemTransform"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "swordblockingmechanics-v26.3.0-mc26.3.x+fabric.jar",
   "published": "2026-09-29"
  },
@@ -58,5 +55,5 @@
   "class": "partial",
   "why": "data pack files (recipes, loot, tags) stay"
  },
- "lacks": 7
+ "lacks": 4
 }

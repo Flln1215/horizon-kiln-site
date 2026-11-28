@@ -10,11 +10,11 @@
  "description": "Attacking a mob will aggrevate nearby mobs of the same type.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-27 (90fcc9da) (14 classes, 14 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-11-28 (fa6bd802) (14 classes, 14 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "HerdMentality-fabric-MC26.3-26.3.0.1.jar",
   "published": "2026-09-28"
  },

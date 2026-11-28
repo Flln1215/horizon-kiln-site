@@ -12,7 +12,6 @@
   "an access widener",
   "Mixin: 22 points inside the game's methods",
   "net.minecraft.client.particle.BreakingItemParticle",
-  "net.minecraft.client.particle.BubbleColumnUpParticle",
   "net.minecraft.client.particle.BubblePopParticle.Provider",
   "net.minecraft.client.particle.CritParticle",
   "net.minecraft.client.particle.CritParticle.DamageIndicatorProvider",
@@ -29,9 +28,6 @@
   "net.minecraft.client.particle.DustParticleBase",
   "net.minecraft.client.particle.EmissiveRisingParticle",
   "net.minecraft.client.particle.FallingDustParticle",
-  "net.minecraft.client.particle.FallingLeavesParticle",
-  "net.minecraft.client.particle.FallingParticle",
-  "net.minecraft.client.particle.FlameParticle",
   "net.minecraft.client.particle.FlyStraightTowardsParticle",
   "net.minecraft.client.particle.GeyserBaseParticle",
   "net.minecraft.client.particle.GeyserPlumeParticle",
@@ -50,15 +46,16 @@
   "net.minecraft.client.particle.TrailParticle",
   "net.minecraft.client.particle.VibrationSignalParticle",
   "net.minecraft.client.particle.WakeParticle",
-  "net.minecraft.client.particle.WaterCurrentDownParticle",
-  "and 7 more"
+  "net.minecraft.client.renderer.state.level.QuadParticleRenderState.Storage",
+  "DamageResistant.isResistantTo()",
+  "TorchBlock.flameParticle"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "ParticleTweaks-3.1-mc26.3-fabric.jar",
   "published": "2026-09-22"
  },
@@ -91,5 +88,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes"
  },
- "lacks": 47
+ "lacks": 38
 }

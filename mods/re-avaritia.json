@@ -12,7 +12,6 @@
   "an access widener",
   "Mixin: 17 points inside the game's methods",
   "net.minecraft.client.gui.render.pip.GuiEntityRenderer",
-  "net.minecraft.client.renderer.blockentity.AbstractEndPortalRenderer",
   "net.minecraft.client.renderer.blockentity.BrightnessCombiner",
   "net.minecraft.util.ExtraCodecs.StrictUnboundedMapCodec",
   "net.minecraft.world.inventory.ItemCombinerMenuSlotDefinition.Builder",
@@ -23,14 +22,12 @@
   "org.lwjgl.opengl.GL11",
   "org.lwjgl.opengl.GL12",
   "PoseStack.isEmpty()",
-  "GlStateManager._texParameter()",
   "ChestModel.createSingleBodyLayer()",
   "ChestModel.setupAnim()",
   "SessionSearchTrees.creativeNameSearch()",
   "SessionSearchTrees.creativeTagSearch()",
-  "RenderPipelines.WOLF_ARMOR_CRACKS",
-  "FluidRenderer.tesselate()",
   "ModelBlockRenderer.tesselateBlock()",
+  "AbstractEndPortalRenderer.submitSpecial()",
   "EntityRendererProvider.Context.getFont()",
   "ArrowRenderState.shake",
   "AvatarRenderState.setData()",
@@ -44,21 +41,24 @@
   "MappedRegistry.byId",
   "UUIDUtil.readUUID()",
   "ServerChunkCache.addTicketAndLoadWithRadius()",
-  "ServerLevel.<init>()",
   "ServerLevel.isClientSide",
   "ServerLevel.levelData",
   "ServerLevel.serverLevelData",
   "ServerLevel.tickTime",
   "ServerPlayer.stabAttack()",
   "SoundEvents.ARMOR_EQUIP_NAUTILUS",
-  "and 31 more"
+  "SoundEvents.ARMOR_EQUIP_WOLF",
+  "SoundEvents.CROSSBOW_LOADING_END",
+  "SoundEvents.HARNESS_EQUIP",
+  "SoundEvents.SPEAR_HIT",
+  "and 30 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "Re-Avaritia-fabric-26.3-1.4.4-fabric.jar",
   "published": "2026-11-12"
  },
@@ -93,5 +93,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 97
+ "lacks": 91
 }

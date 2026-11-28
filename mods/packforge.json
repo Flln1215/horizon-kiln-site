@@ -17,9 +17,7 @@
   "net.minecraft.client.gui.font.AllMissingGlyphProvider",
   "net.minecraft.client.gui.font.CodepointMap.Output",
   "net.minecraft.client.gui.font.glyphs.SpecialGlyphs",
-  "net.minecraft.client.renderer.texture.StitcherException",
   "org.lwjgl.system.MemoryUtil",
-  "GlyphProvider.getGlyph()",
   "Options.japaneseGlyphVariants()",
   "CodepointMap.forEach()",
   "FontOption.Filter.apply()",
@@ -31,8 +29,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "packforge-fabric-1.4.2-mc26.1-26.3.jar",
   "published": "2026-11-13"
  },
@@ -65,5 +63,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-method and @wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 15
+ "lacks": 13
 }

@@ -11,15 +11,14 @@
  "needs": [
   "an access widener",
   "Mixin: 9 points inside the game's methods",
-  "net.minecraft.client.renderer.entity.AxolotlRenderer",
   "net.minecraft.util.datafix.fixes.EntitySpawnerItemVariantComponentFix"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
+ "roadmap": "Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "mavapi-fabric-2.4.0+26.3.jar",
   "published": "2026-10-15"
  },
@@ -49,5 +48,5 @@
   "class": "restart",
   "why": "@overwrite and @redirect and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); data pack files (recipes, loot, tags) stay"
  },
- "lacks": 2
+ "lacks": 1
 }

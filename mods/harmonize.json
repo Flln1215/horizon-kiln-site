@@ -28,13 +28,10 @@
   "net.minecraft.client.gui.screens.inventory.BeaconScreen.BeaconScreenButton",
   "net.minecraft.client.gui.screens.inventory.CreativeInventoryListener",
   "net.minecraft.client.gui.screens.options.FontOptionsScreen",
-  "net.minecraft.client.gui.screens.options.controls.KeyBindsList.CategoryEntry",
   "net.minecraft.client.gui.screens.recipebook.RecipeCollection.CraftableStatus",
   "net.minecraft.client.gui.screens.worldselection.AbstractGameRulesScreen.GameRuleEntry",
   "net.minecraft.client.gui.screens.worldselection.AbstractGameRulesScreen.RuleEntry",
   "net.minecraft.client.gui.screens.worldselection.SwitchGrid.LabeledSwitch",
-  "net.minecraft.client.renderer.blockentity.state.HangingSignRenderState",
-  "net.minecraft.client.renderer.blockentity.state.StandingSignRenderState",
   "net.minecraft.client.renderer.special.BannerSpecialRenderer",
   "net.minecraft.client.resources.WaypointStyle",
   "net.minecraft.client.resources.WaypointStyleManager",
@@ -43,22 +40,25 @@
   "net.minecraft.world.inventory.NautilusInventoryMenu",
   "net.minecraft.world.waypoints.PartialTickSupplier",
   "org.lwjgl.opengl.GL11",
-  "InputConstants.Key.getNumericKeyValue()",
   "RealmsAvailability.get()",
   "ClientRecipeBook.getCollection()",
-  "Minecraft.getPlayerSocialManager()",
   "Options.allowCursorChanges()",
   "Options.autoJump()",
   "Options.backgroundForChatOnly()",
   "Options.chatDelay()",
-  "and 52 more"
+  "Options.chatLineSpacing()",
+  "Options.chatOpacity()",
+  "Options.hideSplashTexts()",
+  "Options.invertMouseX()",
+  "Options.panoramaSpeed()",
+  "and 49 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "harmonize-0.6.0.jar",
   "published": "2026-11-17"
  },
@@ -91,5 +91,5 @@
   "class": "restart",
   "why": "@modify-args and @overwrite and @redirect into the game's classes; registers blocks, items or entities (they stay, inert); has network channels"
  },
- "lacks": 131
+ "lacks": 125
 }

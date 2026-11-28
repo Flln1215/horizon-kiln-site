@@ -17,24 +17,8 @@
   "ItemCost.withComponents()",
   "TradeCost.toItemCost()",
   "TradeSet.calculateNumberOfTrades()",
-  "MapDecorationTypes.ABANDONED_CAMP",
-  "MapDecorationTypes.ANCIENT_CITY",
-  "MapDecorationTypes.DESERT_PYRAMID",
-  "MapDecorationTypes.DESERT_VILLAGE",
-  "MapDecorationTypes.JUNGLE_TEMPLE",
-  "MapDecorationTypes.MINESHAFT",
-  "MapDecorationTypes.OCEAN_MONUMENT",
-  "MapDecorationTypes.OCEAN_RUIN_WARM",
-  "MapDecorationTypes.PLAINS_VILLAGE",
-  "MapDecorationTypes.RED_X",
-  "MapDecorationTypes.SAVANNA_VILLAGE",
-  "MapDecorationTypes.SNOWY_VILLAGE",
-  "MapDecorationTypes.SWAMP_HUT",
-  "MapDecorationTypes.TAIGA_VILLAGE",
-  "MapDecorationTypes.TRIAL_CHAMBERS",
   "Validatable.validatorForContext()",
   "FunctionUserBuilder.buildFunction()",
-  "LootItemFunction.apply()",
   "LootItemFunctions.CODEC",
   "LootContextParamSets.VILLAGER_TRADE",
   "LootContextParams.ADDITIONAL_COST_COMPONENT_ALLOWED"
@@ -43,8 +27,8 @@
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "villagertradingplus-fabric-mc26.3-1.1.0.jar",
   "published": "2026-10-27"
  },
@@ -77,5 +61,5 @@
   "class": "partial",
   "why": "has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 28
+ "lacks": 12
 }

@@ -12,8 +12,6 @@
   "an access widener",
   "Mixin: 53 points inside the game's methods",
   "net.minecraft.client.model.BabyModelTransform",
-  "net.minecraft.client.model.monster.zombie.BabyZombieModel",
-  "net.minecraft.client.model.object.cart.MinecartModel",
   "net.minecraft.client.renderer.entity.CushionRenderer",
   "net.minecraft.client.renderer.entity.SheepRenderer",
   "net.minecraft.client.renderer.entity.state.CushionRenderState",
@@ -34,31 +32,33 @@
   "HumanoidModel.createArmorMeshSet()",
   "HumanoidModel.createBabyArmorMeshSet()",
   "ModelLayers.SHIELD",
-  "ModelLayers.SKELETON_ARMOR",
   "MeshDefinition.apply()",
   "SkeletonModel.createDefaultSkeletonMesh()",
   "SkeletonModel.setupAnim()",
+  "BabyZombieModel.createBodyLayer()",
   "TridentModel.createLayer()",
   "SpriteMapper.defaultNamespaceApply()",
   "AbstractZombieRenderer.<init>()",
   "AbstractZombieRenderer.getArmPose()",
   "AgeableMobRenderer.<init>()",
-  "ArmorModelSet.bake()",
-  "ArmorModelSet.map()",
   "DisplayRenderer.BLOCK_DISPLAY_CONTEXT",
   "HumanoidMobRenderer.<init>()",
   "ArmorStandRenderState.leftHandItemStack",
   "HumanoidRenderState.leftHandItemStack",
   "HumanoidRenderState.rightHandItemStack",
   "IllagerRenderState.getUseItemStackForArm()",
-  "and 37 more"
+  "MinecartRenderState.yRot",
+  "ThrownTridentRenderState.isFoil",
+  "ThrownTridentRenderState.xRot",
+  "ThrownTridentRenderState.yRot",
+  "and 35 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "nekomasfixed-0.5.5-26.3.jar",
   "published": "2026-10-18"
  },
@@ -92,5 +92,5 @@
   "class": "restart",
   "why": "@modify-args and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
  },
- "lacks": 156
+ "lacks": 150
 }

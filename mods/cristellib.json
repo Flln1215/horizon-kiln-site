@@ -1,0 +1,25 @@
+{
+ "id": "cristellib",
+ "name": "Cristel Lib",
+ "version": "3.1.13",
+ "status": "works",
+ "statusLabel": "Works",
+ "statusMeaning": "Tried in the game with Kiln.",
+ "needs": [],
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "works": "A library for structure configs; it starts in the game, and Towns and Towers works on it.",
+ "note": "From Modrinth, unchanged",
+ "url": "https://modrinth.com/mod/cristellib",
+ "checked": {
+  "kiln": "main",
+  "commit": "15462fc3bc7d75b063d4d8fa109dba18bb0b5250",
+  "date": "2026-11-27",
+  "horizon": "Nightly 2026-11-04 · 3fb4c31",
+  "by": "kiln/proof.py on the Linux PC"
+ }
+}

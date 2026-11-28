@@ -16,7 +16,6 @@
   "net.minecraft.core.registries.codec.RegistryFileCodec",
   "net.minecraft.world.entity.ai.village.VillageSiege",
   "net.minecraft.world.entity.ai.village.VillageSiege.State",
-  "LightmapRenderState.needsUpdate",
   "LightmapRenderState.skyFactor",
   "LightmapRenderState.skyLightColor",
   "ClientLanguage.loadFrom()",
@@ -32,8 +31,8 @@
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "Enhanced-Celestials-2-Core-Fabric-26.3-5.0.0.1.jar",
   "published": "2026-11-05"
  },
@@ -68,5 +67,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 16
+ "lacks": 15
 }

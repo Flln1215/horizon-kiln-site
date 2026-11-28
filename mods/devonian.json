@@ -23,7 +23,6 @@
   "net.minecraft.client.renderer.ScreenEffectRenderer",
   "net.minecraft.client.renderer.entity.FallingBlockRenderer",
   "net.minecraft.client.renderer.feature.TextFeatureRenderer.Content.Text",
-  "net.minecraft.client.renderer.state.level.PlayerRenderState.WaterOverlay",
   "net.minecraft.server.RunningOnDifferentThreadException",
   "org.lwjgl.sdl.SDLClipboard",
   "org.lwjgl.sdl.SDLKeyboard",
@@ -38,12 +37,9 @@
   "ClientLevel.overrideMapData()",
   "ClientLevel.playSeededSound()",
   "LevelLoadTracker.isLevelReady()",
-  "PlayerInfo.<init>()",
-  "RenderBuffers.stagedVertexBuffer()",
   "AvatarRenderState.arrowCount",
   "EnderDragonRenderState.getData()",
   "EnderDragonRenderState.setData()",
-  "WindowRenderState.guiScale",
   "ColorParticleOption.getAlpha()",
   "DustColorTransitionOptions.getFromColor()",
   "DustColorTransitionOptions.getToColor()",
@@ -51,14 +47,18 @@
   "PowerParticleOption.getPower()",
   "SpellParticleOption.getBlue()",
   "SpellParticleOption.getGreen()",
-  "and 38 more"
+  "SpellParticleOption.getPower()",
+  "SpellParticleOption.getRed()",
+  "VibrationParticleOption.getArrivalInTicks()",
+  "CompoundTag.forEach()",
+  "and 37 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "devonian-1.37.9.jar",
   "published": "2026-11-16"
  },
@@ -92,5 +92,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-method and @wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 84
+ "lacks": 79
 }

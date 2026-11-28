@@ -11,11 +11,9 @@
  "needs": [
   "Mixin: 1 point inside the game's methods",
   "net.minecraft.world.level.levelgen.structure.pools.JigsawPlacement.Placer",
-  "PoseStack.Pose.transformNormal()",
   "BindGroupLayout.flattenUniforms()",
   "LockIconButton.isLocked()",
   "TextureSetup.singleTextureWithLightmap()",
-  "RenderPipelines.CUTOUT_BLOCK",
   "ProcessorLists.STREET_PLAINS",
   "ProcessorLists.STREET_SAVANNA",
   "ProcessorLists.STREET_SNOWY_OR_TAIGA",
@@ -30,8 +28,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "signpost-fabric-26.3-2.04.1.jar",
   "published": "2026-10-04"
  },
@@ -67,5 +65,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
  },
- "lacks": 15
+ "lacks": 13
 }

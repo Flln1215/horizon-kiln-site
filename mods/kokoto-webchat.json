@@ -1,7 +1,7 @@
 {
  "id": "kokoto-webchat",
  "name": "KOKOTO WebChat",
- "version": "5.3.3",
+ "version": "5.4.0",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
@@ -10,13 +10,13 @@
  "description": "Multi-platform Minecraft web chat with map/standalone UI, DM & groups, secure server relay, moderation/content filters, rich media, notifications, and optional ImageEmojis-Bero/SimpleNicks-Bero integration.",
  "needs": [],
  "roadmap": "",
- "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers. Everything its code calls is covered by Kiln development build 2026-11-27 (90fcc9da) (43 classes, 64 members). Not run yet.",
+ "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers. Everything its code calls is covered by Kiln development build 2026-11-28 (fa6bd802) (43 classes, 64 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
-  "file": "KOKOTO-WebChat-5.3.3-Fabric-26.3.jar",
-  "published": "2026-10-04"
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "file": "KOKOTO-WebChat-5.4.0-Fabric-26.3.jar",
+  "published": "2026-11-28"
  },
  "reports": {
   "works": 0,
@@ -26,8 +26,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"

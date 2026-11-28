@@ -11,12 +11,10 @@
  "needs": [
   "Mixin: 15 points inside the game's methods",
   "com.mojang.blaze3d.pipeline.MainTarget",
-  "com.mojang.renderpearl.api.device.BackendCreationException",
   "com.mojang.renderpearl.backend.opengl.GlSurface",
   "com.mojang.renderpearl.backend.vulkan.VulkanFeatureSets",
   "com.mojang.renderpearl.backend.vulkan.VulkanGpuSurface",
   "com.mojang.renderpearl.frontend.FrontendGpuSurface",
-  "com.mojang.renderpearl.frontend.FrontendRenderPipeline",
   "org.lwjgl.BufferUtils",
   "org.lwjgl.PointerBuffer",
   "org.lwjgl.opengl.GL30",
@@ -32,32 +30,22 @@
   "org.lwjgl.vulkan.VkSurfaceFormatKHR",
   "org.lwjgl.vulkan.VkSurfaceFormatKHR.Buffer",
   "org.lwjgl.vulkan.VkXYColorEXT",
-  "PipelineCache.get()",
-  "Window.isExclusiveFullscreen()",
   "RenderSystem.setCurrentPipelineCache()",
-  "GlStateManager._deleteTexture()",
-  "GlStateManager._genTexture()",
-  "GlStateManager._getError()",
-  "GlStateManager._glFramebufferTexture2D()",
-  "GlStateManager._texParameter()",
-  "GlStateManager.clearGlErrors()",
   "GlStateManager.getFrameBuffer()",
-  "GlStateManager.glGenFramebuffers()",
-  "VulkanDevice.instance()",
   "VulkanDevice.vkDevice()",
   "VulkanInstance.getEnabledExtensions()",
   "VanillaPackResources.asResourceManager()",
   "SDLVideo.SDL_GL_GetAttribute()",
   "SDLVideo.SDL_GL_SetAttribute()",
   "SDLVideo.SDL_GetCurrentVideoDriver()",
-  "and 1 more"
+  "SDLVideo.SDL_GetWindowProperties()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "hdr_mod-fabric-3.2.7-26.3.jar",
   "published": "2026-11-21"
  },
@@ -92,5 +80,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes"
  },
- "lacks": 41
+ "lacks": 29
 }

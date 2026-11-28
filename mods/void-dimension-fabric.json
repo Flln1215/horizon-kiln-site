@@ -10,24 +10,18 @@
  "description": "A new dimension, which is hidden under the layer of bedrock",
  "needs": [
   "net.minecraft.client.model.animal.feline.AdultCatModel",
-  "net.minecraft.client.model.animal.feline.AdultFelineModel",
   "net.minecraft.client.model.animal.feline.BabyCatModel",
-  "net.minecraft.client.model.animal.wolf.AdultWolfModel",
-  "net.minecraft.client.model.animal.wolf.BabyWolfModel",
   "net.minecraft.client.model.effects.EvokerFangsModel",
   "net.minecraft.client.model.object.projectile.WindChargeModel",
-  "net.minecraft.client.model.object.skull.SkullModel",
   "net.minecraft.client.particle.EndRodParticle",
   "net.minecraft.client.particle.EndRodParticle.Provider",
-  "net.minecraft.client.particle.FlameParticle",
-  "net.minecraft.client.particle.FlameParticle.Provider",
   "net.minecraft.client.renderer.entity.layers.CreeperPowerLayer",
   "net.minecraft.client.renderer.entity.layers.SpiderEyesLayer",
   "net.minecraft.client.renderer.entity.state.EvokerFangsRenderState",
-  "net.minecraft.client.renderer.entity.state.GoatRenderState",
   "net.minecraft.world.entity.animal.cow.CowSoundVariants",
   "net.minecraft.world.entity.animal.cow.CowSoundVariants.SoundSet",
   "net.minecraft.world.level.SimpleExplosionDamageCalculator",
+  "AdultFelineModel.createBodyMesh()",
   "GoatModel.createBodyLayer()",
   "ModelLayers.BLAZE",
   "ModelLayers.CAT",
@@ -35,8 +29,6 @@
   "ModelLayers.CREEPER",
   "ModelLayers.EVOKER_FANGS",
   "ModelLayers.SPIDER",
-  "ModelLayers.WITHER_SKULL",
-  "ModelLayers.WOLF",
   "ModelLayers.WOLF_BABY",
   "BlazeModel.createBodyLayer()",
   "SpiderModel.createSpiderBodyLayer()",
@@ -49,14 +41,22 @@
   "ArmedEntityRenderState.extractArmedEntityRenderState()",
   "CatRenderState.isLyingOnTopOfSleepingPlayer",
   "CatRenderState.isSitting",
-  "and 37 more"
+  "CatRenderState.lieDownAmount",
+  "CreeperRenderState.isPowered",
+  "CreeperRenderState.swelling",
+  "GoatRenderState.rammingXHeadRot",
+  "WolfRenderState.isSitting",
+  "RenderTypes.breezeWind()",
+  "BlockPos.withinManhattan()",
+  "EntityDataSerializers.RESOLVABLE_PROFILE",
+  "and 30 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "void-dimension-1.0.9.jar",
   "published": "2026-11-25"
  },
@@ -90,5 +90,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); generates in the world"
  },
- "lacks": 77
+ "lacks": 70
 }

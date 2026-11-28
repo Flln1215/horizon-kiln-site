@@ -10,18 +10,16 @@
  "description": "A mod that allows you to sync the whitelists, ops list, banned players (Web only), and banned IPs (Web only) from multiple Minecraft servers together using one MySQL db, SQLite db, or our NEW Whitelist Sync Web service!",
  "needs": [
   "IpBanList.remove()",
-  "IpBanListEntry.<init>()",
   "PlayerList.getPlayersWithAddress()",
   "UserBanList.remove()",
-  "UserBanListEntry.<init>()",
   "UserWhiteList.remove()"
  ],
  "roadmap": "Code next to data (0.3)",
  "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "WhitelistSync-2.10.0-fabric-26.3.jar",
   "published": "2026-10-22"
  },
@@ -53,5 +51,5 @@
   "class": "partial",
   "why": "runs threads of its own"
  },
- "lacks": 6
+ "lacks": 4
 }

@@ -15,7 +15,6 @@
   "net.fabricmc.fabric.api.client.networking.v1.ClientLoginConnectionEvents.QueryStart",
   "net.fabricmc.fabric.api.client.rendering.v1.LivingEntityFeatureRenderEvents",
   "net.fabricmc.fabric.api.client.rendering.v1.LivingEntityFeatureRenderEvents.AllowCapeRender",
-  "net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderEvents.BeforeGizmos",
   "net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderEvents.BeforeTranslucentTerrain",
   "net.fabricmc.fabric.api.dimension.v1.DimensionEvents",
   "net.fabricmc.fabric.api.dimension.v1.DimensionEvents.ModifyAttributes",
@@ -35,7 +34,6 @@
   "org.lwjgl.sdl.SDL_Surface",
   "ClientLoginConnectionEvents.INIT",
   "ClientLoginConnectionEvents.QUERY_START",
-  "LevelRenderEvents.BEFORE_GIZMOS",
   "LevelRenderEvents.BEFORE_TRANSLUCENT_TERRAIN",
   "EntitySleepEvents.START_SLEEPING",
   "ServerMessageEvents.ALLOW_GAME_MESSAGE",
@@ -49,8 +47,8 @@
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "polylib-fabric-26.3-2.0.17.jar",
   "published": "2026-10-13"
  },
@@ -83,5 +81,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels"
  },
- "lacks": 33
+ "lacks": 31
 }

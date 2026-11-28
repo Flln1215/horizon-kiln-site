@@ -13,12 +13,10 @@
   "Mixin: 17 points inside the game's methods",
   "net.minecraft.client.renderer.debug.EntityHitboxDebugRenderer",
   "net.minecraft.client.renderer.entity.FallingBlockRenderer",
-  "net.minecraft.client.renderer.entity.WitherBossRenderer",
   "net.minecraft.client.renderer.entity.state.FallingBlockRenderState",
   "net.minecraft.world.entity.SteppedInterpolationHandler",
   "net.minecraft.world.entity.monster.Ghast.GhastShootFireballGoal",
   "ViewArea.getRenderSectionAt()",
-  "SectionRenderDispatcher.RenderSection.sectionMesh",
   "LevelExtractor.setBlocksDirty()",
   "TimeUtil.NANOSECONDS_PER_SECOND",
   "AbstractInterpolationHandler.entity",
@@ -35,8 +33,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "smooth_animations-26.3-1.8.0-fabric.jar",
   "published": "2026-11-27"
  },
@@ -67,5 +65,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; has network channels"
  },
- "lacks": 19
+ "lacks": 17
 }

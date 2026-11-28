@@ -1,7 +1,7 @@
 {
  "id": "smooth-loading-screen",
  "name": "Smooth Loading Screen",
- "version": "1.0.12+26.3",
+ "version": "1.1.0+26.3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -10,20 +10,36 @@
  "description": "A transition between the world select screen and in-game",
  "needs": [
   "an access widener",
-  "Mixin: 2 points inside the game's methods",
+  "Mixin: 3 points inside the game's methods",
+  "net.minecraft.client.renderer.CubeMap",
   "net.minecraft.client.renderer.texture.CubeMapTexture",
+  "Options.panoramaSpeed()",
   "Screenshot.grab()",
+  "LogoRenderer.EASTER_EGG_LOGO",
+  "LogoRenderer.MINECRAFT_EDITION",
+  "LogoRenderer.MINECRAFT_LOGO",
+  "LogoRenderer.extractRenderState()",
+  "ClientPacketListener.hasClientLoaded()",
+  "LocalPlayer.oPortalEffectIntensity",
   "GameRenderer.setRenderBlockOutline()",
-  "ViewArea.getRenderSectionAt()"
+  "ViewArea.getRenderSectionAt()",
+  "FogRenderer.FOG_UBO_SIZE",
+  "GuiRenderState.reset()",
+  "VanillaPackResources.asResourceManager()",
+  "LevelSummary.isDisabled()",
+  "SDLEvents.SDL_PumpEvents()",
+  "SDLVideo.SDL_GetWindowFullscreenMode()",
+  "SDLVideo.SDL_SetWindowBordered()",
+  "SDLVideo.SDL_ShowWindow()"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
+ "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
-  "file": "smoothloadingscreen-1.0.12+26.3.jar",
-  "published": "2026-11-13"
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "file": "smoothloadingscreen-1.1.0+26.3.jar",
+  "published": "2026-11-28"
  },
  "reports": {
   "works": 0,
@@ -33,8 +49,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -54,7 +70,7 @@
  ],
  "softOff": {
   "class": "restart",
-  "why": "@redirect into the game's classes; runs threads of its own"
+  "why": "@redirect and @wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 4
+ "lacks": 20
 }

@@ -17,7 +17,6 @@
   "net.minecraft.client.gui.screens.social.PlayerSocialManager.PlayerData",
   "net.minecraft.client.gui.screens.social.RemoteFriendListUpdateHandler.State",
   "Minecraft.friendsEnabled()",
-  "Minecraft.getPlayerSocialManager()",
   "GuiGraphicsExtractor.skin()",
   "FontOption.Filter.ALWAYS_PASS",
   "OnlineOptionsScreen.confirmFriendsListEnabled()",
@@ -26,7 +25,6 @@
   "PresenceHandler.getLatestPresence()",
   "WorldOpenFlows.createFreshLevel()",
   "EntityModelSet.vanilla()",
-  "ModelLayers.PLAYER_SLIM",
   "PlayerSkinRenderCache.lookup()",
   "WorldDataConfiguration.DEFAULT",
   "WorldPresets.createNormalWorldDimensions()"
@@ -35,8 +33,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "Bingo_Ranked.jar",
   "published": "2026-11-26"
  },
@@ -68,5 +66,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes; runs threads of its own"
  },
- "lacks": 20
+ "lacks": 18
 }

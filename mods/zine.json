@@ -17,15 +17,9 @@
   "net.minecraft.client.color.item.Potion",
   "net.minecraft.client.color.item.TeamColor",
   "net.minecraft.client.renderer.feature.TextFeatureRenderer.GlyphRenderer",
-  "net.minecraft.client.renderer.item.CompositeModel.Unbaked",
-  "net.minecraft.client.renderer.item.ConditionalItemModel",
-  "net.minecraft.client.renderer.item.ConditionalItemModel.Unbaked",
-  "net.minecraft.client.renderer.item.RangeSelectItemModel.Unbaked",
-  "net.minecraft.client.renderer.item.properties.select.TrimMaterialProperty",
   "net.minecraft.client.renderer.texture.atlas.sources.PalettedPermutations",
   "net.minecraft.client.resources.model.ClientItemInfoLoader.PendingLoad",
   "net.minecraft.client.resources.model.cuboid.CuboidFace.Deserializer",
-  "net.minecraft.client.resources.model.cuboid.CuboidModelElement.Deserializer",
   "net.minecraft.network.SkipPacketDecoderException",
   "net.minecraft.network.chat.contents.data.DataSources",
   "net.minecraft.server.jsonrpc.IncomingRpcMethod.IncomingRpcMethodBuilder",
@@ -43,22 +37,28 @@
   "SelectItemModel.Unbaked.zine$addCases()",
   "SelectItemModel.UnbakedSwitch.zine$addCase()",
   "SelectItemModel.UnbakedSwitch.zine$addCases()",
+  "TrimMaterialProperty.TYPE",
   "SpriteContents.<init>()",
   "SpriteSource.TEXTURE_ID_CONVERTER",
   "EquipmentClientInfo.Builder.layersByType",
   "EquipmentClientInfo.Builder.trimOverrides",
   "ModelBaker.zine$get()",
   "ModelBaker.zine$getMissing()",
-  "ItemModelGenerator.GENERATED_ITEM_MODEL_ID",
   "ItemModelGenerator.LAYERS",
-  "and 39 more"
+  "ItemModelGenerator.bakeExtrudedSprite()",
+  "Material.Baked.zine$getMaterialFlags()",
+  "Material.Baked.zine$getTransparency()",
+  "MaterialBaker.zine$get()",
+  "MaterialBaker.zine$getMappings()",
+  "MaterialBaker.zine$getMissing()",
+  "and 31 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "zine-1.15.0.jar",
   "published": "2026-11-19"
  },
@@ -90,5 +90,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels"
  },
- "lacks": 79
+ "lacks": 71
 }

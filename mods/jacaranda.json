@@ -16,15 +16,6 @@
   "org.lwjgl.system.MemoryUtil",
   "TextureSetup.singleTextureWithLightmap()",
   "BindGroupLayouts.GLINT_SAMPLER",
-  "RenderPipelines.ENTITY_CUTOUT",
-  "RenderPipelines.EYES",
-  "RenderPipelines.GLINT",
-  "RenderPipelines.ITEM_CUTOUT",
-  "RenderPipelines.ITEM_CUTOUT_GLINT",
-  "RenderPipelines.ITEM_TRANSLUCENT",
-  "RenderPipelines.ITEM_TRANSLUCENT_GLINT",
-  "ItemFeatureRenderer.ENCHANTED_GLINT_ARMOR",
-  "ItemFeatureRenderer.ENCHANTED_GLINT_ITEM",
   "ItemStackRenderState.setOversizedInGui()",
   "TrackingItemStackRenderState.isOversizedInGui()",
   "TrackingItemStackRenderState.setOversizedInGui()",
@@ -41,8 +32,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "jacaranda-1.0.7-fabric-26.3.jar",
   "published": "2026-11-23"
  },
@@ -79,5 +70,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 26
+ "lacks": 17
 }

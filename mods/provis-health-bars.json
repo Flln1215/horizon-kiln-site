@@ -10,14 +10,14 @@
  "description": "Adds sleek and expansive health bars / damage indicators.",
  "needs": [
   "an access widener",
-  "net.minecraft.client.renderer.state.level.ParticlesRenderState"
+  "ParticlesRenderState.add()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "provihealth-2.4.3+26.3.jar",
   "published": "2026-09-30"
  },

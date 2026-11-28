@@ -25,7 +25,6 @@
   "Sheets.SHIELD_SHEET",
   "Sheets.getShieldSprite()",
   "SubmitNodeCollector.submitModelPart()",
-  "RenderTypes.patternedShieldGlint()",
   "EnvironmentAttributes.DEFAULT_DRIPSTONE_PARTICLE",
   "DamageSources.explosion()",
   "DamageSources.stalagmite()",
@@ -45,15 +44,14 @@
   "GameEvent.EXPLODE",
   "WalkNodeEvaluator.setCanOpenDoors()",
   "Orientation.fromIndex()",
-  "ValueInput.contains()",
   "VoxelShape.move()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "earth-and-water-1.0.6-26.3-hotfix-2.jar",
   "published": "2026-10-20"
  },
@@ -87,5 +85,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); generates in the world"
  },
- "lacks": 37
+ "lacks": 35
 }

@@ -14,13 +14,11 @@
   "net.minecraft.client.renderer.block.dispatch.WeightedVariants",
   "net.minecraft.client.renderer.fog.environment.LavaFogEnvironment",
   "Transparency.isOpaque()",
-  "PoseStack.Pose.transformNormal()",
   "VertexConsumer.setNormal()",
   "ClientLevel.setSectionRangeDirty()",
   "BlockStateModel.emitQuads()",
   "RenderTypes.debugFilledBox()",
   "RenderTypes.linesTranslucent()",
-  "LightmapRenderState.nightVisionEffectIntensity",
   "SpriteContents.<init>()",
   "SpriteContents.transparency()"
  ],
@@ -28,8 +26,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "Facet-Fabric-1.6.5-26.3.jar",
   "published": "2026-10-22"
  },
@@ -62,5 +60,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes"
  },
- "lacks": 13
+ "lacks": 11
 }

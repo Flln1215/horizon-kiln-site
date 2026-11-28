@@ -11,19 +11,15 @@
  "needs": [
   "Mixin: 2 points inside the game's methods",
   "org.lwjgl.system.MemoryStack",
-  "Std140Builder.intoBuffer()",
   "Std140Builder.onStack()",
-  "FabricRenderState.getDataOrDefault()",
-  "MappableRingBuffer.currentBuffer()",
-  "MappableRingBuffer.rotate()",
-  "CameraRenderState.depthFar"
+  "FabricRenderState.getDataOrDefault()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "absolute-cinema-camera-1.3.1+26.jar",
   "published": "2026-11-24"
  },
@@ -57,5 +53,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 7
+ "lacks": 3
 }

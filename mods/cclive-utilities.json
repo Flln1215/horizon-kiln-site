@@ -10,8 +10,6 @@
  "description": "This mod adds a variety of QoL-Features to the game mode Cactus Clicker on the PlayLegend Network, featuring Stats Tracker, Custom Leaderboards, Custom JEI. (Not an official mod from PlayLegends!!!)",
  "needs": [
   "an access widener",
-  "com.mojang.blaze3d.audio.Library.Pool",
-  "com.mojang.blaze3d.audio.SoundBuffer",
   "net.fabricmc.fabric.impl.command.client.ClientCommandInternals",
   "net.fabricmc.fabric.impl.command.client.ClientCommandInternals.LastReceivedCommandsPacketAccessor",
   "net.minecraft.client.multiplayer.ServerData.ServerPackStatus",
@@ -19,26 +17,18 @@
   "net.minecraft.client.renderer.entity.state.TextDisplayEntityRenderState",
   "net.minecraft.server.RunningOnDifferentThreadException",
   "org.lwjgl.sdl.SDLScancode",
-  "Channel.attachStaticBuffer()",
-  "Channel.disableAttenuation()",
-  "Channel.play()",
-  "Channel.setRelative()",
-  "Channel.setVolume()",
-  "Channel.stop()",
   "KeyMapping.get()",
   "ChatComponent.saveAsDraft()",
   "FaviconTexture.forServer()",
   "FaviconTexture.isClosed()",
-  "ServerData.setResourcePackStatus()",
-  "WindowRenderState.guiScale",
-  "ChannelAccess.createHandle()"
+  "ServerData.setResourcePackStatus()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "cclive-utilities-26.3-1.8.2.jar",
   "published": "2026-11-22"
  },
@@ -74,5 +64,5 @@
   "class": "partial",
   "why": "runs threads of its own; has network channels"
  },
- "lacks": 22
+ "lacks": 12
 }

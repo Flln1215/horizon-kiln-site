@@ -9,7 +9,6 @@
  "author": "kwwsyk_MC",
  "description": "An infinite player extended inventory and an easy storage way.",
  "needs": [
-  "InputConstants.Key.getNumericKeyValue()",
   "ByteBufCodecs.readCount()",
   "ByteBufCodecs.writeCount()",
   "Entity.playerTouch()",
@@ -18,12 +17,12 @@
   "ResultContainer.setRecipeUsed()",
   "Slot.tryRemove()"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4)",
+ "roadmap": "Code next to data (0.3), Machines (0.4)",
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "Endless Inventory-fabric-26.3-1.1.4.2.jar",
   "published": "2026-10-30"
  },
@@ -40,5 +39,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); has network channels"
  },
- "lacks": 8
+ "lacks": 7
 }

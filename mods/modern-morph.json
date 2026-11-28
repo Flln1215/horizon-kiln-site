@@ -12,7 +12,6 @@
   "Mixin: 9 points inside the game's methods",
   "net.minecraft.world.entity.boss.enderdragon.phases.EnderDragonPhase",
   "net.minecraft.world.entity.boss.enderdragon.phases.EnderDragonPhaseManager",
-  "EntityRenderer.shouldRender()",
   "ServerGamePacketListenerImpl.<init>()",
   "DamageSources.dryOut()",
   "LivingEntity.igniteForTicks()",
@@ -26,12 +25,12 @@
   "AbstractPiglin.setImmuneToZombification()",
   "Player.setMainArm()"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
+ "roadmap": "Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "morph-fabric-26.3-1.3.10.jar",
   "published": "2026-11-25"
  },
@@ -64,5 +63,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 15
+ "lacks": 14
 }

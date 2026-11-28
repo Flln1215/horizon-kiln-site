@@ -25,7 +25,6 @@
   "Channel.pumpBuffers()",
   "Channel.stopped()",
   "VertexConsumer.setNormal()",
-  "PrimitiveTopology.indexCount()",
   "TextureSetup.singleTextureWithLightmap()",
   "FirstPersonHandsAndItemsRenderer.calculateMapTilt()",
   "FirstPersonHandsAndItemsRenderer.renderMapHand()",
@@ -33,9 +32,6 @@
   "ItemFrameRenderState.getData()",
   "ItemFrameRenderState.setData()",
   "PreparedRenderType.drawFromBufferOit()",
-  "FirstPersonHandsAndItemsRenderState.offHandItem",
-  "PlayerRenderState.avatarRenderState",
-  "PlayerRenderState.firstPersonHandsAndItems",
   "ModelManager.getModel()",
   "SoundBufferLibrary.getStream()",
   "EntitySelectorParser.ERROR_EXPECTED_END_OF_OPTIONS",
@@ -51,14 +47,18 @@
   "ItemStackComponentizationFix.ItemStackData.read()",
   "ItemStackComponentizationFix.ItemStackData.removeTag()",
   "ItemStackComponentizationFix.ItemStackData.tag",
-  "and 19 more"
+  "ItemStackComponentizationFix.ItemStackData.write()",
+  "References.DATA_COMPONENTS",
+  "References.TEXT_COMPONENT",
+  "NamespacedSchema.namespacedString()",
+  "and 15 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "cc-tweaked-26.3-fabric-1.122.0.jar",
   "published": "2026-11-19"
  },
@@ -93,5 +93,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 59
+ "lacks": 55
 }

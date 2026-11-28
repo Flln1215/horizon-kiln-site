@@ -16,16 +16,14 @@
   "EntityBlock.affectNeighborsAfterRemoval()",
   "EntityBlock.playerWillDestroy()",
   "EntityBlock.useWithoutItem()",
-  "BlockEntity.canBeUpgraded()",
-  "FlowingFluid.createFluidStateDefinition()",
-  "FluidState.getValue()"
+  "BlockEntity.canBeUpgraded()"
  ],
  "roadmap": "Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "RebornCore-6.2.2.jar",
   "published": "2026-11-24"
  },
@@ -58,5 +56,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels"
  },
- "lacks": 8
+ "lacks": 6
 }

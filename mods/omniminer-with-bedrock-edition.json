@@ -9,8 +9,6 @@
  "author": "Misemise",
  "description": "Vein mine connected blocks with a hotkey, preview outline, auto-collect, and Bedrock-friendly controls for Geyser/Floodgate servers.",
  "needs": [
-  "net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderEvents.BeforeGizmos",
-  "LevelRenderEvents.BEFORE_GIZMOS",
   "LevelRenderer.collectPerFrameRenderThreadGizmos()",
   "ServerPlayer.mayInteract()"
  ],
@@ -18,8 +16,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "omniminer-fabric-2.1.2-26.3.jar",
   "published": "2026-11-21"
  },
@@ -54,5 +52,5 @@
   "class": "partial",
   "why": "has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 4
+ "lacks": 2
 }

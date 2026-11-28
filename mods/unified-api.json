@@ -11,20 +11,17 @@
  "needs": [
   "an access widener",
   "Mixin: 13 points inside the game's methods",
-  "ArmorModelSet.map()",
   "Resource.<init>()",
   "EntityType.<init>()",
   "AttributeInstance.<init>()",
-  "LootPool.rolls",
-  "LootPool.Builder.entries",
-  "LootItem.item"
+  "LootPool.Builder.entries"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
+ "roadmap": "Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "unified-api-26.3-1.0-beta-24+fabric.jar",
   "published": "2026-11-18"
  },
@@ -58,5 +55,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 7
+ "lacks": 4
 }

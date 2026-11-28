@@ -12,7 +12,6 @@
   "an access widener",
   "Mixin: 3 points inside the game's methods",
   "com.mojang.realmsclient.dto.RealmsServerList",
-  "net.minecraft.client.model.npc.VillagerModel",
   "net.minecraft.client.renderer.texture.MipmapGenerator",
   "net.minecraft.server.packs.VanillaPackResourcesBuilder",
   "net.minecraft.world.level.levelgen.feature.FossilFeature",
@@ -26,11 +25,8 @@
   "org.lwjgl.system.MemoryStack",
   "org.lwjgl.system.MemoryUtil",
   "Std140Builder.onStack()",
-  "Std140Builder.putVec3()",
-  "RenderTarget.createBuffers()",
   "Lighting.UBO_SIZE",
   "Transparency.TRANSPARENT_AND_TRANSLUCENT",
-  "ScissorState.enable()",
   "RealmsClient.getOrCreate()",
   "RealmsClient.listRealms()",
   "Camera.depthFar",
@@ -39,10 +35,6 @@
   "ModelLayers.SLIME_OUTER",
   "ModelLayers.SULFUR_CUBE_INNER",
   "ClientLevel.getSkyFlashTime()",
-  "GameRenderer.bossOverlayWorldDarkening()",
-  "Projection.setupPerspective()",
-  "RenderPipelines.CROSSHAIR",
-  "TextureContents.load()",
   "BlockPos.offset()",
   "Registries.ENCHANTMENT_PROVIDER",
   "VegetationFeatures.PALE_MOSS_PATCH",
@@ -51,14 +43,22 @@
   "BlockTags.MOSS_BLOCKS",
   "Salmon.getSalmonScale()",
   "LevelHeightAccessor.create()",
-  "and 25 more"
+  "RedstoneWireBlock.getColorForPower()",
+  "RandomizableContainerBlockEntity.setComponents()",
+  "ChunkGenerator.createState()",
+  "ProtoChunk.collectBiomesInPalette()",
+  "ProtoChunk.getBlockTicks()",
+  "ProtoChunk.getFluidTicks()",
+  "ProtoChunk.setBlockEntity()",
+  "NoiseBasedChunkGenerator.createState()",
+  "and 8 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "voxelmap-x-seedmapper_26.3_fabric_v0.16.jar",
   "published": "2026-11-14"
  },
@@ -91,5 +91,5 @@
   "class": "partial",
   "why": "runs threads of its own; has network channels"
  },
- "lacks": 65
+ "lacks": 48
 }

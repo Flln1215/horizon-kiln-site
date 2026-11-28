@@ -14,7 +14,6 @@
   "BlockStateModel.emitQuads()",
   "BlockStateModel.materialFlags()",
   "BlockStateModel.particleMaterial()",
-  "BlockStateModel.Unbaked.CODEC",
   "BlockAndLightGetter.getBlockEntityRenderData()",
   "Property.value()"
  ],
@@ -22,8 +21,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "Mimic Block-1.2.0.jar",
   "published": "2026-09-18"
  },
@@ -57,5 +56,5 @@
   "class": "partial",
   "why": "has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 8
+ "lacks": 7
 }

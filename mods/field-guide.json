@@ -15,13 +15,7 @@
   "org.lwjgl.system.MemoryStack",
   "org.lwjgl.system.MemoryUtil",
   "Std140Builder.onStack()",
-  "Std140Builder.putVec3()",
   "Lighting.UBO_SIZE",
-  "NativeImage.mappedCopy()",
-  "FriendlyByteBuf.readNullable()",
-  "FriendlyByteBuf.writeNullable()",
-  "RegistryFriendlyByteBuf.readNullable()",
-  "RegistryFriendlyByteBuf.writeNullable()",
   "WalkAnimationState.setSpeed()",
   "Axolotl.setComponent()",
   "MushroomCow.setComponent()",
@@ -33,15 +27,14 @@
   "Parrot.setComponent()",
   "Rabbit.setComponent()",
   "LecternBlock.resetBookState()",
-  "LecternBlockEntity.setBook()",
-  "LootItemFunction.apply()"
+  "LecternBlockEntity.setBook()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "fieldguide-1.26.0+26.3-fabric.jar",
   "published": "2026-11-25"
  },
@@ -77,5 +70,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 25
+ "lacks": 18
 }

@@ -10,14 +10,9 @@
  "description": "A highly configurable music engine with cross-fading, constant music, i.e. infinite with no delay, and uninterruptible music when pausing or switching worlds, allowing seamless transitions.",
  "needs": [
   "Mixin: 25 points inside the game's methods",
-  "com.mojang.blaze3d.audio.SoundBuffer",
   "net.minecraft.client.gui.components.toasts.NowPlayingToast",
   "net.minecraft.client.renderer.LevelEventHandler",
   "net.minecraft.client.sounds.MusicManager.MusicFrequency",
-  "Channel.setRelative()",
-  "Channel.setSelfPosition()",
-  "Channel.setVolume()",
-  "Channel.stop()",
   "Minecraft.getMusicVolume()",
   "MusicToastDisplayState.text()",
   "Options.directionalAudio()",
@@ -32,8 +27,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "music-moods-0.7.0-beta.1+universal.26.3.jar",
   "published": "2026-09-28"
  },
@@ -65,5 +60,5 @@
   "class": "restart",
   "why": "@overwrite and @redirect and @wrap-method and @wrap-operation into the game's classes"
  },
- "lacks": 17
+ "lacks": 12
 }

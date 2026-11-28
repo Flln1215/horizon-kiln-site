@@ -9,15 +9,14 @@
  "author": "Minehendrix",
  "description": "Make all chests have a special texture when it's Christmas",
  "needs": [
-  "net.minecraft.client.renderer.entity.DonkeyRenderer",
-  "net.minecraft.client.renderer.entity.LlamaRenderer"
+  "net.minecraft.client.renderer.entity.DonkeyRenderer"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "BetterChristmasChests-26.3-Fabric-1.2.jar",
   "published": "2026-09-29"
  },
@@ -49,5 +48,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 2
+ "lacks": 1
 }

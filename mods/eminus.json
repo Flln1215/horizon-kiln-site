@@ -10,10 +10,7 @@
  "description": "LOD terrain beyond your render distance, built from the chunks you have explored. OpenGL and Vulkan.",
  "needs": [
   "Mixin: 7 points inside the game's methods",
-  "com.mojang.blaze3d.vertex.StagingBuffer",
   "com.mojang.blaze3d.vertex.StagingBuffer.BufferHandle",
-  "com.mojang.blaze3d.vertex.StagingBuffer.Uploader",
-  "com.mojang.renderpearl.api.device.GpuOutOfMemoryException",
   "net.minecraft.client.renderer.block.dispatch.WeightedVariants",
   "org.lwjgl.opengl.ARBBufferStorage",
   "org.lwjgl.opengl.ARBClipControl",
@@ -50,14 +47,17 @@
   "org.lwjgl.vulkan.VkPhysicalDeviceLimits",
   "org.lwjgl.vulkan.VkPhysicalDeviceMemoryBudgetPropertiesEXT",
   "org.lwjgl.vulkan.VkPhysicalDeviceMemoryProperties",
-  "and 41 more"
+  "org.lwjgl.vulkan.VkPhysicalDeviceMemoryProperties2",
+  "org.lwjgl.vulkan.VkPhysicalDeviceProperties",
+  "StagingBuffer.tryAppend()",
+  "and 13 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "eminus-0.10.7+mc26.3.jar",
   "published": "2026-11-20"
  },
@@ -90,5 +90,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 81
+ "lacks": 53
 }

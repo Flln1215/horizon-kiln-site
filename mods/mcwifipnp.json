@@ -2,24 +2,19 @@
  "id": "mcwifipnp",
  "name": "LAN World Plug-n-Play (mcwifipnp)",
  "version": "2.1.4",
- "status": "planned",
- "statusLabel": "Planned",
- "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "status": "not-checked",
+ "statusLabel": "Not checked",
+ "statusMeaning": "In the catalogue, not checked yet.",
  "url": "https://modrinth.com/mod/mcwifipnp",
  "author": "satxm",
  "description": "LAN World Plug-n-Play (mcwifipnp)",
- "needs": [
-  "Minecraft.getPlayerSocialManager()",
-  "EditBox.<init>()",
-  "IpBanListEntry.<init>()",
-  "UserBanListEntry.<init>()"
- ],
- "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3)",
- "evidence": "Not run: Java did not start.",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-11-28 (fa6bd802) (137 classes, 321 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "mcwifipnp-2.1.4-26.3-fabric.jar",
   "published": "2026-09-16"
  },
@@ -53,5 +48,5 @@
   "class": "partial",
   "why": "runs threads of its own"
  },
- "lacks": 4
+ "lacks": 0
 }

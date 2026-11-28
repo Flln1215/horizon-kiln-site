@@ -34,9 +34,7 @@
   "BookViewScreen.BookAccess.freezeFrame$hasPhotographOnPage()",
   "BookViewScreen.BookAccess.freezeFrame$setPhotographs()",
   "BookViewScreen.BookAccess.freezeFrame$tryGetPhotographOnPage()",
-  "GameRenderer.render()",
   "GameRenderer.setRenderBlockOutline()",
-  "LevelTargetBundle.MAIN_TARGETS",
   "PostChain.load()",
   "PostChainConfig.Pass.UNIFORM_BLOCKS_CODEC",
   "ShaderManager.postChainProjection",
@@ -47,18 +45,20 @@
   "CustomHeadLayer.Transforms.DEFAULT",
   "ItemFrameRenderState.frozenLib$getData()",
   "ItemFrameRenderState.frozenLib$setData()",
-  "GuiRenderState.isHudHidden",
   "GuiRenderState.reset()",
-  "PlayerRenderState.avatarRenderState",
   "IntegratedServer.getWorldScreenshotFile()",
-  "and 23 more"
+  "ByteBufCodecs.OPTIONAL_VAR_INT",
+  "DamageTypeTags.ALWAYS_KILLS_ARMOR_STANDS",
+  "DamageTypeTags.BURNS_ARMOR_STANDS",
+  "DamageTypeTags.IGNITES_ARMOR_STANDS",
+  "and 19 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "FreezeFrame-1.2.1-mc26.3-fabric.jar",
   "published": "2026-10-10"
  },
@@ -93,5 +93,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 63
+ "lacks": 59
 }

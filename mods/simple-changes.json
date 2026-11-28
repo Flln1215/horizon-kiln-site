@@ -10,15 +10,14 @@
  "description": "A small mod that makes small quality of life changes and additions.",
  "needs": [
   "Mixin: 4 points inside the game's methods",
-  "net.minecraft.world.entity.vehicle.minecart.OldMinecartBehavior",
-  "CookingFuel.<init>()"
+  "net.minecraft.world.entity.vehicle.minecart.OldMinecartBehavior"
  ],
  "roadmap": "Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "simplechanges-0.1.9a.jar",
   "published": "2026-11-08"
  },
@@ -52,5 +51,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); data pack files (recipes, loot, tags) stay"
  },
- "lacks": 2
+ "lacks": 1
 }

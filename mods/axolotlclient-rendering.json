@@ -27,7 +27,6 @@
   "org.lwjgl.util.freetype.FreeType",
   "org.lwjgl.util.freetype.TT_OS2",
   "NativeImage.isClosed()",
-  "StringSplitter.<init>()",
   "ActiveTextCollector.Parameters.axolotlclient_rendering$getFont()",
   "ActiveTextCollector.Parameters.axolotlclient_rendering$setFont()",
   "ActiveTextCollector.Parameters.axolotlclient_rendering$withFont()",
@@ -37,8 +36,8 @@
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "AxolotlClient-rendering-0.0.12+26.3.jar",
   "published": "2026-09-20"
  },
@@ -69,5 +68,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 21
+ "lacks": 20
 }

@@ -11,38 +11,25 @@
  "needs": [
   "Mixin: 6 points inside the game's methods",
   "net.minecraft.client.renderer.ItemInHandRenderer",
-  "net.minecraft.client.renderer.chunk.SectionMesh.SectionDraw",
   "net.minecraft.client.renderer.chunk.SectionRenderDispatcher.RenderSection.CompileTask",
   "net.minecraft.client.renderer.chunk.SectionRenderDispatcher.RenderSection.ResortTransparencyTask",
   "net.minecraft.client.renderer.state.level.WeatherRenderState",
   "org.lwjgl.opengl.GL",
   "org.lwjgl.opengl.GL11",
   "org.lwjgl.opengl.GLCapabilities",
-  "Monitor.indexOfMode()",
-  "Monitor.mode()",
-  "Monitor.modeCount()",
   "VideoMode.getBlueBits()",
   "VideoMode.getGreenBits()",
   "VideoMode.getRedBits()",
-  "Window.changeFullscreenVideoMode()",
-  "Window.getPreferredFullscreenVideoMode()",
-  "Window.setPreferredFullscreenVideoMode()",
   "TracingExecutor.shutdownAndAwait()",
-  "LevelRenderer.sectionRenderDispatcher()",
-  "SectionMesh.getSectionDraw()",
-  "SectionRenderDispatcher.getCompileQueueSize()",
-  "SectionRenderDispatcher.getFreeBufferCount()",
   "SectionRenderDispatcher.getStats()",
-  "SectionRenderDispatcher.RenderSection.compileAsync()",
-  "SectionRenderDispatcher.RenderSection.compileSync()",
-  "SectionRenderDispatcher.RenderSection.getRenderOrigin()"
+  "SectionRenderDispatcher.RenderSection.compileSync()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "Rendersnap-mc26.3-1.4-fabric.jar",
   "published": "2026-10-23"
  },
@@ -73,5 +60,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes"
  },
- "lacks": 26
+ "lacks": 13
 }

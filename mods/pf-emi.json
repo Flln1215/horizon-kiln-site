@@ -11,7 +11,6 @@
  "needs": [
   "an access widener",
   "Mixin: 4 points inside the game's methods",
-  "StringSplitter.<init>()",
   "GsonHelper.getAsFloat()",
   "GsonHelper.isArrayNode()",
   "GsonHelper.isObjectNode()",
@@ -23,12 +22,12 @@
   "ItemStack.update()",
   "BannerPatternLayers.Builder.add()"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
+ "roadmap": "Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "2.0.2+26.3+fabric.jar",
   "published": "2026-11-19"
  },
@@ -63,5 +62,5 @@
   "class": "restart",
   "why": "@modify-args into the game's classes; runs threads of its own; has network channels"
  },
- "lacks": 11
+ "lacks": 10
 }

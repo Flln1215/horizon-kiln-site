@@ -13,14 +13,10 @@
   "net.minecraft.client.model.effects.SpearAnimations",
   "net.minecraft.client.renderer.entity.NautilusRenderer",
   "net.minecraft.client.renderer.entity.ZombieNautilusRenderer",
-  "net.minecraft.client.renderer.entity.state.NautilusRenderState",
   "org.lwjgl.glfw.GLFW",
   "HumanoidModel.ArmPose.animateUseItem()",
-  "ModelLayers.PLAYER_SLIM",
   "PlayerModel.setupAnim()",
   "PlayerModel.translateToHand()",
-  "GameRenderer.firstPersonHandsAndItemsRenderer",
-  "ArmorModelSet.map()",
   "FishingHookRenderer.getHoldingArm()",
   "AvatarRenderer.extractRenderState()",
   "AvatarRenderer.getRenderOffset()",
@@ -29,13 +25,8 @@
   "AvatarRenderState.rightHandItemStack",
   "BoatRenderState.rowingTimeLeft",
   "BoatRenderState.rowingTimeRight",
-  "FirstPersonHandsAndItemsRenderState.hasMainHandMapData",
-  "FirstPersonHandsAndItemsRenderState.hasOffHandMapData",
-  "FirstPersonHandsAndItemsRenderState.mainHandMapRenderState",
-  "FirstPersonHandsAndItemsRenderState.offHandMapRenderState",
   "FontDescription.DEFAULT",
   "ClientboundDamageEventPacket.getSource()",
-  "InteractionResult.SwingSource.PREDICTED",
   "AbstractBoat.getBubbleAngle()",
   "AbstractBoat.getHurtDir()",
   "UseEffects.DEFAULT"
@@ -44,8 +35,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "punchy-moves-1.0.9b-fabric-26.3.jar",
   "published": "2026-11-21"
  },
@@ -79,5 +70,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-method and @wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 29
+ "lacks": 20
 }

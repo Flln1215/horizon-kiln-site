@@ -11,14 +11,9 @@
  "needs": [
   "Mixin: 2 points inside the game's methods",
   "net.minecraft.world.level.levelgen.placement.FeaturePlacer",
-  "FriendlyByteBuf.readNullable()",
-  "FriendlyByteBuf.writeNullable()",
   "ChunkMap.isChunkTracked()",
   "DataLayer.isDefinitelyFilledWith()",
   "LevelChunkSection.<init>()",
-  "ProtoChunk.getAllStarts()",
-  "ProtoChunk.getPos()",
-  "ProtoChunk.getSections()",
   "ProtoChunk.setAllStarts()",
   "ChunkDependencies.size()",
   "ChunkStatus.FINAL_HEIGHTMAPS",
@@ -31,8 +26,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "voxygen-26.3-3.0.0.jar",
   "published": "2026-10-24"
  },
@@ -66,5 +61,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels"
  },
- "lacks": 16
+ "lacks": 11
 }

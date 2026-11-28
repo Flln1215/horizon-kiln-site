@@ -14,7 +14,6 @@
   "org.apache.commons.codec.binary.Hex",
   "FabricLoaderImpl.getModsDirectory()",
   "BlockAndTintGetter.getBlockEntityRenderData()",
-  "ModelBlockRenderer.forceOpaque()",
   "BlockStateModel.particleMaterial()",
   "BlockStateModelPart.emitQuads()",
   "Level.explode()"
@@ -23,8 +22,8 @@
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "forgeendertech-26.3.0.1-fabric-build.0125.jar",
   "published": "2026-10-10"
  },
@@ -57,5 +56,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels"
  },
- "lacks": 7
+ "lacks": 6
 }

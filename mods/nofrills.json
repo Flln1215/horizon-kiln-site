@@ -20,7 +20,6 @@
   "net.minecraft.gizmos.SimpleGizmoCollector",
   "net.minecraft.server.Eula",
   "net.minecraft.server.commands.data.EntityDataAccessor",
-  "Window.isFocused()",
   "Options.chatLineSpacing()",
   "GuiGraphicsExtractor.textWithBackdrop()",
   "ClientPacketListener.hasClientLoaded()",
@@ -31,7 +30,6 @@
   "EntityLookup.byId",
   "LevelEntityGetterAdapter.visibleEntities",
   "MapDecoration.getSpriteLocation()",
-  "MapDecorationTypes.FRAME",
   "MapItemSavedData.decorations",
   "AABB.contract()",
   "Vec3.rotation()",
@@ -42,8 +40,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "nofrills-26.3-0.4.17.jar",
   "published": "2026-11-16"
  },
@@ -75,5 +73,5 @@
   "class": "restart",
   "why": "@modify-args and @wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels"
  },
- "lacks": 26
+ "lacks": 24
 }

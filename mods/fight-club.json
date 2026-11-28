@@ -16,13 +16,9 @@
   "ArmedEntityRenderState.ticksUsingItem()",
   "ThrownItemRenderState.item",
   "ItemModelResolver.appendItemLayers()",
-  "FirstPersonHandsAndItemsRenderState.isScoping",
-  "FirstPersonHandsAndItemsRenderState.mainHandRenderState",
-  "FirstPersonHandsAndItemsRenderState.offHandRenderState",
   "Ease.inOutExpo()",
   "Ease.inOutSine()",
   "DifficultyInstance.getDifficulty()",
-  "InteractionResult.SwingSource.PREDICTED",
   "Player.crit()",
   "ThrowableProjectile.updateRotation()",
   "Item.hurtEnemy()",
@@ -32,8 +28,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "fight_club-fabric-26.3-1.0.5.jar",
   "published": "2026-11-26"
  },
@@ -67,5 +63,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 17
+ "lacks": 13
 }

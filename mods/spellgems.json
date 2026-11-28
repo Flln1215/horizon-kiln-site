@@ -39,7 +39,6 @@
   "EnchantmentHelper.processProjectileSpread()",
   "Level.containsAnyLiquid()",
   "Level.explode()",
-  "Level.recipeAccess()",
   "BuddingAmethystBlock.canClusterGrowAtState()",
   "AABB.distanceToSqr()"
  ],
@@ -47,8 +46,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "spellgems-1.2.1+26.3-fabric.jar",
   "published": "2026-11-20"
  },
@@ -83,5 +82,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 32
+ "lacks": 31
 }

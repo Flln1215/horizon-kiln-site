@@ -7,14 +7,14 @@
  "statusMeaning": "Tried in the game with Kiln.",
  "url": "https://modrinth.com/mod/armor-hud",
  "author": "SaolGhra",
- "description": "The Armor HUD Mod adds a visual overlay to Minecraft that displays your armor's condition with color-coded durability bars. This makes it easier to keep track of your armor’s health during gameplay.",
+ "description": "See every armour piece and its durability next to your hotbar, with a warning before anything breaks.",
  "needs": [],
  "roadmap": "",
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "armor_hud-fabric-3.5.0+26.3.jar",
   "published": "2026-09-16"
  },

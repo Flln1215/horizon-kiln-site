@@ -16,7 +16,6 @@
   "LocalPlayer.isInClouds()",
   "LocalPlayer.isJumping()",
   "LocalPlayer.isOnRails()",
-  "PlayerRenderState.avatarRenderState",
   "LivingEntity.getArrowCount()",
   "LivingEntity.getLuck()",
   "LivingEntity.hasLandedInLiquid()",
@@ -28,8 +27,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "interactivestuff-26.3-0.8.0.jar",
   "published": "2026-11-03"
  },
@@ -63,5 +62,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes; runs threads of its own"
  },
- "lacks": 13
+ "lacks": 12
 }

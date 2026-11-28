@@ -11,35 +11,24 @@
  "needs": [
   "an access widener",
   "Mixin: 15 points inside the game's methods",
-  "net.minecraft.client.model.animal.cow.BabyCowModel",
-  "net.minecraft.client.model.geom.builders.MeshTransformer",
   "net.minecraft.util.datafix.schemas.V1460",
-  "net.minecraft.world.entity.ai.behavior.GiveGiftToHero",
   "net.minecraft.world.entity.ai.behavior.VillagerGoalPackages",
   "net.minecraft.world.level.levelgen.PatrolSpawner",
-  "CowModel.createBodyLayer()",
-  "LayerDefinition.apply()",
-  "IllagerModel.createBodyLayer()",
-  "IllagerModel.getHat()",
   "AgeableMobRenderer.<init>()",
   "IllagerRenderer.<init>()",
-  "IllagerRenderer.extractRenderState()",
-  "MobRenderer.shouldRender()",
-  "ItemInHandLayer.submit()",
   "EntityReference.get()",
   "LookAtTargetSink.checkExtraStartConditions()",
   "WorkAtPoi.stop()",
   "BehaviorBuilder.Instance.group()",
   "BehaviorBuilder.Instance.group()",
-  "BundleContents.asMutable()",
-  "LootPool.Builder.when()"
+  "BundleContents.asMutable()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "friendsandfoes-fabric-5.0.5+mc26.3.jar",
   "published": "2026-11-16"
  },
@@ -74,5 +63,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; generates in the world"
  },
- "lacks": 22
+ "lacks": 11
 }

@@ -15,7 +15,6 @@
   "org.lwjgl.sdl.SDLKeyboard",
   "MultilineTextField.getNextWord()",
   "MultilineTextField.getPreviousWord()",
-  "LevelRenderer.viewArea()",
   "ViewArea.getViewDistance()",
   "SDLMouse.SDL_BUTTON_X1MASK",
   "SDLMouse.SDL_BUTTON_X2MASK"
@@ -24,8 +23,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "commandkeys-fabric-3.104.1+26.3.jar",
   "published": "2026-10-09"
  },
@@ -58,5 +57,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes"
  },
- "lacks": 8
+ "lacks": 7
 }

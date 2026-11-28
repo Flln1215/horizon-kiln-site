@@ -10,7 +10,6 @@
  "description": "Adds a multiblock kitchen that shows recipes you can make with what ingredients you have available.",
  "needs": [
   "net.minecraft.client.gui.screens.recipebook.CraftingRecipeBookComponent",
-  "net.minecraft.client.model.AdultAndBabyModelPair",
   "net.minecraft.client.model.animal.chicken.ColdChickenModel",
   "net.minecraft.client.renderer.LevelEventHandler",
   "ModelLayers.CHICKEN_BABY",
@@ -30,8 +29,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "cookingforblockheads-fabric-26.3-26.3.0.3.jar",
   "published": "2026-11-16"
  },
@@ -66,5 +65,5 @@
   "class": "partial",
   "why": "data pack files (recipes, loot, tags) stay"
  },
- "lacks": 16
+ "lacks": 15
 }

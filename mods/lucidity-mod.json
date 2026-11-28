@@ -15,10 +15,8 @@
   "net.fabricmc.fabric.api.client.renderer.v1.sprite.FabricTextureAtlas",
   "net.fabricmc.fabric.impl.client.indigo.renderer.aocalc.AoCalculator",
   "net.fabricmc.fabric.impl.client.indigo.renderer.render.AltModelBlockRendererImpl",
-  "net.minecraft.client.particle.QuadParticleGroup",
   "net.minecraft.client.renderer.LightmapRenderStateExtractor",
   "net.minecraft.client.renderer.WorldBorderRenderer",
-  "net.minecraft.client.renderer.block.BlockModelLighter",
   "net.minecraft.client.renderer.blockentity.PistonHeadRenderer",
   "net.minecraft.client.renderer.blockentity.SpawnerRenderer",
   "net.minecraft.client.renderer.blockentity.TrialSpawnerRenderer",
@@ -29,7 +27,6 @@
   "net.minecraft.client.renderer.entity.FallingBlockRenderer",
   "net.minecraft.client.renderer.entity.TntRenderer",
   "net.minecraft.client.renderer.entity.state.FallingBlockRenderState",
-  "net.minecraft.client.renderer.feature.MovingBlockFeatureRenderer",
   "net.minecraft.client.renderer.state.level.WorldBorderRenderState",
   "net.minecraft.world.entity.boss.enderdragon.phases.DragonHoldingPatternPhase",
   "net.minecraft.world.entity.boss.enderdragon.phases.DragonPhaseInstance",
@@ -47,18 +44,21 @@
   "org.lwjgl.system.Pointer",
   "RenderSystem.AutoStorageIndexBuffer.getBuffer()",
   "RenderSystem.AutoStorageIndexBuffer.requestIndexCount()",
-  "QuadInstance.getColor()",
-  "QuadInstance.getLightCoordsWithEmission()",
   "MutableQuadView.pos()",
   "Camera.NearPlane.getPointOnPlane()",
-  "and 49 more"
+  "RenderPipelines.OIT_WORLD_BORDER",
+  "ModelBlockRenderer.tesselateBlock()",
+  "Frustum.pointInFrustum()",
+  "AbstractMinecartRenderer.submit()",
+  "ItemEntityRenderer.submitMultipleFromCount()",
+  "and 38 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "lucidity-3.0.0+26.3.jar",
   "published": "2026-11-09"
  },
@@ -93,5 +93,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 89
+ "lacks": 78
 }

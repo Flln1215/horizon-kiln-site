@@ -15,12 +15,7 @@
   "org.lwjgl.sdl.SDLTimer",
   "org.lwjgl.system.MemoryStack",
   "Std140Builder.align()",
-  "Std140Builder.intoBuffer()",
-  "Std140Builder.putVec3()",
-  "Std140Builder.putVec4()",
   "Std140SizeCalculator.align()",
-  "Std140SizeCalculator.putVec3()",
-  "Window.isFocused()",
   "GuiGraphicsExtractor.bannerPattern()",
   "BrewingStandMenu.getBrewingTicks()",
   "BrewingStandMenu.getFuel()",
@@ -30,8 +25,8 @@
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "reglass-26.3-2.1.1.jar",
   "published": "2026-09-30"
  },
@@ -65,5 +60,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes"
  },
- "lacks": 15
+ "lacks": 10
 }

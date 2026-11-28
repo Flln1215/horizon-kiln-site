@@ -10,7 +10,6 @@
  "description": "A library for UI designed for maximum performance",
  "needs": [
   "Mixin: 10 points inside the game's methods",
-  "com.mojang.renderpearl.backend.opengl.GlSampler",
   "net.minecraft.client.gui.render.pip.GuiEntityRenderer",
   "org.lwjgl.BufferUtils",
   "org.lwjgl.opengl.ARBInstancedArrays",
@@ -31,33 +30,16 @@
   "CursorType.createStandardCursor()",
   "RenderSystem.queueFencedTask()",
   "PoseStack.isEmpty()",
-  "QuadInstance.getColor()",
   "ShaderSource.CachedIncludeSource.createError()",
-  "GlConst.glFormatChannelCount()",
-  "GlConst.isFormatNormalized()",
-  "GlConst.isGlFormatInteger()",
-  "GlConst.toGl()",
-  "GlConst.toGlExternalId()",
-  "GlConst.toGlType()",
-  "GlStateManager._blendFuncSeparate()",
-  "GlStateManager._colorMask()",
-  "GlStateManager._depthMask()",
-  "GlStateManager._disableBlend()",
-  "GlStateManager._disableCull()",
-  "GlStateManager._disableDepthTest()",
-  "GlStateManager._disableScissorTest()",
-  "GlStateManager._enableBlend()",
-  "GlStateManager._enableScissorTest()",
-  "GlStateManager._enableVertexAttribArray()",
-  "GlStateManager._glBindBuffer()",
-  "and 13 more"
+  "GlStateManager._glBufferData()",
+  "ModelBlockRenderer.tesselateBlock()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "unigui-fabric-26.3-1.7.0.jar",
   "published": "2026-11-26"
  },
@@ -89,5 +71,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 53
+ "lacks": 23
 }

@@ -17,9 +17,6 @@
   "net.minecraft.server.advancements.AdvancementVisibilityEvaluator.Output",
   "net.minecraft.server.commands.AdvancementCommands",
   "Advancement.name()",
-  "AdvancementHolder.<init>()",
-  "AdvancementNode.addChild()",
-  "AdvancementNode.children()",
   "AdvancementRequirements.validate()",
   "AdvancementRewards.grant()",
   "DamagePredicate.CODEC",
@@ -36,8 +33,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "reliable_advancements-6.4.0+26.3-fabric.jar",
   "published": "2026-11-20"
  },
@@ -71,5 +68,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; has network channels"
  },
- "lacks": 20
+ "lacks": 17
 }

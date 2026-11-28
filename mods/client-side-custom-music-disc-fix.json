@@ -10,16 +10,14 @@
  "description": "A simple client-side mod that fixes MC-260346 where custom music discs are cut off if they exceed the vanilla length.",
  "needs": [
   "Mixin: 3 points inside the game's methods",
-  "net.minecraft.client.renderer.LevelEventHandler",
-  "Channel.disableAttenuation()",
-  "Channel.setRelative()"
+  "net.minecraft.client.renderer.LevelEventHandler"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "client-side_custom_music_disc_fix-1.1.6+26.3.jar",
   "published": "2026-09-22"
  },
@@ -51,5 +49,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes"
  },
- "lacks": 3
+ "lacks": 1
 }

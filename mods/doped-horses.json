@@ -14,15 +14,14 @@
   "SoundEvents.HORSE_ARMOR",
   "AbstractHorse.canUseSlot()",
   "AbstractHorse.shouldDiscardFriction()",
-  "Item.Properties.arch$tab()",
-  "UniformContainerBase.Builder.when()"
+  "Item.Properties.arch$tab()"
  ],
  "roadmap": "Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "dopedhorses-fabric-1.3.1-26.3.jar",
   "published": "2026-10-02"
  },
@@ -55,5 +54,5 @@
   "class": "partial",
   "why": "data pack files (recipes, loot, tags) stay"
  },
- "lacks": 5
+ "lacks": 4
 }

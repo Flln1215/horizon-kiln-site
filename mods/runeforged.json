@@ -12,15 +12,8 @@
   "Mixin: 26 points inside the game's methods",
   "net.minecraft.world.inventory.ItemCombinerMenuSlotDefinition.Builder",
   "AdvancementNode.setLocation()",
-  "RenderPipelines.ARMOR_CUTOUT_NO_CULL_GLINT",
-  "RenderPipelines.ENTITY_SOLID_GLINT",
-  "RenderPipelines.ITEM_CUTOUT_GLINT",
-  "RenderPipelines.ITEM_CUTOUT_GLINT_SPECIAL",
-  "RenderPipelines.ITEM_TRANSLUCENT_GLINT",
-  "RenderPipelines.ITEM_TRANSLUCENT_GLINT_SPECIAL",
   "RenderPipelines.OIT_ITEM_GLINT",
   "RenderPipelines.OIT_ITEM_GLINT_SPECIAL",
-  "TextureTransform.ARMOR_ENTITY_GLINT_TEXTURING",
   "TextureTransform.ENTITY_GLINT_TEXTURING",
   "TextureTransform.GLINT_TEXTURING",
   "ServerAdvancementManager.tree()",
@@ -52,8 +45,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "runeforged-fabric-26.3-0.2.4.jar",
   "published": "2026-10-09"
  },
@@ -88,5 +81,5 @@
   "class": "restart",
   "why": "@modify-args and @redirect into the game's classes; registers blocks, items or entities (they stay, inert); data pack files (recipes, loot, tags) stay"
  },
- "lacks": 37
+ "lacks": 30
 }

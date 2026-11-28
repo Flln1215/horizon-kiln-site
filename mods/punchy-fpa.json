@@ -13,17 +13,9 @@
   "net.minecraft.client.renderer.ScreenEffectRenderer",
   "net.minecraft.client.renderer.item.properties.conditional.FishingRodCast",
   "net.minecraft.client.renderer.item.properties.conditional.IsUsingItem",
-  "net.minecraft.client.renderer.state.level.CameraEntityRenderState",
   "org.lwjgl.glfw.GLFW",
-  "PoseStack.Pose.scale()",
   "ResourceManagerHelper.registerBuiltinResourcePack()",
-  "ModelLayers.PLAYER_SLIM",
   "PlayerModel.translateToHand()",
-  "FirstPersonHandsAndItemsRenderer.submitHandsWithItems()",
-  "GameRenderer.firstPersonHandsAndItemsRenderer",
-  "Projection.getMatrix()",
-  "Projection.setupPerspective()",
-  "RenderBuffers.endFrame()",
   "RenderPipelines.TRACY_BLIT",
   "SubmitNodeCollector.submitModelPart()",
   "AbstractMinecartRenderer.BLOCK_DISPLAY_CONTEXT",
@@ -34,13 +26,8 @@
   "BoatRenderState.isUnderWater",
   "FishingHookRenderState.lineOriginOffset",
   "RenderTypes.debugFilledBox()",
-  "CameraRenderState.depthFar",
-  "CameraRenderState.entityRenderState",
-  "CameraRenderState.hudFov",
-  "PlayerRenderState.avatarRenderState",
-  "PlayerRenderState.firstPersonHandsAndItems",
-  "PlayerRenderState.hasPlayer",
-  "TextureContents.load()",
+  "CameraEntityRenderState.backwardsInterpolatedWalkDistance",
+  "CameraEntityRenderState.bob",
   "CuboidFace.getU()",
   "CuboidFace.getV()",
   "ChargedProjectiles.isEmpty()",
@@ -50,14 +37,18 @@
   "EnchantingTableBlockEntity.oFlip",
   "EnchantingTableBlockEntity.oOpen",
   "EnchantingTableBlockEntity.oRot",
-  "and 5 more"
+  "EnchantingTableBlockEntity.open",
+  "EnchantingTableBlockEntity.rot",
+  "EnchantingTableBlockEntity.tRot",
+  "EnchantingTableBlockEntity.time",
+  "PistonHeadBlock.TYPE"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "punchy-3.2b-fabric-26.3.jar",
   "published": "2026-11-12"
  },
@@ -90,5 +81,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes"
  },
- "lacks": 45
+ "lacks": 32
 }

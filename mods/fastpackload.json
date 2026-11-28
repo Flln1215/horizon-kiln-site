@@ -16,7 +16,6 @@
   "net.minecraft.client.gui.font.glyphs.SpecialGlyphs",
   "net.minecraft.client.renderer.texture.MipmapGenerator",
   "org.lwjgl.system.MemoryUtil",
-  "GlyphProvider.getGlyph()",
   "FontOption.Filter.apply()",
   "GsonHelper.convertToInt()"
  ],
@@ -24,8 +23,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "FastPackLoad-fabric-26.2-26.3-1.2.1.jar",
   "published": "2026-10-29"
  },
@@ -56,5 +55,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 9
+ "lacks": 8
 }

@@ -10,12 +10,8 @@
  "description": "Grow new mushrooms, craft vibrant shroomwood, and hang out with the most adorable creatures ever!",
  "needs": [
   "an access widener",
-  "net.minecraft.client.model.animal.cow.BabyCowModel",
   "net.minecraft.world.level.levelgen.feature.AbstractHugeMushroomFeature",
-  "AdultChickenModel.createBodyLayer()",
   "AdultChickenModel.head",
-  "BabyChickenModel.createBodyLayer()",
-  "CowModel.createBodyLayer()",
   "AgeableMobRenderer.<init>()",
   "PlacementUtils.register()",
   "VegetationPlacements.MUSHROOM_ISLAND_VEGETATION",
@@ -27,15 +23,14 @@
   "MushroomCow.convertTo()",
   "MushroomCow.dropFromShearingLootTable()",
   "MushroomCow.Variant.STREAM_CODEC",
-  "AbstractFish.createAttributes()",
-  "UniformContainerBase.Builder.when()"
+  "AbstractFish.createAttributes()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "shroomcraft-v26.3.1-mc26.3.x+fabric.jar",
   "published": "2026-10-10"
  },
@@ -69,5 +64,5 @@
   "class": "partial",
   "why": "generates in the world"
  },
- "lacks": 19
+ "lacks": 14
 }

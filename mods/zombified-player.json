@@ -21,12 +21,9 @@
   "ModelLayerRegistry.registerArmorModelLayers()",
   "HumanoidModel.createArmorMeshSet()",
   "ZombieModel.getArm()",
-  "ArmorModelSet.bake()",
-  "ArmorModelSet.map()",
   "HumanoidMobRenderer.usesSpearPose()",
   "MobRenderer.isShaking()",
   "ZombieRenderState.isAggressive",
-  "ZombieRenderState.isConverting",
   "UUIDUtil.LENIENT_CODEC",
   "Zombie.dropFromLootTable()",
   "Zombie.dropFromLootTable()",
@@ -36,8 +33,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "ZombifiedPlayer-2.0.0-Fabric-mc26.3.jar",
   "published": "2026-11-24"
  },
@@ -73,5 +70,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); runs threads of its own; generates in the world"
  },
- "lacks": 21
+ "lacks": 18
 }

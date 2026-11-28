@@ -20,9 +20,7 @@
   "RenderSystem.queueFencedTask()",
   "SubmitRenderPhases.SOLID",
   "ClientLevel.isTickingEntity()",
-  "RenderPipelines.ENTITY_CUTOUT",
   "Frustum.pointInFrustum()",
-  "EntityRenderer.shouldRender()",
   "RenderTypes.ENTITY_TRANSLUCENT_EMISSIVE",
   "PositionAndRotation.is()",
   "ServerboundPlayerCommandPacket.getAction()",
@@ -54,8 +52,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "automobility-1.3.1+26.3-fabric.jar",
   "published": "2026-10-23"
  },
@@ -90,5 +88,5 @@
   "class": "restart",
   "why": "@wrap-method into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 38
+ "lacks": 36
 }

@@ -1,0 +1,25 @@
+{
+ "id": "justenoughresources",
+ "name": "Just Enough Resources",
+ "version": "1.11.0.64",
+ "status": "works",
+ "statusLabel": "Works",
+ "statusMeaning": "Tried in the game with Kiln.",
+ "needs": [],
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "works": "Dungeon chest loot in JEI (what each chest can hold, and how many stacks); mob drops, plant drops and ore heights don't show yet.",
+ "note": "From Modrinth, unchanged",
+ "url": "https://modrinth.com/mod/justenoughresources",
+ "checked": {
+  "kiln": "main",
+  "commit": "101b4f487aa72188035a086d4c85be2e2f1a3745",
+  "date": "2026-11-28",
+  "horizon": "Nightly 2026-11-04 · 3fb4c31",
+  "by": "kiln/proof.py on the Linux PC"
+ }
+}

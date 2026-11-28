@@ -14,7 +14,6 @@
   "ChunkMap.isChunkTracked()",
   "StaticCache2D.forEach()",
   "ChunkAccess.collectBiomesInPalette()",
-  "ProtoChunk.getPos()",
   "ChunkStatus.FINAL_HEIGHTMAPS",
   "ChunkStatus.isBefore()",
   "ChunkStatus.isOrBefore()",
@@ -24,8 +23,8 @@
  "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "Regenerate-chunks-26.3-0.4.7.jar",
   "published": "2026-10-26"
  },
@@ -56,5 +55,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 9
+ "lacks": 8
 }

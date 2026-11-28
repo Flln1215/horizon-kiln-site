@@ -10,16 +10,10 @@
  "description": "Adds dozens of unique texture variants to cows, pigs, sheep, chickens, wolves, cats, zombies, skeletons and spiders. Persistent, synced and inherited when breeding. Fabric 26.3.",
  "needs": [
   "Mixin: 6 points inside the game's methods",
-  "net.minecraft.client.model.AdultAndBabyModelPair",
-  "net.minecraft.client.model.animal.feline.AdultFelineModel",
-  "net.minecraft.client.renderer.entity.CowRenderer",
   "net.minecraft.client.renderer.entity.SheepRenderer",
   "net.minecraft.client.renderer.entity.layers.SpiderEyesLayer",
   "CowModel.createBaseCowModel()",
   "EyesLayer.renderType()",
-  "ChickenRenderState.variant",
-  "CowRenderState.variant",
-  "PigRenderState.variant",
   "SheepRenderState.getWoolColor()",
   "ServerLevel.getMoonBrightness()",
   "BiomeTags.HAS_RUINED_PORTAL_SWAMP",
@@ -34,8 +28,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "moremobvariants-1.4.1.jar",
   "published": "2026-10-29"
  },
@@ -68,5 +62,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes; has network channels; generates in the world"
  },
- "lacks": 19
+ "lacks": 13
 }

@@ -1,7 +1,7 @@
 {
  "id": "cobweb",
  "name": "Cobweb",
- "version": "2.0.0",
+ "version": "2.0.1",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -20,25 +20,24 @@
   "net.minecraft.server.network.ServerHandshakePacketListenerImpl",
   "net.minecraft.server.network.config.ServerResourcePackConfigurationTask",
   "ChannelFutureListener.CLOSE",
+  "DynamicRegistries.getReloadableRegistries()",
+  "DynamicRegistries.getWorldRegistries()",
+  "VersionComparisonOperator.test()",
   "AnimationMetadataSection.CODEC",
   "Sound.SOUND_LISTER",
-  "PackResources.getMetadataSection()",
-  "PackResources.getRootResource()",
-  "PackResources.location()",
   "PathPackResources.listPath()",
   "Pack.openMetadata()",
   "ARGB.alphaBlend()",
-  "InclusiveRange.<init>()",
   "Enchantment.DIRECT_CODEC"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
-  "file": "cobweb-fabric-26.3-2.0.0.jar",
-  "published": "2026-11-19"
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "file": "cobweb-fabric-26.3-2.0.1.jar",
+  "published": "2026-11-28"
  },
  "reports": {
   "works": 0,
@@ -48,8 +47,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-20",
-  "kiln": "development build 2026-11-20 (eda5a4a5)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -69,5 +68,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own"
  },
- "lacks": 19
+ "lacks": 18
 }

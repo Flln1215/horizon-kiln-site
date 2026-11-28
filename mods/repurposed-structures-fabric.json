@@ -1,30 +1,20 @@
 {
  "id": "repurposed-structures-fabric",
- "name": "Repurposed Structures - Fabric",
- "version": "7.8.5+26.3-fabric",
- "status": "planned",
- "statusLabel": "Planned",
- "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "name": "Repurposed Structures",
+ "version": "7.8.4+26.3-fabric",
+ "status": "works",
+ "statusLabel": "Works",
+ "statusMeaning": "Tried in the game with Kiln.",
  "url": "https://modrinth.com/mod/repurposed-structures-fabric",
  "author": "TelepathicGrunt",
  "description": "Adds more variations of vanilla structures and features such as a Jungle Fortress!",
- "needs": [
-  "an access widener",
-  "Mixin: 11 points inside the game's methods",
-  "net.minecraft.world.level.levelgen.feature.BambooFeature",
-  "net.minecraft.world.level.levelgen.feature.DeltaFeature",
-  "net.minecraft.world.level.levelgen.feature.GeodeFeature",
-  "net.minecraft.world.level.levelgen.feature.MonsterRoomFeature",
-  "net.minecraft.world.level.levelgen.feature.SnowAndFreezeFeature",
-  "net.minecraft.world.level.levelgen.feature.SteppedColumnClusterFeature",
-  "net.minecraft.world.level.levelgen.feature.VinesFeature"
- ],
- "roadmap": "Code next to data (0.3), Mixin (0.5)",
- "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers.",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "repurposed_structures-7.8.5+26.3-fabric.jar",
   "published": "2026-11-20"
  },
@@ -58,5 +48,14 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); generates in the world"
  },
- "lacks": 7
+ "lacks": 7,
+ "works": "Its structure variants (outposts, pyramids, villages, mineshafts, strongholds, Nether temples...) generate in their biomes; its mansions and monuments don't.",
+ "note": "From Modrinth, unchanged",
+ "checked": {
+  "kiln": "main",
+  "commit": "f454a8fe45661d0321f13d522691e5fa124bedde",
+  "date": "2026-11-27",
+  "horizon": "Nightly 2026-11-04 · 3fb4c31",
+  "by": "kiln/proof.py on the Linux PC"
+ }
 }

@@ -13,16 +13,14 @@
   "com.mojang.authlib.services.MinecraftServicesKeyInfo",
   "com.mojang.blaze3d.platform.ClipboardManager",
   "com.mojang.text2speech.Narrator",
-  "net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderEvents.BeforeGizmos",
-  "net.minecraft.client.resources.SkinManager.1",
-  "LevelRenderEvents.BEFORE_GIZMOS"
+  "net.minecraft.client.resources.SkinManager.1"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "StorageLens-1.0.8+mc26.3.jar",
   "published": "2026-11-27"
  },
@@ -56,5 +54,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 6
+ "lacks": 4
 }

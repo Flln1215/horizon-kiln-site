@@ -11,8 +11,6 @@
  "needs": [
   "an access widener",
   "Mixin: 1 point inside the game's methods",
-  "ModelLayers.PLAYER_ARMOR",
-  "ArmorModelSet.bake()",
   "HumanoidMobRenderer.<init>()",
   "LivingEntity.getArrowCount()",
   "LivingEntity.setArrowCount()",
@@ -27,8 +25,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "fighterz_remaster-6.0.0R-fabric-26.3.jar",
   "published": "2026-11-04"
  },
@@ -61,5 +59,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); generates in the world"
  },
- "lacks": 11
+ "lacks": 9
 }

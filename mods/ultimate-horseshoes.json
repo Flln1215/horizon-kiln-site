@@ -11,10 +11,6 @@
  "needs": [
   "net.minecraft.client.renderer.entity.DonkeyRenderer",
   "net.minecraft.client.renderer.entity.DonkeyRenderer.Type",
-  "net.minecraft.client.renderer.entity.HorseRenderer",
-  "net.minecraft.client.renderer.entity.UndeadHorseRenderer",
-  "net.minecraft.client.renderer.entity.UndeadHorseRenderer.Type",
-  "net.minecraft.client.renderer.entity.state.DonkeyRenderState",
   "EquineRenderState.standAnimation",
   "SoundEvents.HORSE_ARMOR",
   "SoundEvents.HORSE_ARMOR_UNEQUIP",
@@ -24,8 +20,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "ultimate_horseshoes-26.3.jar",
   "published": "2026-09-16"
  },
@@ -58,5 +54,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); data pack files (recipes, loot, tags) stay"
  },
- "lacks": 10
+ "lacks": 6
 }

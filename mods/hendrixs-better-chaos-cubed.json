@@ -9,8 +9,6 @@
  "author": "Minehendrix",
  "description": "Enhance the Chaos Cubed drop with craftable nausea potions, sulfur fire and more!",
  "needs": [
-  "net.minecraft.client.particle.FlameParticle",
-  "net.minecraft.client.particle.FlameParticle.Provider",
   "net.minecraft.client.renderer.blockentity.CampfireRenderer",
   "net.minecraft.world.level.block.state.properties.PotentSulfurState",
   "Item.Properties.requiredFeatures()",
@@ -22,8 +20,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "BetterChaosCubed-1.0-Fabric.jar",
   "published": "2026-09-30"
  },
@@ -56,5 +54,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); data pack files (recipes, loot, tags) stay"
  },
- "lacks": 8
+ "lacks": 6
 }

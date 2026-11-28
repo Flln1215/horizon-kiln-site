@@ -12,14 +12,15 @@
   "an access widener",
   "Mixin: 24 points inside the game's methods",
   "net.minecraft.client.model.animal.ghast.HappyGhastHarnessModel",
-  "net.minecraft.client.renderer.blockentity.AbstractEndPortalRenderer",
   "net.minecraft.client.renderer.entity.HappyGhastRenderer",
-  "net.minecraft.client.renderer.entity.state.HappyGhastRenderState",
   "net.minecraft.world.level.levelgen.GeodeBlockSettings",
   "net.minecraft.world.level.levelgen.GeodeCrackSettings",
   "net.minecraft.world.level.levelgen.GeodeLayerSettings",
   "net.minecraft.world.level.levelgen.feature.GeodeFeature",
   "ModelLayers.HAPPY_GHAST_HARNESS",
+  "AbstractEndPortalRenderer.END_SKY_LOCATION",
+  "HappyGhastRenderState.bodyItem",
+  "HappyGhastRenderState.setData()",
   "LivingEntityRenderState.getData()",
   "BlockTags.GEODE_INVALID_BLOCKS",
   "Foods.CHORUS_FRUIT",
@@ -34,8 +35,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "ntrdeals_items-3.3.1.jar",
   "published": "2026-10-04"
  },
@@ -71,5 +72,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
  },
- "lacks": 18
+ "lacks": 19
 }

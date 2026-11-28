@@ -12,7 +12,6 @@
   "Mixin: 1 point inside the game's methods",
   "net.fabricmc.fabric.api.client.model.loading.v1.wrapper.WrapperBakedItemModel",
   "net.fabricmc.fabric.api.client.model.loading.v1.wrapper.WrapperUnbakedItemModel",
-  "net.minecraft.client.renderer.entity.state.RabbitRenderState",
   "VertexConsumer.setNormal()",
   "ModelModifier.OVERRIDE_PHASE",
   "ModelModifier.WRAP_PHASE",
@@ -47,8 +46,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "bbyj's Pet Bunny-1.5.2-fabric+26.3.jar",
   "published": "2026-11-13"
  },
@@ -83,5 +82,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
  },
- "lacks": 32
+ "lacks": 31
 }

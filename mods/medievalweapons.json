@@ -12,9 +12,6 @@
   "Mixin: 11 points inside the game's methods",
   "MultiPlayerGameMode.hasMissTime()",
   "MultiPlayerGameMode.startDestroyBlock()",
-  "RenderPipelines.CROSSHAIR",
-  "RenderPipelines.ITEM_CUTOUT_GLINT",
-  "RenderPipelines.ITEM_TRANSLUCENT_GLINT",
   "RenderPipelines.OIT_ITEM_GLINT",
   "HumanoidRenderState.getMainHandItemStack()",
   "HumanoidRenderState.getUseItemStackForArm()",
@@ -37,8 +34,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "medievalweapons-fabric-1.8.1+26.3.jar",
   "published": "2026-11-23"
  },
@@ -74,5 +71,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 22
+ "lacks": 19
 }

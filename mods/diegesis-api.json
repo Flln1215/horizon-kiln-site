@@ -11,11 +11,6 @@
  "needs": [
   "an access widener",
   "Mixin: 5 points inside the game's methods",
-  "PoseStack.Pose.mulPose()",
-  "PoseStack.Pose.transformNormal()",
-  "QuadInstance.getColor()",
-  "QuadInstance.getLightCoordsWithEmission()",
-  "QuadInstance.overlayCoords()",
   "PacketContext.supplyWithContext()",
   "Font.prepare8xTextOutline()",
   "Font.prepareBackground()",
@@ -28,8 +23,8 @@
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "diegesis-fabric-26.3-1.0.0-beta.19.4.jar",
   "published": "2026-11-26"
  },
@@ -62,5 +57,5 @@
   "class": "partial",
   "why": "runs threads of its own; has network channels"
  },
- "lacks": 12
+ "lacks": 7
 }

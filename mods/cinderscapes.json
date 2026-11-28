@@ -12,7 +12,6 @@
   "an access widener",
   "Mixin: 16 points inside the game's methods",
   "net.fabricmc.fabric.impl.biome.TheEndBiomeData.Overrides",
-  "net.minecraft.client.renderer.item.properties.select.TrimMaterialProperty",
   "net.minecraft.core.CompositeDirection",
   "net.minecraft.core.CompositeDirection.Direction8",
   "net.minecraft.data.worldgen.features.NetherFeatures",
@@ -26,12 +25,12 @@
   "OrePlacements.ORE_QUARTZ_DELTAS",
   "PlacementUtils.register()"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
+ "roadmap": "Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "cinderscapes-6.2.0-alpha.1.jar",
   "published": "2026-11-22"
  },
@@ -70,5 +69,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); generates in the world"
  },
- "lacks": 14
+ "lacks": 13
 }

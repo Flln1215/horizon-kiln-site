@@ -22,17 +22,14 @@
   "EnchantmentEffectComponents.MOB_EXPERIENCE",
   "LevelBasedValue.lookup()",
   "BlockEntityTypes.MOB_SPAWNER",
-  "ChunkAccess.getAttached()",
-  "ChunkAccess.removeAttached()",
-  "ChunkAccess.setAttached()",
   "BlockPredicate.unobstructed()"
  ],
  "roadmap": "Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "nemos_enchantments-26.3-1.13.1.jar",
   "published": "2026-10-07"
  },
@@ -66,5 +63,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); data pack files (recipes, loot, tags) stay"
  },
- "lacks": 15
+ "lacks": 12
 }

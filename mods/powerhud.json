@@ -12,7 +12,6 @@
   "net.minecraft.client.sounds.SoundBufferLibrary.DebugOutput",
   "net.minecraft.client.sounds.SoundBufferLibrary.DebugOutput.Counter",
   "LevelExtractor.entityStatistics()",
-  "LevelExtractor.sectionStatistics()",
   "SoundManager.getSoundCacheDebugStats()",
   "FontDescription.DEFAULT"
  ],
@@ -20,8 +19,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "powerhud-1.14.1.jar",
   "published": "2026-10-02"
  },
@@ -53,5 +52,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 6
+ "lacks": 5
 }

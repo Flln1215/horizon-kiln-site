@@ -10,15 +10,14 @@
  "description": "Render the player skin layer in 3d!",
  "needs": [
   "Mixin: 2 points inside the game's methods",
-  "net.minecraft.client.model.object.skull.SkullModel",
   "net.minecraft.client.renderer.special.PlayerHeadSpecialRenderer"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "skinlayers3d-fabric-1.11.4-mc26.3.jar",
   "published": "2026-10-18"
  },
@@ -49,5 +48,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; runs threads of its own; has network channels"
  },
- "lacks": 2
+ "lacks": 1
 }

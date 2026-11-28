@@ -11,7 +11,6 @@
  "needs": [
   "an access widener",
   "Mixin: 17 points inside the game's methods",
-  "com.mojang.renderpearl.api.device.GpuOutOfMemoryException",
   "com.mojang.renderpearl.backend.opengl.GlSurface",
   "net.minecraft.client.renderer.blockentity.PistonHeadRenderer",
   "net.minecraft.client.renderer.entity.PaintingRenderer",
@@ -23,20 +22,8 @@
   "net.minecraft.client.renderer.fog.environment.WaterFogEnvironment",
   "org.lwjgl.system.MemoryStack",
   "Std140Builder.onStack()",
-  "FrameGraphBuilder.execute()",
-  "FrameGraphBuilder.importExternal()",
-  "RenderTarget.createBuffers()",
-  "CrossFrameResourcePool.clear()",
-  "RenderSystem.setGlobalSettingsUniform()",
   "Minecraft.getShaderManager()",
   "Minecraft.windowSurface()",
-  "GameRenderer.getAppliedPostEffects()",
-  "LevelTargetBundle.OUTLINE_TARGETS",
-  "LevelTargetBundle.entityOutline",
-  "PostChain.addToFrame()",
-  "WindowRenderState.isMinimized",
-  "CameraRenderState.isFrustumCaptured",
-  "CameraRenderState.isPanoramicMode",
   "SDLVideo.SDL_GL_GetCurrentContext()",
   "SDLVideo.SDL_GL_GetSwapInterval()",
   "SDLVideo.SDL_GL_SetSwapInterval()"
@@ -45,8 +32,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "sodium-extra-fabric-0.9.7-beta.2+mc26.3.jar",
   "published": "2026-11-24"
  },
@@ -78,5 +65,5 @@
   "class": "restart",
   "why": "@modify-args and @wrap-method and @wrap-operation into the game's classes"
  },
- "lacks": 29
+ "lacks": 16
 }

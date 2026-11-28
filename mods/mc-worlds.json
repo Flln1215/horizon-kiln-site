@@ -49,15 +49,15 @@
   "ChunkMap.hasWork()",
   "ServerChunkCache.addTicketAndLoadWithRadius()",
   "ServerChunkCache.deactivateTicketsOnClosing()",
-  "ServerLevel.<init>()",
+  "ServerLevel.addRespawnedPlayer()",
   "and 46 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "worlds-2.3.0+26.3.jar",
   "published": "2026-11-22"
  },
@@ -89,5 +89,5 @@
   "class": "restart",
   "why": "@overwrite and @redirect and @wrap-method and @wrap-operation into the game's classes; @modify-arg Kiln doesn't guard; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; generates in the world"
  },
- "lacks": 112
+ "lacks": 111
 }

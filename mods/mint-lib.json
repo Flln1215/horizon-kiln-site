@@ -11,7 +11,6 @@
  "needs": [
   "Mixin: 3 points inside the game's methods",
   "BlockAndTintGetter.getBlockEntityRenderData()",
-  "PlayerRenderState.avatarRenderState",
   "TropicalFish.COMMON_VARIANTS",
   "TropicalFish.Variant.getPackedId()",
   "Level.getBlockCollisionsFromContext()"
@@ -20,8 +19,8 @@
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "mint_lib-0.5.2-26.3-fabric.jar",
   "published": "2026-10-29"
  },
@@ -55,5 +54,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; generates in the world"
  },
- "lacks": 5
+ "lacks": 4
 }

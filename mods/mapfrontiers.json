@@ -10,18 +10,17 @@
  "description": "This mod is an addon for JourneyMap that allows you to divide the map into regions and assign them names and colors.",
  "needs": [
   "Mixin: 2 points inside the game's methods",
-  "NativeImage.mappedCopy()",
   "NameAndId.<init>()",
   "BannerPatternLayers.CODEC",
   "BannerPatternLayers.Builder.add()",
   "BannerPatterns.PIGLIN"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
+ "roadmap": "Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "MapFrontiers-26.3-fabric-3.0.0-beta.13.jar",
   "published": "2026-09-24"
  },
@@ -57,5 +56,5 @@
   "class": "partial",
   "why": "runs threads of its own"
  },
- "lacks": 5
+ "lacks": 4
 }

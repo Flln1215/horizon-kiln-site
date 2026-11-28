@@ -9,9 +9,7 @@
  "author": "DanielTheGamer3746",
  "description": "The block outline that actually matches the block",
  "needs": [
-  "net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderEvents.BeforeGizmos",
   "ModelHelper.computeTransparency()",
-  "LevelRenderEvents.BEFORE_GIZMOS",
   "BlockStateModel.emitQuads()",
   "BlockStateModel.hasMaterialFlag()",
   "BlockOutlineRenderState.getData()",
@@ -23,8 +21,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "accurate-block-outline-1.0.0.jar",
   "published": "2026-10-18"
  },
@@ -57,5 +55,5 @@
   "class": "partial",
   "why": "runs threads of its own"
  },
- "lacks": 9
+ "lacks": 7
 }

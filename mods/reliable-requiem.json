@@ -1,51 +1,25 @@
 {
  "id": "reliable-requiem",
  "name": "Reliable Requiem",
- "version": "2.2.0+26.3-fabric",
- "status": "not-checked",
- "statusLabel": "Not checked",
- "statusMeaning": "In the catalogue, not checked yet.",
- "url": "https://modrinth.com/mod/reliable-requiem",
- "author": "evanbones",
- "description": "A highly configurable death penalty and death recovery mod, based on the features of Corpse Complex!",
+ "version": "2.2.0+26.3",
+ "status": "works",
+ "statusLabel": "Works",
+ "statusMeaning": "Tried in the game with Kiln.",
  "needs": [],
- "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-27 (90fcc9da) (83 classes, 181 members). Not run yet.",
- "library": false,
- "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
-  "file": "reliable_requiem-2.2.0+26.3-fabric.jar",
-  "published": "2026-11-11"
- },
  "reports": {
   "works": 0,
   "partly": 0,
   "broken": 0,
   "latest": []
  },
- "run": {
-  "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
-  "ticks": 0,
-  "hud": false,
-  "why": "Java did not start"
- },
- "entrypoints": {
-  "main": 1,
-  "modmenu": 1
- },
- "mixins": true,
- "depends": [
-  "fabric-api",
-  "fabricloader",
-  "java",
-  "minecraft"
- ],
- "softOff": {
-  "class": "partial",
-  "why": "registers blocks, items or entities (they stay, inert); data pack files (recipes, loot, tags) stay"
- },
- "lacks": 0
+ "works": "Its items (reliable_requiem:crystal_bolt, reliable_requiem:crystal_heart, reliable_requiem:crystal_shard), given: they sit in the hotbar.",
+ "note": "From Modrinth, unchanged",
+ "url": "https://modrinth.com/mod/reliable_requiem",
+ "checked": {
+  "kiln": "main",
+  "commit": "d9223054462fb31df883f00ac3b2356e0c621827",
+  "date": "2026-11-28",
+  "horizon": "Nightly 2026-11-04 · 3fb4c31",
+  "by": "kiln/proof.py on the Linux PC"
+ }
 }

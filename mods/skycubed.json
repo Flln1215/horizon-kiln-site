@@ -16,7 +16,6 @@
   "com.mojang.text2speech.Narrator",
   "net.minecraft.client.renderer.ScreenEffectRenderer",
   "net.minecraft.client.resources.SkinManager.1",
-  "Std140Builder.intoBuffer()",
   "Std140Builder.putVec2()",
   "PlayerFaceExtractor.extractRenderState()"
  ],
@@ -24,8 +23,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "SkyCubed-1.10.1-26.3.jar",
   "published": "2026-11-27"
  },
@@ -63,5 +62,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels"
  },
- "lacks": 8
+ "lacks": 7
 }

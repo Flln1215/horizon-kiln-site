@@ -12,15 +12,14 @@
   "an access widener",
   "Mixin: 1 point inside the game's methods",
   "net.minecraft.world.level.chunk.status.ChunkStatusTasks",
-  "PalettedContainer.<init>()",
-  "PalettedContainer.data"
+  "PalettedContainer.<init>()"
  ],
  "roadmap": "Code next to data (0.3), Mixin (0.5)",
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "zfastnoise-1.1.3+26.3.jar",
   "published": "2026-11-13"
  },
@@ -42,5 +41,5 @@
   "class": "restart",
   "why": "@overwrite and @redirect and @wrap-method into the game's classes"
  },
- "lacks": 3
+ "lacks": 2
 }

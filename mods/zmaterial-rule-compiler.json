@@ -24,7 +24,6 @@
   "SharedConstants.DEBUG_DISABLE_ORE_VEINS",
   "SharedConstants.DEBUG_ORE_VEINS",
   "BiomeManager.noiseBiomeSource",
-  "PalettedContainer.data",
   "WorldGenerationContext.seaLevel()",
   "MaterialRuleContext.blockPos()",
   "MaterialRuleContext.context",
@@ -42,8 +41,8 @@
  "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "zmatcomp-1.1.5+26.3.jar",
   "published": "2026-11-13"
  },
@@ -65,5 +64,5 @@
   "class": "restart",
   "why": "@overwrite and @wrap-method into the game's classes"
  },
- "lacks": 26
+ "lacks": 25
 }

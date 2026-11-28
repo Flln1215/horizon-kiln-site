@@ -11,19 +11,14 @@
  "needs": [
   "Mixin: 4 points inside the game's methods",
   "net.minecraft.client.sounds.ChunkedSampleByteBuf",
-  "FrameGraphBuilder.execute()",
-  "FrameGraphBuilder.importExternal()",
-  "Minecraft.getShaderManager()",
-  "LevelTargetBundle.MAIN_TARGETS",
-  "PostChain.addToFrame()",
-  "PostChain.TargetBundle.of()"
+  "Minecraft.getShaderManager()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "shareware-fabric_26.3-1.0.jar",
   "published": "2026-10-23"
  },
@@ -53,5 +48,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes"
  },
- "lacks": 7
+ "lacks": 2
 }

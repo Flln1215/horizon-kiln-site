@@ -14,17 +14,14 @@
   "net.minecraft.client.renderer.ScreenEffectRenderer",
   "Camera.detached",
   "Screenshot.grab()",
-  "CloudRenderer.markForRebuild()",
-  "GameRenderer.setRenderBlockOutline()",
-  "LevelRenderer.cloudRenderer()",
-  "CameraRenderState.isPanoramicMode"
+  "GameRenderer.setRenderBlockOutline()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "pixelshot-v26.3.0-mc26.3.x+Fabric.jar",
   "published": "2026-09-20"
  },
@@ -58,5 +55,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 7
+ "lacks": 4
 }

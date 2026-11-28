@@ -11,7 +11,6 @@
  "needs": [
   "Mixin: 217 points inside the game's methods",
   "com.mojang.authlib.services.MinecraftServicesUserApiService",
-  "com.mojang.blaze3d.audio.SoundBuffer",
   "net.fabricmc.fabric.impl.client.registry.sync.ClientRegistrySyncHandler",
   "net.fabricmc.fabric.impl.registry.sync.RegistrySyncManager",
   "net.minecraft.client.gui.screens.ConnectScreen.1",
@@ -21,7 +20,6 @@
   "net.minecraft.client.resources.server.DownloadedPackSource.4",
   "net.minecraft.network.Connection.1",
   "net.minecraft.world.inventory.BrewingStandMenu.FuelSlot",
-  "GraphicsResourceAllocator.UNPOOLED",
   "Minecraft.getShaderManager()",
   "FaviconTexture.forServer()",
   "ServerSelectionList.setSelected()",
@@ -34,8 +32,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "refined-1.0.0+26.3.jar",
   "published": "2026-09-27"
  },
@@ -68,5 +66,5 @@
   "class": "restart",
   "why": "@modify-args and @overwrite and @redirect and @wrap-operation into the game's classes; @modify-constant Kiln doesn't guard; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels"
  },
- "lacks": 19
+ "lacks": 17
 }

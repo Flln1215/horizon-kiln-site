@@ -11,7 +11,6 @@
  "needs": [
   "Mixin: 10 points inside the game's methods",
   "net.minecraft.client.renderer.blockentity.PistonHeadRenderer",
-  "net.minecraft.client.renderer.entity.MinecartRenderer",
   "net.minecraft.client.resources.sounds.MinecartSoundInstance",
   "net.minecraft.client.resources.sounds.RidingEntitySoundInstance",
   "net.minecraft.world.entity.vehicle.minecart.OldMinecartBehavior",
@@ -32,21 +31,19 @@
   "BeaconMenu.encodeEffect()",
   "Item.postHurtEnemy()",
   "Level.explode()",
-  "Level.recipeAccess()",
   "RailBlock.updateState()",
   "BeaconBeamOwner.Section.increaseHeight()",
   "HopperBlockEntity.addItem()",
   "PistonBaseBlock.isPushable()",
   "GameRules.MAX_MINECART_SPEED",
-  "MapDecorationTypes.RED_X",
   "Shapes.rotateAll()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "useful-ores-fabric-2.2.0.1.jar",
   "published": "2026-10-22"
  },
@@ -81,5 +78,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
  },
- "lacks": 30
+ "lacks": 27
 }

@@ -10,16 +10,14 @@
  "description": "Hide or adjust the transparency of armor, glint, and offhand items - with full multiplayer sync.",
  "needs": [
   "an access widener",
-  "OptionInstance.IntRange.<init>()",
-  "RenderPipelines.ITEM_TRANSLUCENT",
   "RenderPipelines.OIT_ITEM"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "armor-hider-fabric-0.15.0+26.3.jar",
   "published": "2026-11-20"
  },
@@ -54,5 +52,5 @@
   "class": "partial",
   "why": "runs threads of its own"
  },
- "lacks": 3
+ "lacks": 1
 }

@@ -12,16 +12,7 @@
   "Mixin: 4 points inside the game's methods",
   "org.lwjgl.system.MemoryUtil",
   "TridentModel.TEXTURE",
-  "RenderPipelines.ARMOR_CUTOUT_NO_CULL_GLINT",
-  "RenderPipelines.ENTITY_SOLID_GLINT",
-  "RenderPipelines.GLINT",
-  "RenderPipelines.ITEM_CUTOUT_GLINT",
-  "RenderPipelines.ITEM_CUTOUT_GLINT_SPECIAL",
-  "RenderPipelines.ITEM_TRANSLUCENT_GLINT",
-  "RenderPipelines.ITEM_TRANSLUCENT_GLINT_SPECIAL",
   "TippableArrowRenderState.isTipped",
-  "RenderTypes.patternedShieldGlint()",
-  "TextureTransform.ARMOR_ENTITY_GLINT_TEXTURING",
   "TextureTransform.ENTITY_GLINT_TEXTURING",
   "TextureTransform.GLINT_TEXTURING",
   "Arrow.getColor()",
@@ -31,8 +22,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "Pixelated-Enchants-0.2.1-26.3.jar",
   "published": "2026-10-24"
  },
@@ -64,5 +55,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes"
  },
- "lacks": 16
+ "lacks": 7
 }

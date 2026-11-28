@@ -1,7 +1,7 @@
 {
  "id": "material-hud",
  "name": "Litematica Material HUD & Chest Finder",
- "version": "1.0.41+26.3",
+ "version": "1.0.42+26.3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -10,27 +10,17 @@
  "description": "Displays a list of materials and the chests in which they are located",
  "needs": [
   "Mixin: 6 points inside the game's methods",
-  "com.mojang.renderpearl.backend.opengl.GlTextureView",
-  "net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderEvents.BeforeGizmos",
   "net.fabricmc.fabric.api.resource.v1.reloader.SimpleReloadListener",
-  "net.minecraft.client.renderer.block.BlockModelLighter",
   "net.minecraft.client.renderer.block.model.EmptyBlockModel",
-  "net.minecraft.client.renderer.chunk.VisGraph",
   "net.minecraft.tags.BannerPatternTags",
-  "QuadInstance.getColor()",
-  "LevelRenderEvents.BEFORE_GIZMOS",
   "Options.toggleUse()",
   "Screenshot.grab()",
   "MultiPlayerGameMode.startDestroyBlock()",
   "OrderedSubmitNodeCollector.submitCustom()",
-  "Projection.getMatrix()",
-  "Projection.setupPerspective()",
-  "RenderPipelines.SOLID_BLOCK",
-  "FluidRenderer.tesselate()",
-  "ModelBlockRenderer.forceOpaque()",
+  "BlockModelLighter.clearCache()",
+  "BlockModelLighter.enableCaching()",
   "ModelBlockRenderer.tesselateBlock()",
   "OptionsRenderState.cloudStatus",
-  "GuiRenderState.forEachPictureInPicture()",
   "Holder.getRegisteredNameIfPresent()",
   "NbtIo.parseCompressed()",
   "CollectFields.depth()",
@@ -50,15 +40,25 @@
   "CaveVines.BERRIES",
   "ChiseledBookShelfBlock.FACING",
   "CopperGolemStatueBlock.FACING",
-  "and 12 more"
+  "CopperGolemStatueBlock.WATERLOGGED",
+  "LightBlock.setLightOnStack()",
+  "ShelfBlock.WATERLOGGED",
+  "ShelfBlock.getAllBlocksConnectedTo()",
+  "VineBlock.PROPERTY_BY_DIRECTION",
+  "WallHangingSignBlock.canPlace()",
+  "WeatheringCopper.getFirst()",
+  "WeatheringCopper.getPrevious()",
+  "BannerPatternLayers.Layer.description()",
+  "BlockStateProperties.DRIED_GHAST_HYDRATION_LEVELS",
+  "and 2 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
-  "file": "litematica-material-hud-1.0.41+26.3.jar",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "file": "litematica-material-hud-1.0.42+26.3.jar",
   "published": "2026-11-27"
  },
  "reports": {
@@ -69,8 +69,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -92,5 +92,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 52
+ "lacks": 42
 }

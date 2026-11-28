@@ -1,24 +1,20 @@
 {
  "id": "sound",
  "name": "Sounds",
- "version": "2.6.0+26.3-fabric",
- "status": "planned",
- "statusLabel": "Planned",
- "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "version": "2.6.0+26.3",
+ "status": "works",
+ "statusLabel": "Works",
+ "statusMeaning": "Tried in the game with Kiln.",
  "url": "https://modrinth.com/mod/sound",
  "author": "IMB11",
  "description": "It's what it says on the tin. A complete upgrade to Minecraft's SFX with over 170 new sound effects for UIs, items, blocks and more.",
- "needs": [
-  "Mixin: 8 points inside the game's methods",
-  "net.minecraft.client.gui.BundleMouseActions",
-  "net.minecraft.client.gui.components.SubtitleOverlay"
- ],
- "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
- "evidence": "Not run: Java did not start.",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "sounds-2.6.0+26.3-fabric.jar",
   "published": "2026-10-04"
  },
@@ -56,5 +52,14 @@
   "class": "restart",
   "why": "@wrap-method into the game's classes"
  },
- "lacks": 2
+ "lacks": 2,
+ "works": "New sound effects (interface, hotbar, chat) and a settings screen in Options > Mods.",
+ "note": "From Modrinth, unchanged",
+ "checked": {
+  "kiln": "main",
+  "commit": "59c6c4fec697eb9e993fc88496a1c4983f0a235d",
+  "date": "2026-11-28",
+  "horizon": "Nightly 2026-11-04 · 3fb4c31",
+  "by": "kiln/proof.py on the Linux PC"
+ }
 }

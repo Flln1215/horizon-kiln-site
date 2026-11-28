@@ -12,8 +12,6 @@
   "an access widener",
   "Mixin: 10 points inside the game's methods",
   "net.fabricmc.fabric.impl.biome.TheEndBiomeData.Overrides",
-  "net.minecraft.client.particle.FallingLeavesParticle",
-  "net.minecraft.client.particle.FallingLeavesParticle.CherryProvider",
   "net.minecraft.data.worldgen.features.CaveFeatures",
   "net.minecraft.data.worldgen.features.OreFeatures",
   "net.minecraft.world.damagesource.FallLocation",
@@ -27,7 +25,6 @@
   "AbstractSkeletonRenderer.<init>()",
   "AbstractSkeletonRenderer.extractRenderState()",
   "AgeableMobRenderer.<init>()",
-  "ArmorModelSet.map()",
   "CreeperRenderState.isPowered",
   "CreeperRenderState.swelling",
   "VegetationPlacements.PATCH_BERRY_COMMON",
@@ -51,8 +48,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "promenade-fabric-6.0.2.jar",
   "published": "2026-10-15"
  },
@@ -85,5 +82,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); generates in the world"
  },
- "lacks": 35
+ "lacks": 32
 }

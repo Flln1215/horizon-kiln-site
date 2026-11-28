@@ -10,20 +10,14 @@
  "description": "Build lodestone travel networks with maps, shared destinations, safe teleport checks, optional death recovery, and configurable distributed spawns.",
  "needs": [
   "Mixin: 7 points inside the game's methods",
-  "net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderEvents.BeforeGizmos",
   "net.minecraft.client.renderer.LightmapRenderStateExtractor",
   "net.minecraft.world.level.saveddata.maps.MapIndex",
-  "LevelRenderEvents.BEFORE_GIZMOS",
   "ClientLevel.overrideMapData()",
   "ServerChunkCache.addTicketAndLoadWithRadius()",
   "BiomeTags.IS_SAVANNA",
   "DataFixTypes.update()",
   "AbstractCraftingMenu.getResultSlot()",
   "CartographyTableMenu.container",
-  "MapDecorationTypes.BLUE_MARKER",
-  "MapDecorationTypes.PLAYER",
-  "MapDecorationTypes.RED_MARKER",
-  "MapDecorationTypes.TARGET_POINT",
   "MapItemSavedData.CODEC",
   "MapItemSavedData.addClientSideDecorations()",
   "MapItemSavedData.getUpdatePacket()"
@@ -32,8 +26,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "totem-nexus-0.3.32.jar",
   "published": "2026-11-08"
  },
@@ -68,5 +62,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 17
+ "lacks": 11
 }

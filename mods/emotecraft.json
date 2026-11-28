@@ -18,7 +18,6 @@
   "io.netty.channel.kqueue.KQueueIoHandler",
   "io.netty.channel.kqueue.KQueueSocketChannel",
   "org.lwjgl.BufferUtils",
-  "InputConstants.Key.getNumericKeyValue()",
   "ChannelFutureListener.CLOSE",
   "ClientMannequin.emotecraft$getEmote()",
   "ClientMannequin.emotecraft$playEmote()",
@@ -33,7 +32,6 @@
   "LocalPlayer.stopEmote()",
   "Connection.emotecraft$getConfigNetworkInstance()",
   "Connection.emotecraft$receiveConfigMessage()",
-  "FriendlyByteBuf.writeNullable()",
   "ServerGamePacketListenerImpl.emotecraft$getGameNetworkInstance()",
   "Avatar.emotecraft$playEmote()",
   "Avatar.isMainAvatar()",
@@ -43,8 +41,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "emotecraft-for-MC26.3-3.5.0-b.build.179.jar",
   "published": "2026-11-04"
  },
@@ -83,5 +81,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; runs threads of its own; has network channels"
  },
- "lacks": 27
+ "lacks": 25
 }

@@ -15,28 +15,14 @@
   "net.minecraft.client.model.effects.SpearAnimations",
   "net.minecraft.client.renderer.PostPass.TextureInput",
   "net.minecraft.client.renderer.ScreenEffectRenderer",
-  "FrameGraphBuilder.execute()",
-  "FrameGraphBuilder.importExternal()",
   "ClientTags.isInLocal()",
   "Minecraft.getShaderManager()",
   "Button.Plain.overrideRenderHighlightedSprite",
   "OptionsList.screen",
   "LocalPlayer.getSpinningEffectAngle()",
   "LocalPlayer.oPortalEffectIntensity",
-  "LevelTargetBundle.MAIN_TARGETS",
-  "PostChain.addToFrame()",
-  "PostChain.TargetBundle.of()",
-  "Projection.setupPerspective()",
   "Sheets.SHIELD_SHEET",
   "FeatureRenderDispatcher.PreparedFrame.isEmpty()",
-  "ItemFeatureRenderer.ENCHANTED_GLINT_ARMOR",
-  "ItemFeatureRenderer.ENCHANTED_GLINT_ITEM",
-  "GuiRenderState.isHudHidden",
-  "CameraRenderState.depthFar",
-  "CameraRenderState.hudFov",
-  "FirstPersonHandsAndItemsRenderState.mainHandRenderState",
-  "FirstPersonHandsAndItemsRenderState.offHandRenderState",
-  "PlayerRenderState.avatarRenderState",
   "EntityTypeTags.ARROWS",
   "Entity.asLivingEntity()",
   "Player.getSecondsToDisableBlocking()",
@@ -46,8 +32,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "impact-frames-1.2.1.9.jar",
   "published": "2026-11-25"
  },
@@ -82,5 +68,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); data pack files (recipes, loot, tags) stay"
  },
- "lacks": 30
+ "lacks": 16
 }

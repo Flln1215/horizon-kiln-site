@@ -29,16 +29,13 @@
   "net.minecraft.client.multiplayer.ServerData.ServerPackStatus",
   "net.minecraft.client.multiplayer.chat.LoggedChatMessage",
   "net.minecraft.client.multiplayer.chat.LoggedChatMessage.Player",
-  "net.minecraft.client.particle.FlameParticle",
   "net.minecraft.client.particle.FlameParticle.SmallFlameProvider",
   "net.minecraft.client.renderer.GpuWarnlistManager",
   "net.minecraft.client.renderer.LevelEventHandler",
   "net.minecraft.client.renderer.ScreenEffectRenderer",
   "net.minecraft.client.renderer.entity.state.FallingBlockRenderState",
-  "net.minecraft.client.renderer.entity.state.WardenRenderState",
   "net.minecraft.client.renderer.feature.TextFeatureRenderer.Content.Text",
   "net.minecraft.client.renderer.state.gui.ColoredRectangleRenderState",
-  "net.minecraft.client.renderer.state.level.CameraEntityRenderState",
   "net.minecraft.client.resources.WaypointStyle",
   "net.minecraft.client.resources.WaypointStyleManager",
   "net.minecraft.client.telemetry.ClientTelemetryManager",
@@ -50,14 +47,17 @@
   "net.minecraft.tags.DialogTags",
   "net.minecraft.tags.GameEventTags",
   "net.minecraft.world.effect.AbsorptionMobEffect",
-  "and 66 more"
+  "net.minecraft.world.effect.HealOrHarmMobEffect",
+  "net.minecraft.world.effect.RegenerationMobEffect",
+  "net.minecraft.world.level.block.entity.SculkShriekerBlockEntity.VibrationUser",
+  "and 63 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "soulverse-0.3.0-beta+mc26.3.jar",
   "published": "2026-11-20"
  },
@@ -96,5 +96,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-method and @wrap-operation into the game's classes; @modify-arg Kiln doesn't guard; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; generates in the world"
  },
- "lacks": 302
+ "lacks": 278
 }

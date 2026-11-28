@@ -14,7 +14,6 @@
   "Screenshot.grab()",
   "PlayerFaceExtractor.extractRenderState()",
   "WorldOpenFlows.createFreshLevel()",
-  "PlayerInfo.<init>()",
   "WorldDataConfiguration.DEFAULT",
   "TeamColor.displaySlot()",
   "ObjectiveCriteria.HEALTH"
@@ -23,8 +22,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "Box Client 26.3 v3.0.8.jar",
   "published": "2026-11-24"
  },
@@ -52,5 +51,5 @@
   "java",
   "minecraft"
  ],
- "lacks": 9
+ "lacks": 8
 }

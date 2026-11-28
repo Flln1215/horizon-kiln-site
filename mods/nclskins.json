@@ -31,7 +31,6 @@
   "PlayerCapeModel.createCapeLayer()",
   "PlayerCapeModel.setupAnim()",
   "PlayerInfo.skinLookup",
-  "RenderPipelines.GLINT_SNIPPET",
   "AvatarRenderState.arrowCount",
   "AvatarRenderState.fallFlyingTimeInTicks",
   "AvatarRenderState.flyingYRot",
@@ -41,7 +40,6 @@
   "AvatarRenderState.rightHandItemStack",
   "AvatarRenderState.shouldApplyFlyingYRot",
   "AvatarRenderState.stingerCount",
-  "ItemFeatureRenderer.ENCHANTED_GLINT_ITEM",
   "RenderTypes.entitySolidGlint()",
   "TextureTransform.ENTITY_GLINT_TEXTURING",
   "VanillaPackResources.asResourceManager()",
@@ -51,8 +49,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "nclskins-1.4.0-beta.3+26.3-fabric.jar",
   "published": "2026-11-21"
  },
@@ -86,5 +84,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; runs threads of its own; has network channels"
  },
- "lacks": 35
+ "lacks": 33
 }

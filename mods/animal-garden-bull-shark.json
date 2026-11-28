@@ -10,7 +10,6 @@
  "description": "This mod adds the aggressive underwater creature, the bull shark into the game.",
  "needs": [
   "net.minecraft.client.model.BabyModelTransform",
-  "LayerDefinition.apply()",
   "AgeableMobRenderer.<init>()",
   "ArmedEntityRenderState.extractArmedEntityRenderState()",
   "Mth.rotateIfNecessary()",
@@ -21,8 +20,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "animalgarden-bullshark-1.1.1-fabric-26.3-0.161.0.jar",
   "published": "2026-09-23"
  },
@@ -53,5 +52,5 @@
   "class": "partial",
   "why": "generates in the world"
  },
- "lacks": 7
+ "lacks": 6
 }

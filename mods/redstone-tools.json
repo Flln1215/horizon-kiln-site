@@ -10,9 +10,7 @@
  "description": "A redstone quality of life mod which adds features in the form of commands, WorldEdit extensions and more to make building with redstone easier.",
  "needs": [
   "Mixin: 1 point inside the game's methods",
-  "net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderEvents.BeforeGizmos",
   "net.fabricmc.fabric.impl.command.client.ClientCommandInternals",
-  "LevelRenderEvents.BEFORE_GIZMOS",
   "MultiPlayerGameMode.startDestroyBlock()",
   "SharedSuggestionProvider.MATCH_SPLITTER",
   "WrittenBookContent.withReplacedPages()",
@@ -22,8 +20,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "redstonetools-4.0.2+26.3.jar",
   "published": "2026-11-21"
  },
@@ -55,5 +53,5 @@
   "class": "restart",
   "why": "@wrap-method into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels"
  },
- "lacks": 7
+ "lacks": 5
 }

@@ -13,15 +13,16 @@
   "net.fabricmc.fabric.api.object.builder.v1.entity.FabricEntityType",
   "net.fabricmc.fabric.api.object.builder.v1.entity.FabricEntityType.Builder",
   "net.fabricmc.fabric.api.object.builder.v1.entity.FabricEntityType.Builder.Mob",
-  "net.minecraft.client.model.animal.cow.BabyCowModel",
   "net.minecraft.client.renderer.blockentity.PistonHeadRenderer",
-  "net.minecraft.client.renderer.blockentity.state.BellRenderState",
   "net.minecraft.client.renderer.blockentity.state.LecternRenderState",
   "BlockTransformerHelper.registerStripping()",
+  "BabyCowModel.setupAnim()",
   "CowModel.setupAnim()",
   "ModelLayers.MOOSHROOM",
   "ModelLayers.MOOSHROOM_BABY",
   "ChestRenderer.xmasTextures()",
+  "BellRenderState.shakeDirection",
+  "BellRenderState.ticks",
   "ChestRenderState.material",
   "AgeableMobRenderer.<init>()",
   "ArmedEntityRenderState.extractArmedEntityRenderState()",
@@ -43,8 +44,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "VerseCraft-7.1.0-mc26.3.jar",
   "published": "2026-11-03"
  },
@@ -78,5 +79,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes; registers blocks, items or entities (they stay, inert); generates in the world"
  },
- "lacks": 28
+ "lacks": 29
 }

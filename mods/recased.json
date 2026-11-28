@@ -1,20 +1,20 @@
 {
  "id": "recased",
  "name": "ReCased",
- "version": "2.3.0-Fabric-26.3",
- "status": "not-checked",
- "statusLabel": "Not checked",
- "statusMeaning": "In the catalogue, not checked yet.",
+ "version": "2.3.0",
+ "status": "works",
+ "statusLabel": "Works",
+ "statusMeaning": "Tried in the game with Kiln.",
  "url": "https://modrinth.com/mod/recased",
  "author": "Nodrake",
  "description": "Adds Lucky Cases to your Game",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-27 (90fcc9da) (94 classes, 194 members). Not run yet.",
+ "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "recased-2.3.0-26.3-fabric.jar",
   "published": "2026-10-25"
  },
@@ -48,5 +48,14 @@
   "class": "partial",
   "why": "generates in the world"
  },
- "lacks": 0
+ "lacks": 0,
+ "works": "Its blocks (recased:caseing_station), given and placed in the world.",
+ "note": "From Modrinth, unchanged",
+ "checked": {
+  "kiln": "main",
+  "commit": "90fcc9da6fb6f9fd2fe3f20eb6648774aaa5b913",
+  "date": "2026-11-27",
+  "horizon": "Nightly 2026-11-04 · 3fb4c31",
+  "by": "kiln/proof.py on the Linux PC"
+ }
 }

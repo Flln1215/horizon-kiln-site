@@ -11,7 +11,6 @@
  "needs": [
   "Mixin: 12 points inside the game's methods",
   "net.minecraft.client.renderer.entity.CreakingRenderer",
-  "net.minecraft.client.renderer.entity.state.CreakingRenderState",
   "net.minecraft.util.SpawnUtil",
   "net.minecraft.util.SpawnUtil.Strategy",
   "net.minecraft.world.entity.monster.creaking.CreakingAi",
@@ -39,8 +38,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "grafted_creaking-fabric-1.0.4-26.3.jar",
   "published": "2026-09-16"
  },
@@ -72,5 +71,5 @@
   "class": "restart",
   "why": "@overwrite and @redirect and @wrap-operation into the game's classes"
  },
- "lacks": 24
+ "lacks": 23
 }

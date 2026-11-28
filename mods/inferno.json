@@ -11,21 +11,8 @@
  "needs": [
   "an access widener",
   "Mixin: 20 points inside the game's methods",
-  "net.minecraft.client.particle.FallingLeavesParticle",
-  "net.minecraft.client.particle.FallingLeavesParticle.CherryProvider",
   "net.minecraft.client.renderer.ScreenEffectRenderer",
-  "BlockSetTypeBuilder.buttonActivatedByArrows()",
-  "BlockSetTypeBuilder.buttonClickOffSound()",
-  "BlockSetTypeBuilder.buttonClickOnSound()",
-  "BlockSetTypeBuilder.doorCloseSound()",
-  "BlockSetTypeBuilder.doorOpenSound()",
-  "BlockSetTypeBuilder.openableByHand()",
-  "BlockSetTypeBuilder.openableByWindCharge()",
   "BlockSetTypeBuilder.pressurePlateActivationRule()",
-  "BlockSetTypeBuilder.pressurePlateClickOffSound()",
-  "BlockSetTypeBuilder.pressurePlateClickOnSound()",
-  "BlockSetTypeBuilder.trapdoorCloseSound()",
-  "BlockSetTypeBuilder.trapdoorOpenSound()",
   "SpriteMapper.defaultNamespaceApply()",
   "AvatarRenderState.getData()",
   "EntityRenderState.getData()",
@@ -33,16 +20,14 @@
   "BlockItemIds.DIRT",
   "DamageSources.onFire()",
   "FireBlock.isValidFireLocation()",
-  "RotatedPillarBlock.rotatePillar()",
-  "FluidState.getValue()",
-  "FluidState.setValue()"
+  "RotatedPillarBlock.rotatePillar()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "inferno-fabric-26.3-r1.jar",
   "published": "2026-09-16"
  },
@@ -78,5 +63,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; runs threads of its own; generates in the world"
  },
- "lacks": 25
+ "lacks": 10
 }

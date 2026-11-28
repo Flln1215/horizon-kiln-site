@@ -26,7 +26,6 @@
   "ItemStack.listMatches()",
   "RecipePropertySet.BLAST_FURNACE_INPUT",
   "RecipePropertySet.SMOKER_INPUT",
-  "Level.recipeAccess()",
   "AbstractBedBlock.getSleptInBedStatType()",
   "AbstractBedBlock.onStopSleeping()",
   "Block.popResourceFromFace()",
@@ -36,8 +35,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "[26.3] Jugs' Calories [1.5.0].jar",
   "published": "2026-10-04"
  },
@@ -70,5 +69,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-method into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; generates in the world"
  },
- "lacks": 21
+ "lacks": 20
 }

@@ -1,0 +1,25 @@
+{
+ "id": "woolplates",
+ "name": "Wool Pressure Plates",
+ "version": "1.6",
+ "status": "works",
+ "statusLabel": "Works",
+ "statusMeaning": "Tried in the game with Kiln.",
+ "needs": [],
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "works": "Its blocks (woolplates:wool_plate_black, woolplates:wool_plate_lime, woolplates:wool_plate_yellow), given and placed in the world.",
+ "note": "From Modrinth, unchanged",
+ "url": "https://modrinth.com/mod/woolplates",
+ "checked": {
+  "kiln": "main",
+  "commit": "d9223054462fb31df883f00ac3b2356e0c621827",
+  "date": "2026-11-28",
+  "horizon": "Nightly 2026-11-04 · 3fb4c31",
+  "by": "kiln/proof.py on the Linux PC"
+ }
+}

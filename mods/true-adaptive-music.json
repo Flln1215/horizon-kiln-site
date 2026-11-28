@@ -11,11 +11,10 @@
  "needs": [
   "an access widener",
   "com.mojang.blaze3d.audio.OpenAlUtil",
-  "com.mojang.blaze3d.audio.SoundBuffer",
   "net.minecraft.client.gui.components.LoadingDotsWidget",
   "org.lwjgl.openal.AL10",
   "org.lwjgl.openal.AL11",
-  "Hud.getDebugOverlay()",
+  "SoundBuffer.releaseAlBuffer()",
   "ToastManager.showNowPlayingToast()",
   "SimpleSoundInstance.forMusic()",
   "Component.toFlatList()",
@@ -30,8 +29,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "TrueAdaptiveMusic-fabric-2.10.1+26.3.jar",
   "published": "2026-11-25"
  },
@@ -65,5 +64,5 @@
   "class": "partial",
   "why": "runs threads of its own; has network channels"
  },
- "lacks": 15
+ "lacks": 14
 }

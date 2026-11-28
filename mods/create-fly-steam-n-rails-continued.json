@@ -12,23 +12,15 @@
   "an access widener",
   "Mixin: 8 points inside the game's methods",
   "net.minecraft.client.gui.contextualbar.ExperienceBar",
-  "net.minecraft.client.renderer.entity.MinecartRenderer",
-  "net.minecraft.client.renderer.state.level.CameraEntityRenderState",
-  "net.minecraft.client.renderer.texture.StitcherException",
-  "net.minecraft.client.resources.model.cuboid.CuboidModelElement.Deserializer",
   "net.minecraft.world.level.EntityBasedExplosionDamageCalculator",
-  "PoseStack.Pose.mulPose()",
-  "PoseStack.Pose.scale()",
   "ResourceManagerHelper.registerBuiltinResourcePack()",
-  "ModelLayers.MINECART",
   "ModelPart.offsetPos()",
   "ModelPart.offsetScale()",
   "ClientChunkCache.Storage.viewCenterX",
   "ClientChunkCache.Storage.viewCenterZ",
-  "RenderPipelines.CUTOUT_BLOCK",
-  "RenderPipelines.ENTITY_CUTOUT",
   "BlockStateModel.Unbaked.asRoot()",
-  "CameraRenderState.entityRenderState",
+  "CameraEntityRenderState.backwardsInterpolatedWalkDistance",
+  "CameraEntityRenderState.bob",
   "QuadCollection.hasMaterialFlag()",
   "Direction.getNearest()",
   "FriendlyByteBuf.readWithCodecTrusted()",
@@ -51,14 +43,15 @@
   "LevelReader.getPreMoveCollisions()",
   "ComparatorBlock.POWERED",
   "HorizontalDirectionalBlock.onProjectileHit()",
-  "and 2 more"
+  "RotatedPillarBlock.rotatePillar()",
+  "AABB.contract()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "SNR.FLY-STABLE-1.5.jar",
   "published": "2026-11-12"
  },
@@ -94,5 +87,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; generates in the world"
  },
- "lacks": 42
+ "lacks": 34
 }

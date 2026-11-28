@@ -11,9 +11,7 @@
  "needs": [
   "an access widener",
   "Mixin: 3 points inside the game's methods",
-  "net.minecraft.client.renderer.blockentity.state.BannerRenderState",
   "net.minecraft.client.renderer.entity.CushionRenderer",
-  "BufferBuilder.putBlockBakedQuad()",
   "Minecraft.isTextFilteringEnabled()",
   "ModelLayers.CREEPER_HEAD",
   "ModelLayers.CUSHION",
@@ -32,7 +30,11 @@
   "ChestRenderer.LAYERS",
   "ChestRenderer.xmasTextures()",
   "SkullBlockRenderer.TRANSFORMATIONS",
-  "SectionRenderDispatcher.RenderSection.getRenderOrigin()",
+  "BannerRenderState.attachmentType",
+  "BannerRenderState.baseColor",
+  "BannerRenderState.patterns",
+  "BannerRenderState.phase",
+  "BannerRenderState.transformation",
   "LevelExtractor.blockChanged()",
   "FaceBakery.recalculateWinding()",
   "BaseSpawner.getOrCreateNextSpawnData()",
@@ -48,8 +50,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "obe+26.3-1.2.16.jar",
   "published": "2026-11-26"
  },
@@ -85,5 +87,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes"
  },
- "lacks": 32
+ "lacks": 34
 }

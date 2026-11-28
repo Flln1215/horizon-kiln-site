@@ -12,24 +12,20 @@
   "Mixin: 4 points inside the game's methods",
   "net.fabricmc.fabric.api.loot.v3.FabricLootTableBuilder",
   "net.minecraft.client.renderer.ScreenEffectRenderer",
-  "net.minecraft.client.renderer.state.level.CameraEntityRenderState",
   "HeadedModel.translateToHead()",
   "HumanoidModel.createArmorMeshSet()",
   "GameRenderer.getRequestedPostEffects()",
-  "ArmorModelSet.bake()",
-  "ArmorModelSet.map()",
   "LivingEntityRenderer.isShaking()",
-  "CameraRenderState.entityRenderState",
+  "CameraEntityRenderState.isSleeping",
   "CameraRenderState.isFirstPerson",
-  "PlayerRenderState.hasPlayer",
   "GsonHelper.convertToInt()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "environmentz-fabric-2.4.0+26.3.jar",
   "published": "2026-11-19"
  },
@@ -66,5 +62,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
  },
- "lacks": 13
+ "lacks": 9
 }

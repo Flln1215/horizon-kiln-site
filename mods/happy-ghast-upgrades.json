@@ -11,21 +11,14 @@
  "needs": [
   "Mixin: 1 point inside the game's methods",
   "net.minecraft.client.gui.contextualbar.ContextualBar",
-  "net.minecraft.client.model.geom.builders.MeshTransformer",
   "net.minecraft.client.particle.SnowflakeParticle",
   "net.minecraft.client.particle.SnowflakeParticle.Provider",
   "net.minecraft.client.renderer.entity.HappyGhastRenderer",
-  "net.minecraft.client.renderer.entity.state.HappyGhastRenderState",
-  "net.minecraft.client.renderer.state.level.PlayerRenderState.BlockOverlay",
-  "net.minecraft.client.renderer.state.level.PlayerRenderState.WaterOverlay",
   "net.minecraft.world.inventory.ItemCombinerMenuSlotDefinition.Builder",
   "net.minecraft.world.item.Instruments",
-  "LayerDefinition.apply()",
-  "CameraRenderState.smartCull",
-  "PlayerRenderState.avatarRenderState",
-  "PlayerRenderState.blockOverlay",
-  "PlayerRenderState.isOnFire",
-  "PlayerRenderState.waterOverlay",
+  "HappyGhastRenderState.bodyItem",
+  "HappyGhastRenderState.isLeashHolder",
+  "HappyGhastRenderState.isRidden",
   "SimpleSoundInstance.forMusic()",
   "SoundEvents.MUSIC_DISC_OTHERSIDE",
   "SoundEvents.RESPAWN_ANCHOR_DEPLETE",
@@ -45,8 +38,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "happy_ghast-1.16.0-26.3+.jar",
   "published": "2026-10-18"
  },
@@ -79,5 +72,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-method into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 30
+ "lacks": 23
 }

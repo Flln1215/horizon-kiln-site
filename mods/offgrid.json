@@ -19,7 +19,6 @@
   "net.minecraft.client.renderer.entity.PaintingRenderer",
   "net.minecraft.world.level.PathNavigationRegion",
   "net.minecraft.world.level.chunk.LevelChunk.BoundTickingBlockEntity",
-  "VertexConsumer.putBlockBakedQuad()",
   "AnyBlockInteractionTrigger.trigger()",
   "Minecraft.isTextFilteringEnabled()",
   "ModelBlockRenderer.tesselateBlock()",
@@ -35,7 +34,6 @@
   "ServerPlayer.swingAndResetAttackStrength()",
   "ServerGamePacketListenerImpl.handlePickItemFromBlock()",
   "BlockTags.PREVENT_MOB_SPAWNING_INSIDE",
-  "InteractionResult.SwingSource.PREDICTED",
   "EntityType.isBlockDangerous()",
   "BlockAttachedEntity.recalculateBoundingBox()",
   "HangingEntity.setDirection()",
@@ -45,15 +43,14 @@
   "BlockState.entityInside()",
   "BlockState.getAnalogOutputSignal()",
   "BlockState.getBlockSupportShape()",
-  "BlockState.triggerEvent()",
-  "ChunkAccess.getAttachedOrCreate()"
+  "BlockState.triggerEvent()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "offgrid-fabric-1.0.7+26.3.jar",
   "published": "2026-11-21"
  },
@@ -88,5 +85,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 36
+ "lacks": 33
 }

@@ -22,15 +22,14 @@
   "ItemStack.consumeAndReturn()",
   "WrittenBookContent.resolveForItem()",
   "PlacementInfo.create()",
-  "BaseEntityBlock.getMenuProvider()",
   "BannerPatternLayers.CODEC"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "SkniroFurniture-1.6.4-26.3-Fabric.jar",
   "published": "2026-11-01"
  },
@@ -63,5 +62,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); data pack files (recipes, loot, tags) stay"
  },
- "lacks": 15
+ "lacks": 14
 }

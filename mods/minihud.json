@@ -32,11 +32,8 @@
   "DebugEntryCategory.SCREEN_TEXT",
   "DebugScreenEntries.allEntries()",
   "DebugScreenEntry.category()",
-  "LevelRenderer.sectionRenderDispatcher()",
-  "SectionRenderDispatcher.getCompileQueueSize()",
   "DebugRenderer.refreshRendererList()",
   "LevelExtractor.debugRenderer",
-  "LevelExtractor.sectionStatistics()",
   "BlockPos.offset()",
   "ServerPlayer.getWardenSpawnTracker()",
   "BlockTags.INVALID_SPAWN_INSIDE",
@@ -51,14 +48,16 @@
   "CustomModelData.getString()",
   "NaturalSpawner.MAGIC_NUMBER",
   "BeehiveBlockEntity.getHoneyLevel()",
-  "and 3 more"
+  "BlockEntityTypes.COMPARATOR",
+  "ConduitBlockEntity.isActive()",
+  "Vec3.atLowerCornerWithOffset()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "minihud-fabric-26.3-0.41.2.jar",
   "published": "2026-09-27"
  },
@@ -89,5 +88,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 43
+ "lacks": 40
 }

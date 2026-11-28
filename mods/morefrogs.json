@@ -11,14 +11,13 @@
  "needs": [
   "an access widener",
   "Mixin: 4 points inside the game's methods",
-  "net.minecraft.client.renderer.blockentity.AbstractEndPortalRenderer",
-  "net.minecraft.client.renderer.entity.FrogRenderer",
   "net.minecraft.client.renderer.entity.TadpoleRenderer",
   "net.minecraft.world.entity.ai.behavior.Croak",
   "net.minecraft.world.entity.ai.behavior.TryFindLand",
   "net.minecraft.world.entity.ai.behavior.TryFindLandNearLiquid",
   "net.minecraft.world.entity.ai.behavior.TryLaySpawnOnFluidNearLand",
   "net.minecraft.world.entity.animal.frog.FrogAi",
+  "AbstractEndPortalRenderer.END_SKY_LOCATION",
   "FluidTags.FROG_TRIES_TO_FIND_LAND_NEAR",
   "EntityType.Builder.passengerAttachments()",
   "Brain.provider()",
@@ -32,15 +31,14 @@
   "Frog.createAttributes()",
   "Tadpole.createAttributes()",
   "Activity.LAY_SPAWN",
-  "FluidState.getValue()",
   "WaterFluid.tick()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "morefrogs-fabric-26.3-1.26.10.1.jar",
   "published": "2026-10-29"
  },
@@ -75,5 +73,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; generates in the world"
  },
- "lacks": 23
+ "lacks": 21
 }

@@ -10,15 +10,14 @@
  "description": "A visual inventory and palette manager.\nSort blocks and items by chromatic color gradient, manage hotbar palettes, and customize your creative workflow.",
  "needs": [
   "net.minecraft.world.level.block.TestBlock",
-  "Bootstrap.bootStrap()",
   "LightBlock.setLightOnStack()"
  ],
  "roadmap": "Code next to data (0.3)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "item-organizer-1.3.1+26.3.jar",
   "published": "2026-10-20"
  },
@@ -51,5 +50,5 @@
   "class": "partial",
   "why": "runs threads of its own"
  },
- "lacks": 3
+ "lacks": 2
 }

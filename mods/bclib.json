@@ -9,17 +9,14 @@
  "author": "quiqueck",
  "description": "A Library Mod for the BetterX Team",
  "needs": [
-  "FurnaceMenu.<init>()",
-  "CookingFuel.<init>()",
-  "RecipeManager.getAllMatches()",
-  "LootPool.<init>()"
+  "RecipeManager.getAllMatches()"
  ],
- "roadmap": "Code next to data (0.3), Machines (0.4)",
+ "roadmap": "Code next to data (0.3)",
  "evidence": "",
  "library": true,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "bclib-26.302.2.jar",
   "published": "2026-11-19"
  },
@@ -36,5 +33,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 4
+ "lacks": 1
 }

@@ -18,7 +18,6 @@
   "net.minecraft.client.resources.WaypointStyleManager",
   "net.minecraft.client.waypoints.ClientWaypointManager",
   "net.minecraft.world.waypoints.PartialTickSupplier",
-  "InputConstants.releaseMouse()",
   "SharedConstants.DEBUG_SHOW_SERVER_DEBUG_VALUES",
   "Hud.getWaypointStyles()",
   "PlayerFaceExtractor.extractRenderState()",
@@ -32,7 +31,6 @@
   "BlockPos.distChessboard()",
   "ARGB.setBrightness()",
   "Avatar.getProfile()",
-  "MapDecorationTypes.PLAYER",
   "TrackedWaypoint.distanceSquared()",
   "TrackedWaypoint.id()",
   "TrackedWaypoint.pitchDirectionToCamera()",
@@ -42,8 +40,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "inventory-1.13.2-26.3.jar",
   "published": "2026-10-11"
  },
@@ -77,5 +75,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 26
+ "lacks": 24
 }

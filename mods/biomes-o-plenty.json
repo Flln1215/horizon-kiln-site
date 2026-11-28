@@ -11,20 +11,15 @@
  "needs": [
   "an access widener",
   "net.minecraft.client.renderer.ScreenEffectRenderer",
-  "net.minecraft.client.renderer.state.level.CameraEntityRenderState",
-  "CameraRenderState.entityRenderState",
-  "CameraRenderState.isFirstPerson",
-  "PlayerRenderState.avatarRenderState",
-  "PlayerRenderState.hasPlayer",
-  "FlowingFluid.createFluidStateDefinition()",
-  "FluidState.getValue()"
+  "CameraEntityRenderState.isSleeping",
+  "CameraRenderState.isFirstPerson"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
+ "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "BiomesOPlenty-fabric-26.3-26.3.0.0.18.jar",
   "published": "2026-11-25"
  },
@@ -51,5 +46,5 @@
   "class": "partial",
   "why": "runs threads of its own; generates in the world"
  },
- "lacks": 8
+ "lacks": 3
 }

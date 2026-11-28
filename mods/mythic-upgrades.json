@@ -14,15 +14,14 @@
   "net.minecraft.world.level.levelgen.GeodeCrackSettings",
   "net.minecraft.world.level.levelgen.GeodeLayerSettings",
   "net.minecraft.world.level.levelgen.feature.GeodeFeature",
-  "BlockTags.GEODE_INVALID_BLOCKS",
-  "UniformContainerBase.Builder.when()"
+  "BlockTags.GEODE_INVALID_BLOCKS"
  ],
  "roadmap": "Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "mythicupgrades-fabric-26.3-5.1.1.jar",
   "published": "2026-09-28"
  },
@@ -57,5 +56,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); generates in the world"
  },
- "lacks": 6
+ "lacks": 5
 }

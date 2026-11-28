@@ -10,13 +10,11 @@
  "description": "A structure configuration mod that eliminates the need for datapacks. Spread out structures, prevent overlap, enforce flat terrain, customize size and biomes.",
  "needs": [
   "Mixin: 4 points inside the game's methods",
-  "net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderEvents.BeforeGizmos",
   "net.minecraft.world.level.levelgen.VerticalAnchor.AboveBottom",
   "net.minecraft.world.level.levelgen.VerticalAnchor.Absolute",
   "net.minecraft.world.level.levelgen.VerticalAnchor.BelowTop",
   "net.minecraft.world.level.levelgen.heightproviders.TrapezoidHeight",
   "net.minecraft.world.level.levelgen.heightproviders.VeryBiasedToBottomHeight",
-  "LevelRenderEvents.BEFORE_GIZMOS",
   "BiomeTags.HAS_RUINED_PORTAL_SWAMP",
   "BiomeTags.HAS_SWAMP_HUT",
   "WorldDataConfiguration.DEFAULT",
@@ -31,12 +29,12 @@
   "StructureTemplatePool.DIRECT_CODEC",
   "JigsawStructure.CODEC"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
+ "roadmap": "Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "structurify-fabric-2.0.43+mc26.3.jar",
   "published": "2026-10-12"
  },
@@ -71,5 +69,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; runs threads of its own; has network channels; generates in the world"
  },
- "lacks": 20
+ "lacks": 18
 }

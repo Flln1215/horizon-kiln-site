@@ -14,7 +14,6 @@
   "org.lwjgl.sdl.SDL_DialogFileFilter",
   "org.lwjgl.sdl.SDL_DialogFileFilter.Buffer",
   "org.lwjgl.system.MemoryUtil",
-  "ModelLayers.PLAYER_SLIM",
   "ModelLayers.ZOMBIE",
   "SubmitNodeCollector.submitModelPart()",
   "BlockPos.offset()",
@@ -32,8 +31,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "simpleblood-fabric-1.3.1+26.3.jar",
   "published": "2026-11-07"
  },
@@ -65,5 +64,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); runs threads of its own"
  },
- "lacks": 18
+ "lacks": 17
 }

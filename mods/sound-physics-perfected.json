@@ -14,7 +14,6 @@
   "org.lwjgl.openal.AL11",
   "org.lwjgl.openal.ALC10",
   "org.lwjgl.openal.EXTEfx",
-  "Channel.stop()",
   "SoundInstance.getAudioStream()",
   "SoundInstance.getSoundEvent()"
  ],
@@ -22,8 +21,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "sound_physics_perfected-1.17.7+26.3-fabric.jar",
   "published": "2026-10-15"
  },
@@ -58,5 +57,5 @@
   "class": "partial",
   "why": "runs threads of its own"
  },
- "lacks": 7
+ "lacks": 6
 }

@@ -10,16 +10,14 @@
  "description": "Client-side mod that makes bubble particles pop and lets them rise realistically to the water surface.",
  "needs": [
   "Mixin: 3 points inside the game's methods",
-  "net.minecraft.client.particle.BubbleColumnUpParticle",
-  "net.minecraft.client.particle.HugeExplosionSeedParticle",
-  "net.minecraft.client.particle.WaterCurrentDownParticle"
+  "net.minecraft.client.particle.HugeExplosionSeedParticle"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "make_bubbles_pop-0.3.4-fabric-mc26.2.x.jar",
   "published": "2026-07-02"
  },
@@ -50,5 +48,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 3
+ "lacks": 1
 }

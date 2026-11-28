@@ -18,8 +18,6 @@
   "net.minecraft.network.PacketEncoder",
   "net.minecraft.network.protocol.ProtocolInfoBuilder",
   "net.minecraft.server.commands.data.EntityDataAccessor",
-  "Window.getX()",
-  "Window.getY()",
   "MinMaxBounds.Ints.fromReader()",
   "HotbarManager.save()",
   "Minecraft.getShaderManager()",
@@ -31,8 +29,6 @@
   "PlayerInfo.getChatSession()",
   "LocalPlayer.canDropItems()",
   "Hotbar.storeFrom()",
-  "GameRenderer.clearSpectatedEntityPostEffect()",
-  "LevelTargetBundle.MAIN_TARGETS",
   "PostChainConfig.Pass.referencedTargets()",
   "LevelRenderState.getData()",
   "LevelRenderState.setData()",
@@ -51,14 +47,18 @@
   "ServerboundClientCommandPacket.getAction()",
   "ChunkMap.visibleChunkMap",
   "ServerPlayer.requestedViewDistance()",
-  "and 27 more"
+  "BiomeTags.HAS_OCEAN_RUIN_COLD",
+  "BiomeTags.HAS_OCEAN_RUIN_WARM",
+  "BiomeTags.HAS_TRAIL_RUINS",
+  "BlockTags.CONSUMABLE_DOES_NOT_TELEPORT_TO",
+  "and 23 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "clientcommands-2.16.5.jar",
   "published": "2026-11-25"
  },
@@ -93,5 +93,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels"
  },
- "lacks": 68
+ "lacks": 63
 }

@@ -10,7 +10,7 @@
  "description": "RabbitFixMod is a mod that fixes several bugs with rabbit models.",
  "needs": [
   "Mixin: 2 points inside the game's methods",
-  "net.minecraft.client.renderer.entity.state.RabbitRenderState",
+  "RabbitRenderState.idleHeadTiltAnimationState",
   "PathNavigation.moveTo()",
   "Rabbit.idleHeadTiltAnimationState"
  ],
@@ -18,8 +18,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "rabbitfix-1.0.4.jar",
   "published": "2026-10-26"
  },

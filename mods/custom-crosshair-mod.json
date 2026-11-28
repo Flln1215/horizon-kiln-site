@@ -10,18 +10,14 @@
  "description": "A Minecraft mod that allows you to style your crosshair. Design your perfect crosshair with custom size, colour and shape, dynamic animations, adaptive colours and more!",
  "needs": [
   "Mixin: 1 point inside the game's methods",
-  "net.minecraft.client.renderer.DebugCrosshairRenderer",
-  "Hud.getDebugOverlay()",
-  "RenderPipelines.CROSSHAIR",
-  "WindowRenderState.guiScale",
   "AttackRange.isInRange()"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
+ "roadmap": "Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "custom-crosshair-mod-v1.6.9-fabric-mc26.3.jar",
   "published": "2026-09-21"
  },
@@ -53,5 +49,5 @@
   "class": "partial",
   "why": "runs threads of its own"
  },
- "lacks": 5
+ "lacks": 1
 }

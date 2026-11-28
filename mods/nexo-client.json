@@ -24,7 +24,6 @@
   "io.netty.incubator.codec.quic.QuicStreamChannel",
   "io.netty.incubator.codec.quic.QuicStreamChannelConfig",
   "io.netty.incubator.codec.quic.QuicStreamType",
-  "net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderEvents.BeforeGizmos",
   "net.fabricmc.fabric.api.event.client.player.ClientPlayerBlockBreakEvents",
   "net.fabricmc.fabric.api.event.client.player.ClientPlayerBlockBreakEvents.After",
   "net.minecraft.client.gui.components.debug.DebugEntryLookingAt",
@@ -39,8 +38,6 @@
   "UserApiService.OFFLINE_PROPERTIES",
   "MinecraftServicesDiscoveryService.createOffline()",
   "ChannelFutureListener.CLOSE",
-  "LevelRenderEvents.BEFORE_GIZMOS",
-  "Minecraft.getPlayerSocialManager()",
   "PresenceHandler.sendOfflinePresence()",
   "RemoteFriendListUpdateHandler.close()",
   "FontDescription.DEFAULT"
@@ -49,8 +46,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "nexomod-legit-0.7.1.jar",
   "published": "2026-10-23"
  },
@@ -82,5 +79,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes; runs threads of its own"
  },
- "lacks": 34
+ "lacks": 31
 }

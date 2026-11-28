@@ -10,16 +10,14 @@
  "description": "Adds cozy, usable furniture and acccessories for your Minecraft builds, including storage, seating, lighting and connected furniture.",
  "needs": [
   "Mixin: 1 point inside the game's methods",
-  "RenderPipelines.SOLID_BLOCK",
-  "Entity.getDismountLocationForPassenger()",
-  "FurnaceMenu.<init>()"
+  "Entity.getDismountLocationForPassenger()"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
+ "roadmap": "Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "a-little-furniture-mod-1.11.1.jar",
   "published": "2026-10-31"
  },
@@ -55,5 +53,5 @@
   "class": "restart",
   "why": "@modify-args into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 3
+ "lacks": 1
 }

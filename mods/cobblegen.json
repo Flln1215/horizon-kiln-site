@@ -17,15 +17,14 @@
   "Registries.TEST_ENVIRONMENT",
   "Registries.TEST_INSTANCE",
   "GameTestHelper.setBlock()",
-  "TestData.<init>()",
   "NbtUtils.snbtToStructure()"
  ],
  "roadmap": "Code next to data (0.3), Mixin (0.5)",
  "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "cobblegen-5.4.12+26.3b5D9XBL.jar",
   "published": "2026-11-26"
  },
@@ -59,5 +58,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); generates in the world"
  },
- "lacks": 9
+ "lacks": 8
 }

@@ -10,14 +10,14 @@
  "description": "Connects touching banners into seamless displays while keeping vanilla banner textures and models.",
  "needs": [
   "Mixin: 1 point inside the game's methods",
-  "net.minecraft.client.renderer.blockentity.state.BannerRenderState"
+  "BannerRenderState.phase"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "connected-banners-0.5.56-26.3-universal.jar",
   "published": "2026-10-20"
  },

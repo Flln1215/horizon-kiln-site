@@ -1,20 +1,20 @@
 {
  "id": "sptools",
- "name": "Supplemental Tools",
- "version": "3.1.1",
- "status": "not-checked",
- "statusLabel": "Not checked",
- "statusMeaning": "In the catalogue, not checked yet.",
+ "name": "SupplementalTools",
+ "version": "3.1.1+26.3-fabric",
+ "status": "works",
+ "statusLabel": "Works",
+ "statusMeaning": "Tried in the game with Kiln.",
  "url": "https://modrinth.com/mod/sptools",
  "author": "shiri47s",
  "description": "It is a supplementary mod and provides several complementary equipment.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-27 (90fcc9da) (114 classes, 243 members). Not run yet.",
+ "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "SupplementalTools-3.1.1+26.3-fabric.jar",
   "published": "2026-10-01"
  },
@@ -48,5 +48,14 @@
   "class": "partial",
   "why": "generates in the world"
  },
- "lacks": 0
+ "lacks": 0,
+ "works": "Its blocks (sptools:deepslate_red_diamond_ore, sptools:lead_ore, sptools:red_diamond_ore), given and placed in the world.",
+ "note": "From Modrinth, unchanged",
+ "checked": {
+  "kiln": "main",
+  "commit": "90fcc9da6fb6f9fd2fe3f20eb6648774aaa5b913",
+  "date": "2026-11-27",
+  "horizon": "Nightly 2026-11-04 · 3fb4c31",
+  "by": "kiln/proof.py on the Linux PC"
+ }
 }

@@ -10,16 +10,14 @@
  "description": "Pauses the music while the game is paused, restoring the previous behavior to Minecraft 1.21.6 and above.",
  "needs": [
   "an access widener",
-  "Mixin: 2 points inside the game's methods",
-  "Channel.pause()",
-  "Channel.unpause()"
+  "Mixin: 2 points inside the game's methods"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
+ "roadmap": "Mixin (0.5)",
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "pause_music_on_pause-3.0.0.jar",
   "published": "2026-09-16"
  },
@@ -39,5 +37,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes"
  },
- "lacks": 2
+ "lacks": 0
 }

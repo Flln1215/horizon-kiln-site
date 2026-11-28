@@ -10,22 +10,14 @@
  "description": "Allows resource packs to define custom skyboxes. Formerly FabricSkyboxes",
  "needs": [
   "Mixin: 3 points inside the game's methods",
-  "org.lwjgl.system.MemoryUtil",
-  "ByteBufferBuilder.build()",
-  "ByteBufferBuilder.reserve()",
-  "IndexType.least()",
-  "PrimitiveTopology.indexCount()",
-  "GlConst.toGl()",
-  "EndFlashState.getXAngle()",
-  "EndFlashState.getYAngle()",
-  "RenderPipelines.SUNRISE_SUNSET"
+  "org.lwjgl.system.MemoryUtil"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "nuit-fabric-1.0.0-beta.6+mc26.3.jar",
   "published": "2026-09-16"
  },
@@ -56,5 +48,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own"
  },
- "lacks": 9
+ "lacks": 1
 }

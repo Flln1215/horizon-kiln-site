@@ -16,12 +16,6 @@
   "org.lwjgl.system.MemoryStack",
   "org.lwjgl.system.MemoryUtil",
   "Std140Builder.onStack()",
-  "Std140Builder.putIVec2()",
-  "Std140Builder.putInt()",
-  "Std140Builder.putVec4()",
-  "Std140SizeCalculator.putIVec2()",
-  "Std140SizeCalculator.putInt()",
-  "Window.isIconified()",
   "Tooltip.<init>()",
   "ScreenRectangle.intersects()",
   "ClientLevel.overrideMapData()",
@@ -35,8 +29,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "maparthelper-0.14.1+mc26.3.jar",
   "published": "2026-09-15"
  },
@@ -70,5 +64,5 @@
   "class": "partial",
   "why": "runs threads of its own"
  },
- "lacks": 20
+ "lacks": 14
 }

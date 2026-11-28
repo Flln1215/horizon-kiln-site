@@ -10,9 +10,6 @@
  "description": "Another mod that adds words to Minecraft features to completely change their meaning",
  "needs": [
   "Mixin: 108 points inside the game's methods",
-  "net.minecraft.client.model.object.armorstand.ArmorStandArmorModel",
-  "net.minecraft.client.model.object.armorstand.ArmorStandModel",
-  "net.minecraft.client.renderer.entity.ShulkerRenderer",
   "net.minecraft.commands.arguments.selector.options.EntitySelectorOptions",
   "net.minecraft.server.commands.TimeCommand",
   "net.minecraft.server.commands.data.DataCommands",
@@ -21,9 +18,6 @@
   "net.minecraft.world.entity.monster.Ghast.GhastShootFireballGoal",
   "net.minecraft.world.entity.monster.illager.Evoker.EvokerSummonSpellGoal",
   "ModelLayers.ARMOR_STAND",
-  "ModelLayers.ARMOR_STAND_ARMOR",
-  "ModelLayers.ARMOR_STAND_SMALL_ARMOR",
-  "ArmorModelSet.bake()",
   "ArmorStandRenderer.DEFAULT_SKIN_LOCATION",
   "ArmorStandRenderState.showArms",
   "ArmorStandRenderState.showBasePlate",
@@ -41,8 +35,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "AddOneWord2-1.0.2-release.jar",
   "published": "2026-11-08"
  },
@@ -75,5 +69,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-method and @wrap-operation into the game's classes; @modify-arg Kiln doesn't guard; registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
  },
- "lacks": 26
+ "lacks": 20
 }

@@ -10,11 +10,11 @@
  "description": "Madoku Craft: Levels allows you to upgrade certain stats by allocating points into an attribute.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-27 (90fcc9da) (36 classes, 57 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-11-28 (fa6bd802) (36 classes, 57 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "madoku-craft-levels-26.3-1.1.2-V1.jar",
   "published": "2026-11-27"
  },

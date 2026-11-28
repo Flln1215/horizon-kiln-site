@@ -10,24 +10,19 @@
  "description": "Design elaborate buildings within a minute. A maintained port of simibubi's The Mighty Architect for Fabric, NeoForge and Forge — Minecraft 1.19.4 to 26.3.",
  "needs": [
   "net.minecraft.world.level.blockscan.BlockStateConsumer",
-  "GraphicsResourceAllocator.UNPOOLED",
-  "BufferBuilder.putBlockBakedQuad()",
   "Minecraft.getShaderManager()",
   "LocalPlayer.removeEffectNoUpdate()",
-  "LevelTargetBundle.MAIN_TARGETS",
-  "ModelBlockRenderer.forceOpaque()",
   "ModelBlockRenderer.tesselateBlock()",
   "BlockPos.betweenClosedStream()",
   "Continuation.abortIf()",
-  "Level.explode()",
-  "Level.recipeAccess()"
+  "Level.explode()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "mightyarchitect-3.2.2+mc26.3-fabric.jar",
   "published": "2026-11-12"
  },
@@ -60,5 +55,5 @@
   "class": "partial",
   "why": "has network channels"
  },
- "lacks": 12
+ "lacks": 7
 }

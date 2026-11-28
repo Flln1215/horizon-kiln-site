@@ -9,18 +9,11 @@
  "author": "Mahidx7",
  "description": "The modern utility mod for Fabric with a customizable HUD, Click GUI, rendering, and QoL additions for Minecraft.",
  "needs": [
-  "net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderEvents.BeforeGizmos",
   "net.minecraft.client.renderer.LightmapRenderStateExtractor",
   "net.minecraft.client.renderer.ScreenEffectRenderer",
-  "Std140Builder.intoBuffer()",
-  "FrameGraphBuilder.execute()",
-  "FrameGraphBuilder.importExternal()",
-  "LevelRenderEvents.BEFORE_GIZMOS",
   "Minecraft.getShaderManager()",
   "ClientLevel.setTimeFromServer()",
   "LevelTargetBundle.MAIN_TARGET_ID",
-  "PostChain.addToFrame()",
-  "PostChain.TargetBundle.of()",
   "LevelChunkSection.copy()",
   "MapColor.Brightness.id"
  ],
@@ -28,8 +21,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "fork-client-1.3.1+26.3.jar",
   "published": "2026-09-20"
  },
@@ -62,5 +55,5 @@
   "class": "partial",
   "why": "runs threads of its own; has network channels"
  },
- "lacks": 14
+ "lacks": 7
 }

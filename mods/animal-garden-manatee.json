@@ -10,7 +10,6 @@
  "description": "This mod adds the gentle giant the manatee(sea cow) into the game.",
  "needs": [
   "net.minecraft.client.model.BabyModelTransform",
-  "LayerDefinition.apply()",
   "AgeableMobRenderer.<init>()",
   "ArmedEntityRenderState.extractArmedEntityRenderState()",
   "Mth.rotateIfNecessary()",
@@ -22,8 +21,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "animalgarden-manatee-1.0.2-fabric-26.3-0.161.0.jar",
   "published": "2026-09-23"
  },
@@ -54,5 +53,5 @@
   "class": "partial",
   "why": "generates in the world"
  },
- "lacks": 8
+ "lacks": 7
 }

@@ -2,19 +2,19 @@
  "id": "ingotcraft",
  "name": "IngotCraft",
  "version": "26.3-2.4.11-fabric",
- "status": "not-checked",
- "statusLabel": "Not checked",
- "statusMeaning": "In the catalogue, not checked yet.",
+ "status": "works",
+ "statusLabel": "Works",
+ "statusMeaning": "Tried in the game with Kiln.",
  "url": "https://modrinth.com/mod/ingotcraft",
  "author": "jahirtrap",
  "description": "Easy crafting for base metals",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-27 (90fcc9da) (47 classes, 101 members). Not run yet.",
+ "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "ingotcraft-26.3-2.4.11-fabric.jar",
   "published": "2026-09-18"
  },
@@ -46,5 +46,14 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); data pack files (recipes, loot, tags) stay"
  },
- "lacks": 0
+ "lacks": 0,
+ "works": "Its blocks (ingotcraft:bronze_block, ingotcraft:raw_steel_block, ingotcraft:tin_block), given and placed in the world.",
+ "note": "From Modrinth, unchanged",
+ "checked": {
+  "kiln": "main",
+  "commit": "90fcc9da6fb6f9fd2fe3f20eb6648774aaa5b913",
+  "date": "2026-11-27",
+  "horizon": "Nightly 2026-11-04 · 3fb4c31",
+  "by": "kiln/proof.py on the Linux PC"
+ }
 }

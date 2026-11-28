@@ -16,26 +16,22 @@
   "net.minecraft.client.renderer.special.DecoratedPotSpecialRenderer",
   "net.minecraft.client.renderer.special.PlayerHeadSpecialRenderer",
   "net.minecraft.client.renderer.special.ShulkerBoxSpecialRenderer",
-  "net.minecraft.client.renderer.special.SkullSpecialRenderer",
   "net.minecraft.client.renderer.special.SkullSpecialRenderer.Unbaked",
   "org.lwjgl.sdl.SDLScancode",
   "SkullModelBase.State.animationPos",
-  "RenderPipelines.GLINT_SNIPPET",
   "BannerRenderer.indicatia$setFoil()",
   "DecoratedPotRenderer.indicatia$setFoil()",
   "ShulkerBoxRenderer.indicatia$setFoil()",
   "LivingEntityRenderState.indicatia$hasFoil()",
   "LivingEntityRenderState.indicatia$setFoil()",
-  "ItemFeatureRenderer.ENCHANTED_GLINT_ITEM",
-  "RenderTypes.patternedShieldGlint()",
   "TextureTransform.ENTITY_GLINT_TEXTURING"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "indicatia-mc26.3-v26.3.0-fabric.jar",
   "published": "2026-09-28"
  },
@@ -68,5 +64,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes"
  },
- "lacks": 19
+ "lacks": 15
 }

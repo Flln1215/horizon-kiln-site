@@ -9,20 +9,18 @@
  "author": "VgLevelUp",
  "description": "The Spelunker Update turns Minecraft's underground into a complete progression path. Explore new cave biomes, gather rare materials, craft powerful alloys, and build specialized equipment designed for life below the surface.",
  "needs": [
-  "net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderEvents.BeforeGizmos",
-  "LevelRenderEvents.BEFORE_GIZMOS",
   "DamageSources.arrow()",
   "DataSlot.forContainer()",
   "Item.hurtEnemy()",
   "SmithingRecipe.recipeBookCategory()",
   "MultiNoiseBiomeSourceParameterList.CODEC"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4)",
+ "roadmap": "Code next to data (0.3), Machines (0.4)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "spelunkery-fabric-26.3-1.0.3.jar",
   "published": "2026-11-12"
  },
@@ -57,5 +55,5 @@
   "class": "partial",
   "why": "generates in the world"
  },
- "lacks": 7
+ "lacks": 5
 }

@@ -11,9 +11,7 @@
  "needs": [
   "Mixin: 9 points inside the game's methods",
   "net.minecraft.world.level.levelgen.PhantomSpawner",
-  "ModelLayers.PLAYER_ARMOR",
   "SubmitNodeCollector.submitModelPart()",
-  "ArmorModelSet.bake()",
   "HumanoidMobRenderer.<init>()",
   "AvatarRenderState.getData()",
   "AvatarRenderState.setData()",
@@ -32,8 +30,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "lost-relics-fabric-26.3-r2.jar",
   "published": "2026-10-19"
  },
@@ -70,5 +68,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 17
+ "lacks": 15
 }

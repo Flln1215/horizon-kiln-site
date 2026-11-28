@@ -1,0 +1,25 @@
+{
+ "id": "ctov",
+ "name": "ChoiceTheorem's Overhauled Village",
+ "version": "4.2.2a",
+ "status": "works",
+ "statusLabel": "Works",
+ "statusMeaning": "Tried in the game with Kiln.",
+ "needs": [],
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "works": "Its overhauled villages generate (a large plains village placed and read by its own blocks).",
+ "note": "From Modrinth, unchanged; a new world needed (structures generate with new chunks)",
+ "url": "https://modrinth.com/mod/ctov",
+ "checked": {
+  "kiln": "main",
+  "commit": "cff9063ed65e0434cd2388c0cad0c40641e72de8",
+  "date": "2026-11-28",
+  "horizon": "Nightly 2026-11-04 · 3fb4c31",
+  "by": "kiln/proof.py on the Linux PC"
+ }
+}

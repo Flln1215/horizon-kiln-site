@@ -10,7 +10,6 @@
  "description": "Inspired by Portal 2, this mod brings the Ping tool into Minecraft",
  "needs": [
   "an access widener",
-  "Frustum.prepare()",
   "LevelRenderState.getData()",
   "LevelRenderState.setData()"
  ],
@@ -18,8 +17,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "Ping-fabric-26.3-1.17.0.jar",
   "published": "2026-10-30"
  },
@@ -53,5 +52,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels"
  },
- "lacks": 3
+ "lacks": 2
 }

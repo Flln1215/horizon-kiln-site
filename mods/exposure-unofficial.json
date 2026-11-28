@@ -14,7 +14,6 @@
   "com.mojang.blaze3d.pipeline.MainTarget",
   "net.minecraft.client.gui.font.TextFieldHelper.CursorStep",
   "net.minecraft.world.inventory.ItemCombinerMenuSlotDefinition.Builder",
-  "GraphicsResourceAllocator.UNPOOLED",
   "Minecraft.getShaderManager()",
   "StringSplitter.plainIndexAtWidth()",
   "TutorialToast.Icons.extractRenderState()",
@@ -39,9 +38,6 @@
   "GameRenderer.setRenderBlockOutline()",
   "AvatarRenderState.leftHandItemStack",
   "AvatarRenderState.rightHandItemStack",
-  "FirstPersonHandsAndItemsRenderState.mainHandItem",
-  "FirstPersonHandsAndItemsRenderState.offHandItem",
-  "PlayerRenderState.avatarRenderState",
   "UUIDUtil.LENIENT_CODEC",
   "ServerboundRenameItemPacket.getName()",
   "ServerLevel.updateSkyBrightness()",
@@ -51,14 +47,18 @@
   "EntityType.updateCustomEntityTag()",
   "EntityType.Builder.alwaysUpdateVelocity()",
   "SlotAccess.of()",
+  "HangingEntity.addAdditionalSaveData()",
+  "HangingEntity.defineSynchedData()",
+  "HangingEntity.getViewScale()",
+  "HangingEntity.recalculateBoundingBox()",
   "and 23 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "exposure-unofficial-fabric-26.3-0.1.3.jar",
   "published": "2026-11-25"
  },
@@ -94,5 +94,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 68
+ "lacks": 64
 }

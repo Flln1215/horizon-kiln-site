@@ -16,21 +16,16 @@
   "ModelLayers.ENDERMAN",
   "ModelLayers.GHAST",
   "ModelLayers.HUSK",
-  "ModelLayers.HUSK_ARMOR",
   "ModelLayers.HUSK_BABY",
-  "ModelLayers.HUSK_BABY_ARMOR",
   "ModelLayers.SKELETON",
   "ModelLayers.SPIDER",
   "ModelLayers.ZOMBIE",
-  "ModelLayers.ZOMBIE_ARMOR",
   "ModelLayers.ZOMBIE_BABY",
-  "ModelLayers.ZOMBIE_BABY_ARMOR",
   "EndermanModel.setupAnim()",
   "SkeletonModel.setupAnim()",
   "AbstractZombieRenderer.<init>()",
   "AbstractZombieRenderer.extractRenderState()",
   "AbstractZombieRenderer.scale()",
-  "ArmorModelSet.bake()",
   "ArmedEntityRenderState.extractArmedEntityRenderState()",
   "EndermanRenderState.getMainHandItemState()",
   "SkeletonRenderState.isAggressive",
@@ -49,8 +44,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "InstrumentalMobs-fabric-26.3-14.0.1.jar",
   "published": "2026-09-30"
  },
@@ -86,5 +81,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); generates in the world"
  },
- "lacks": 34
+ "lacks": 29
 }

@@ -9,11 +9,9 @@
  "author": "enchanted-games",
  "description": "Adds particles to more interactions in the game, such as placing blocks or stripping logs. Fully configurable and client side!",
  "needs": [
-  "net.minecraft.client.renderer.state.level.ParticlesRenderState",
   "net.minecraft.world.item.BrushItem.DustParticlesDelta",
   "StatePropertiesPredicate.matches()",
-  "RenderPipelines.OPAQUE_PARTICLE",
-  "RenderPipelines.TRANSLUCENT_PARTICLE",
+  "ParticlesRenderState.add()",
   "Vec3i.toMutable()",
   "Entity.collideBoundingBox()",
   "BaseRailBlock.isRail()",
@@ -25,8 +23,8 @@
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "eg_particle_interactions-0.10.5+26.3-fabric.jar",
   "published": "2026-10-10"
  },
@@ -43,5 +41,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert)"
  },
- "lacks": 11
+ "lacks": 9
 }

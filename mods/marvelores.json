@@ -15,7 +15,6 @@
   "OrePlacements.commonOrePlacement()",
   "AbstractArrow.setNoPhysics()",
   "AbstractArrow.shakeTime",
-  "FurnaceMenu.<init>()",
   "FurnaceMenu.canSmelt()",
   "Item.hurtEnemy()",
   "AbstractCookingRecipe.cookingMapCodec()",
@@ -27,8 +26,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "marvelores-1.0.3-26.3.jar",
   "published": "2026-11-27"
  },
@@ -62,5 +61,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); generates in the world"
  },
- "lacks": 13
+ "lacks": 12
 }

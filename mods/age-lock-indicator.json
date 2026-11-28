@@ -10,11 +10,11 @@
  "description": "See which baby mobs are age-locked with customizable icons, outlines, and particles. Fully client-side, lightweight, and configurable.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-27 (90fcc9da) (51 classes, 98 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-11-28 (fa6bd802) (51 classes, 98 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "age-lock-indicator-2.0.0-mc26.3.jar",
   "published": "2026-10-10"
  },

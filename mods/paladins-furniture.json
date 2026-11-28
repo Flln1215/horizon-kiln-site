@@ -15,29 +15,21 @@
   "net.minecraft.client.particle.BreakingItemParticle",
   "net.minecraft.client.particle.BreakingItemParticle.Provider",
   "net.minecraft.client.particle.DripParticle.WaterFallProvider",
-  "net.minecraft.client.renderer.item.ConditionalItemModel",
   "net.minecraft.client.resources.metadata.language.LanguageMetadataSection",
   "net.minecraft.util.ExtraCodecs.StrictUnboundedMapCodec",
-  "InputConstants.Key.getNumericKeyValue()",
   "CriteriaTriggers.register()",
   "InventoryChangeTrigger.TriggerInstance.Slots.ANY",
   "BlockStateModelPart.emitQuads()",
   "ItemStackRenderState.LayerRenderState.emitter()",
   "SpecialModelRenderers.CODEC",
   "SpriteContents.<init>()",
-  "TextureAtlasSprite.uploadFirstFrame()",
-  "TextureContents.createMissing()",
   "ClientLanguage.loadFrom()",
   "ModelManager.getModel()",
   "CauldronInteraction.Dispatcher.get()",
   "EmptyTagLookupWrapper.wrap()",
-  "PackResources.getMetadataSection()",
-  "PackResources.getRootResource()",
-  "PackResources.location()",
   "TagEntry.verifyIfPresent()",
   "ARGB.setVector4fFromARGB32()",
   "ExtraCodecs.strictUnboundedMap()",
-  "InclusiveRange.<init>()",
   "BedRule.Rule.test()",
   "DamageSources.explosion()",
   "Entity.hasExactlyOnePlayerPassenger()",
@@ -51,14 +43,15 @@
   "ItemStack.consumeAndReturn()",
   "AbstractCookingRecipe.cookingStreamCodec()",
   "AbstractCookingRecipe.CookingBookInfo.MAP_CODEC",
-  "and 4 more"
+  "RecipePropertySet.SMOKER_INPUT",
+  "BannerPatternLayers.removeLast()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "paladin-furniture-mod-1.5.1-fabric-mc26.3.jar",
   "published": "2026-11-07"
  },
@@ -94,5 +87,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 44
+ "lacks": 34
 }

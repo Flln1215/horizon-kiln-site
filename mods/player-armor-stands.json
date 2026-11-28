@@ -11,12 +11,8 @@
  "needs": [
   "Mixin: 3 points inside the game's methods",
   "net.fabricmc.fabric.api.resource.v1.reloader.SimpleReloadListener",
-  "net.minecraft.client.model.object.armorstand.ArmorStandArmorModel",
   "HumanoidModel.BABY_TRANSFORMER",
-  "ModelLayers.ARMOR_STAND_ARMOR",
-  "ModelLayers.ARMOR_STAND_SMALL_ARMOR",
-  "LayerDefinition.apply()",
-  "ArmorModelSet.bake()",
+  "ArmorStandArmorModel.setupAnim()",
   "ArmorStandRenderer.extractRenderState()",
   "ArmorStandRenderer.submit()",
   "LivingEntityRenderer.isEntityUpsideDown()",
@@ -28,8 +24,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "pas-0.10.1-FBR-26.3.jar",
   "published": "2026-09-27"
  },
@@ -61,5 +57,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 13
+ "lacks": 9
 }

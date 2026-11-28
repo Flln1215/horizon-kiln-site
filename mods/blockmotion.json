@@ -18,21 +18,16 @@
   "net.minecraft.client.renderer.CubeMap",
   "net.minecraft.client.renderer.Panorama",
   "net.minecraft.client.renderer.chunk.SectionRenderDispatcher.RenderSection.CompileTask",
-  "net.minecraft.client.renderer.feature.MovingBlockFeatureRenderer",
   "net.minecraft.world.entity.monster.piglin.PiglinArmPose",
   "net.minecraft.world.level.block.TestBlock",
   "net.minecraft.world.level.block.TestInstanceBlock",
   "org.lwjgl.system.MemoryUtil",
-  "QuadInstance.getColor()",
-  "QuadInstance.setColor()",
   "MutableQuadView.normal()",
   "FabricRenderState.getDataOrDefault()",
-  "OptionInstance.IntRange.<init>()",
   "Options.chatLineSpacing()",
   "OptionsList.addBig()",
   "LocalPlayer.cannotAttackWithItem()",
   "LocalPlayer.isWithinEntityInteractionRange()",
-  "RenderPipelines.GUI_INVERT",
   "LevelExtractor.setBlocksDirty()",
   "RenderTypes.entityCutout()",
   "ItemTags.NOTE_BLOCK_TOP_INSTRUMENTS",
@@ -50,14 +45,18 @@
   "SignApplicator.canApplyToSign()",
   "AttackRange.isInRange()",
   "BellBlock.ATTACHMENT",
-  "and 5 more"
+  "Block.isEnabled()",
+  "CaveVines.BERRIES",
+  "ChiseledBookShelfBlock.FACING",
+  "WeightedPressurePlateBlock.POWER",
+  "RedstoneSide.isConnected()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "BlockMotion-0.5.0.jar",
   "published": "2026-09-30"
  },
@@ -90,5 +89,5 @@
   "class": "restart",
   "why": "@modify-args and @redirect into the game's classes"
  },
- "lacks": 45
+ "lacks": 40
 }

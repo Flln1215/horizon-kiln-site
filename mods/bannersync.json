@@ -11,15 +11,14 @@
  "needs": [
   "Sheets.SHIELD_BASE",
   "Sheets.SHIELD_BASE_NO_PATTERN",
-  "RenderTypes.entitySolidGlint()",
-  "RenderTypes.patternedShieldGlint()"
+  "RenderTypes.entitySolidGlint()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2)",
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "bannersync-1.0.2.jar",
   "published": "2026-11-24"
  },
@@ -41,5 +40,5 @@
   "class": "restart",
   "why": "@overwrite into the game's classes"
  },
- "lacks": 4
+ "lacks": 3
 }

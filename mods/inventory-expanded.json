@@ -12,23 +12,16 @@
   "Mixin: 26 points inside the game's methods",
   "net.minecraft.client.gui.screens.recipebook.CraftingRecipeBookComponent",
   "net.minecraft.client.model.object.bell.BellModel",
-  "net.minecraft.client.model.object.cart.MinecartModel",
   "net.minecraft.client.renderer.ScreenEffectRenderer",
   "org.lwjgl.system.MemoryStack",
   "Std140Builder.onStack()",
-  "Std140Builder.putVec3()",
   "Lighting.UBO_SIZE",
   "Window.setWindowed()",
   "VertexConsumer.putBakedQuadWithGlint()",
   "MatrixUtil.mulComponentWise()",
   "AbstractContainerScreen.quickCraftSlots",
-  "ModelLayers.MINECART",
   "AbstractBoatModel.setupAnim()",
-  "Projection.getMatrix()",
-  "Projection.setupPerspective()",
-  "RenderBuffers.endFrame()",
   "SubmitNodeStorage.submitModel()",
-  "Frustum.prepare()",
   "AvatarRenderer.renderLeftHand()",
   "AvatarRenderer.renderRightHand()",
   "ArmedEntityRenderState.leftHandItemStack",
@@ -37,7 +30,6 @@
   "AvatarRenderState.stingerCount",
   "ItemStackRenderState.visitExtents()",
   "RenderTypes.entitySolidGlint()",
-  "CameraRenderState.depthFar",
   "AttributeInstance.<init>()",
   "Inventory.findSlotMatchingCraftingIngredient()",
   "Player.canUseSlot()"
@@ -46,8 +38,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "inventory-expanded-fabric-26.3-0.2.5.jar",
   "published": "2026-11-24"
  },
@@ -81,5 +73,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels"
  },
- "lacks": 31
+ "lacks": 23
 }

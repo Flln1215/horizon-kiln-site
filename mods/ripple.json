@@ -12,7 +12,6 @@
   "net.minecraft.client.particle.AshParticle",
   "net.minecraft.client.particle.AttackSweepParticle",
   "net.minecraft.client.particle.BreakingItemParticle",
-  "net.minecraft.client.particle.BubbleColumnUpParticle",
   "net.minecraft.client.particle.CritParticle",
   "net.minecraft.client.particle.DragonBreathParticle",
   "net.minecraft.client.particle.DustParticle",
@@ -20,9 +19,7 @@
   "net.minecraft.client.particle.ElderGuardianParticle",
   "net.minecraft.client.particle.EndRodParticle",
   "net.minecraft.client.particle.FallingDustParticle",
-  "net.minecraft.client.particle.FallingLeavesParticle",
   "net.minecraft.client.particle.FireflyParticle",
-  "net.minecraft.client.particle.FlameParticle",
   "net.minecraft.client.particle.GeyserBaseParticle",
   "net.minecraft.client.particle.GeyserEruptionParticle",
   "net.minecraft.client.particle.GeyserPlumeParticle",
@@ -41,12 +38,10 @@
   "net.minecraft.client.particle.SpitParticle",
   "net.minecraft.client.particle.SquidInkParticle",
   "net.minecraft.client.particle.SulfurBubbleParticle",
-  "net.minecraft.client.particle.SuspendedTownParticle",
   "net.minecraft.client.particle.TotemParticle",
   "net.minecraft.client.particle.TrailParticle",
   "net.minecraft.client.particle.VibrationSignalParticle",
   "net.minecraft.client.particle.WakeParticle",
-  "net.minecraft.client.particle.WaterCurrentDownParticle",
   "net.minecraft.client.particle.WhiteAshParticle",
   "net.minecraft.client.particle.WhiteSmokeParticle"
  ],
@@ -54,8 +49,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "Ripple-1.2.5-26.3.jar",
   "published": "2026-10-03"
  },
@@ -88,5 +83,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 40
+ "lacks": 35
 }

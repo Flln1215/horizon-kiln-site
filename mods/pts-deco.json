@@ -33,7 +33,6 @@
   "ExtraCodecs.optionalEmptyMap()",
   "Entity.addPassenger()",
   "Entity.getDismountLocationForPassenger()",
-  "FurnaceMenu.<init>()",
   "RecipeHolder.STREAM_CODEC",
   "CopyNameFunction.copyName()",
   "InvertedLootItemCondition.invert()"
@@ -42,8 +41,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "PTS-Deco-2026.17.0-Fabric26.3.jar",
   "published": "2026-11-20"
  },
@@ -77,5 +76,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; generates in the world"
  },
- "lacks": 26
+ "lacks": 25
 }

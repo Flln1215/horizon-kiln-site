@@ -9,16 +9,16 @@
  "author": "VoxelForgeStudios",
  "description": "Discover the weird, wonderful, and critically endangered parrots of the world! Parrots O’ Plenty introduces real-life species, and a whole new reason to explore the skies.",
  "needs": [
-  "net.minecraft.client.renderer.entity.ParrotRenderer",
   "ModelLayers.PARROT",
+  "ParrotRenderer.extractRenderState()",
   "Parrot.createAttributes()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "parrotsoplenty-1.0.2-for-fabric-26.3.jar",
   "published": "2026-11-12"
  },

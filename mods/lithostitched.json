@@ -2,28 +2,19 @@
  "id": "lithostitched",
  "name": "Lithostitched",
  "version": "2.0.6-fabric-26.3",
- "status": "planned",
- "statusLabel": "Planned",
- "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "status": "works",
+ "statusLabel": "Works",
+ "statusMeaning": "Tried in the game with Kiln.",
  "url": "https://modrinth.com/mod/lithostitched",
  "author": "Apollo",
  "description": "Library mod with new configurability and compatibility enhancements for worldgen",
- "needs": [
-  "an access widener",
-  "Mixin: 39 points inside the game's methods",
-  "net.minecraft.gametest.framework.GameTestServer",
-  "net.minecraft.world.level.levelgen.structure.structures.NetherFossilStructure",
-  "net.minecraft.world.level.levelgen.structure.structures.RuinedPortalStructure",
-  "net.minecraft.world.level.levelgen.structure.structures.ShipwreckStructure",
-  "net.minecraft.world.level.levelgen.structure.structures.WoodlandMansionStructure",
-  "InclusiveRange.<init>()"
- ],
- "roadmap": "Code next to data (0.3), Mixin (0.5)",
- "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers.",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "",
  "library": true,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "lithostitched-2.0.6-fabric-26.3.jar",
   "published": "2026-10-13"
  },
@@ -54,5 +45,14 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
  },
- "lacks": 6
+ "lacks": 5,
+ "works": "Its worldgen modifiers apply: a mod's houses added to vanilla villages generate.",
+ "note": "From Modrinth, unchanged",
+ "checked": {
+  "kiln": "main",
+  "commit": "fb158091d47a88a114ed01e4285931670cc71187",
+  "date": "2026-11-28",
+  "horizon": "Nightly 2026-11-04 · 3fb4c31",
+  "by": "kiln/proof.py on the Linux PC"
+ }
 }

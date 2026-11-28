@@ -17,26 +17,21 @@
   "net.minecraft.server.packs.repository.PackDetector",
   "org.lwjgl.system.MemoryStack",
   "Std140Builder.onStack()",
-  "Std140Builder.putVec3()",
   "Lighting.UBO_SIZE",
   "ServerSelectionList.setSelected()",
   "ServerSelectionList.OnlineServerEntry.join()",
   "PackSelectionModel.Entry.canSelect()",
   "PackSelectionModel.Entry.canUnselect()",
-  "ModelLayers.PLAYER_SLIM",
   "PlayerModel.setupAnim()",
   "LevelRenderer.hasRenderedAllSections()",
-  "Projection.getMatrix()",
-  "Projection.setupPerspective()",
-  "LevelExtractor.countRenderedSections()",
   "Pack.openMetadata()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "packsmc-2.0.026.3.jar",
   "published": "2026-10-31"
  },
@@ -69,5 +64,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 20
+ "lacks": 15
 }

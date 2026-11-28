@@ -13,7 +13,6 @@
   "net.fabricmc.fabric.api.transfer.v1.fluid.FluidStorage.CombinedItemApiProvider",
   "net.fabricmc.fabric.api.transfer.v1.storage.base.ExtractionOnlyStorage",
   "net.fabricmc.fabric.api.transfer.v1.storage.base.InsertionOnlyStorage",
-  "net.minecraft.client.particle.FlyTowardsPositionParticle.EnchantProvider",
   "net.minecraft.client.renderer.blockentity.SpawnerRenderer",
   "net.minecraft.world.entity.ai.behavior.warden.SonicBoom",
   "net.minecraft.world.entity.monster.Enderman.EndermanLeaveBlockGoal",
@@ -23,7 +22,6 @@
   "Screenshot.grab()",
   "ModelLayers.CAMEL",
   "ModelLayers.DROWNED_OUTER_LAYER",
-  "ModelLayers.PLAYER_SLIM",
   "ModelLayers.PUFFERFISH_BIG",
   "ModelLayers.SHEEP_WOOL",
   "ModelLayers.SKELETON",
@@ -32,11 +30,9 @@
   "ModelLayers.TROPICAL_FISH_SMALL",
   "ModelLayers.TROPICAL_FISH_SMALL_PATTERN",
   "ModelPart.Vertex.remap()",
-  "RenderPipelines.LINES",
   "SkullBlockRenderer.TRANSFORMATIONS",
   "MushroomCowRenderState.mushroomModel",
   "SheepRenderState.getWoolColor()",
-  "RenderTypes.LINES",
   "Registries.LOOT_FUNCTION_TYPE",
   "ServerLevel.containsAnyLiquid()",
   "DamageSources.anvil()",
@@ -50,14 +46,17 @@
   "ItemStack.listMatches()",
   "BrewingRecipe.MAP_CODEC",
   "BrewingRecipe.matches()",
-  "and 5 more"
+  "BrewingRecipe.matches()",
+  "EnchantmentHelper.updateEnchantments()",
+  "JigsawStructure.CODEC",
+  "LootTable.getRandomItems()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "mobfarmingsupplies-26.3.0.8-fabric.jar",
   "published": "2026-11-20"
  },
@@ -92,5 +91,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; generates in the world"
  },
- "lacks": 45
+ "lacks": 40
 }

@@ -10,9 +10,6 @@
  "description": "Enables villagers to equip armor and weapons to defend themselves against attackers.",
  "needs": [
   "Mixin: 3 points inside the game's methods",
-  "net.minecraft.client.model.npc.VillagerModel",
-  "ModelLayers.PLAYER_ARMOR",
-  "ArmorModelSet.bake()",
   "HoldingEntityRenderState.heldItem",
   "HumanoidRenderState.leftHandItemStack",
   "HumanoidRenderState.rightHandItemStack",
@@ -24,8 +21,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "villager_self_defense-1.4.0.jar",
   "published": "2026-10-30"
  },
@@ -58,5 +55,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes; has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 9
+ "lacks": 6
 }

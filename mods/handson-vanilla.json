@@ -42,21 +42,21 @@
   "RecipePropertySet.SMITHING_TEMPLATE",
   "RecipePropertySet.SMOKER_INPUT",
   "SelectableRecipe.SingleInputSet.acceptsInput()",
-  "Level.recipeAccess()",
   "BannerPatternLayers.Builder.add()",
   "EnchantingTableBlockEntity.flip",
   "EnchantingTableBlockEntity.flipA",
   "EnchantingTableBlockEntity.flipT",
   "EnchantingTableBlockEntity.oFlip",
   "EnchantingTableBlockEntity.oOpen",
-  "and 4 more"
+  "EnchantingTableBlockEntity.oRot",
+  "and 3 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "handson_vanilla-fabric-26.3-1.2.6.jar",
   "published": "2026-11-26"
  },
@@ -91,5 +91,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 44
+ "lacks": 43
 }

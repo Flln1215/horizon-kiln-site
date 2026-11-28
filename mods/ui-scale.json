@@ -10,7 +10,6 @@
  "description": "Improved UI scaling for Minecraft!",
  "needs": [
   "Mixin: 6 points inside the game's methods",
-  "net.minecraft.client.renderer.DebugCrosshairRenderer",
   "Window.getPixelDensity()",
   "MouseHandler.resyncMousePosition()",
   "OptionsList.addSmall()",
@@ -20,8 +19,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "advanced-ui-scale-26.3.jar",
   "published": "2026-09-15"
  },
@@ -54,5 +53,5 @@
   "class": "restart",
   "why": "@modify-args and @redirect into the game's classes"
  },
- "lacks": 5
+ "lacks": 4
 }

@@ -19,7 +19,6 @@
   "OrderedSubmitNodeCollector.submitBreakingBlockModel()",
   "OrderedSubmitNodeCollector.submitCustom()",
   "OrderedSubmitNodeCollector.submitItem()",
-  "CameraRenderState.depthFar",
   "NbtAccounter.accountBytes()",
   "NbtAccounter.accountBytes()",
   "NbtAccounter.popDepth()",
@@ -39,7 +38,6 @@
   "LevelChunkSection.getSerializedSize()",
   "LevelChunkSection.read()",
   "LevelChunkSection.write()",
-  "PalettedContainer.data",
   "Strategy.globalMap()",
   "RegionFileStorage.read()",
   "RegionFileVersion.VERSION_CUSTOM"
@@ -48,8 +46,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "lod-server-support-fabric-0.24.0+26.3.jar",
   "published": "2026-11-27"
  },
@@ -83,5 +81,5 @@
   "class": "partial",
   "why": "runs threads of its own; has network channels"
  },
- "lacks": 32
+ "lacks": 30
 }

@@ -10,8 +10,6 @@
  "description": "Adds Chrono Dawn, a time-themed dimension with custom portals, boss battles, and time-manipulating artifacts. Supports Fabric & NeoForge.",
  "needs": [
   "Mixin: 1 point inside the game's methods",
-  "net.minecraft.client.particle.FlameParticle",
-  "net.minecraft.client.particle.FlameParticle.Provider",
   "net.minecraft.world.entity.ai.goal.LookAtTradingPlayerGoal",
   "net.minecraft.world.entity.ai.goal.MoveTowardsTargetGoal",
   "net.minecraft.world.entity.animal.cow.CowSoundVariants",
@@ -44,7 +42,6 @@
   "ChestBoat.addAdditionalSaveData()",
   "ChestBoat.defineSynchedData()",
   "Item.hurtEnemy()",
-  "FluidState.getValue()",
   "Path.getNextEntityPos()",
   "VoxelShape.move()"
  ],
@@ -52,8 +49,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "chronodawn-0.17.1+26.3-fabric.jar",
   "published": "2026-11-20"
  },
@@ -87,5 +84,5 @@
   "class": "partial",
   "why": "runs threads of its own; generates in the world"
  },
- "lacks": 37
+ "lacks": 34
 }

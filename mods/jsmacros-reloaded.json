@@ -12,7 +12,6 @@
   "an access widener",
   "Mixin: 39 points inside the game's methods",
   "net.minecraft.client.multiplayer.ServerData.ServerPackStatus",
-  "net.minecraft.commands.arguments.item.ItemPredicateArgument.Result",
   "net.minecraft.gizmos.CuboidGizmo",
   "net.minecraft.nbt.SnbtGrammar",
   "net.minecraft.network.protocol.game.ClientboundBundleDelimiterPacket",
@@ -33,9 +32,7 @@
   "org.apache.commons.codec.digest.DigestUtils",
   "Window.setWindowed()",
   "RenderPassDescriptor.Builder.withColorAttachment()",
-  "AdvancementNode.children()",
   "AdvancementProgress.getFirstProgressDate()",
-  "CriterionProgress.getObtained()",
   "NbtPredicate.matches()",
   "StatePropertiesPredicate.matches()",
   "ClientRecipeBook.getCollection()",
@@ -51,14 +48,17 @@
   "Options.fullscreenVideoModeString",
   "Options.setModelPart()",
   "Options.soundDevice()",
-  "and 40 more"
+  "Screenshot.grab()",
+  "LockIconButton.isLocked()",
+  "AbstractContainerEventHandler.draw2DBuilder()",
+  "and 39 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "jsmacros-26.3-2.2.2-fabric.jar",
   "published": "2026-11-24"
  },
@@ -90,5 +90,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own"
  },
- "lacks": 176
+ "lacks": 169
 }

@@ -10,17 +10,12 @@
  "description": "Overengineered for CubeKrowd!",
  "needs": [
   "Mixin: 16 points inside the game's methods",
-  "net.minecraft.client.renderer.blockentity.AbstractEndPortalRenderer",
   "net.minecraft.commands.synchronization.ArgumentUtils",
   "net.minecraft.network.protocol.game.ClientboundCommandsPacket.ArgumentNodeStub",
   "Options.chatLineSpacing()",
   "ChatComponent.restoreState()",
   "ChatComponent.storeState()",
-  "ModelLayers.PLAYER_SLIM_ARMOR",
-  "LayerDefinition.apply()",
   "PartDefinition.getChildren()",
-  "ArmorModelSet.putFrom()",
-  "PlayerRenderState.avatarRenderState",
   "FontDescription.DEFAULT",
   "GsonHelper.getType()",
   "GsonHelper.isObjectNode()",
@@ -31,8 +26,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "modkrowd-0.3.3+26.3.jar",
   "published": "2026-11-22"
  },
@@ -65,5 +60,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes; has network channels"
  },
- "lacks": 16
+ "lacks": 11
 }

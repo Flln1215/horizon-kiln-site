@@ -1,0 +1,39 @@
+{
+ "id": "autochefs-delight",
+ "name": "Autochef's Delight",
+ "version": "26.1.0+fabric",
+ "status": "not-checked",
+ "statusLabel": "Not checked",
+ "statusMeaning": "In the catalogue, not checked yet.",
+ "url": "https://modrinth.com/mod/autochefs-delight",
+ "author": "Snownee",
+ "description": "Support stacked cooking & optimize recipe-matching in Farmer's Delight",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-11-28 (fa6bd802) (14 classes, 17 members). Not run yet.",
+ "library": false,
+ "scanned": {
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "file": "AutochefsDelight-mc26.1-Fabric-26.1.0.jar",
+  "published": "2026-11-28"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "entrypoints": {},
+ "mixins": true,
+ "depends": [
+  "fabric-api",
+  "fabricloader",
+  "farmersdelight"
+ ],
+ "softOff": {
+  "class": "safe",
+  "why": "only events, HUD, keys, commands and guarded mixin handlers"
+ },
+ "lacks": 0
+}

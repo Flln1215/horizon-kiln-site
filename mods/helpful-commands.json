@@ -10,7 +10,6 @@
  "description": "Feature-rich Minecraft mod that adds many useful commands. Interactive, supports permissions, easy to configure.",
  "needs": [
   "net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents.BeforeSave",
-  "net.minecraft.commands.arguments.item.ItemPredicateArgument.Result",
   "ServerLifecycleEvents.BEFORE_SAVE",
   "ItemPredicateArgument.getItemPredicate()",
   "MinecraftServer.forceGameTimeSynchronization()",
@@ -21,8 +20,8 @@
  "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "helpfulcommands-fabric-26.3-4.2.3.jar",
   "published": "2026-09-16"
  },
@@ -54,5 +53,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 7
+ "lacks": 6
 }

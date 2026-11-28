@@ -13,10 +13,6 @@
   "Mixin: 1 point inside the game's methods",
   "ContainerItemContext.ofPlayerHand()",
   "RenderPipelines.OIT_DEBUG_QUADS",
-  "FirstPersonHandsAndItemsRenderState.isScoping",
-  "FirstPersonHandsAndItemsRenderState.mainHandRenderState",
-  "FirstPersonHandsAndItemsRenderState.offHandRenderState",
-  "PlayerRenderState.avatarRenderState",
   "Vec3i.relative()",
   "Vec3i.relative()",
   "Vec3i.relative()",
@@ -29,18 +25,15 @@
   "Entity.onClientRemoval()",
   "Item.mineBlock()",
   "Level.getEntities()",
-  "Level.recipeAccess()",
   "DaylightDetectorBlock.INVERTED",
-  "BlockState.getAnalogOutputSignal()",
-  "FluidState.getValue()",
-  "ValueInput.contains()"
+  "BlockState.getAnalogOutputSignal()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "PowerGrid-0.6.2.5+fly-mc26.3.jar",
   "published": "2026-11-19"
  },
@@ -78,5 +71,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 23
+ "lacks": 16
 }

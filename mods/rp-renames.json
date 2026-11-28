@@ -11,27 +11,18 @@
  "needs": [
   "an access widener",
   "Mixin: 3 points inside the game's methods",
-  "net.minecraft.client.renderer.item.CompositeModel.Unbaked",
-  "net.minecraft.client.renderer.item.ConditionalItemModel",
-  "net.minecraft.client.renderer.item.ConditionalItemModel.Unbaked",
-  "net.minecraft.client.renderer.item.RangeSelectItemModel.Unbaked",
   "net.minecraft.client.renderer.item.properties.conditional.ComponentMatches",
-  "net.minecraft.client.renderer.item.properties.conditional.CustomModelDataProperty",
   "net.minecraft.client.renderer.item.properties.conditional.Damaged",
   "net.minecraft.client.renderer.item.properties.conditional.HasComponent",
   "net.minecraft.client.renderer.item.properties.numeric.Count",
-  "net.minecraft.client.renderer.item.properties.numeric.CustomModelDataProperty",
   "net.minecraft.client.renderer.item.properties.numeric.Damage",
   "net.minecraft.client.renderer.item.properties.select.Charge",
   "net.minecraft.client.renderer.item.properties.select.ComponentContents",
-  "net.minecraft.client.renderer.item.properties.select.CustomModelDataProperty",
   "net.minecraft.client.renderer.item.properties.select.ItemBlockState",
-  "net.minecraft.client.renderer.item.properties.select.TrimMaterialProperty",
   "net.minecraft.core.component.predicates.VillagerTypePredicate",
   "net.minecraft.world.item.CrossbowItem.ChargeType",
   "DataComponentExactPredicate.asPatch()",
   "EnchantmentsPredicate.enchantments()",
-  "PackResources.location()",
   "ProblemReporter.ScopedCollector.EMPTY_ROOT",
   "SnowGolem.setPumpkin()",
   "ChargedProjectiles.ofNonEmpty()",
@@ -41,8 +32,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "RPRenames-0.13.1+26.3.jar",
   "published": "2026-11-13"
  },
@@ -75,5 +66,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own"
  },
- "lacks": 25
+ "lacks": 16
 }

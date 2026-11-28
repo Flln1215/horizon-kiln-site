@@ -13,9 +13,7 @@
   "Mixin: 1 point inside the game's methods",
   "FakePlayer.get()",
   "ModelLayers.CREEPER",
-  "ModelLayers.PLAYER_ARMOR",
   "ModelLayers.SKELETON",
-  "ArmorModelSet.bake()",
   "HumanoidMobRenderer.<init>()",
   "LivingEntityRenderState.getData()",
   "LivingEntityRenderState.setData()",
@@ -41,8 +39,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "world_of_silence-1.6.0-fabric-26.3.jar",
   "published": "2026-11-11"
  },
@@ -75,5 +73,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
  },
- "lacks": 25
+ "lacks": 23
 }

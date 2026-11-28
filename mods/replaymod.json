@@ -28,23 +28,14 @@
   "org.lwjgl.util.tinyexr.EXRHeader",
   "org.lwjgl.util.tinyexr.EXRImage",
   "org.lwjgl.util.tinyexr.TinyEXR",
-  "Window.shouldClose()",
-  "CrossFrameResourcePool.acquire()",
-  "CrossFrameResourcePool.release()",
-  "RenderSystem.pollEvents()",
-  "LocalPlayer.<init>()",
-  "DynamicGpuData.reset()",
-  "GameRenderer.render()",
-  "GameRenderer.tick()",
-  "LevelRenderer.endFrame()",
-  "RenderTypes.LINES"
+  "LocalPlayer.<init>()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "replaymod-26.3-2.6.28.jar",
   "published": "2026-10-18"
  },
@@ -80,5 +71,5 @@
   "class": "partial",
   "why": "runs threads of its own; has network channels"
  },
- "lacks": 29
+ "lacks": 20
 }

@@ -10,11 +10,6 @@
  "description": "A simple object-oriented rendering library",
  "needs": [
   "an access widener",
-  "ByteBufferBuilder.build()",
-  "ByteBufferBuilder.reserve()",
-  "CompactVectorArray.set()",
-  "RenderBuffers.endFrame()",
-  "SubmitNodeStorage.drainPhases()",
   "FeatureRenderDispatcher.PreparedFrame.isEmpty()",
   "ItemModelResolver.appendItemLayers()"
  ],
@@ -22,8 +17,8 @@
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "ryansrenderingkit-1.3.3+26.3.jar",
   "published": "2026-10-31"
  },
@@ -53,5 +48,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 7
+ "lacks": 2
 }

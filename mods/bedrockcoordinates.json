@@ -1,0 +1,25 @@
+{
+ "id": "bedrockcoordinates",
+ "name": "BedrockCoordinates",
+ "version": "1.8.0",
+ "status": "works",
+ "statusLabel": "Works",
+ "statusMeaning": "Tried in the game with Kiln.",
+ "needs": [],
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "works": "What it draws on the HUD (drawn with the mod on, gone with it off by Kiln's switch).",
+ "note": "From Modrinth, unchanged",
+ "url": "https://modrinth.com/mod/bedrockcoordinates",
+ "checked": {
+  "kiln": "main",
+  "commit": "90fcc9da6fb6f9fd2fe3f20eb6648774aaa5b913",
+  "date": "2026-11-27",
+  "horizon": "Nightly 2026-11-04 · 3fb4c31",
+  "by": "kiln/proof.py on the Linux PC"
+ }
+}

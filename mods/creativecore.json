@@ -2,25 +2,19 @@
  "id": "creativecore",
  "name": "CreativeCore",
  "version": "2.14.25",
- "status": "planned",
- "statusLabel": "Planned",
- "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "status": "works",
+ "statusLabel": "Works",
+ "statusMeaning": "Tried in the game with Kiln.",
  "url": "https://modrinth.com/mod/creativecore",
  "author": "creativemd",
  "description": "A core mod",
- "needs": [
-  "an access widener",
-  "Mixin: 8 points inside the game's methods",
-  "StringSplitter.<init>()",
-  "FriendlyByteBuf.readNullable()",
-  "FriendlyByteBuf.writeNullable()"
- ],
- "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
- "evidence": "Not run: Java did not start.",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "",
  "library": true,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "CreativeCore_FABRIC_v2.14.25_mc26.3.jar",
   "published": "2026-11-10"
  },
@@ -53,5 +47,14 @@
   "class": "restart",
   "why": "@redirect and @wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); has network channels"
  },
- "lacks": 3
+ "lacks": 0,
+ "works": "CreativeCore's own settings screen opens and draws (a library: its GUI toolkit draws through Kiln).",
+ "note": "From Modrinth, unchanged",
+ "checked": {
+  "kiln": "main",
+  "commit": "d1e1d5f4f725ac76193eac38b8e27284eca79e31",
+  "date": "2026-11-28",
+  "horizon": "Nightly 2026-11-04 · 3fb4c31",
+  "by": "kiln/proof.py on the Linux PC"
+ }
 }

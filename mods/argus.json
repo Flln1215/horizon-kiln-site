@@ -17,7 +17,6 @@
   "net.minecraft.client.renderer.blockentity.PistonHeadRenderer",
   "net.minecraft.client.renderer.entity.ExperienceOrbRenderer",
   "net.minecraft.client.renderer.entity.PaintingRenderer",
-  "net.minecraft.client.renderer.entity.state.ExperienceOrbRenderState",
   "net.minecraft.client.renderer.texture.atlas.SpriteSources",
   "ResourceManagerHelper.registerBuiltinResourcePack()",
   "BlockTintSources.constant()",
@@ -46,8 +45,8 @@
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "argus-fabric-mc26.3-0.9.1.jar",
   "published": "2026-09-18"
  },
@@ -81,5 +80,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 30
+ "lacks": 29
 }

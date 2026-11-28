@@ -9,20 +9,14 @@
  "author": "Miraculixx",
  "description": "Animate & connect doors, trapdoors & fence gates opening/closing. Make your world more alive! Fully customizable.",
  "needs": [
-  "net.minecraft.client.renderer.block.BlockModelLighter",
-  "PoseStack.Pose.transformNormal()",
-  "QuadInstance.getColor()",
-  "QuadInstance.getLightCoords()",
-  "QuadInstance.setColor()",
-  "QuadInstance.setLightCoords()",
   "LevelExtractor.blockChanged()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-29",
+  "kiln": "development build 2026-11-28 (fa6bd802)",
   "file": "AnimatedDoors-2.0.2.jar",
   "published": "2026-09-16"
  },
@@ -54,5 +48,5 @@
   "class": "partial",
   "why": "runs threads of its own"
  },
- "lacks": 7
+ "lacks": 1
 }
