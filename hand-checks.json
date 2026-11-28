@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "updated": "2026-11-28",
-  "commit": "0291226",
+  "commit": "b329e2e",
   "release": "0.4.9",
   "mods": [
     {
@@ -24956,6 +24956,226 @@
       "build": "development build 2026-11-28 (59c6c4f)"
     },
     {
+      "id": "justenoughresources",
+      "layer": "dev",
+      "modrinth": "justenoughresources",
+      "scanId": "justenoughresources",
+      "name": "Just Enough Resources",
+      "version": "1.11.0.64",
+      "status": "works",
+      "works": "Dungeon chest loot in JEI (what each chest can hold, and how many stacks); mob drops, plant drops and ore heights don't show yet.",
+      "note": "From Modrinth, unchanged",
+      "url": "https://modrinth.com/mod/justenoughresources",
+      "checked": {
+        "kiln": "main",
+        "commit": "101b4f487aa72188035a086d4c85be2e2f1a3745",
+        "date": "2026-11-28",
+        "horizon": "Nightly 2026-11-04 · 3fb4c31",
+        "by": "kiln/proof.py on the Linux PC"
+      },
+      "statusLabel": "Works",
+      "statusMeaning": "Tried in the game with Kiln.",
+      "build": "development build 2026-11-28 (101b4f4)"
+    },
+    {
+      "id": "ctov",
+      "layer": "dev",
+      "modrinth": "ctov",
+      "scanId": "ctov",
+      "name": "ChoiceTheorem's Overhauled Village",
+      "version": "4.2.2a",
+      "status": "works",
+      "works": "Its overhauled villages generate (a large plains village placed and read by its own blocks).",
+      "note": "From Modrinth, unchanged; a new world needed (structures generate with new chunks)",
+      "url": "https://modrinth.com/mod/ctov",
+      "checked": {
+        "kiln": "main",
+        "commit": "cff9063ed65e0434cd2388c0cad0c40641e72de8",
+        "date": "2026-11-28",
+        "horizon": "Nightly 2026-11-04 · 3fb4c31",
+        "by": "kiln/proof.py on the Linux PC"
+      },
+      "statusLabel": "Works",
+      "statusMeaning": "Tried in the game with Kiln.",
+      "build": "development build 2026-11-28 (cff9063)"
+    },
+    {
+      "id": "lithostitched",
+      "layer": "dev",
+      "modrinth": "lithostitched",
+      "scanId": "lithostitched",
+      "name": "Lithostitched",
+      "version": "2.0.6-fabric-26.3",
+      "status": "works",
+      "works": "Its worldgen modifiers apply: a mod's houses added to vanilla villages generate.",
+      "note": "From Modrinth, unchanged",
+      "url": "https://modrinth.com/mod/lithostitched",
+      "checked": {
+        "kiln": "main",
+        "commit": "fb158091d47a88a114ed01e4285931670cc71187",
+        "date": "2026-11-28",
+        "horizon": "Nightly 2026-11-04 · 3fb4c31",
+        "by": "kiln/proof.py on the Linux PC"
+      },
+      "statusLabel": "Works",
+      "statusMeaning": "Tried in the game with Kiln.",
+      "build": "development build 2026-11-28 (fb15809)"
+    },
+    {
+      "id": "rpg-stash",
+      "layer": "dev",
+      "modrinth": "rpg_stash",
+      "scanId": "rpg-stash",
+      "name": "RPG Stash",
+      "version": "0.7.1",
+      "status": "works",
+      "works": "Its stash generates in villages (one per plains village, found by its ender chest).",
+      "note": "From Modrinth, unchanged; a new world needed (structures generate with new chunks)",
+      "url": "https://modrinth.com/mod/rpg_stash",
+      "checked": {
+        "kiln": "main",
+        "commit": "96573d9af5f8614621c39634849cc37af32c7c13",
+        "date": "2026-11-28",
+        "horizon": "Nightly 2026-11-04 · 3fb4c31",
+        "by": "kiln/proof.py on the Linux PC"
+      },
+      "statusLabel": "Works",
+      "statusMeaning": "Tried in the game with Kiln.",
+      "build": "development build 2026-11-28 (96573d9)"
+    },
+    {
+      "id": "sound",
+      "layer": "dev",
+      "modrinth": "sound",
+      "scanId": "sound",
+      "name": "Sounds",
+      "version": "2.6.0+26.3",
+      "status": "works",
+      "works": "New sound effects (interface, hotbar, chat) and a settings screen in Options > Mods.",
+      "note": "From Modrinth, unchanged",
+      "url": "https://modrinth.com/mod/sound",
+      "checked": {
+        "kiln": "main",
+        "commit": "59c6c4fec697eb9e993fc88496a1c4983f0a235d",
+        "date": "2026-11-28",
+        "horizon": "Nightly 2026-11-04 · 3fb4c31",
+        "by": "kiln/proof.py on the Linux PC"
+      },
+      "statusLabel": "Works",
+      "statusMeaning": "Tried in the game with Kiln.",
+      "build": "development build 2026-11-28 (59c6c4f)"
+    },
+    {
+      "id": "waystones",
+      "layer": "dev",
+      "modrinth": "waystones",
+      "scanId": "waystones",
+      "name": "Waystones",
+      "version": "26.3.0.3",
+      "status": "works",
+      "works": "Waystones you place and activate; using one opens its destination screen.",
+      "note": "From Modrinth, unchanged",
+      "url": "https://modrinth.com/mod/waystones",
+      "checked": {
+        "kiln": "main",
+        "commit": "9822443036ccaa16a33aa7ffb1d97d34dd98dcc2",
+        "date": "2026-11-27",
+        "horizon": "Nightly 2026-11-04 · 3fb4c31",
+        "by": "kiln/proof.py on the Linux PC"
+      },
+      "statusLabel": "Works",
+      "statusMeaning": "Tried in the game with Kiln.",
+      "build": "development build 2026-11-27 (9822443)"
+    },
+    {
+      "id": "swg-simple-waystones-groups",
+      "layer": "dev",
+      "modrinth": "swg-simple-waystones-groups",
+      "scanId": "swg-simple-waystones-groups",
+      "name": "[SWG] Simple Waystones Groups",
+      "version": "26.3.0.1-1",
+      "status": "works",
+      "works": "Server groups for Waystones: /swg makes, colours and lists them, and the destination screen gets its group buttons.",
+      "note": "From Modrinth, unchanged",
+      "url": "https://modrinth.com/mod/swg-simple-waystones-groups",
+      "checked": {
+        "kiln": "main",
+        "commit": "6a064bb3062ab188cbc057170a93ef68ef732b9a",
+        "date": "2026-11-27",
+        "horizon": "Nightly 2026-11-04 · 3fb4c31",
+        "by": "kiln/proof.py on the Linux PC"
+      },
+      "statusLabel": "Works",
+      "statusMeaning": "Tried in the game with Kiln.",
+      "build": "development build 2026-11-27 (6a064bb)"
+    },
+    {
+      "id": "fps-reducer",
+      "layer": "dev",
+      "modrinth": "fps-reducer",
+      "scanId": "fps-reducer",
+      "name": "FPS Reducer",
+      "version": "26.3-2.18",
+      "status": "works",
+      "works": "Its FPS and CPU counter shows on the HUD; lowering the frame rate while idle is the game's own (Horizon's) and is not done.",
+      "note": "From Modrinth, unchanged",
+      "url": "https://modrinth.com/mod/fps-reducer",
+      "checked": {
+        "kiln": "main",
+        "commit": "e4591bef1b6bc791b9a280625f1d0dad54eb613c",
+        "date": "2026-11-28",
+        "horizon": "Nightly 2026-11-04 · 3fb4c31",
+        "by": "kiln/proof.py on the Linux PC"
+      },
+      "statusLabel": "Works",
+      "statusMeaning": "Tried in the game with Kiln.",
+      "build": "development build 2026-11-28 (e4591be)"
+    },
+    {
+      "id": "freecam",
+      "layer": "dev",
+      "modrinth": "freecam",
+      "scanId": "freecam",
+      "name": "Freecam",
+      "version": "1.5.1",
+      "status": "works",
+      "works": "Its Toggle Freecam key switches free camera mode on and off and says so; the camera itself does not leave the player (it is the game's own, Horizon's).",
+      "note": "From Modrinth, unchanged",
+      "url": "https://modrinth.com/mod/freecam",
+      "checked": {
+        "kiln": "main",
+        "commit": "fc861439d2f982ffa3a034f7c7f127c2872b75fe",
+        "date": "2026-11-28",
+        "horizon": "Nightly 2026-11-04 · 3fb4c31",
+        "by": "kiln/proof.py on the Linux PC"
+      },
+      "statusLabel": "Works",
+      "statusMeaning": "Tried in the game with Kiln.",
+      "build": "development build 2026-11-28 (fc86143)"
+    },
+    {
+      "id": "coolrain",
+      "layer": "dev",
+      "modrinth": "coolrain",
+      "scanId": "coolrain",
+      "name": "CoolRain",
+      "version": "1.4.0-26.3",
+      "status": "works",
+      "works": "Rain plays CoolRain's own sounds for the surface it falls on (metal heard in the try), with its wind and rolling thunder.",
+      "note": "From Modrinth, unchanged",
+      "url": "https://modrinth.com/mod/coolrain",
+      "checked": {
+        "kiln": "main",
+        "commit": "29281e0d21d76f00c6e9fff1d1936d90f8bfc586",
+        "date": "2026-11-27",
+        "horizon": "Nightly 2026-11-04 · 3fb4c31",
+        "by": "kiln/proof.py on the Linux PC"
+      },
+      "statusLabel": "Works",
+      "statusMeaning": "Tried in the game with Kiln.",
+      "build": "development build 2026-11-27 (29281e0)"
+    },
+    {
       "id": "glasscarpet",
       "layer": "dev",
       "modrinth": "glasscarpet",
@@ -25748,94 +25968,6 @@
       "build": "development build 2026-11-28 (d922305)"
     },
     {
-      "id": "ctov",
-      "layer": "dev",
-      "modrinth": "ctov",
-      "scanId": "ctov",
-      "name": "ChoiceTheorem's Overhauled Village",
-      "version": "4.2.2a",
-      "status": "works",
-      "works": "Its overhauled villages generate (a large plains village placed and read by its own blocks).",
-      "note": "From Modrinth, unchanged; a new world needed (structures generate with new chunks)",
-      "url": "https://modrinth.com/mod/ctov",
-      "checked": {
-        "kiln": "main",
-        "commit": "cff9063ed65e0434cd2388c0cad0c40641e72de8",
-        "date": "2026-11-28",
-        "horizon": "Nightly 2026-11-04 · 3fb4c31",
-        "by": "kiln/proof.py on the Linux PC"
-      },
-      "statusLabel": "Works",
-      "statusMeaning": "Tried in the game with Kiln.",
-      "build": "development build 2026-11-28 (cff9063)"
-    },
-    {
-      "id": "lithostitched",
-      "layer": "dev",
-      "modrinth": "lithostitched",
-      "scanId": "lithostitched",
-      "name": "Lithostitched",
-      "version": "2.0.6-fabric-26.3",
-      "status": "works",
-      "works": "Its worldgen modifiers apply: a mod's houses added to vanilla villages generate.",
-      "note": "From Modrinth, unchanged",
-      "url": "https://modrinth.com/mod/lithostitched",
-      "checked": {
-        "kiln": "main",
-        "commit": "fb158091d47a88a114ed01e4285931670cc71187",
-        "date": "2026-11-28",
-        "horizon": "Nightly 2026-11-04 · 3fb4c31",
-        "by": "kiln/proof.py on the Linux PC"
-      },
-      "statusLabel": "Works",
-      "statusMeaning": "Tried in the game with Kiln.",
-      "build": "development build 2026-11-28 (fb15809)"
-    },
-    {
-      "id": "rpg-stash",
-      "layer": "dev",
-      "modrinth": "rpg_stash",
-      "scanId": "rpg-stash",
-      "name": "RPG Stash",
-      "version": "0.7.1",
-      "status": "works",
-      "works": "Its stash generates in villages (one per plains village, found by its ender chest).",
-      "note": "From Modrinth, unchanged; a new world needed (structures generate with new chunks)",
-      "url": "https://modrinth.com/mod/rpg_stash",
-      "checked": {
-        "kiln": "main",
-        "commit": "96573d9af5f8614621c39634849cc37af32c7c13",
-        "date": "2026-11-28",
-        "horizon": "Nightly 2026-11-04 · 3fb4c31",
-        "by": "kiln/proof.py on the Linux PC"
-      },
-      "statusLabel": "Works",
-      "statusMeaning": "Tried in the game with Kiln.",
-      "build": "development build 2026-11-28 (96573d9)"
-    },
-    {
-      "id": "sound",
-      "layer": "dev",
-      "modrinth": "sound",
-      "scanId": "sound",
-      "name": "Sounds",
-      "version": "2.6.0+26.3",
-      "status": "works",
-      "works": "New sound effects (interface, hotbar, chat) and a settings screen in Options > Mods.",
-      "note": "From Modrinth, unchanged",
-      "url": "https://modrinth.com/mod/sound",
-      "checked": {
-        "kiln": "main",
-        "commit": "59c6c4fec697eb9e993fc88496a1c4983f0a235d",
-        "date": "2026-11-28",
-        "horizon": "Nightly 2026-11-04 · 3fb4c31",
-        "by": "kiln/proof.py on the Linux PC"
-      },
-      "statusLabel": "Works",
-      "statusMeaning": "Tried in the game with Kiln.",
-      "build": "development build 2026-11-28 (59c6c4f)"
-    },
-    {
       "id": "chimes",
       "layer": "dev",
       "modrinth": "chimes",
@@ -26252,138 +26384,6 @@
       "statusLabel": "Works",
       "statusMeaning": "Tried in the game with Kiln.",
       "build": "development build 2026-11-28 (7a4953e)"
-    },
-    {
-      "id": "fps-reducer",
-      "layer": "dev",
-      "modrinth": "fps-reducer",
-      "scanId": "fps-reducer",
-      "name": "FPS Reducer",
-      "version": "26.3-2.18",
-      "status": "works",
-      "works": "Its FPS and CPU counter shows on the HUD; lowering the frame rate while idle is the game's own (Horizon's) and is not done.",
-      "note": "From Modrinth, unchanged",
-      "url": "https://modrinth.com/mod/fps-reducer",
-      "checked": {
-        "kiln": "main",
-        "commit": "e4591bef1b6bc791b9a280625f1d0dad54eb613c",
-        "date": "2026-11-28",
-        "horizon": "Nightly 2026-11-04 · 3fb4c31",
-        "by": "kiln/proof.py on the Linux PC"
-      },
-      "statusLabel": "Works",
-      "statusMeaning": "Tried in the game with Kiln.",
-      "build": "development build 2026-11-28 (e4591be)"
-    },
-    {
-      "id": "freecam",
-      "layer": "dev",
-      "modrinth": "freecam",
-      "scanId": "freecam",
-      "name": "Freecam",
-      "version": "1.5.1",
-      "status": "works",
-      "works": "Its Toggle Freecam key switches free camera mode on and off and says so; the camera itself does not leave the player (it is the game's own, Horizon's).",
-      "note": "From Modrinth, unchanged",
-      "url": "https://modrinth.com/mod/freecam",
-      "checked": {
-        "kiln": "main",
-        "commit": "fc861439d2f982ffa3a034f7c7f127c2872b75fe",
-        "date": "2026-11-28",
-        "horizon": "Nightly 2026-11-04 · 3fb4c31",
-        "by": "kiln/proof.py on the Linux PC"
-      },
-      "statusLabel": "Works",
-      "statusMeaning": "Tried in the game with Kiln.",
-      "build": "development build 2026-11-28 (fc86143)"
-    },
-    {
-      "id": "justenoughresources",
-      "layer": "dev",
-      "modrinth": "justenoughresources",
-      "scanId": "justenoughresources",
-      "name": "Just Enough Resources",
-      "version": "1.11.0.64",
-      "status": "works",
-      "works": "Dungeon chest loot in JEI (what each chest can hold, and how many stacks); mob drops, plant drops and ore heights don't show yet.",
-      "note": "From Modrinth, unchanged",
-      "url": "https://modrinth.com/mod/justenoughresources",
-      "checked": {
-        "kiln": "main",
-        "commit": "101b4f487aa72188035a086d4c85be2e2f1a3745",
-        "date": "2026-11-28",
-        "horizon": "Nightly 2026-11-04 · 3fb4c31",
-        "by": "kiln/proof.py on the Linux PC"
-      },
-      "statusLabel": "Works",
-      "statusMeaning": "Tried in the game with Kiln.",
-      "build": "development build 2026-11-28 (101b4f4)"
-    },
-    {
-      "id": "coolrain",
-      "layer": "dev",
-      "modrinth": "coolrain",
-      "scanId": "coolrain",
-      "name": "CoolRain",
-      "version": "1.4.0-26.3",
-      "status": "works",
-      "works": "Rain plays CoolRain's own sounds for the surface it falls on (metal heard in the try), with its wind and rolling thunder.",
-      "note": "From Modrinth, unchanged",
-      "url": "https://modrinth.com/mod/coolrain",
-      "checked": {
-        "kiln": "main",
-        "commit": "29281e0d21d76f00c6e9fff1d1936d90f8bfc586",
-        "date": "2026-11-27",
-        "horizon": "Nightly 2026-11-04 · 3fb4c31",
-        "by": "kiln/proof.py on the Linux PC"
-      },
-      "statusLabel": "Works",
-      "statusMeaning": "Tried in the game with Kiln.",
-      "build": "development build 2026-11-27 (29281e0)"
-    },
-    {
-      "id": "waystones",
-      "layer": "dev",
-      "modrinth": "waystones",
-      "scanId": "waystones",
-      "name": "Waystones",
-      "version": "26.3.0.3",
-      "status": "works",
-      "works": "Waystones you place and activate; using one opens its destination screen.",
-      "note": "From Modrinth, unchanged",
-      "url": "https://modrinth.com/mod/waystones",
-      "checked": {
-        "kiln": "main",
-        "commit": "9822443036ccaa16a33aa7ffb1d97d34dd98dcc2",
-        "date": "2026-11-27",
-        "horizon": "Nightly 2026-11-04 · 3fb4c31",
-        "by": "kiln/proof.py on the Linux PC"
-      },
-      "statusLabel": "Works",
-      "statusMeaning": "Tried in the game with Kiln.",
-      "build": "development build 2026-11-27 (9822443)"
-    },
-    {
-      "id": "swg-simple-waystones-groups",
-      "layer": "dev",
-      "modrinth": "swg-simple-waystones-groups",
-      "scanId": "swg-simple-waystones-groups",
-      "name": "[SWG] Simple Waystones Groups",
-      "version": "26.3.0.1-1",
-      "status": "works",
-      "works": "Server groups for Waystones: /swg makes, colours and lists them, and the destination screen gets its group buttons.",
-      "note": "From Modrinth, unchanged",
-      "url": "https://modrinth.com/mod/swg-simple-waystones-groups",
-      "checked": {
-        "kiln": "main",
-        "commit": "6a064bb3062ab188cbc057170a93ef68ef732b9a",
-        "date": "2026-11-27",
-        "horizon": "Nightly 2026-11-04 · 3fb4c31",
-        "by": "kiln/proof.py on the Linux PC"
-      },
-      "statusLabel": "Works",
-      "statusMeaning": "Tried in the game with Kiln.",
-      "build": "development build 2026-11-27 (6a064bb)"
     }
   ]
 }
