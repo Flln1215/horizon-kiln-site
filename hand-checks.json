@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "updated": "2026-11-29",
-  "commit": "4c35bf5",
+  "commit": "7b63cbe",
   "release": "0.4.9",
   "mods": [
     {
@@ -26672,26 +26672,26 @@
       "build": "development build 2026-11-28 (0964d67)"
     },
     {
-      "id": "inventoryhudplus",
+      "id": "chatpatches",
       "layer": "dev",
-      "modrinth": "inventoryhudplus",
-      "scanId": "inventoryhudplus",
-      "name": "InventoryHUD+",
-      "version": "3.4.37",
+      "modrinth": "chatpatches",
+      "scanId": "chatpatches",
+      "name": "Chat Patches",
+      "version": "8.0.0+26.3-fabric",
       "status": "works",
-      "works": "The main inventory's items are shown on the game screen while playing, as icons with their counts.",
+      "works": "Chat messages get a time stamp in the chat (its search box and the history kept across worlds are not checked yet).",
       "note": "From Modrinth, unchanged",
-      "url": "https://modrinth.com/mod/inventoryhudplus",
+      "url": "https://modrinth.com/mod/chatpatches",
       "checked": {
         "kiln": "main",
-        "commit": "0ffea9e38018db02c617c3d40bf3a78c56c8db12",
+        "commit": "e6ca0170cc71e0b1e1fa6c188868f269ba260ff3",
         "date": "2026-11-29",
         "horizon": "Nightly 2026-11-04 · 3fb4c31",
         "by": "kiln/proof.py on the Linux PC"
       },
       "statusLabel": "Works",
       "statusMeaning": "Tried in the game with Kiln.",
-      "build": "development build 2026-11-29 (0ffea9e)"
+      "build": "development build 2026-11-29 (e6ca017)"
     },
     {
       "id": "invmove",
@@ -26868,6 +26868,50 @@
       "statusLabel": "Works",
       "statusMeaning": "Tried in the game with Kiln.",
       "build": "development build 2026-11-29 (7ad2021)"
+    },
+    {
+      "id": "ping-wheel",
+      "layer": "dev",
+      "modrinth": "ping-wheel",
+      "scanId": "ping-wheel",
+      "name": "Ping Wheel",
+      "version": "1.12.2",
+      "status": "works",
+      "works": "Pings the block you look at with a key: a marker with its distance shows on it, for you and the players on your channel. Partial: the hold-for-wheel menu and off-screen arrows are not checked.",
+      "note": "From Modrinth, unchanged",
+      "url": "https://modrinth.com/mod/ping-wheel",
+      "checked": {
+        "kiln": "main",
+        "commit": "2111065cb502ec704e97ca038bcef0d6c06cc0e2",
+        "date": "2026-11-29",
+        "horizon": "Nightly 2026-11-04 · 3fb4c31",
+        "by": "kiln/proof.py on the Linux PC"
+      },
+      "statusLabel": "Works",
+      "statusMeaning": "Tried in the game with Kiln.",
+      "build": "development build 2026-11-29 (2111065)"
+    },
+    {
+      "id": "inventoryhudplus",
+      "layer": "dev",
+      "modrinth": "inventoryhudplus",
+      "scanId": "inventoryhudplus",
+      "name": "InventoryHUD+",
+      "version": "3.4.37",
+      "status": "works",
+      "works": "The main inventory's items are shown on the game screen while playing, as icons with their counts.",
+      "note": "From Modrinth, unchanged",
+      "url": "https://modrinth.com/mod/inventoryhudplus",
+      "checked": {
+        "kiln": "main",
+        "commit": "0ffea9e38018db02c617c3d40bf3a78c56c8db12",
+        "date": "2026-11-29",
+        "horizon": "Nightly 2026-11-04 · 3fb4c31",
+        "by": "kiln/proof.py on the Linux PC"
+      },
+      "statusLabel": "Works",
+      "statusMeaning": "Tried in the game with Kiln.",
+      "build": "development build 2026-11-29 (0ffea9e)"
     }
   ]
 }
