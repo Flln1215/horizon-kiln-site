@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "updated": "2026-11-29",
-  "commit": "7b63cbe",
+  "commit": "6f66e0c",
   "release": "0.4.9",
   "mods": [
     {
@@ -26672,28 +26672,6 @@
       "build": "development build 2026-11-28 (0964d67)"
     },
     {
-      "id": "chatpatches",
-      "layer": "dev",
-      "modrinth": "chatpatches",
-      "scanId": "chatpatches",
-      "name": "Chat Patches",
-      "version": "8.0.0+26.3-fabric",
-      "status": "works",
-      "works": "Chat messages get a time stamp in the chat (its search box and the history kept across worlds are not checked yet).",
-      "note": "From Modrinth, unchanged",
-      "url": "https://modrinth.com/mod/chatpatches",
-      "checked": {
-        "kiln": "main",
-        "commit": "e6ca0170cc71e0b1e1fa6c188868f269ba260ff3",
-        "date": "2026-11-29",
-        "horizon": "Nightly 2026-11-04 · 3fb4c31",
-        "by": "kiln/proof.py on the Linux PC"
-      },
-      "statusLabel": "Works",
-      "statusMeaning": "Tried in the game with Kiln.",
-      "build": "development build 2026-11-29 (e6ca017)"
-    },
-    {
       "id": "invmove",
       "layer": "dev",
       "modrinth": "invmove",
@@ -26868,6 +26846,50 @@
       "statusLabel": "Works",
       "statusMeaning": "Tried in the game with Kiln.",
       "build": "development build 2026-11-29 (7ad2021)"
+    },
+    {
+      "id": "pick-up-notifier",
+      "layer": "dev",
+      "modrinth": "pick-up-notifier",
+      "scanId": "pick-up-notifier",
+      "name": "Pick Up Notifier",
+      "version": "26.3.0",
+      "status": "works",
+      "works": "Picking up an item shows a notice bottom right with the item's icon and count. Arrows and tridents show none yet.",
+      "note": "From Modrinth, unchanged",
+      "url": "https://modrinth.com/mod/pick-up-notifier",
+      "checked": {
+        "kiln": "main",
+        "commit": "bb0143b1f7680fb209543760bd54c20a46c73727",
+        "date": "2026-11-29",
+        "horizon": "Nightly 2026-11-04 · 3fb4c31",
+        "by": "kiln/proof.py on the Linux PC"
+      },
+      "statusLabel": "Works",
+      "statusMeaning": "Tried in the game with Kiln.",
+      "build": "development build 2026-11-29 (bb0143b)"
+    },
+    {
+      "id": "chatpatches",
+      "layer": "dev",
+      "modrinth": "chatpatches",
+      "scanId": "chatpatches",
+      "name": "Chat Patches",
+      "version": "8.0.0+26.3-fabric",
+      "status": "works",
+      "works": "Chat messages get a time stamp in the chat (its search box and the history kept across worlds are not checked yet).",
+      "note": "From Modrinth, unchanged",
+      "url": "https://modrinth.com/mod/chatpatches",
+      "checked": {
+        "kiln": "main",
+        "commit": "e6ca0170cc71e0b1e1fa6c188868f269ba260ff3",
+        "date": "2026-11-29",
+        "horizon": "Nightly 2026-11-04 · 3fb4c31",
+        "by": "kiln/proof.py on the Linux PC"
+      },
+      "statusLabel": "Works",
+      "statusMeaning": "Tried in the game with Kiln.",
+      "build": "development build 2026-11-29 (e6ca017)"
     },
     {
       "id": "ping-wheel",
