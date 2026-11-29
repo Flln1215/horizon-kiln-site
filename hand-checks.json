@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "updated": "2026-11-29",
-  "commit": "cde9ff3",
+  "commit": "4c35bf5",
   "release": "0.4.9",
   "mods": [
     {
@@ -26670,6 +26670,28 @@
       "statusLabel": "Works",
       "statusMeaning": "Tried in the game with Kiln.",
       "build": "development build 2026-11-28 (0964d67)"
+    },
+    {
+      "id": "inventoryhudplus",
+      "layer": "dev",
+      "modrinth": "inventoryhudplus",
+      "scanId": "inventoryhudplus",
+      "name": "InventoryHUD+",
+      "version": "3.4.37",
+      "status": "works",
+      "works": "The main inventory's items are shown on the game screen while playing, as icons with their counts.",
+      "note": "From Modrinth, unchanged",
+      "url": "https://modrinth.com/mod/inventoryhudplus",
+      "checked": {
+        "kiln": "main",
+        "commit": "0ffea9e38018db02c617c3d40bf3a78c56c8db12",
+        "date": "2026-11-29",
+        "horizon": "Nightly 2026-11-04 · 3fb4c31",
+        "by": "kiln/proof.py on the Linux PC"
+      },
+      "statusLabel": "Works",
+      "statusMeaning": "Tried in the game with Kiln.",
+      "build": "development build 2026-11-29 (0ffea9e)"
     },
     {
       "id": "invmove",
