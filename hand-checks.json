@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated": "2026-11-29",
-  "commit": "6f66e0c",
+  "updated": "2026-11-30",
+  "commit": "91ddf61",
   "release": "0.4.9",
   "mods": [
     {
@@ -22328,14 +22328,14 @@
       "url": "https://modrinth.com/mod/rechiseled",
       "checked": {
         "kiln": "main",
-        "commit": "21131fb6c19a1ee2632c0b48411633effd539953",
-        "date": "2026-11-24",
+        "commit": "f2ad21de5b0d7a6e823406b7fb47c92efd351d2a",
+        "date": "2026-11-29",
         "horizon": "Nightly 2026-11-04 · 3fb4c31",
         "by": "kiln/proof.py on the Linux PC"
       },
       "statusLabel": "Works",
       "statusMeaning": "Tried in the game with Kiln.",
-      "build": "development build 2026-11-24 (21131fb)"
+      "build": "development build 2026-11-29 (f2ad21d)"
     },
     {
       "id": "supermartijn642s-core-lib",
