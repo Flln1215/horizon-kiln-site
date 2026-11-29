@@ -10,16 +10,14 @@
  "description": "A client-side mod that adds dynamic block trails",
  "needs": [
   "Mixin: 1 point inside the game's methods",
-  "ModelModifier.WRAP_PHASE",
-  "BlockStateModel.createGeometryKey()",
-  "BlockStateModel.emitQuads()"
+  "ModelModifier.WRAP_PHASE"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "softimprints-fabric-26.3-2.8.01.jar",
   "published": "2026-09-16"
  },
@@ -52,5 +50,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 3
+ "lacks": 1
 }

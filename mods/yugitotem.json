@@ -13,16 +13,23 @@
   "org.lwjgl.sdl.SDLMisc",
   "org.lwjgl.system.Checks",
   "org.lwjgl.system.Library",
-  "org.lwjgl.system.MemoryStack",
   "org.lwjgl.system.MemoryUtil",
-  "org.lwjgl.system.Platform"
+  "org.lwjgl.system.Platform",
+  "MemoryStack.UTF8()",
+  "MemoryStack.getPointer()",
+  "MemoryStack.getPointerAddress()",
+  "MemoryStack.mallocPointer()",
+  "MemoryStack.nASCII()",
+  "MemoryStack.nASCIISafe()",
+  "MemoryStack.nUTF8Safe()",
+  "MemoryStack.setPointer()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "yugitotem-1.0.0+mc26.3.jar",
   "published": "2026-10-12"
  },
@@ -55,5 +62,5 @@
   "class": "partial",
   "why": "runs threads of its own"
  },
- "lacks": 7
+ "lacks": 14
 }

@@ -1,7 +1,7 @@
 {
  "id": "opanel",
  "name": "OPanel",
- "version": "2.2.11-fabric-26.1",
+ "version": "2.2.12-fabric-26.1",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -28,10 +28,10 @@
  "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
-  "file": "opanel-fabric-26.1-build-2.2.11.jar",
-  "published": "2026-11-24"
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
+  "file": "opanel-fabric-26.1-build-2.2.12.jar",
+  "published": "2026-11-29"
  },
  "reports": {
   "works": 0,

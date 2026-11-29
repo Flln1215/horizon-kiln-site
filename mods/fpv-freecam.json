@@ -15,7 +15,6 @@
   "org.lwjgl.sdl.SDLJoystick",
   "org.lwjgl.sdl.SDLStdinc",
   "org.lwjgl.sdl.SDL_GUID",
-  "org.lwjgl.system.MemoryStack",
   "org.lwjgl.system.MemoryUtil",
   "SDLGamepad.SDL_GamepadConnected()",
   "SDLGamepad.SDL_GetGamepadAxis()",
@@ -28,8 +27,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "fpvfreecam-fabric-26.3-0.5.1.jar",
   "published": "2026-09-17"
  },
@@ -64,5 +63,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 13
+ "lacks": 12
 }

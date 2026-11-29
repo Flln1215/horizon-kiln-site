@@ -2,25 +2,19 @@
  "id": "litematica",
  "name": "Litematica",
  "version": "0.29.1",
- "status": "planned",
- "statusLabel": "Planned",
- "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "status": "works",
+ "statusLabel": "Works",
+ "statusMeaning": "Tried in the game with Kiln.",
  "url": "https://modrinth.com/mod/litematica",
  "author": "masa",
  "description": "A client-side schematic mod with extra features for creative mode work",
- "needs": [
-  "an access widener",
-  "Mixin: 10 points inside the game's methods",
-  "net.minecraft.client.renderer.debug.EntityHitboxDebugRenderer",
-  "org.apache.commons.codec.digest.DigestUtils",
-  "org.lwjgl.system.MemoryStack"
- ],
- "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
- "evidence": "Not run: Java did not start.",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "litematica-fabric-26.3-0.29.1.jar",
   "published": "2026-09-27"
  },
@@ -51,5 +45,14 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 3
+ "lacks": 2,
+ "works": "Its M key opens Litematica's main menu and its configuration menu; schematics are not drawn in the world.",
+ "note": "From Modrinth, unchanged",
+ "checked": {
+  "kiln": "main",
+  "commit": "bdf8f9f413f715a307364cb0c3aaa2db004bc41e",
+  "date": "2026-11-29",
+  "horizon": "Nightly 2026-11-04 · 3fb4c31",
+  "by": "kiln/proof.py on the Linux PC"
+ }
 }

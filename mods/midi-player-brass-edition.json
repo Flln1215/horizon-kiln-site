@@ -7,7 +7,7 @@
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/midi-player-brass-edition",
  "author": "jbm112081",
- "description": "Takes the SongPlayer mod by hhhzzzsss and adds 26.2 and brass instrument support",
+ "description": "Takes the SongPlayer mod by hhhzzzsss and adds brass instrument support",
  "needs": [
   "Mixin: 3 points inside the game's methods",
   "MultiPlayerGameMode.startDestroyBlock()"
@@ -16,8 +16,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "song-player-3.4.3.jar",
   "published": "2026-11-21"
  },

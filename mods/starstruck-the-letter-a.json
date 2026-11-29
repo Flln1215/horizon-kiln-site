@@ -10,12 +10,9 @@
  "description": "Stargaze through a spyglass or telescope to find constellations, planets and comets, fill your Star Atlas, and unlock charms and weather bending blocks under a sky that’s different every night.",
  "needs": [
   "Mixin: 2 points inside the game's methods",
-  "BlockStateModel.emitQuads()",
-  "ModelManager.getModel()",
   "SoundInstance.getSoundEvent()",
   "BlockPosArgument.getLoadedBlockPos()",
   "ServerLevel.tickPrecipitation()",
-  "Item.getCraftingRemainder()",
   "Biome.shouldFreeze()",
   "Block.handlePrecipitation()",
   "BlockState.getAnalogOutputSignal()"
@@ -24,8 +21,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "starstruck-1.1.4+26.3-fabric.jar",
   "published": "2026-11-22"
  },
@@ -59,5 +56,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 9
+ "lacks": 6
 }

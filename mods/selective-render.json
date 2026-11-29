@@ -13,16 +13,14 @@
   "net.minecraft.client.particle.ElderGuardianParticleGroup",
   "net.minecraft.client.renderer.ScreenEffectRenderer",
   "Screenshot.grab()",
-  "BlockStateModel.emitQuads()",
-  "LevelExtractor.collectPerFrameMainThreadGizmos()",
-  "TextureAtlas.spriteFinder()"
+  "LevelExtractor.collectPerFrameMainThreadGizmos()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "selective-render-mc26.3-1.13.3.jar",
   "published": "2026-10-16"
  },
@@ -57,5 +55,5 @@
   "class": "restart",
   "why": "@modify-args into the game's classes; has network channels"
  },
- "lacks": 6
+ "lacks": 4
 }

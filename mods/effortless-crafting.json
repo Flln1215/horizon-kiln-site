@@ -10,12 +10,10 @@
  "description": "Client side QoL mod that allows crafting directly from reachable chests, chain crafting long dependency items, bulk crafting tedious recipes, and other QoL tweaks. All while staying vanilla-compatible and server friendly",
  "needs": [
   "Mixin: 3 points inside the game's methods",
-  "net.fabricmc.fabric.api.recipe.v1.FabricRecipeManager",
   "net.minecraft.client.gui.screens.recipebook.OverlayRecipeComponent",
   "net.minecraft.client.gui.screens.recipebook.OverlayRecipeComponent.OverlayRecipeButton",
   "net.minecraft.client.gui.screens.recipebook.RecipeCollection.CraftableStatus",
   "org.lwjgl.sdl.SDLHints",
-  "org.lwjgl.sdl.SDLKeyboard",
   "org.lwjgl.sdl.SDLKeycode",
   "ClientRecipeBook.rebuildCollections()",
   "Screenshot.grab()",
@@ -32,14 +30,16 @@
   "SessionSearchTrees.updateRecipes()",
   "Recipe.group()",
   "Recipe.recipeBookCategory()",
+  "SDLKeyboard.SDL_GetKeyFromScancode()",
+  "SDLKeyboard.SDL_TextInputActive()",
   "SDLMouse.SDL_WarpMouseInWindow()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "effortless-crafting-fabric-26.3.X-v1.8.0.jar",
   "published": "2026-11-19"
  },

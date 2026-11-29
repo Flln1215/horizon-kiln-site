@@ -6,7 +6,7 @@
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/control-plus",
- "author": "saranfarukman",
+ "author": "frkx",
  "description": "With name and key recognition modes, it adds a powerful search bar to the control menu and a keyboard indicator panel showing which assignment is assigned to which key.",
  "needs": [
   "net.minecraft.class_1041",
@@ -55,8 +55,8 @@
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "controlsplus-1.0.3-fabric-1.16.5-26.3.jar",
   "published": "2026-11-28"
  },

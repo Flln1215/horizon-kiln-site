@@ -15,21 +15,21 @@
   "net.minecraft.client.renderer.ShaderManager.CompilationException",
   "net.minecraft.client.renderer.UniformValue.FloatUniform",
   "net.minecraft.client.renderer.UniformValue.Vec4Uniform",
-  "org.lwjgl.sdl.SDLKeyboard",
   "PostChain.load()",
-  "BlockStateModel.emitQuads()",
   "ItemEntityRenderer.submitMultipleFromCount()",
   "SkyRenderState.rainBrightness",
   "SkyRenderState.starBrightness",
   "SpriteSource.Output.add()",
-  "Resource.<init>()"
+  "Resource.<init>()",
+  "SDLKeyboard.SDL_GetKeyFromScancode()",
+  "SDLKeyboard.SDL_GetKeyName()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "ArgonVisuals-0.2.1.jar",
   "published": "2026-11-05"
  },

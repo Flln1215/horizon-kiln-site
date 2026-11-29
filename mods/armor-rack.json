@@ -12,8 +12,6 @@
   "Mixin: 5 points inside the game's methods",
   "net.minecraft.world.entity.decoration.ArmorStand.ArmorStandPose",
   "ArmorStandRenderer.extractRenderState()",
-  "ArmorStandRenderState.getDataOrDefault()",
-  "ArmorStandRenderState.setData()",
   "ArmorStand.getArmorStandPose()",
   "ArmorStand.isSmall()",
   "ArmorStand.showArms()",
@@ -25,8 +23,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "armorrack-2.0.1+mc26.3.jar",
   "published": "2026-09-15"
  },
@@ -60,5 +58,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); data pack files (recipes, loot, tags) stay"
  },
- "lacks": 10
+ "lacks": 8
 }

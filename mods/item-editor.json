@@ -18,7 +18,6 @@
   "org.lwjgl.sdl.SDL_DialogFileCallback",
   "org.lwjgl.sdl.SDL_DialogFileFilter",
   "org.lwjgl.sdl.SDL_DialogFileFilter.Buffer",
-  "org.lwjgl.system.MemoryStack",
   "org.lwjgl.system.MemoryUtil",
   "ContainerScreen.getTooltipFromContainerItem()",
   "ClientPacketListener.isFeatureEnabled()",
@@ -49,14 +48,15 @@
   "ClearAllStatusEffectsConsumeEffect.INSTANCE",
   "Equippable.Builder.setAllowedEntities()",
   "Equippable.Builder.setCameraOverlay()",
+  "Equippable.Builder.setCanBeSheared()",
   "and 4 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "Item Editor-26.3-b25.jar",
   "published": "2026-09-26"
  },

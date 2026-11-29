@@ -10,11 +10,11 @@
  "description": "Vanilla nature that grows, spreads, dies, and breeds by biome. Spiritual remake of classic Nature Overhaul for Fabric 26.3. No new blocks.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-28 (fa6bd802) (84 classes, 256 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-11-29 (6f66e0c1) (84 classes, 256 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "nature-reborn-0.1.0-beta.jar",
   "published": "2026-09-22"
  },

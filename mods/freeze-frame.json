@@ -24,7 +24,6 @@
   "org.lwjgl.stb.STBImageWrite",
   "CollectionPredicate.codec()",
   "Camera.eyeHeightOld",
-  "Minecraft.getShaderManager()",
   "Minecraft.showDebugChat()",
   "Hud.isHidden",
   "MultiLineEditBox.setValue()",
@@ -51,14 +50,15 @@
   "DamageTypeTags.ALWAYS_KILLS_ARMOR_STANDS",
   "DamageTypeTags.BURNS_ARMOR_STANDS",
   "DamageTypeTags.IGNITES_ARMOR_STANDS",
-  "and 19 more"
+  "References.DATA_COMPONENTS",
+  "and 18 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "FreezeFrame-1.2.1-mc26.3-fabric.jar",
   "published": "2026-10-10"
  },
@@ -93,5 +93,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 59
+ "lacks": 58
 }

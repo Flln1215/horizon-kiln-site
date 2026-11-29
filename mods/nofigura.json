@@ -28,7 +28,6 @@
   "org.apache.commons.codec.binary.Base64",
   "org.lwjgl.BufferUtils",
   "org.lwjgl.stb.STBImage",
-  "org.lwjgl.system.MemoryStack",
   "Channel.attachBufferStream()",
   "Channel.linearAttenuation()",
   "SoundBuffer.releaseAlBuffer()",
@@ -51,14 +50,15 @@
   "RenderLayer.figura$usesInnerModel()",
   "LevelExtractor.entityStatistics()",
   "RenderTypes.endPortal()",
-  "and 28 more"
+  "TextureTransform.ENTITY_GLINT_TEXTURING",
+  "and 27 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "nofigura-0.1.6.14+26.3-fabric-mc.jar",
   "published": "2026-11-28"
  },
@@ -90,5 +90,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes; @modify-arg Kiln doesn't guard; runs threads of its own"
  },
- "lacks": 68
+ "lacks": 67
 }

@@ -10,9 +10,9 @@
  "description": "A simple and opinionated Minecraft radial menu mod that works flawlessly out of the box.",
  "needs": [
   "an access widener",
-  "org.lwjgl.sdl.SDLKeyboard",
   "KeyboardHandler.handleDebugKeys()",
   "Screenshot.grab()",
+  "SDLKeyboard.SDL_GetKeyFromScancode()",
   "SDLMouse.SDL_HideCursor()",
   "SDLMouse.SDL_ShowCursor()",
   "SDLMouse.SDL_WarpMouseInWindow()"
@@ -21,8 +21,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "radial-3.2.2+26.3.jar",
   "published": "2026-10-05"
  },

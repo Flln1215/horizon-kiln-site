@@ -1,7 +1,7 @@
 {
  "id": "custom-block-highlight",
  "name": "Custom Block Highlight (Outline / Overlay)",
- "version": "2.95+26.3",
+ "version": "2.96+26.3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -14,7 +14,6 @@
   "SubmitRenderPhases.ALWAYS_ON_TOP",
   "SubmitRenderPhases.SHAPE_OUTLINES",
   "SubmitRenderPhases.TRANSLUCENT_CUSTOM_GEOMETRY",
-  "SubmitNodeCollector.submitCustom()",
   "ItemStack.canBreakBlockInAdventureMode()",
   "BlockState.showAsInteractableInSpectatorMode()"
  ],
@@ -22,10 +21,10 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
-  "file": "blockhighlight-2.95+26.3.jar",
-  "published": "2026-11-24"
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
+  "file": "blockhighlight-2.96+26.3.jar",
+  "published": "2026-11-28"
  },
  "reports": {
   "works": 0,
@@ -35,8 +34,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-25",
-  "kiln": "development build 2026-11-25 (8dfda948)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -58,5 +57,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 8
+ "lacks": 7
 }

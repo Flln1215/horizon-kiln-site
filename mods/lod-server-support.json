@@ -13,11 +13,8 @@
   "Mixin: 3 points inside the game's methods",
   "net.fabricmc.fabric.api.client.renderer.v1.render.ChunkSectionLayerHelper",
   "net.minecraft.client.multiplayer.ChunkBatchSizeCalculator",
-  "PoseStack.isEmpty()",
   "RemotePlayer.setOldPosAndRot()",
   "OrderedSubmitNodeCollector.submitBlockModel()",
-  "OrderedSubmitNodeCollector.submitBreakingBlockModel()",
-  "OrderedSubmitNodeCollector.submitCustom()",
   "OrderedSubmitNodeCollector.submitItem()",
   "NbtAccounter.accountBytes()",
   "NbtAccounter.accountBytes()",
@@ -46,8 +43,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "lod-server-support-fabric-0.24.0+26.3.jar",
   "published": "2026-11-27"
  },
@@ -81,5 +78,5 @@
   "class": "partial",
   "why": "runs threads of its own; has network channels"
  },
- "lacks": 30
+ "lacks": 27
 }

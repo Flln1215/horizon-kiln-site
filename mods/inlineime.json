@@ -10,12 +10,10 @@
  "description": "Draws the text your IME is composing inside the text field itself, instead of the floating box vanilla shows next to it.\n擺脫醜醜的聊天欄輸入框",
  "needs": [
   "an access widener",
-  "org.lwjgl.sdl.SDLKeyboard",
   "org.lwjgl.sdl.SDLProperties",
   "org.lwjgl.sdl.SDL_Rect",
   "org.lwjgl.sdl.SDL_Rect.Buffer",
   "org.lwjgl.sdl.SDL_UserEvent",
-  "org.lwjgl.system.MemoryStack",
   "org.lwjgl.system.windows.User32",
   "Window.getPixelDensity()",
   "KeyboardHandler.submitPreeditEvent()",
@@ -30,6 +28,11 @@
   "TextFieldHelper.setSelectionRange()",
   "SDLEvents.SDL_PushEvent()",
   "SDLEvents.SDL_RegisterEvents()",
+  "SDLKeyboard.SDL_ClearComposition()",
+  "SDLKeyboard.SDL_SetTextInputArea()",
+  "SDLKeyboard.SDL_StartTextInput()",
+  "SDLKeyboard.SDL_StopTextInput()",
+  "SDLKeyboard.SDL_TextInputActive()",
   "SDLVideo.SDL_GetWindowID()",
   "SDLVideo.SDL_GetWindowProperties()",
   "SDL_Event.calloc()",
@@ -39,8 +42,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "inlineime-1.0.5+26.3.jar",
   "published": "2026-11-24"
  },
@@ -72,5 +75,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 24
+ "lacks": 27
 }

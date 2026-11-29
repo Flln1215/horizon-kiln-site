@@ -15,12 +15,10 @@
   "net.fabricmc.fabric.api.attachment.v1.GlobalAttachmentsProvider",
   "net.fabricmc.fabric.api.dimension.v1.DimensionEvents",
   "net.fabricmc.fabric.api.dimension.v1.DimensionEvents.ModifyAttributes",
-  "net.fabricmc.fabric.api.item.v1.FabricItemStack",
   "net.fabricmc.fabric.impl.attachment.AttachmentTargetImpl",
   "net.minecraft.client.model.monster.piglin.AdultZombifiedPiglinModel",
   "net.minecraft.client.renderer.entity.SilverfishRenderer",
   "net.minecraft.server.commands.data.EntityDataAccessor",
-  "net.minecraft.util.valueproviders.ClampedNormalFloat",
   "net.minecraft.world.RandomSequence",
   "net.minecraft.world.effect.RegenerationMobEffect",
   "net.minecraft.world.entity.ai.behavior.AssignProfessionFromJobSite",
@@ -51,14 +49,16 @@
   "net.minecraft.world.level.levelgen.feature.FossilFeature",
   "net.minecraft.world.level.levelgen.feature.GeodeFeature",
   "net.minecraft.world.level.levelgen.feature.HugeRedMushroomFeature",
-  "and 80 more"
+  "net.minecraft.world.level.levelgen.feature.LargeDripstoneFeature",
+  "net.minecraft.world.level.levelgen.feature.LargeDripstoneFeature.LargeDripstone",
+  "and 78 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "stellarity-0.10.0.jar",
   "published": "2026-10-08"
  },
@@ -92,5 +92,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
  },
- "lacks": 173
+ "lacks": 170
 }

@@ -38,7 +38,6 @@
   "org.lwjgl.sdl.SDL_DialogFileCallback",
   "org.lwjgl.sdl.SDL_DialogFileFilter",
   "org.lwjgl.sdl.SDL_DialogFileFilter.Buffer",
-  "org.lwjgl.system.MemoryStack",
   "org.lwjgl.system.MemoryUtil",
   "org.lwjgl.system.NativeResource",
   "org.lwjgl.system.Pointer",
@@ -50,14 +49,15 @@
   "org.lwjgl.vulkan.VkCommandBuffer",
   "org.lwjgl.vulkan.VkCommandBufferBeginInfo",
   "org.lwjgl.vulkan.VkImageMemoryBarrier",
-  "and 10 more"
+  "org.lwjgl.vulkan.VkImageMemoryBarrier.Buffer",
+  "and 8 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "music_hud-fabric-1.4.0-alpha-1-hotfix+26.3.jar",
   "published": "2026-11-22"
  },
@@ -93,5 +93,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; runs threads of its own; has network channels"
  },
- "lacks": 50
+ "lacks": 48
 }

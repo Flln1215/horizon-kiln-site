@@ -17,18 +17,18 @@
   "net.minecraft.client.renderer.UniformValue.FloatUniform",
   "net.minecraft.client.renderer.UniformValue.Vec2Uniform",
   "org.lwjgl.PointerBuffer",
-  "org.lwjgl.system.MemoryStack",
   "org.lwjgl.util.tinyfd.TinyFileDialogs",
   "CrossFrameResourcePool.endFrame()",
-  "Minecraft.getShaderManager()",
-  "PostChain.load()"
+  "PostChain.load()",
+  "MemoryStack.UTF8()",
+  "MemoryStack.mallocPointer()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "cleaner-ui-0.0.3.jar",
   "published": "2026-11-19"
  },

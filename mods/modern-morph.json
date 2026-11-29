@@ -12,7 +12,6 @@
   "Mixin: 9 points inside the game's methods",
   "net.minecraft.world.entity.boss.enderdragon.phases.EnderDragonPhase",
   "net.minecraft.world.entity.boss.enderdragon.phases.EnderDragonPhaseManager",
-  "ServerGamePacketListenerImpl.<init>()",
   "DamageSources.dryOut()",
   "LivingEntity.igniteForTicks()",
   "AttributeSupplier.getValue()",
@@ -29,8 +28,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "morph-fabric-26.3-1.3.10.jar",
   "published": "2026-11-25"
  },
@@ -63,5 +62,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 14
+ "lacks": 13
 }

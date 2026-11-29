@@ -10,11 +10,11 @@
  "description": "Rebalanced health progression. You start with only 5 hearts. Find more through exploration, and with no auto-regen, every hit counts.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-28 (fa6bd802) (126 classes, 190 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-11-29 (6f66e0c1) (126 classes, 190 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "HeartMod 3.2 26.3.jar",
   "published": "2026-09-17"
  },

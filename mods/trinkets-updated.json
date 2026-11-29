@@ -11,11 +11,9 @@
  "needs": [
   "an access widener",
   "Mixin: 28 points inside the game's methods",
-  "net.fabricmc.fabric.api.serialization.v1.value.FabricValueInput",
   "net.minecraft.util.datafix.schemas.V1460",
   "HeadedModel.translateToHead()",
   "ExtraCodecs.BIT_SET",
-  "CreativeModeTabs.getDefaultTab()",
   "ItemStack.consumeAndReturn()",
   "ItemStack.isBroken()",
   "ItemAttributeModifiers.Display.STREAM_CODEC",
@@ -27,8 +25,8 @@
  "evidence": "",
  "library": true,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "trinkets-4.2.1+26.3.jar",
   "published": "2026-09-26"
  },
@@ -57,5 +55,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 11
+ "lacks": 9
 }

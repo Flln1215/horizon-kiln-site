@@ -14,11 +14,6 @@
   "net.minecraft.world.level.redstone.CollectingNeighborUpdater.MultiNeighborUpdate",
   "ConventionalItemTags.SLIME_BALLS",
   "ConventionalItemTags.STONES",
-  "BlockStateModel.createGeometryKey()",
-  "BlockStateModel.emitQuads()",
-  "BlockStateModel.hasMaterialFlag()",
-  "BlockStateModel.materialFlags()",
-  "BlockStateModel.particleMaterial()",
   "ContextKeySet.Builder.optional()",
   "ItemFrame.getAnalogOutput()",
   "Level.updateNeighborsAtExceptFromFacing()",
@@ -27,12 +22,12 @@
   "BlockState.getAnalogOutputSignal()",
   "ExperimentalRedstoneUtils.withFront()"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
+ "roadmap": "Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "stickyredstone-1.0.3-fabric-mc26.3.jar",
   "published": "2026-11-07"
  },
@@ -66,5 +61,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); data pack files (recipes, loot, tags) stay"
  },
- "lacks": 15
+ "lacks": 10
 }

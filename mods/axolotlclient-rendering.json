@@ -13,7 +13,6 @@
   "Mixin: 3 points inside the game's methods",
   "org.lwjgl.CLongBuffer",
   "org.lwjgl.PointerBuffer",
-  "org.lwjgl.system.MemoryStack",
   "org.lwjgl.system.MemoryUtil",
   "org.lwjgl.util.freetype.FT_Bitmap",
   "org.lwjgl.util.freetype.FT_Face",
@@ -30,14 +29,16 @@
   "ActiveTextCollector.Parameters.axolotlclient_rendering$getFont()",
   "ActiveTextCollector.Parameters.axolotlclient_rendering$setFont()",
   "ActiveTextCollector.Parameters.axolotlclient_rendering$withFont()",
-  "AbstractWidget.axolotlclient_rendering$getFont()"
+  "AbstractWidget.axolotlclient_rendering$getFont()",
+  "MemoryStack.mallocCLong()",
+  "MemoryStack.mallocPointer()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "AxolotlClient-rendering-0.0.12+26.3.jar",
   "published": "2026-09-20"
  },
@@ -68,5 +69,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 20
+ "lacks": 21
 }

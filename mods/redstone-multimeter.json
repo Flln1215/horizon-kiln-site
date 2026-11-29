@@ -12,7 +12,6 @@
   "Mixin: 34 points inside the game's methods",
   "net.minecraft.world.level.BlockEventData",
   "net.minecraft.world.level.chunk.LevelChunk.BoundTickingBlockEntity",
-  "org.lwjgl.sdl.SDLKeyboard",
   "org.lwjgl.sdl.SDLKeycode",
   "org.lwjgl.sdl.SDLScancode",
   "BellBlock.POWERED",
@@ -37,8 +36,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "redstone-multimeter-fabric-mc26.3-1.17.0.jar",
   "published": "2026-10-18"
  },
@@ -68,5 +67,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 22
+ "lacks": 21
 }

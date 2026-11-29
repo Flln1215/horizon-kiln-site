@@ -21,7 +21,6 @@
   "org.apache.commons.math3.analysis.polynomials.PolynomialSplineFunction",
   "org.lwjgl.opengl.GL11",
   "org.lwjgl.opengl.GL30",
-  "org.lwjgl.system.MemoryStack",
   "org.lwjgl.vulkan.KHRDynamicRendering",
   "org.lwjgl.vulkan.VK12",
   "org.lwjgl.vulkan.VkClearAttachment",
@@ -51,14 +50,15 @@
   "Minecraft.fontFilterFishy",
   "ClientLevel.addBreakingBlockEffects()",
   "EntityRenderDispatcher.options",
-  "and 24 more"
+  "AvatarRenderer.renderLeftHand()",
+  "and 23 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "TACZ-Refabricated-26.3-0.8.6+fabric26.3.jar",
   "published": "2026-11-07"
  },
@@ -96,5 +96,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 64
+ "lacks": 63
 }

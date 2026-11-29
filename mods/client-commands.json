@@ -20,7 +20,6 @@
   "net.minecraft.server.commands.data.EntityDataAccessor",
   "MinMaxBounds.Ints.fromReader()",
   "HotbarManager.save()",
-  "Minecraft.getShaderManager()",
   "Minecraft.isTextFilteringEnabled()",
   "Gui.openChatScreen()",
   "CommandSuggestions.ARGUMENT_STYLES",
@@ -30,13 +29,10 @@
   "LocalPlayer.canDropItems()",
   "Hotbar.storeFrom()",
   "PostChainConfig.Pass.referencedTargets()",
-  "LevelRenderState.getData()",
-  "LevelRenderState.setData()",
   "ResourceArgument.ERROR_UNKNOWN_RESOURCE",
   "BlockStateParser.fillSuggestions()",
   "BlockStateParser.parseForTesting()",
   "NbtIo.writeUnnamedTagWithFallback()",
-  "Connection.channel",
   "PacketDecoder.protocolInfo",
   "ChatType.MSG_COMMAND_INCOMING",
   "ChatType.MSG_COMMAND_OUTGOING",
@@ -51,14 +47,18 @@
   "BiomeTags.HAS_OCEAN_RUIN_WARM",
   "BiomeTags.HAS_TRAIL_RUINS",
   "BlockTags.CONSUMABLE_DOES_NOT_TELEPORT_TO",
-  "and 23 more"
+  "BlockTags.ENTITIES_CAN_TELEPORT_TO",
+  "CompilableString.compiled()",
+  "ArmorStand.invisible",
+  "ItemEntity.DATA_ITEM",
+  "and 19 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "clientcommands-2.16.5.jar",
   "published": "2026-11-25"
  },
@@ -93,5 +93,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels"
  },
- "lacks": 63
+ "lacks": 59
 }

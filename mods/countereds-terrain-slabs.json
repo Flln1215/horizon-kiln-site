@@ -16,8 +16,6 @@
   "net.minecraft.world.level.levelgen.feature.SnowAndFreezeFeature",
   "ResourceManagerHelper.registerBuiltinResourcePack()",
   "BlockTintSources.grassBlock()",
-  "BlockStateModel.createGeometryKey()",
-  "BlockStateModel.emitQuads()",
   "VegetationPlacements.GRASS_BONEMEAL",
   "WorldGenRegion.setBlock()",
   "WorldGenRegion.setBlock()",
@@ -44,8 +42,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "Terrain Slabs v3.5.2-26.3-fabric.jar",
   "published": "2026-11-28"
  },
@@ -81,5 +79,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); generates in the world"
  },
- "lacks": 29
+ "lacks": 27
 }

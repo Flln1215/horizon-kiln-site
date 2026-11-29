@@ -1,0 +1,25 @@
+{
+ "id": "assortedlevelupgrades",
+ "name": "Assorted Level Upgrades",
+ "version": "2.0.0",
+ "status": "works",
+ "statusLabel": "Works",
+ "statusMeaning": "Tried in the game with Kiln.",
+ "needs": [],
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "works": "Its items (assortedlevelupgrades:level_upgrade_aluminum, assortedlevelupgrades:level_upgrade_netherite, assortedlevelupgrades:level_upgrade_topaz), given: they sit in the hotbar.",
+ "note": "From Modrinth, unchanged",
+ "url": "https://modrinth.com/mod/assortedlevelupgrades",
+ "checked": {
+  "kiln": "main",
+  "commit": "9e332d6c3690b4751d8a2b1f9f6610f52f791860",
+  "date": "2026-11-28",
+  "horizon": "Nightly 2026-11-04 · 3fb4c31",
+  "by": "kiln/proof.py on the Linux PC"
+ }
+}

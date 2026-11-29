@@ -20,8 +20,6 @@
   "org.lwjgl.opengl.GL30",
   "org.lwjgl.opengl.GL30C",
   "org.lwjgl.opengl.GL33C",
-  "org.lwjgl.sdl.SDLKeyboard",
-  "org.lwjgl.system.MemoryStack",
   "org.lwjgl.util.tinyfd.TinyFileDialogs",
   "Options.invertMouseX()",
   "LocalPlayer.noJumpDelay",
@@ -35,7 +33,6 @@
   "ServerPlayer.getLastClientInput()",
   "ServerPlayer.setLastClientInput()",
   "ServerPlayerGameMode.setGameModeForPlayer()",
-  "ServerGamePacketListenerImpl.<init>()",
   "ServerGamePacketListenerImpl.aboveGroundTickCount",
   "ServerGamePacketListenerImpl.awaitingPositionFromClient",
   "ServerGamePacketListenerImpl.awaitingTeleport",
@@ -44,14 +41,17 @@
   "ServerGamePacketListenerImpl.lastGoodY",
   "ServerGamePacketListenerImpl.lastGoodZ",
   "ServerGamePacketListenerImpl.receivedMovePacketCount",
-  "Entity.canSprint()"
+  "Entity.canSprint()",
+  "SDLKeyboard.SDL_GetKeyFromScancode()",
+  "MemoryStack.UTF8()",
+  "MemoryStack.mallocPointer()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "pkc-fabric-26.3-1.18.0.jar",
   "published": "2026-11-15"
  },

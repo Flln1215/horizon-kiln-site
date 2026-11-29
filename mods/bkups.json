@@ -10,11 +10,11 @@
  "description": "A backup mod with GUI, three different types of backups and a trash system, all customizable. V4 available with differential backups, a new interface, partial restore and file exclusions.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-28 (fa6bd802) (96 classes, 186 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-11-29 (6f66e0c1) (96 classes, 186 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "bkupsLiteV4-fabric-mod-26.3.jar",
   "published": "2026-11-12"
  },

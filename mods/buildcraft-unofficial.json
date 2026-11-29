@@ -13,7 +13,6 @@
   "Mixin: 39 points inside the game's methods",
   "net.minecraft.client.renderer.LevelEventHandler",
   "net.minecraft.client.renderer.texture.atlas.sources.LazyLoadedImage",
-  "org.lwjgl.system.MemoryStack",
   "Std140Builder.onStack()",
   "Lighting.UBO_SIZE",
   "FakePlayer.recentKineticEnemies",
@@ -28,12 +27,10 @@
   "ClientChunkCache.Storage.viewCenterX",
   "ClientChunkCache.Storage.viewCenterZ",
   "RenderPipelines.OIT_DEBUG_FILLED_BOX",
-  "BlockAndTintGetter.getBlockEntityRenderData()",
   "BlockEntityRenderer.getViewDistance()",
   "BlockEntityRenderer.shouldRender()",
   "EntityRenderer.getNameTag()",
   "ItemModelResolver.appendItemLayers()",
-  "ItemStackRenderState.LayerRenderState.emitter()",
   "RenderTypes.debugFilledBox()",
   "RenderTypes.linesTranslucent()",
   "RenderTypes.linesTranslucentNoDepthWrite()",
@@ -51,14 +48,17 @@
   "MenuProvider.getOwner()",
   "MenuProvider.isRemoved()",
   "MenuProvider.level",
-  "and 23 more"
+  "MenuProvider.owner",
+  "MenuProvider.saveCustomOnly()",
+  "MenuProvider.setChanged()",
+  "and 22 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "BuildCraftRedux-2026.5.0+mc26.3-fabric.jar",
   "published": "2026-11-28"
  },
@@ -95,5 +95,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; generates in the world"
  },
- "lacks": 74
+ "lacks": 71
 }

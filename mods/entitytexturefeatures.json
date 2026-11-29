@@ -1,7 +1,7 @@
 {
  "id": "entitytexturefeatures",
  "name": "[ETF] Entity Texture Features",
- "version": "7.2.7-fabric-26.3",
+ "version": "7.2.8-fabric-26.3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -12,16 +12,17 @@
   "CreeperModel.createBodyLayer()",
   "SubmitNodeCollector.submitModelPart()",
   "MushroomCowRenderState.variant",
-  "SpriteContents.<init>()"
+  "SpriteContents.<init>()",
+  "BlockEntity.etf$getUuid()"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2)",
+ "roadmap": "Minecraft's libraries and client API (0.2), Machines (0.4)",
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
-  "file": "entity_texture_features-7.2.7-26.3-fabric.jar",
-  "published": "2026-11-03"
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
+  "file": "entity_texture_features-7.2.8-26.3-fabric.jar",
+  "published": "2026-11-29"
  },
  "reports": {
   "works": 0,
@@ -34,7 +35,7 @@
  "depends": [],
  "softOff": {
   "class": "restart",
-  "why": "@wrap-operation into the game's classes"
+  "why": "@wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 4
+ "lacks": 5
 }

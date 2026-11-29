@@ -18,24 +18,25 @@
   "org.lwjgl.opengl.GL11",
   "org.lwjgl.opengl.GL15",
   "org.lwjgl.opengl.GL21",
-  "org.lwjgl.sdl.SDLKeyboard",
   "org.lwjgl.sdl.SDLKeycode",
   "org.lwjgl.sdl.SDLScancode",
-  "org.lwjgl.system.MemoryStack",
   "org.lwjgl.system.MemoryUtil",
   "org.lwjgl.util.tinyexr.EXRChannelInfo",
   "org.lwjgl.util.tinyexr.EXRChannelInfo.Buffer",
   "org.lwjgl.util.tinyexr.EXRHeader",
   "org.lwjgl.util.tinyexr.EXRImage",
   "org.lwjgl.util.tinyexr.TinyEXR",
-  "LocalPlayer.<init>()"
+  "SDLKeyboard.SDL_GetScancodeFromKey()",
+  "MemoryStack.stackMallocInt()",
+  "MemoryStack.stackMallocPointer()",
+  "MemoryStack.stackPop()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "replaymod-26.3-2.6.28.jar",
   "published": "2026-10-18"
  },
@@ -71,5 +72,5 @@
   "class": "partial",
   "why": "runs threads of its own; has network channels"
  },
- "lacks": 20
+ "lacks": 21
 }

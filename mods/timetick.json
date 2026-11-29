@@ -9,15 +9,14 @@
  "author": "Luzyvert",
  "description": "This mod saves and simulates the time passed on an unloaded chunk. Trees and crops will have grown when you come back to a chunk after a long time",
  "needs": [
-  "ValueInput.getOptionalLongArray()",
   "ValueOutput.putLongArray()"
  ],
  "roadmap": "Code next to data (0.3)",
  "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "timetick-1.0.1-26.3.jar",
   "published": "2026-09-28"
  },
@@ -50,5 +49,5 @@
   "class": "partial",
   "why": "has network channels"
  },
- "lacks": 2
+ "lacks": 1
 }

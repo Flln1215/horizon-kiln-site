@@ -22,7 +22,6 @@
   "net.minecraft.world.level.block.entity.BarrelBlockEntity.1",
   "net.minecraft.world.level.block.entity.ChestBlockEntity.1",
   "net.minecraft.world.level.block.entity.EnderChestBlockEntity.1",
-  "org.lwjgl.sdl.SDLKeyboard",
   "org.lwjgl.sdl.SDLKeycode",
   "InputConstants.grabMouse()",
   "Camera.NearPlane.getPointOnPlane()",
@@ -50,14 +49,15 @@
   "GuiItemRenderState.pose()",
   "GuiItemRenderState.scissorArea()",
   "GuiItemRenderState.x()",
-  "and 34 more"
+  "GuiItemRenderState.y()",
+  "and 33 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "salts_inventory_update-26.3-Fabric-0.1.6.jar",
   "published": "2026-11-10"
  },
@@ -91,5 +91,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-method into the game's classes; runs threads of its own; has network channels"
  },
- "lacks": 92
+ "lacks": 90
 }

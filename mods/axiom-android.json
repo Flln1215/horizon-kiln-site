@@ -11,7 +11,6 @@
  "needs": [
   "org.lwjgl.BufferUtils",
   "org.lwjgl.glfw.GLFW",
-  "org.lwjgl.system.MemoryStack",
   "org.lwjgl.system.MemoryUtil",
   "SDLMouse.SDL_CaptureMouse()",
   "SDLMouse.SDL_GetWindowRelativeMouseMode()",
@@ -24,8 +23,8 @@
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "axiom_android-1.0.0+mc26.3.jar",
   "published": "2026-10-16"
  },
@@ -56,5 +55,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 10
+ "lacks": 9
 }

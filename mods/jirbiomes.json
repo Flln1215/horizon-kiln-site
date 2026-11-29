@@ -14,8 +14,6 @@
   "net.fabricmc.fabric.mixin.client.rendering.ModelLayersAccessor",
   "net.minecraft.data.worldgen.features.NetherFeatures",
   "net.minecraft.data.worldgen.placement.CavePlacements",
-  "net.minecraft.util.valueproviders.ClampedInt",
-  "net.minecraft.util.valueproviders.ClampedNormalFloat",
   "net.minecraft.world.level.block.state.predicate.BlockPredicate",
   "net.minecraft.world.level.levelgen.feature.RootSystemFeature",
   "net.minecraft.world.level.levelgen.feature.ScatteredOreFeature",
@@ -50,14 +48,16 @@
   "OrePlacements.ORE_DIORITE_UPPER",
   "OrePlacements.ORE_TUFF",
   "PlacementUtils.HEIGHTMAP_NO_LEAVES",
-  "and 35 more"
+  "VegetationPlacements.FLOWER_PLAINS",
+  "VegetationPlacements.FOREST_FLOWERS",
+  "and 33 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "jirbiomes-1.2.2a-26.3.jar",
   "published": "2026-11-15"
  },

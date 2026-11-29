@@ -1,7 +1,7 @@
 {
  "id": "mcpfabric",
  "name": "MCPFabric",
- "version": "1.0.1+26.3",
+ "version": "1.0.2+26.3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -10,6 +10,7 @@
  "description": "Lets Claude or any other MCP client play Minecraft, build, and run a server. Fabric and NeoForge, Minecraft 1.21.1 to 26.3, 114 tools.",
  "needs": [
   "MultiPlayerGameMode.attack()",
+  "MultiPlayerGameMode.releaseUsingItem()",
   "MultiPlayerGameMode.startDestroyBlock()",
   "LocalPlayer.isWithinEntityInteractionRange()",
   "ChatType.EMOTE_COMMAND",
@@ -30,10 +31,10 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
-  "file": "mcpfabric-1.0.1+26.3.jar",
-  "published": "2026-11-27"
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
+  "file": "mcpfabric-1.0.2+26.3.jar",
+  "published": "2026-11-29"
  },
  "reports": {
   "works": 0,
@@ -43,8 +44,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -64,5 +65,5 @@
   "class": "partial",
   "why": "runs threads of its own"
  },
- "lacks": 16
+ "lacks": 17
 }

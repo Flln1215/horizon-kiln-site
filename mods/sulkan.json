@@ -19,7 +19,6 @@
   "com.mojang.renderpearl.util.ShaderCompileException",
   "net.minecraft.client.renderer.state.level.WeatherRenderState",
   "org.lwjgl.PointerBuffer",
-  "org.lwjgl.system.MemoryStack",
   "org.lwjgl.system.MemoryUtil",
   "org.lwjgl.util.shaderc.Shaderc",
   "org.lwjgl.util.vma.Vma",
@@ -50,14 +49,15 @@
   "org.lwjgl.vulkan.VkDescriptorSetLayoutCreateInfo",
   "org.lwjgl.vulkan.VkDevice",
   "org.lwjgl.vulkan.VkFormatProperties",
-  "and 41 more"
+  "org.lwjgl.vulkan.VkImageBlit",
+  "and 45 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "sulkan-0.6.0-26.3.jar",
   "published": "2026-10-15"
  },
@@ -90,5 +90,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 87
+ "lacks": 90
 }

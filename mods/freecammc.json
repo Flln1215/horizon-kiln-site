@@ -12,7 +12,6 @@
   "net.minecraft.network.protocol.game.ServerboundMovePlayerPacket.Pos",
   "net.minecraft.network.protocol.game.ServerboundMovePlayerPacket.StatusOnly",
   "BlockStatePredictionHandler.onTeleport()",
-  "LocalPlayer.<init>()",
   "LocalPlayer.getLastSentInput()",
   "ServerboundPlayerCommandPacket.getAction()",
   "Entity.setOldPosAndRot()",
@@ -22,8 +21,8 @@
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "fabric-0.19.5-26.3_freecam_by_jasonzli-26.3.0.jar",
   "published": "2026-09-16"
  },
@@ -44,5 +43,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 8
+ "lacks": 7
 }

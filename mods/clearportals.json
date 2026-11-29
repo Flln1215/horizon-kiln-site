@@ -14,10 +14,8 @@
   "net.minecraft.client.renderer.state.level.SectionUpdateRenderState",
   "net.minecraft.network.PacketProcessor.ListenerAndPacket",
   "net.minecraft.util.debug.LevelDebugSynchronizers",
-  "org.lwjgl.system.MemoryStack",
   "Std140Builder.onStack()",
   "Lighting.updateLevel()",
-  "Minecraft.getShaderManager()",
   "ClientChunkCache.updateViewRadius()",
   "ClientLevel.setServerSimulationDistance()",
   "ClientLevel.tick()",
@@ -50,14 +48,16 @@
   "ServerLevel.debugSynchronizers()",
   "ServerPlayer.createCommonSpawnInfo()",
   "EnvironmentAttributeProbe.reset()",
-  "and 20 more"
+  "EnvironmentAttributeProbe.tick()",
+  "ServerClockManager.createFullSyncPacket()",
+  "and 18 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "Clear Portals 26.3.jar",
   "published": "2026-10-12"
  },
@@ -90,5 +90,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes; registers blocks, items or entities (they stay, inert); has network channels"
  },
- "lacks": 60
+ "lacks": 58
 }

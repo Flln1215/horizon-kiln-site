@@ -11,19 +11,19 @@
  "needs": [
   "com.mojang.blaze3d.framegraph.FrameGraphBuilder.Inspector",
   "net.minecraft.server.commands.data.EntityDataAccessor",
-  "org.lwjgl.sdl.SDLKeyboard",
   "Screenshot.grab()",
   "DebugRenderer.getTargetedEntity()",
   "ClientboundDamageEventPacket.getSource()",
   "AbstractContainerMenu.findSlot()",
-  "Timeline.getCurrentTicks()"
+  "Timeline.getCurrentTicks()",
+  "SDLKeyboard.SDL_GetKeyFromScancode()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "minescript-fabric-26.3-5.0.jar",
   "published": "2026-09-22"
  },

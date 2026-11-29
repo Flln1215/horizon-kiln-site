@@ -28,7 +28,6 @@
   "LocalPlayer.yLast",
   "LocalPlayer.zLast",
   "RenderPipelines.LIGHTMAP",
-  "SubmitNodeCollector.submitCustom()",
   "AvatarRenderState.arrowCount",
   "SectionPos.relativeToBlockX()",
   "SectionPos.relativeToBlockY()",
@@ -54,8 +53,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "rsm-1.3.0+26.3.jar",
   "published": "2026-11-23"
  },
@@ -88,5 +87,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own"
  },
- "lacks": 38
+ "lacks": 37
 }

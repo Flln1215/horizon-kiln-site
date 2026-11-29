@@ -15,8 +15,6 @@
   "ModelModifier.WRAP_PHASE",
   "FluidRenderingRegistry.register()",
   "FluidVariantRendering.getHandler()",
-  "BlockStateModel.createGeometryKey()",
-  "BlockStateModel.emitQuads()",
   "HumanoidRenderState.getUseItemStackForArm()",
   "HumanoidRenderState.ticksUsingItem()",
   "TreeFeatures.BIRCH_BEES_0002",
@@ -51,8 +49,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "kaleidoscope_tavern-1.2.0.15-fabric+mc26.3.jar",
   "published": "2026-11-15"
  },
@@ -91,5 +89,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 35
+ "lacks": 33
 }

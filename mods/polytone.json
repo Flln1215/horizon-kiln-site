@@ -28,28 +28,23 @@
   "net.minecraft.world.attribute.EnvironmentAttributeProbe.ValueProbe",
   "net.minecraft.world.entity.ai.behavior.CelebrateVillagersSurvivedRaid",
   "net.minecraft.world.level.biome.BiomeSpecialEffects.GrassColorModifier.3",
-  "org.lwjgl.system.MemoryStack",
   "org.lwjgl.system.MemoryUtil",
   "Std140Builder.onStack()",
-  "Minecraft.getShaderManager()",
   "BlockTintSource.getItemColor()",
   "ModelPart.offsetPos()",
   "ModelPart.offsetRotation()",
   "LevelRenderer.skyRenderer",
   "SkyRenderer.buildStars()",
   "SkyRenderer.starBuffer",
-  "BlockStateModel.emitQuads()",
-  "BlockStateModel.particleMaterial()",
   "SpriteContents.<init>()",
-  "ModelManager.getModel()",
   "MappedRegistry.byId"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "polytone-26.3-6.9.0-fabric.jar",
   "published": "2026-11-21"
  },
@@ -81,5 +76,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own"
  },
- "lacks": 32
+ "lacks": 27
 }

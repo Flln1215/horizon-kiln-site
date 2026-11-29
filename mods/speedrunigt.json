@@ -20,21 +20,21 @@
   "net.minecraft.server.commands.TimeCommand",
   "org.apache.commons.compress.utils.Lists",
   "org.lwjgl.PointerBuffer",
-  "org.lwjgl.system.MemoryStack",
   "org.lwjgl.system.MemoryUtil",
   "org.lwjgl.util.freetype.FT_Face",
   "org.lwjgl.util.freetype.FreeType",
   "Options.japaneseGlyphVariants()",
   "FontOption.Filter.ALWAYS_PASS",
   "FontSet.reload()",
-  "PlayerList.getPlayerStats()"
+  "PlayerList.getPlayerStats()",
+  "MemoryStack.mallocPointer()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "SpeedRunIGT-14.2+26.3.x.jar",
   "published": "2026-10-11"
  },

@@ -10,14 +10,15 @@
  "description": "A common set of Utilities, designed for over 50 versions of Minecraft!",
  "needs": [
   "an access widener",
-  "org.lwjgl.sdl.SDLKeyboard"
+  "SDLKeyboard.SDL_GetKeyFromScancode()",
+  "SDLKeyboard.SDL_GetScancodeName()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "UniLib-1.2.1+26.3-fabric.jar",
   "published": "2026-09-20"
  },
@@ -48,5 +49,5 @@
   "class": "partial",
   "why": "runs threads of its own"
  },
- "lacks": 1
+ "lacks": 2
 }

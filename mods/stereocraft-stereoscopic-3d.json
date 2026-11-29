@@ -27,14 +27,12 @@
   "org.lwjgl.opengl.WGLEXTSwapControl",
   "org.lwjgl.sdl.SDLProperties",
   "org.lwjgl.system.JNI",
-  "org.lwjgl.system.MemoryStack",
   "org.lwjgl.system.MemoryUtil",
   "org.lwjgl.system.SharedLibrary",
   "org.lwjgl.system.windows.GDI32",
   "org.lwjgl.system.windows.POINT",
   "org.lwjgl.system.windows.RECT",
   "org.lwjgl.system.windows.User32",
-  "Minecraft.getShaderManager()",
   "SDLMouse.SDL_HideCursor()",
   "SDLMouse.SDL_ShowCursor()",
   "SDLVideo.SDL_GL_GetCurrentWindow()",
@@ -44,8 +42,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "stereoscopic-fabric-26.3-0.3.0.jar",
   "published": "2026-10-20"
  },
@@ -78,5 +76,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 29
+ "lacks": 27
 }

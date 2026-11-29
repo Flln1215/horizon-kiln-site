@@ -14,11 +14,9 @@
   "net.minecraft.client.renderer.blockentity.state.SignRenderState.SignTransformations",
   "net.minecraft.client.renderer.texture.atlas.SpriteSources",
   "net.minecraft.world.level.block.entity.DecoratedPotPatterns",
-  "BlockStateModelPart.emitQuads()",
   "BlockEntityRenderDispatcher.getRenderer()",
   "ChestRenderer.xmasTextures()",
   "SignRenderState.transformations",
-  "ModelManager.getModel()",
   "MetadataSectionType.withValue()",
   "MetadataSectionType.WithValue.unwrapToType()",
   "PackMetadataSection.CLIENT_TYPE",
@@ -31,8 +29,8 @@
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "enhancedblockentities-0.13.3+26.3-fabric.jar",
   "published": "2026-10-22"
  },
@@ -57,5 +55,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 15
+ "lacks": 13
 }

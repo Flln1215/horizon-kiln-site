@@ -25,8 +25,6 @@
   "ItemModelUtils.rangeSelect()",
   "ItemModelUtils.select()",
   "EntityRendererProvider.Context.getAtlas()",
-  "ThrownTridentRenderState.getDataOrDefault()",
-  "ThrownTridentRenderState.setData()",
   "ArmorTrim.STREAM_CODEC",
   "TrimMaterial.DIRECT_CODEC"
  ],
@@ -34,8 +32,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "tooltrims-2.0.14+tt3.0.x+mc26.3.jar",
   "published": "2026-11-18"
  },
@@ -70,5 +68,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); runs threads of its own; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 19
+ "lacks": 17
 }

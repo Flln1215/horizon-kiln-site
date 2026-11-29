@@ -46,19 +46,19 @@
   "org.lwjgl.sdl.SDLClipboard",
   "org.lwjgl.sdl.SDL_ClipboardCleanupCallback",
   "org.lwjgl.sdl.SDL_ClipboardDataCallback",
-  "org.lwjgl.system.MemoryStack",
   "org.lwjgl.system.MemoryUtil",
   "MinecraftProfileTextures.EMPTY",
   "Std140Builder.onStack()",
   "FramerateLimitTracker.getThrottleReason()",
-  "and 57 more"
+  "RenderSystem.AutoStorageIndexBuffer.requestIndexCount()",
+  "and 56 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "wikirenderer-2.6+26.3.jar",
   "published": "2026-09-20"
  },

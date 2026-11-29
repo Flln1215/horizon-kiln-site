@@ -18,7 +18,6 @@
   "net.minecraft.client.renderer.chunk.SectionRenderDispatcher.SectionUberBuffers",
   "net.minecraft.server.level.ChunkTaskPriorityQueue",
   "org.lwjgl.PointerBuffer",
-  "org.lwjgl.system.MemoryStack",
   "org.lwjgl.system.MemoryUtil",
   "org.lwjgl.util.shaderc.Shaderc",
   "org.lwjgl.util.vma.Vma",
@@ -50,14 +49,15 @@
   "org.lwjgl.vulkan.VkDescriptorSetLayoutCreateInfo",
   "org.lwjgl.vulkan.VkDevice",
   "org.lwjgl.vulkan.VkGraphicsPipelineCreateInfo",
-  "and 50 more"
+  "org.lwjgl.vulkan.VkGraphicsPipelineCreateInfo.Buffer",
+  "and 55 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "meshelium-1.6.2+mc26.3.jar",
   "published": "2026-09-25"
  },
@@ -88,5 +88,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes; runs threads of its own"
  },
- "lacks": 105
+ "lacks": 109
 }

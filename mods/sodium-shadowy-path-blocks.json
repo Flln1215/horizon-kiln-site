@@ -10,11 +10,11 @@
  "description": "Reintroduces vanilla-like smooth lighting to non-full blocks (e.g. dirt paths and how they have dark shading when directly next to a full block) when using Sodium.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-28 (fa6bd802) (17 classes, 27 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-11-29 (6f66e0c1) (17 classes, 27 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "sodium-shadowy-path-blocks-fabric-8.0.0.jar",
   "published": "2026-09-17"
  },

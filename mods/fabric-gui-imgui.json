@@ -12,7 +12,8 @@
   "org.lwjgl.opengl.GL11C",
   "org.lwjgl.opengl.GL30",
   "org.lwjgl.opengl.GL30C",
-  "org.lwjgl.sdl.SDLKeyboard",
+  "SDLKeyboard.SDL_StartTextInput()",
+  "SDLKeyboard.SDL_StopTextInput()",
   "SDLVideo.SDL_GL_GetCurrentContext()",
   "SDLVideo.SDL_GL_GetCurrentWindow()",
   "SDLVideo.SDL_GL_MakeCurrent()",
@@ -22,8 +23,8 @@
  "evidence": "",
  "library": true,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "fabric-gui-imgui-26.3-1.2.1+imgui.1.92.7.1.jar",
   "published": "2026-09-27"
  },
@@ -44,5 +45,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 8
+ "lacks": 9
 }

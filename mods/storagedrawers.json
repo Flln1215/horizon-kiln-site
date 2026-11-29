@@ -12,19 +12,18 @@
   "an access widener",
   "net.minecraft.world.level.block.DoubleBlockCombiner",
   "net.minecraft.world.level.block.DoubleBlockCombiner.BlockType",
-  "BlockStateModel.emitQuads()",
   "Inventory.getDisplayName()",
   "Slot.onQuickCraft()",
   "ItemStack.hashStackList()",
   "ItemStack.listMatches()",
   "ItemUtils.onContainerDestroyed()"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
+ "roadmap": "Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "StorageDrawers-fabric-26.3.0.1.jar",
   "published": "2026-09-29"
  },
@@ -58,5 +57,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 8
+ "lacks": 7
 }

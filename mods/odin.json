@@ -22,9 +22,6 @@
   "RenderPipelines.OIT_DEBUG_FILLED_BOX",
   "RenderPipelines.OIT_DEBUG_FILLED_SNIPPET",
   "RenderPipelines.OIT_LINES_TRANSLUCENT",
-  "SubmitNodeCollector.submitCustom()",
-  "AvatarRenderState.getData()",
-  "AvatarRenderState.setData()",
   "GuiItemRenderState.pose()",
   "GuiItemRenderState.scissorArea()",
   "GuiItemRenderState.x()",
@@ -41,8 +38,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "Odin-0.4.1.jar",
   "published": "2026-11-11"
  },
@@ -75,5 +72,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 25
+ "lacks": 22
 }

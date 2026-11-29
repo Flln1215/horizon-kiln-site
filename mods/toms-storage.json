@@ -13,8 +13,8 @@
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "toms_storage_fabric-26.3-2.12.2.jar",
   "published": "2026-10-15"
  },
@@ -51,7 +51,7 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 3,
+ "lacks": 1,
  "works": "Storage networks of chests: its terminal and inventory connector blocks are in the game.",
  "note": "From Modrinth, unchanged",
  "checked": {

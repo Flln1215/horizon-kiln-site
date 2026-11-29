@@ -14,19 +14,26 @@
   "org.lwjgl.PointerBuffer",
   "org.lwjgl.system.Checks",
   "org.lwjgl.system.Library",
-  "org.lwjgl.system.MemoryStack",
   "org.lwjgl.system.MemoryUtil",
   "org.lwjgl.system.Platform",
   "org.lwjgl.util.nfd.NFDFilterItem",
   "org.lwjgl.util.nfd.NFDFilterItem.Buffer",
-  "org.lwjgl.util.nfd.NativeFileDialog"
+  "org.lwjgl.util.nfd.NativeFileDialog",
+  "MemoryStack.UTF8()",
+  "MemoryStack.callocPointer()",
+  "MemoryStack.getPointer()",
+  "MemoryStack.getPointerAddress()",
+  "MemoryStack.nASCII()",
+  "MemoryStack.nASCIISafe()",
+  "MemoryStack.nUTF8Safe()",
+  "MemoryStack.setPointer()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "fba-26.3-1.1.2.jar",
   "published": "2026-10-12"
  },
@@ -60,5 +67,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes; runs threads of its own"
  },
- "lacks": 10
+ "lacks": 17
 }

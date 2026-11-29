@@ -13,7 +13,6 @@
   "net.minecraft.client.particle.EndRodParticle",
   "net.minecraft.client.particle.EndRodParticle.Provider",
   "net.minecraft.client.renderer.blockentity.SpawnerRenderer",
-  "net.minecraft.util.valueproviders.ClampedNormalFloat",
   "net.minecraft.world.item.ProjectileItem.DispenseConfig",
   "net.minecraft.world.item.ProjectileItem.DispenseConfig.Builder",
   "net.minecraft.world.item.ProjectileItem.PositionFunction",
@@ -25,6 +24,7 @@
   "Sheets.SHIELD_SHEET",
   "Sheets.getShieldSprite()",
   "SubmitNodeCollector.submitModelPart()",
+  "ClampedNormalFloat.of()",
   "EnvironmentAttributes.DEFAULT_DRIPSTONE_PARTICLE",
   "DamageSources.explosion()",
   "DamageSources.stalagmite()",
@@ -50,8 +50,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "earth-and-water-1.0.6-26.3-hotfix-2.jar",
   "published": "2026-10-20"
  },

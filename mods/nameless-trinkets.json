@@ -12,7 +12,6 @@
   "an access widener",
   "Mixin: 2 points inside the game's methods",
   "net.minecraft.world.entity.ai.goal.ClimbOnTopOfPowderSnowGoal",
-  "Minecraft.getShaderManager()",
   "SoundEvents.RESPAWN_ANCHOR_DEPLETE",
   "BiomeTags.PRODUCES_CORALS_FROM_BONEMEAL",
   "BlockTags.UNDERWATER_BONEMEALS",
@@ -30,12 +29,12 @@
   "MerchantOffer.addToSpecialPriceDiff()",
   "FrostedIceBlock.meltsInto()"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
+ "roadmap": "Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "Nameless Trinkets-fabric-26.3-1.4.0-beta.1.jar",
   "published": "2026-11-27"
  },
@@ -68,5 +67,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 18
+ "lacks": 17
 }

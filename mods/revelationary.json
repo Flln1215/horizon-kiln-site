@@ -2,21 +2,19 @@
  "id": "revelationary",
  "name": "Revelationary",
  "version": "1.6.0+26.3",
- "status": "planned",
- "statusLabel": "Planned",
- "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "status": "not-checked",
+ "statusLabel": "Not checked",
+ "statusMeaning": "In the catalogue, not checked yet.",
  "url": "https://modrinth.com/mod/revelationary",
  "author": "DaFuqs",
  "description": "Data Driven Block and Item Revelation system. Discover as you go!",
- "needs": [
-  "net.fabricmc.fabric.api.client.renderer.v1.model.FabricBlockStateModelSet"
- ],
- "roadmap": "Minecraft's libraries and client API (0.2)",
- "evidence": "Not run: Java did not start.",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-11-29 (6f66e0c1) (117 classes, 187 members). Not run yet.",
  "library": true,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "revelationary-1.6.0+26.3.jar",
   "published": "2026-11-22"
  },
@@ -51,5 +49,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); has network channels"
  },
- "lacks": 1
+ "lacks": 0
 }

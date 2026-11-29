@@ -35,7 +35,6 @@
   "org.lwjgl.sdl.SDL_MessageBoxData",
   "org.lwjgl.system.APIUtil",
   "org.lwjgl.system.JNI",
-  "org.lwjgl.system.MemoryStack",
   "org.lwjgl.system.MemoryUtil",
   "org.lwjgl.system.Pointer",
   "org.lwjgl.system.Struct",
@@ -51,14 +50,15 @@
   "Renderable.getLimitX()",
   "Renderable.getLimitY()",
   "Renderable.getWidth()",
-  "and 19 more"
+  "Renderable.getX()",
+  "and 22 more"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Machines (0.4), Mixin (0.5)",
+ "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "sodium-fabric-0.9.4-beta.2+mc26.3.jar",
   "published": "2026-11-24"
  },
@@ -92,5 +92,5 @@
   "class": "restart",
   "why": "@overwrite and @redirect and @wrap-method and @wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 59
+ "lacks": 62
 }

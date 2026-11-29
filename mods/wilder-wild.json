@@ -34,7 +34,6 @@
   "net.minecraft.util.datafix.fixes.BoatSplitFix",
   "net.minecraft.util.datafix.fixes.NamedEntityFix",
   "net.minecraft.util.datafix.schemas.V4067",
-  "net.minecraft.util.valueproviders.ClampedInt",
   "net.minecraft.world.entity.ai.behavior.EraseMemoryIf",
   "net.minecraft.world.entity.ai.behavior.RandomLookAround",
   "net.minecraft.world.entity.ai.behavior.SetEntityLookTarget",
@@ -51,14 +50,15 @@
   "net.minecraft.world.level.block.DoubleBlockCombiner.NeighborCombineResult",
   "net.minecraft.world.level.block.MultifaceSpreader.SpreadPredicate",
   "net.minecraft.world.level.levelgen.blockpredicates.ReplaceablePredicate",
+  "net.minecraft.world.level.levelgen.feature.AbstractHugeMushroomFeature",
   "and 80 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "WilderWild-4.3.3-mc26.3-fabric.jar",
   "published": "2026-10-15"
  },

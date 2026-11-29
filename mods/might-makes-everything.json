@@ -13,7 +13,6 @@
   "Mixin: 51 points inside the game's methods",
   "net.fabricmc.fabric.api.attachment.v1.GlobalAttachmentsProvider",
   "net.fabricmc.fabric.api.entity.event.v1.EntitySleepEvents.AllowResettingTime",
-  "net.fabricmc.fabric.api.item.v1.FabricItemStack",
   "net.minecraft.client.gui.contextualbar.ContextualBar",
   "net.minecraft.client.renderer.item.properties.conditional.FishingRodCast",
   "net.minecraft.server.commands.ExperienceCommand",
@@ -32,10 +31,8 @@
   "ModelLayers.ZOMBIE",
   "HumanoidMobRenderer.<init>()",
   "SpiderRenderer.<init>()",
-  "SkyRenderState.getData()",
   "SkyRenderState.moonAngle",
   "SkyRenderState.rainBrightness",
-  "SkyRenderState.setData()",
   "ServerLevel.explode()",
   "ServerLevel.getMoonBrightness()",
   "SoundEvents.SPEAR_ATTACK",
@@ -51,14 +48,17 @@
   "BedRule.CAN_SLEEP_WHEN_DARK",
   "EnvironmentAttributes.NETHER_PORTAL_SPAWNS_PIGLINS",
   "CombatRules.getDamageAfterMagicAbsorb()",
-  "and 31 more"
+  "DamageSources.explosion()",
+  "DamageSources.starve()",
+  "LivingEntity.getSecondsToDisableBlocking()",
+  "and 30 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "might_makes_everything-26.3.4.1.jar",
   "published": "2026-11-03"
  },
@@ -92,5 +92,5 @@
   "class": "restart",
   "why": "@overwrite and @redirect and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
  },
- "lacks": 85
+ "lacks": 81
 }

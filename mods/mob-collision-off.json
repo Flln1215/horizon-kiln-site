@@ -10,11 +10,11 @@
  "description": "★ Disables collisions between entities, gives better TPS and may slightly increase FPS",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-28 (fa6bd802) (8 classes, 0 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-11-29 (6f66e0c1) (8 classes, 0 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "mobcollisionoff-3.1.jar",
   "published": "2026-11-16"
  },

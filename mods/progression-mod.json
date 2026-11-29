@@ -10,15 +10,14 @@
  "description": "Minecraft but theres over 200+ quests within 10 diffrent ages with 2 new armor and tool tiers added. For 26.3+",
  "needs": [
   "an access widener",
-  "net.minecraft.world.inventory.ItemCombinerMenu.3",
-  "ToastManager.occupiedSlots"
+  "net.minecraft.world.inventory.ItemCombinerMenu.3"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Machines (0.4), Mixin (0.5)",
+ "roadmap": "Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "progression-overhaul-2.3.3.jar",
   "published": "2026-11-19"
  },
@@ -53,5 +52,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
  },
- "lacks": 2
+ "lacks": 1
 }

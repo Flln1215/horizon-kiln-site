@@ -11,22 +11,19 @@
  "needs": [
   "net.fabricmc.fabric.api.entity.event.v1.ServerPlayerEvents.AllowDeath",
   "ServerPlayerEvents.ALLOW_DEATH",
-  "EntityRenderState.setData()",
   "FelineRenderState.isSitting",
   "FelineRenderState.isSprinting",
   "FelineRenderState.lieDownAmount",
   "FelineRenderState.lieDownAmountTail",
   "FelineRenderState.relaxStateOneAmount",
-  "LivingEntityRenderState.getDataOrDefault()",
-  "LivingEntityRenderState.setData()",
   "GameEvent.ENTITY_MOUNT"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "carrybabyanimals-fabric-0.3.3+mc26.3.jar",
   "published": "2026-09-21"
  },
@@ -60,5 +57,5 @@
   "class": "partial",
   "why": "has network channels"
  },
- "lacks": 11
+ "lacks": 8
 }

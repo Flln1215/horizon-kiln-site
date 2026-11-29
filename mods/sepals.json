@@ -50,14 +50,14 @@
   "net.minecraft.world.entity.ai.behavior.VillagerMakeLove",
   "net.minecraft.world.entity.ai.behavior.VillagerPanicTrigger",
   "net.minecraft.world.entity.ai.behavior.WorkAtComposter",
-  "and 22 more"
+  "and 21 more"
  ],
  "roadmap": "Code next to data (0.3), Mixin (0.5)",
  "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "Sepals-fabric-1.0.31.jar",
   "published": "2026-10-15"
  },
@@ -89,5 +89,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes"
  },
- "lacks": 62
+ "lacks": 61
 }

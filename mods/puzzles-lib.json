@@ -16,21 +16,21 @@
   "net.minecraft.world.entity.ai.goal.RunAroundLikeCrazyGoal",
   "net.minecraft.world.entity.animal.fox.Fox.FoxBreedGoal",
   "net.minecraft.world.inventory.GrindstoneMenu.4",
-  "org.lwjgl.sdl.SDLKeyboard",
   "Minecraft.running",
   "TagBuilder.remove()",
-  "TagFile.remove()",
   "Entity.isLoadedFromDisk()",
   "Entity.puzzleslib$acceptCapturedDrops()",
   "Entity.puzzleslib$getCapturedDrops()",
-  "Entity.spawnReason()"
+  "Entity.spawnReason()",
+  "SDLKeyboard.SDL_GetKeyFromScancode()",
+  "SDLKeyboard.SDL_GetKeyName()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "puzzleslib-v26.3.19-mc26.3.x+fabric.jar",
   "published": "2026-11-25"
  },

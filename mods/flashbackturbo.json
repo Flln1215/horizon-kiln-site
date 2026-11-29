@@ -1,25 +1,24 @@
 {
- "id": "freecam-yannis",
- "name": "FreeCam",
- "version": "3",
+ "id": "flashbackturbo",
+ "name": "Flashback Turbo",
+ "version": "0.6.2+26.3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
- "url": "https://modrinth.com/mod/freecam_yannis_",
- "author": "Yannis_",
- "description": "Client-side free camera with F6 follow view.",
+ "url": "https://modrinth.com/mod/flashbackturbo",
+ "author": "Zeffut",
+ "description": "Field-proven faster Flashback exports, without quality loss — up to ~11x, ~8.5s for a 1080p60 clip on NVIDIA.",
  "needs": [
-  "an access widener",
-  "Mixin: 6 points inside the game's methods"
+  "org.lwjgl.opengl.GL11"
  ],
- "roadmap": "Mixin (0.5)",
+ "roadmap": "Minecraft's libraries and client API (0.2)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
-  "file": "FreeCam-Fabric-MC-26.3-custom.4.jar",
-  "published": "2026-11-08"
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
+  "file": "flashbackturbo-0.6.2+26.3.jar",
+  "published": "2026-10-03"
  },
  "reports": {
   "works": 0,
@@ -36,19 +35,19 @@
   "why": "Java did not start"
  },
  "entrypoints": {
-  "modmenu": 1,
   "client": 1
  },
  "mixins": true,
  "depends": [
   "fabric-api",
   "fabricloader",
+  "flashback",
   "java",
   "minecraft"
  ],
  "softOff": {
-  "class": "restart",
-  "why": "@wrap-method and @wrap-operation into the game's classes"
+  "class": "partial",
+  "why": "runs threads of its own"
  },
- "lacks": 0
+ "lacks": 1
 }

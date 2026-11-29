@@ -10,11 +10,11 @@
  "description": "Detailed, real-time progress tracking for Minecraft's grindiest \"collect them all\" advancements — see exactly which biomes, mobs, foods, and animals you still need. Opens with a keybind (default J).",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-28 (fa6bd802) (83 classes, 156 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-11-29 (6f66e0c1) (83 classes, 156 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "advancement-tracker-26.3.jar",
   "published": "2026-09-17"
  },

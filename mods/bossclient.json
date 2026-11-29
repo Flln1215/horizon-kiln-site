@@ -23,11 +23,9 @@
   "org.lwjgl.sdl.SDL_DialogFileFilter",
   "org.lwjgl.sdl.SDL_DialogFileFilter.Buffer",
   "org.lwjgl.stb.STBImage",
-  "org.lwjgl.system.MemoryStack",
   "org.lwjgl.system.MemoryUtil",
   "FramerateLimitTracker.getThrottleReason()",
   "Window.getActiveVideoMode()",
-  "Minecraft.getShaderManager()",
   "PlayerFaceExtractor.extractRenderState()",
   "TextureSetup.singleTextureWithLightmap()",
   "RenderTypes.energySwirl()",
@@ -44,14 +42,16 @@
   "LevelSummary.isCompatible()",
   "LevelSummary.shouldBackup()",
   "PlayerScoreEntry.formatValue()",
-  "TeamColor.displaySlot()"
+  "TeamColor.displaySlot()",
+  "MemoryStack.UTF8()",
+  "MemoryStack.mallocPointer()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "BossClient-2.2.4+26.3.jar",
   "published": "2026-11-25"
  },

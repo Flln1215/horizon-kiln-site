@@ -10,11 +10,11 @@
  "description": "Adds stackable pebbles and tree twigs to turn empty terrain into a detailed and lively environment.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-28 (fa6bd802) (94 classes, 205 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-11-29 (6f66e0c1) (94 classes, 205 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "pebblesandtwigs-2.2.jar",
   "published": "2026-09-23"
  },

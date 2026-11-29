@@ -10,7 +10,6 @@
  "description": "Adds a Redstone alternative, Bluestone, and a bunch of additional features!",
  "needs": [
   "Mixin: 16 points inside the game's methods",
-  "net.fabricmc.fabric.api.object.builder.v1.block.entity.FabricBlockEntityType",
   "net.minecraft.world.entity.vehicle.minecart.OldMinecartBehavior",
   "net.minecraft.world.level.block.RailState",
   "net.minecraft.world.level.block.RedStoneWireBlock",
@@ -51,8 +50,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "bluestone-fabric-mc26.1-26.3-1.0.0.jar",
   "published": "2026-10-18"
  },
@@ -86,5 +85,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); generates in the world"
  },
- "lacks": 36
+ "lacks": 35
 }

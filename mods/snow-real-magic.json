@@ -14,9 +14,7 @@
   "net.minecraft.server.commands.GameRuleCommand",
   "net.minecraft.world.level.chunk.status.ChunkStatusTasks",
   "net.minecraft.world.level.levelgen.feature.SnowAndFreezeFeature",
-  "BlockStateModelPart.emitQuads()",
   "SpriteContents.<init>()",
-  "ModelManager.getModel()",
   "Block.srm$getRaw()",
   "EntityBlock.srm$getRaw()",
   "FenceBlock.OPTIONAL_LAYERS",
@@ -31,8 +29,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "SnowRealMagic-mc26.3-Fabric-26.3.1.jar",
   "published": "2026-11-27"
  },
@@ -65,5 +63,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 15
+ "lacks": 13
 }

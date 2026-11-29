@@ -19,19 +19,20 @@
   "org.lwjgl.sdl.SDLScancode",
   "org.lwjgl.sdl.SDL_DialogFileFilter",
   "org.lwjgl.sdl.SDL_DialogFileFilter.Buffer",
-  "org.lwjgl.system.MemoryStack",
   "org.lwjgl.system.MemoryUtil",
   "VertexConsumer.setNormal()",
   "Hud.isHidden",
   "ItemStackComponentizationFix.ItemStackData.removeTag()",
-  "EntityType.updateCustomEntityTag()"
+  "EntityType.updateCustomEntityTag()",
+  "MemoryStack.UTF8()",
+  "MemoryStack.mallocPointer()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "camerapture-1.10.15+mc26.3.jar",
   "published": "2026-09-18"
  },
@@ -64,5 +65,5 @@
   "class": "restart",
   "why": "@modify-args into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 14
+ "lacks": 15
 }

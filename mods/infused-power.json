@@ -22,10 +22,8 @@
   "org.lwjgl.opengl.GL11",
   "org.lwjgl.opengl.GL13",
   "org.lwjgl.stb.STBImage",
-  "org.lwjgl.system.MemoryStack",
   "org.lwjgl.system.MemoryUtil",
   "Lighting.UBO_SIZE",
-  "PoseStack.isEmpty()",
   "MatrixUtil.checkPropertyRaw()",
   "Quadrant.fromXYAngles()",
   "TransientMemory.uploadGpu()",
@@ -41,7 +39,6 @@
   "PhantomModel.createBodyLayer()",
   "PhantomModel.setupAnim()",
   "MultiPlayerGameMode.releaseUsingItem()",
-  "OrderedSubmitNodeCollector.submitCustom()",
   "RenderPipelines.DEBUG_QUADS",
   "RenderPipelines.LIGHTNING_SNIPPET",
   "SubmitNodeCollector.submitBlockModel()",
@@ -50,15 +47,18 @@
   "BlockModelLighter.enableCaching()",
   "BlockModelRenderState.setupSpecialModel()",
   "ModelBlockRenderer.tesselateBlock()",
-  "BlockStateModel.createGeometryKey()",
-  "and 33 more"
+  "MobRenderer.getSkyLightLevel()",
+  "MobRenderer.scale()",
+  "SkeletonRenderer.extractRenderState()",
+  "VexRenderer.extractRenderState()",
+  "and 32 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "infusedpower-0.9.95-c-fabric-26.3.jar",
   "published": "2026-11-26"
  },
@@ -93,5 +93,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; generates in the world"
  },
- "lacks": 134
+ "lacks": 123
 }

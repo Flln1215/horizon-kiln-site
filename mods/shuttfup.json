@@ -15,20 +15,20 @@
   "net.minecraft.client.gui.contextualbar.ContextualBar",
   "net.minecraft.client.telemetry.ClientTelemetryManager",
   "net.minecraft.client.waypoints.ClientWaypointManager",
-  "org.lwjgl.sdl.SDLKeyboard",
   "ClientPacketListener.getWaypointManager()",
   "SoundManager.refreshCategoryVolume()",
   "ClientboundRecipeBookAddPacket.Entry.notification()",
   "FormattedCharSequence.composite()",
   "MemoryReserve.allocate()",
-  "PlayerRideableJumping.getJumpCooldown()"
+  "PlayerRideableJumping.getJumpCooldown()",
+  "SDLKeyboard.SDL_GetKeyFromScancode()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "Stfu-2.9.1-26.3.jar",
   "published": "2026-09-17"
  },

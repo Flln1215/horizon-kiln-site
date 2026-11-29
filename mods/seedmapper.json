@@ -13,8 +13,6 @@
   "Mixin: 8 points inside the game's methods",
   "org.lwjgl.sdl.SDL_PinchFingerEvent",
   "ClientPacketListener.ALLOW_RESTRICTED_COMMANDS",
-  "LevelRenderState.getData()",
-  "LevelRenderState.setData()",
   "QuartPos.toSection()",
   "TimeUtil.SECONDS_PER_HOUR",
   "TimeUtil.SECONDS_PER_MINUTE",
@@ -29,8 +27,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "seedmapper-2.38.1.jar",
   "published": "2026-11-19"
  },
@@ -64,5 +62,5 @@
   "class": "partial",
   "why": "runs threads of its own"
  },
- "lacks": 13
+ "lacks": 11
 }

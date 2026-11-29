@@ -10,7 +10,6 @@
  "description": "A utility mod, that enables you to select different parts of your world and see information about them and debug them.",
  "needs": [
   "net.fabricmc.fabric.api.client.rendering.v1.level.LevelRenderEvents.BeforeTranslucentTerrain",
-  "org.lwjgl.system.MemoryStack",
   "LevelRenderEvents.BEFORE_TRANSLUCENT_TERRAIN",
   "RenderTypes.linesTranslucent()",
   "EntityType.canSpawnFarFromPlayer()",
@@ -49,14 +48,15 @@
   "JigsawBlockEntity.getFinalState()",
   "JigsawBlockEntity.getName()",
   "JigsawBlockEntity.getPool()",
-  "and 17 more"
+  "JigsawBlockEntity.getTarget()",
+  "and 16 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4)",
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "devtools-1.1.jar",
   "published": "2026-11-04"
  },
@@ -89,5 +89,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 57
+ "lacks": 56
 }

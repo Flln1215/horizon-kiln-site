@@ -10,7 +10,6 @@
  "description": "A Fabric/(Neo)Forge mod that adds various different QoL features, including container searching, precise inventory management, cool visual effects, and so much more!",
  "needs": [
   "Mixin: 15 points inside the game's methods",
-  "org.lwjgl.sdl.SDLKeyboard",
   "RecipeBookComponent.setFocused()",
   "OverlayTexture.pack()",
   "ClientboundDamageEventPacket.getSource()",
@@ -21,14 +20,15 @@
   "EnchantmentTags.RIPTIDE_EXCLUSIVE",
   "Inventory.contains()",
   "AbstractFurnaceMenu.getResultSlot()",
-  "ChargedProjectiles.isEmpty()"
+  "ChargedProjectiles.isEmpty()",
+  "SDLKeyboard.SDL_GetKeyName()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "qualityofqueso-1.7.21_fabric-mc26.3.jar",
   "published": "2026-11-02"
  },

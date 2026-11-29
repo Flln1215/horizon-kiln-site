@@ -10,7 +10,6 @@
  "description": "Adds various accessories, relics, spellbooks, etc.",
  "needs": [
   "Mixin: 2 points inside the game's methods",
-  "net.fabricmc.fabric.api.loot.v3.FabricLootTableBuilder",
   "DamageTypes.FREEZE",
   "AttributeInstance.<init>()",
   "AttributeInstance.addOrReplacePermanentModifier()",
@@ -20,8 +19,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "yo_relics-fabric-0.5.0+26.3.jar",
   "published": "2026-11-01"
  },
@@ -57,5 +56,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 5
+ "lacks": 4
 }

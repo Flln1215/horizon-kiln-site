@@ -13,8 +13,8 @@
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "alaindustrial-fabric-26.3-0.1.241.jar",
   "published": "2026-11-26"
  },
@@ -52,7 +52,7 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
  },
- "lacks": 175,
+ "lacks": 174,
  "works": "Next after Tech Reborn: an industrial mod of the same kind (EU energy, machines, generators, ore processing), so it builds on what Kiln is doing for Tech Reborn now.",
  "note": "From Modrinth, unchanged; planned after Tech Reborn"
 }

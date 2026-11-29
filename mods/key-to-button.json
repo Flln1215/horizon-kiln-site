@@ -9,20 +9,20 @@
  "author": "WNFU",
  "description": "Bind any controller button to any keyboard key. Press the button and the game receives that key, as if you pressed it on your keyboard. Works alongside Controllable.",
  "needs": [
-  "org.lwjgl.sdl.SDLKeyboard",
   "org.lwjgl.sdl.SDLStdinc",
   "SDLGamepad.SDL_GamepadConnected()",
   "SDLGamepad.SDL_GetGamepadAxis()",
   "SDLGamepad.SDL_GetGamepadButton()",
   "SDLGamepad.SDL_GetGamepadName()",
-  "SDLGamepad.SDL_UpdateGamepads()"
+  "SDLGamepad.SDL_UpdateGamepads()",
+  "SDLKeyboard.SDL_GetKeyFromScancode()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "key-to-button-fabric-26.3-1.0.0.jar",
   "published": "2026-11-15"
  },

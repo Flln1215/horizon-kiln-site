@@ -16,12 +16,6 @@
   "DynamicGpuData.NO_OFFSET",
   "RenderPipelines.OIT_ITEM",
   "BlockModelRenderState.renderType",
-  "BlockModelRenderState.setupMesh()",
-  "BlockStateModel.createGeometryKey()",
-  "BlockStateModel.emitQuads()",
-  "BlockStateModel.hasMaterialFlag()",
-  "BlockStateModel.materialFlags()",
-  "BlockStateModel.particleMaterial()",
   "CuboidItemModelWrapper.validateAtlasUsage()",
   "FriendlyByteBuf.readVarIntArray()",
   "ServerPlayer.mayInteract()",
@@ -31,8 +25,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "travelerswaystones-1.0.0-fabric-mc26.3.jar",
   "published": "2026-11-20"
  },
@@ -66,5 +60,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 15
+ "lacks": 9
 }

@@ -32,7 +32,6 @@
   "org.lwjgl.opengl.GL31C",
   "org.lwjgl.opengl.GL45C",
   "org.lwjgl.opengl.GLCapabilities",
-  "org.lwjgl.system.MemoryStack",
   "org.lwjgl.system.MemoryUtil",
   "org.lwjgl.util.vma.Vma",
   "org.lwjgl.util.vma.VmaAllocationCreateInfo",
@@ -51,14 +50,15 @@
   "org.lwjgl.vulkan.VkDescriptorPoolCreateInfo",
   "org.lwjgl.vulkan.VkDescriptorPoolSize",
   "org.lwjgl.vulkan.VkDescriptorPoolSize.Buffer",
-  "and 25 more"
+  "org.lwjgl.vulkan.VkDescriptorSetAllocateInfo",
+  "and 30 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "AsyncParticles-26.3.2.3+26.3.jar",
   "published": "2026-11-23"
  },
@@ -91,5 +91,5 @@
   "class": "restart",
   "why": "@overwrite and @redirect and @wrap-method and @wrap-operation into the game's classes"
  },
- "lacks": 66
+ "lacks": 70
 }

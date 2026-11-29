@@ -20,10 +20,8 @@
   "net.minecraft.client.resources.SkinManager.1",
   "net.minecraft.world.level.block.DoubleBlockCombiner",
   "net.minecraft.world.level.block.DoubleBlockCombiner.BlockType",
-  "org.lwjgl.system.MemoryStack",
   "Std140Builder.onStack()",
   "Std140Builder.putIVec2()",
-  "Minecraft.getShaderManager()",
   "ServerData.setResourcePackStatus()",
   "LocalPlayer.getActivePostEffects()",
   "LocalPlayer.setActivePostEffects()",
@@ -51,14 +49,16 @@
   "PandaRenderState.variant",
   "ParrotRenderState.variant",
   "RabbitRenderState.variant",
-  "and 30 more"
+  "SalmonRenderState.variant",
+  "SheepRenderState.isJebSheep",
+  "and 29 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "SkyOcean-1.18.2-26.3.jar",
   "published": "2026-10-17"
  },
@@ -100,5 +100,5 @@
   "class": "restart",
   "why": "@modify-args and @wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 71
+ "lacks": 69
 }

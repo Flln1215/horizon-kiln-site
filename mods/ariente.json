@@ -13,7 +13,6 @@
   "net.fabricmc.fabric.api.client.rendering.v1.AtlasRegistry",
   "net.minecraft.world.entity.InterpolationHandler.NoOpInterpolationHandler",
   "net.minecraft.world.level.levelgen.placement.FeaturePlacer",
-  "FabricBlockStateModel.materialFlags()",
   "LevelRenderer.nearbyVisibleSections()",
   "LevelRenderer.render()",
   "LevelRenderer.skyRenderer()",
@@ -22,12 +21,9 @@
   "ViewArea.getRenderSectionAt()",
   "ViewArea.maxSectionY()",
   "ViewArea.minSectionY()",
-  "BlockAndTintGetter.getBlockEntityRenderData()",
   "SectionRenderDispatcher.RenderSection.getBoundingBox()",
   "LevelExtractor.extract()",
   "LevelExtractor.levelRenderState",
-  "TextureAtlas.spriteFinder()",
-  "ModelManager.getModel()",
   "ListTag.getIntArray()",
   "ServerGamePacketListenerImpl.aboveGroundTickCount",
   "EnvironmentAttributeProbe.tick()",
@@ -39,8 +35,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "ariente-fabric-26.3-5.0.2-fabric.jar",
   "published": "2026-11-14"
  },
@@ -80,5 +76,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; generates in the world"
  },
- "lacks": 24
+ "lacks": 20
 }

@@ -2,19 +2,19 @@
  "id": "fertilization",
  "name": "Fertilization",
  "version": "26.3.0.1+fabric-26.3",
- "status": "not-checked",
- "statusLabel": "Not checked",
- "statusMeaning": "In the catalogue, not checked yet.",
+ "status": "works",
+ "statusLabel": "Works",
+ "statusMeaning": "Tried in the game with Kiln.",
  "url": "https://modrinth.com/mod/fertilization",
  "author": "BlayTheNinth",
  "description": "Adds additional variants of bone meal for all your fertilization needs.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-28 (fa6bd802) (61 classes, 139 members). Not run yet.",
+ "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "fertilization-fabric-26.3-26.3.0.1.jar",
   "published": "2026-09-16"
  },
@@ -49,5 +49,14 @@
   "class": "partial",
   "why": "generates in the world"
  },
- "lacks": 0
+ "lacks": 0,
+ "works": "Compressed bone meal crafted from bone meal.",
+ "note": "From Modrinth, unchanged; a new world needed (structures generate with new chunks)",
+ "checked": {
+  "kiln": "main",
+  "commit": "b63afa242d4f8b62480f3ad5814f19f3dc5bd8b9",
+  "date": "2026-11-27",
+  "horizon": "Nightly 2026-11-04 · 3fb4c31",
+  "by": "kiln/proof.py on the Linux PC"
+ }
 }

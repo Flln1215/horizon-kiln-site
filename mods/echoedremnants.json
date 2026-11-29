@@ -13,8 +13,6 @@
   "Mixin: 24 points inside the game's methods",
   "net.minecraft.client.particle.SpellParticle.Provider",
   "net.minecraft.client.renderer.fog.environment.BlindnessFogEnvironment",
-  "LivingEntityRenderState.getDataOrDefault()",
-  "LivingEntityRenderState.setData()",
   "ItemModelResolver.appendItemLayers()",
   "Block.popResourceFromFace()",
   "SculkShriekerBlock.SHRIEKING",
@@ -39,8 +37,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "echoedremnants-2.1.0.jar",
   "published": "2026-10-03"
  },
@@ -76,5 +74,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 23
+ "lacks": 21
 }

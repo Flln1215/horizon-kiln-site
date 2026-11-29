@@ -10,14 +10,15 @@
  "description": "Fixes the macOS bug where the first characters typed into a text field are committed raw instead of being composed by the input method (MC-310487).",
  "needs": [
   "Mixin: 2 points inside the game's methods",
-  "org.lwjgl.sdl.SDLKeyboard"
+  "SDLKeyboard.SDL_ClearComposition()",
+  "SDLKeyboard.SDL_TextInputActive()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "imewarmup-fabric-0.2.0+mc26.3.jar",
   "published": "2026-09-16"
  },
@@ -48,5 +49,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes"
  },
- "lacks": 1
+ "lacks": 2
 }

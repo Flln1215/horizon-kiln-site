@@ -2,21 +2,19 @@
  "id": "inventoryhudplus",
  "name": "InventoryHUD+",
  "version": "3.4.37",
- "status": "planned",
- "statusLabel": "Planned",
- "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "status": "works",
+ "statusLabel": "Works",
+ "statusMeaning": "Tried in the game with Kiln.",
  "url": "https://modrinth.com/mod/inventoryhudplus",
  "author": "DmitryLovin",
  "description": "Adds your main inventory, potion effects and your equipments to your HUD. And few other features.",
- "needs": [
-  "Mixin: 1 point inside the game's methods"
- ],
- "roadmap": "Mixin (0.5)",
- "evidence": "Not run: Java did not start.",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "inventoryhud.fabric.26.3-3.4.37.jar",
   "published": "2026-10-25"
  },
@@ -49,5 +47,14 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 0
+ "lacks": 0,
+ "works": "The main inventory's items are shown on the game screen while playing, as icons with their counts.",
+ "note": "From Modrinth, unchanged",
+ "checked": {
+  "kiln": "main",
+  "commit": "0ffea9e38018db02c617c3d40bf3a78c56c8db12",
+  "date": "2026-11-29",
+  "horizon": "Nightly 2026-11-04 · 3fb4c31",
+  "by": "kiln/proof.py on the Linux PC"
+ }
 }

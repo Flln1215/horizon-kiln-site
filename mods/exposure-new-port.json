@@ -6,7 +6,7 @@
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/exposure-new-port",
- "author": "Yun_luo520",
+ "author": "Suiyun",
  "description": "An unofficial port of Exposure by mortuusars, supporting Minecraft 1.21.11 and newer, maintained and ported by Suiyun.",
  "needs": [
   "an access widener",
@@ -17,7 +17,6 @@
   "net.minecraft.world.inventory.ItemCombinerMenuSlotDefinition.Builder",
   "Camera.eyeHeightOld",
   "Camera.tick()",
-  "Minecraft.getShaderManager()",
   "StringSplitter.plainIndexAtWidth()",
   "TutorialToast.Icons.extractRenderState()",
   "TextFieldHelper.createClipboardGetter()",
@@ -51,14 +50,15 @@
   "Boat.hasEnoughSpaceFor()",
   "AbstractContainerMenu.initializeContents()",
   "InventoryMenu.resumeRemoteUpdates()",
-  "and 7 more"
+  "ItemCombinerMenuSlotDefinition.create()",
+  "and 6 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "exposure-fabric-26.3-26.3.3.jar",
   "published": "2026-11-16"
  },
@@ -94,5 +94,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 47
+ "lacks": 46
 }

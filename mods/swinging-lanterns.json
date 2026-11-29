@@ -10,11 +10,10 @@
  "description": "Adds configurable swinging motions to Minecraft lanterns.",
  "needs": [
   "Mixin: 5 points inside the game's methods",
-  "net.fabricmc.fabric.api.client.renderer.v1.render.FabricOrderedSubmitNodeCollector",
   "net.fabricmc.fabric.impl.client.indigo.renderer.render.AltModelBlockRendererImpl",
   "net.minecraft.client.model.object.bell.BellModel",
   "net.minecraft.client.model.object.bell.BellModel.State",
-  "RenderDataBlockEntity.getRenderData()",
+  "FabricOrderedSubmitNodeCollector.submitBlockModel()",
   "ClientLevel.onBlockEntityAdded()",
   "LocalPlayer.oPortalEffectIntensity",
   "BlockEntityRenderer.getViewDistance()",
@@ -35,8 +34,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "swinginglanterns-fabric-26.3-2.1.1.jar",
   "published": "2026-11-18"
  },
@@ -70,5 +69,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); has network channels"
  },
- "lacks": 20
+ "lacks": 19
 }

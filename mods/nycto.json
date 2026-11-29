@@ -43,7 +43,6 @@
   "ModelLayerRegistry.registerArmorModelLayers()",
   "EntitySleepEvents.ALLOW_BED",
   "MobEffectsPredicate.matches()",
-  "Minecraft.getShaderManager()",
   "Hud.extractTextureOverlay()",
   "BatModel.createBodyLayer()",
   "ModelLayers.ARROW",
@@ -51,14 +50,15 @@
   "ModelPart.rotateBy()",
   "IllagerModel.setupAnim()",
   "LocalPlayer.slib$exists()",
+  "SubmitNodeCollector.submitModelPart()",
   "and 47 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "nycto-fabric-26.3-b3.jar",
   "published": "2026-10-19"
  },
@@ -95,5 +95,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
  },
- "lacks": 100
+ "lacks": 93
 }

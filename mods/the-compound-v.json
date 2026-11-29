@@ -14,16 +14,10 @@
   "PlayerModel.setupAnim()",
   "PlayerModel.translateToHand()",
   "HumanoidMobRenderer.<init>()",
-  "ArmedEntityRenderState.getData()",
   "AvatarRenderState.arrowCount",
-  "AvatarRenderState.getData()",
   "AvatarRenderState.leftHandItemStack",
   "AvatarRenderState.rightHandItemStack",
-  "AvatarRenderState.setData()",
   "AvatarRenderState.stingerCount",
-  "EntityRenderState.getData()",
-  "LivingEntityRenderState.getData()",
-  "LivingEntityRenderState.setData()",
   "RenderTypes.breezeEyes()",
   "RenderTypes.entityCutoutDissolve()",
   "EntityDataSerializers.RESOLVABLE_PROFILE",
@@ -50,14 +44,20 @@
   "Level.noBlockCollision()",
   "BellBlock.ATTACHMENT",
   "BellBlock.attemptToRing()",
-  "and 14 more"
+  "BannerPatternLayers.Builder.add()",
+  "LecternBlockEntity.setBook()",
+  "GameEvent.ENTITY_DAMAGE",
+  "GameEvent.EXPLODE",
+  "GameEvent.FLAP",
+  "GameEvent.HIT_GROUND",
+  "and 8 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "compoundv-mod-3.1.4-r.jar",
   "published": "2026-10-02"
  },
@@ -91,5 +91,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; generates in the world"
  },
- "lacks": 54
+ "lacks": 48
 }

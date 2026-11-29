@@ -12,7 +12,6 @@
   "an access widener",
   "Mixin: 2 points inside the game's methods",
   "net.minecraft.client.gui.screens.worldselection.WorldCreationContext.OptionsModifier",
-  "org.lwjgl.system.MemoryStack",
   "WorldCreationContext.withOptions()",
   "WorldCreationUiState.getSeed()",
   "WorldCreationUiState.setSeed()",
@@ -37,8 +36,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "world_preview-1.5.6.jar",
   "published": "2026-11-04"
  },
@@ -71,5 +70,5 @@
   "class": "partial",
   "why": "runs threads of its own; generates in the world"
  },
- "lacks": 21
+ "lacks": 20
 }

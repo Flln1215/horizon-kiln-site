@@ -15,7 +15,6 @@
   "net.minecraft.network.protocol.game.ClientboundCommandsPacket.ArgumentNodeStub",
   "net.minecraft.world.level.levelgen.feature.AbstractHugeMushroomFeature",
   "net.minecraft.world.level.levelgen.feature.HugeFungusFeature",
-  "KeyboardInput.options",
   "RenderPipelines.DEBUG_QUADS",
   "MinecraftServer.getRespawnData()",
   "ServerLevel.explode()",
@@ -51,14 +50,15 @@
   "BuiltinStructures.FORTRESS",
   "BuiltinStructures.IGLOO",
   "BuiltinStructures.JUNGLE_TEMPLE",
-  "and 23 more"
+  "BuiltinStructures.MINESHAFT",
+  "and 22 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "CrowdControl-Fabric+26.3-4.7.0.jar",
   "published": "2026-11-17"
  },
@@ -94,5 +94,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-method and @wrap-operation into the game's classes; runs threads of its own; has network channels"
  },
- "lacks": 63
+ "lacks": 62
 }

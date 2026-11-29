@@ -13,17 +13,14 @@
   "net.minecraft.client.renderer.block.model.SpecialBlockModelWrapper",
   "net.minecraft.client.renderer.block.model.SpecialBlockModelWrapper.Unbaked",
   "ConventionalItemTags.GLOWSTONE_DUSTS",
-  "ConventionalItemTags.STORAGE_BLOCKS_REDSTONE",
-  "BlockModelRenderState.setupMesh()",
-  "BlockStateModel.emitQuads()",
-  "BlockStateModel.hasMaterialFlag()"
+  "ConventionalItemTags.STORAGE_BLOCKS_REDSTONE"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "wirelesschargers-1.0.10-fabric-mc26.3.jar",
   "published": "2026-09-15"
  },
@@ -58,5 +55,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); data pack files (recipes, loot, tags) stay"
  },
- "lacks": 7
+ "lacks": 4
 }

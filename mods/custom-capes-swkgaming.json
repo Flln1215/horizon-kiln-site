@@ -16,7 +16,6 @@
   "net.minecraft.client.renderer.debug.EntityHitboxDebugRenderer",
   "net.minecraft.client.renderer.entity.ExperienceOrbRenderer",
   "org.lwjgl.PointerBuffer",
-  "org.lwjgl.system.MemoryStack",
   "org.lwjgl.util.tinyfd.TinyFileDialogs",
   "SamplerCache.getRepeat()",
   "MatrixUtil.mulComponentWise()",
@@ -27,14 +26,16 @@
   "RenderTypes.entityGlint()",
   "DynamicTexture.sampler",
   "SoundManager.addListener()",
-  "ItemDisplayContext.leftHand()"
+  "ItemDisplayContext.leftHand()",
+  "MemoryStack.UTF8()",
+  "MemoryStack.mallocPointer()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "Custom-Capes-4.1.0+fabric-26.1-26.3-obf.jar",
   "published": "2026-11-27"
  },
@@ -67,5 +68,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-method into the game's classes; runs threads of its own"
  },
- "lacks": 18
+ "lacks": 19
 }

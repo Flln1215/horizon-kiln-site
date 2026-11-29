@@ -13,8 +13,8 @@
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "ExplorersCompass-26.3-2.5.2-fabric.jar",
   "published": "2026-09-19"
  },
@@ -46,7 +46,7 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 1,
+ "lacks": 0,
  "works": "A compass that finds the nearest structure you pick (crafted by hand).",
  "note": "From Modrinth, unchanged",
  "checked": {

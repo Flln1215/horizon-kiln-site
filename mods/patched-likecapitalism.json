@@ -21,7 +21,6 @@
   "OptionsList.addBig()",
   "ServerSelectionList.setSelected()",
   "PlayerModel.translateToHead()",
-  "SubmitNodeCollector.submitCustom()",
   "LightmapRenderState.brightness",
   "LightmapRenderState.nightVisionColor",
   "BlockPos.offset()"
@@ -30,8 +29,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "patched-1.0.0.jar",
   "published": "2026-11-15"
  },
@@ -64,5 +63,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes"
  },
- "lacks": 15
+ "lacks": 14
 }

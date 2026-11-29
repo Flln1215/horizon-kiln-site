@@ -15,10 +15,6 @@
   "net.minecraft.world.entity.animal.Bucketable",
   "RenderPipelines.OIT_ITEM_GLINT",
   "RenderPipelines.OIT_ITEM_GLINT_SPECIAL",
-  "AvatarRenderState.getData()",
-  "AvatarRenderState.setData()",
-  "ThrownTridentRenderState.getData()",
-  "ThrownTridentRenderState.setData()",
   "ItemStackRenderState.setData()",
   "TextureTransform.ENTITY_GLINT_TEXTURING",
   "TextureTransform.GLINT_TEXTURING",
@@ -41,8 +37,8 @@
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "strawberrylib-fabric-26.3-r1.jar",
   "published": "2026-09-16"
  },
@@ -76,5 +72,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels"
  },
- "lacks": 25
+ "lacks": 21
 }

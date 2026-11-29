@@ -13,8 +13,6 @@
   "Mixin: 14 points inside the game's methods",
   "net.minecraft.client.renderer.entity.layers.WitherArmorLayer",
   "DefaultBlockInteractionTrigger.trigger()",
-  "LivingEntityRenderState.getDataOrDefault()",
-  "LivingEntityRenderState.setData()",
   "WitherRenderState.invulnerableTicks",
   "EquipmentClientInfo.LayerType.NETHERARCHIVES_SKIS",
   "BlockPos.withinManhattan()",
@@ -29,8 +27,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "netherarchives-0.5.11+mc26.3.jar",
   "published": "2026-10-27"
  },
@@ -65,5 +63,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); generates in the world"
  },
- "lacks": 13
+ "lacks": 11
 }

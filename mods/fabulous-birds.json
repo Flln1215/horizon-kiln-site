@@ -1,7 +1,7 @@
 {
  "id": "fabulous-birds",
  "name": "Fabulous Birds",
- "version": "1.0.2+26.3",
+ "version": "1.1.0+26.3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -12,6 +12,8 @@
   "Mixin: 1 point inside the game's methods",
   "net.minecraft.world.entity.ai.goal.FollowMobGoal",
   "net.minecraft.world.entity.ai.goal.LandOnOwnersShoulderGoal",
+  "HoldingEntityRenderState.extractHoldingEntityRenderState()",
+  "HoldingEntityRenderState.heldItem",
   "BiomeTags.IS_SAVANNA",
   "Entity.getViewScale()",
   "Mob.syncPosition",
@@ -30,14 +32,14 @@
   "Path.getNextEntityPos()",
   "Path.setNextNodeIndex()"
  ],
- "roadmap": "Code next to data (0.3), Mixin (0.5)",
+ "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
-  "file": "fabulous-birds-1.0.2+26.3.jar",
-  "published": "2026-11-26"
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
+  "file": "fabulous-birds-1.1.0+26.3.jar",
+  "published": "2026-11-29"
  },
  "reports": {
   "works": 0,
@@ -47,8 +49,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-27",
-  "kiln": "development build 2026-11-26 (cdf45c68)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -68,5 +70,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
  },
- "lacks": 19
+ "lacks": 21
 }

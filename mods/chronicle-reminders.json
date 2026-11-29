@@ -10,17 +10,18 @@
  "description": "Never forget farms, cooldowns, events, or anything else in Minecraft. Create fully customizable reminders with flexible schedules, custom messages, sounds, and polished notifications.",
  "needs": [
   "org.lwjgl.PointerBuffer",
-  "org.lwjgl.system.MemoryStack",
   "org.lwjgl.util.tinyfd.TinyFileDialogs",
   "EditBox.setCentered()",
-  "ClientLevel.getEntityInAnyDimension()"
+  "ClientLevel.getEntityInAnyDimension()",
+  "MemoryStack.UTF8()",
+  "MemoryStack.mallocPointer()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "chronicle-1.3.2+26.3-fabric.jar",
   "published": "2026-09-19"
  },
@@ -54,5 +55,5 @@
   "class": "partial",
   "why": "runs threads of its own"
  },
- "lacks": 5
+ "lacks": 6
 }

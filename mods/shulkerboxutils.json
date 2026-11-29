@@ -10,11 +10,11 @@
  "description": "Shulker Box Utils mod with floating item icon on placed boxes, view content in inventory and fill indicator bar.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-28 (fa6bd802) (61 classes, 92 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-11-29 (6f66e0c1) (61 classes, 92 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "shulkerboxutils-1.4.1.jar",
   "published": "2026-10-11"
  },

@@ -13,7 +13,6 @@
   "net.minecraft.client.renderer.blockentity.LecternRenderer",
   "net.minecraft.client.renderer.blockentity.state.LecternRenderState",
   "net.minecraft.tags.BannerPatternTags",
-  "org.lwjgl.system.MemoryStack",
   "ClientRecipeBook.getCollection()",
   "ClientRecipeBook.removeHighlight()",
   "ClientRecipeBook.willHighlight()",
@@ -49,14 +48,15 @@
   "EnchantingTableBlockEntity.oFlip",
   "EnchantingTableBlockEntity.oOpen",
   "EnchantingTableBlockEntity.oRot",
-  "and 3 more"
+  "EnchantingTableBlockEntity.open",
+  "and 2 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "handson_vanilla-fabric-26.3-1.2.6.jar",
   "published": "2026-11-26"
  },
@@ -91,5 +91,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 43
+ "lacks": 42
 }

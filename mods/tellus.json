@@ -37,7 +37,6 @@
   "ChunkAccess.fillBiomesFromNoise()",
   "ChunkGeneratorStructureState.createForNormal()",
   "ProtoChunk.fillBiomesFromNoise()",
-  "DimensionType.<init>()",
   "DimensionType.BITS_FOR_Y",
   "DimensionType.MAX_Y",
   "DimensionType.infiniburn()",
@@ -50,14 +49,15 @@
   "MaterialSystem.topMaterial()",
   "PlacementContext.topFeature()",
   "BuiltinStructures.ANCIENT_CITY",
-  "and 5 more"
+  "BuiltinStructures.MINESHAFT",
+  "and 4 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "Tellus-fabric-26.3-0.8.4.jar",
   "published": "2026-11-02"
  },
@@ -90,5 +90,5 @@
   "class": "restart",
   "why": "@overwrite and @redirect into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; generates in the world"
  },
- "lacks": 45
+ "lacks": 44
 }

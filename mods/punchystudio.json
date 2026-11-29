@@ -14,9 +14,7 @@
   "net.minecraft.world.entity.player.Abilities.Packed",
   "org.lwjgl.PointerBuffer",
   "org.lwjgl.openal.AL10",
-  "org.lwjgl.sdl.SDLKeyboard",
   "org.lwjgl.stb.STBVorbis",
-  "org.lwjgl.system.MemoryStack",
   "org.lwjgl.system.MemoryUtil",
   "org.lwjgl.system.libc.LibCStdlib",
   "org.lwjgl.util.freetype.FT_Bitmap",
@@ -27,14 +25,16 @@
   "org.lwjgl.util.freetype.FT_Vector",
   "org.lwjgl.util.freetype.FreeType",
   "Abilities.apply()",
-  "Abilities.pack()"
+  "Abilities.pack()",
+  "SDLKeyboard.SDL_GetKeyFromScancode()",
+  "MemoryStack.mallocPointer()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "punchy-studio-fabric-26.3-1.2.0.jar",
   "published": "2026-11-07"
  },

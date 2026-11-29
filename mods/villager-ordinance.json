@@ -1,0 +1,86 @@
+{
+ "id": "villager-ordinance",
+ "name": "Villager Ordinance",
+ "version": "1.0.2",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/villager-ordinance",
+ "author": "Pepsied",
+ "description": "End villager frustration with locked offer previews, advanced trade filtering, villager pickup, and full profession control.",
+ "needs": [
+  "Mixin: 2 points inside the game's methods",
+  "net.minecraft.util.SpawnUtil",
+  "net.minecraft.util.SpawnUtil.Strategy",
+  "net.minecraft.world.entity.ai.gossip.GossipContainer",
+  "net.minecraft.world.entity.ai.gossip.GossipType",
+  "net.minecraft.world.entity.ai.village.VillageSiege",
+  "net.minecraft.world.entity.npc.wanderingtrader.WanderingTraderSpawner",
+  "net.minecraft.world.level.saveddata.WanderingTraderData",
+  "EntityRenderState.passengerOffset",
+  "Bootstrap.checkBootstrapCalled()",
+  "ConversionParams.single()",
+  "PathNavigation.isStuck()",
+  "PoiManager.getCountInRange()",
+  "Zombie.canBreakDoors()",
+  "Zombie.convertTo()",
+  "Zombie.setCanBreakDoors()",
+  "ZombieVillager.setGossips()",
+  "ZombieVillager.setTradeOffers()",
+  "ZombieVillager.setVillagerXp()",
+  "Villager.convertTo()",
+  "Villager.getGossips()",
+  "Villager.getPlayerReputation()",
+  "Villager.setOffers()",
+  "Villager.wantsToSpawnGolem()",
+  "WanderingTrader.convertTo()",
+  "MerchantMenu.getFutureTraderXp()",
+  "MerchantMenu.getTraderXp()",
+  "MerchantMenu.setOffers()",
+  "MerchantOffer.copy()",
+  "MerchantOffer.getSpecialPriceDiff()",
+  "MerchantOffer.needsRestock()",
+  "MerchantOffer.resetSpecialPriceDiff()",
+  "MerchantOffer.setToOutOfStock()"
+ ],
+ "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
+ "evidence": "Not run: Java did not start.",
+ "library": false,
+ "scanned": {
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
+  "file": "villager_ordinance-fabric-26.3-1.0.2.jar",
+  "published": "2026-11-28"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "run": {
+  "passed": false,
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "main": 1,
+  "client": 1,
+  "modmenu": 1
+ },
+ "mixins": true,
+ "depends": [
+  "fabric-api",
+  "fabricloader",
+  "java",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "restart",
+  "why": "@redirect into the game's classes; registers blocks, items or entities (they stay, inert); has network channels"
+ },
+ "lacks": 32
+}

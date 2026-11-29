@@ -14,7 +14,6 @@
   "org.lwjgl.opengl.GL",
   "org.lwjgl.opengl.GL31",
   "org.lwjgl.opengl.GL33C",
-  "org.lwjgl.system.MemoryStack",
   "org.lwjgl.system.MemoryUtil",
   "Std140Builder.onStack()",
   "RenderSystem.AutoStorageIndexBuffer.getBuffer()",
@@ -31,8 +30,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "mc2_interactivefoliage-2.2.1-fabric+26.3.jar",
   "published": "2026-10-19"
  },
@@ -68,5 +67,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 15
+ "lacks": 14
 }

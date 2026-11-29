@@ -12,17 +12,14 @@
   "Mixin: 2 points inside the game's methods",
   "PlayerModel.setupAnim()",
   "MultiPlayerGameMode.releaseUsingItem()",
-  "AvatarRenderState.getData()",
-  "LivingEntityRenderState.getData()",
-  "LivingEntityRenderState.setData()",
   "TamableAnimal.wantsToAttack()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "re-downed-1.0.2+26.3.jar",
   "published": "2026-11-23"
  },
@@ -56,5 +53,5 @@
   "class": "restart",
   "why": "@wrap-method into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 6
+ "lacks": 3
 }

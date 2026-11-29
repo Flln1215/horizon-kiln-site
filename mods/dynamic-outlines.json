@@ -13,7 +13,6 @@
   "net.minecraft.client.renderer.UniformValue.FloatUniform",
   "net.minecraft.client.renderer.UniformValue.Vec4Uniform",
   "net.minecraft.world.entity.monster.piglin.PiglinArmPose",
-  "Minecraft.getShaderManager()",
   "AgeableMob.canUseGoldenDandelion()",
   "Allay.isDancing()",
   "CopperGolem.EQUIPMENT_SLOT_ANTENNA",
@@ -36,8 +35,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "dynamicoutlines-26.3-2.1.0.jar",
   "published": "2026-11-14"
  },
@@ -71,5 +70,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes"
  },
- "lacks": 21
+ "lacks": 20
 }

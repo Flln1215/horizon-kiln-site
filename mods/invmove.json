@@ -2,22 +2,19 @@
  "id": "invmove",
  "name": "InvMove",
  "version": "0.9.6+26.3-fabric",
- "status": "planned",
- "statusLabel": "Planned",
- "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "status": "works",
+ "statusLabel": "Works",
+ "statusMeaning": "Tried in the game with Kiln.",
  "url": "https://modrinth.com/mod/invmove",
  "author": "PieKing1215",
  "description": "Adds the ability to walk around while in inventories",
- "needs": [
-  "an access widener",
-  "Mixin: 2 points inside the game's methods"
- ],
- "roadmap": "Mixin (0.5)",
- "evidence": "Not run: Java did not start.",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "InvMove-0.9.6+26.3-Fabric.jar",
   "published": "2026-09-16"
  },
@@ -49,5 +46,14 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes"
  },
- "lacks": 0
+ "lacks": 0,
+ "works": "The player keeps walking while the inventory is open.",
+ "note": "From Modrinth, unchanged",
+ "checked": {
+  "kiln": "main",
+  "commit": "3f621c8070d156b366111a205e7ecc9089920726",
+  "date": "2026-11-29",
+  "horizon": "Nightly 2026-11-04 · 3fb4c31",
+  "by": "kiln/proof.py on the Linux PC"
+ }
 }

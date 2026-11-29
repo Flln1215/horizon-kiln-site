@@ -9,7 +9,6 @@
  "author": "Musket_Binnoc_Jacket",
  "description": "Smash the zombie invasion with a machine gun! Crush the skeletons' bones with an assault rifle! Send your enemies to a fiery grave with a shotgun and dragon's breath rounds!",
  "needs": [
-  "net.fabricmc.fabric.api.client.rendering.v1.FabricOrderedSubmitNodeCollector",
   "SubmitRenderPhases.AFTER_TERRAIN",
   "ConventionalBlockTags.GLASS_PANES",
   "SoundEvents.CROSSBOW_LOADING_START",
@@ -20,8 +19,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "bren-0.9.9c-26.3.jar",
   "published": "2026-11-14"
  },
@@ -54,5 +53,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
  },
- "lacks": 6
+ "lacks": 5
 }

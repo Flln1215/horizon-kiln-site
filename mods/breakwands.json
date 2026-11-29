@@ -2,19 +2,19 @@
  "id": "breakwands",
  "name": "BreakWands",
  "version": "1.2.0",
- "status": "not-checked",
- "statusLabel": "Not checked",
- "statusMeaning": "In the catalogue, not checked yet.",
+ "status": "works",
+ "statusLabel": "Works",
+ "statusMeaning": "Tried in the game with Kiln.",
  "url": "https://modrinth.com/mod/breakwands",
  "author": "PPPear00",
  "description": "This is a magic wand that can break blocks. Different levels of magic wands have different destruction ranges. \n一个可以破坏方块的魔法杖，不同等级魔法杖破坏范围不同。",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-28 (fa6bd802) (37 classes, 69 members). Not run yet.",
+ "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "breakwands-1.2.0.jar",
   "published": "2026-09-25"
  },
@@ -46,5 +46,14 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); data pack files (recipes, loot, tags) stay"
  },
- "lacks": 0
+ "lacks": 0,
+ "works": "Its items (breakwands:copper_break_wand, breakwands:iron_break_wand, breakwands:netherite_break_wand), given: they sit in the hotbar.",
+ "note": "From Modrinth, unchanged",
+ "checked": {
+  "kiln": "main",
+  "commit": "9e332d6c3690b4751d8a2b1f9f6610f52f791860",
+  "date": "2026-11-28",
+  "horizon": "Nightly 2026-11-04 · 3fb4c31",
+  "by": "kiln/proof.py on the Linux PC"
+ }
 }

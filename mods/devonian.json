@@ -25,8 +25,6 @@
   "net.minecraft.client.renderer.feature.TextFeatureRenderer.Content.Text",
   "net.minecraft.server.RunningOnDifferentThreadException",
   "org.lwjgl.sdl.SDLClipboard",
-  "org.lwjgl.sdl.SDLKeyboard",
-  "org.lwjgl.system.MemoryStack",
   "org.lwjgl.system.MemoryUtil",
   "Std140Builder.onStack()",
   "PipelineCache.clear()",
@@ -38,8 +36,6 @@
   "ClientLevel.playSeededSound()",
   "LevelLoadTracker.isLevelReady()",
   "AvatarRenderState.arrowCount",
-  "EnderDragonRenderState.getData()",
-  "EnderDragonRenderState.setData()",
   "ColorParticleOption.getAlpha()",
   "DustColorTransitionOptions.getFromColor()",
   "DustColorTransitionOptions.getToColor()",
@@ -51,14 +47,18 @@
   "SpellParticleOption.getRed()",
   "VibrationParticleOption.getArrivalInTicks()",
   "CompoundTag.forEach()",
-  "and 37 more"
+  "Tag.asLong()",
+  "Style.<init>()",
+  "PacketFlow.id()",
+  "CommonPacketTypes.CLIENTBOUND_PING",
+  "and 35 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "devonian-1.37.9.jar",
   "published": "2026-11-16"
  },
@@ -92,5 +92,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-method and @wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 79
+ "lacks": 76
 }

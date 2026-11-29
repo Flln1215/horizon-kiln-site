@@ -9,15 +9,15 @@
  "author": "diaoyugan",
  "description": "Veinmine is a simple, lightweight, multi- loader, and fast-updating Minecraft mod that allows players to efficiently mine connected blocks of the same type.",
  "needs": [
-  "org.lwjgl.sdl.SDLKeyboard",
-  "AbstractWidget.preeditUpdated()"
+  "AbstractWidget.preeditUpdated()",
+  "SDLKeyboard.SDL_GetScancodeFromKey()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "Veinmine-26.3-1.4.2.2-universal.jar",
   "published": "2026-11-28"
  },

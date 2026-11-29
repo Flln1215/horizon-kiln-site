@@ -9,15 +9,14 @@
  "author": "AceOverDeuce",
  "description": "Something now waits far from spawn. Your compass knows where.\nWhat you do when you find it is your own affair.",
  "needs": [
-  "ServerGamePacketListenerImpl.<init>()",
   "CustomData.set()"
  ],
  "roadmap": "Code next to data (0.3)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-11-30",
+  "kiln": "development build 2026-11-29 (6f66e0c1)",
   "file": "clearness-fabric-26.3-3.0.0.jar",
   "published": "2026-10-25"
  },
@@ -47,5 +46,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 2
+ "lacks": 1
 }
