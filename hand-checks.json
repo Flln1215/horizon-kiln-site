@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "updated": "2026-11-29",
-  "commit": "0e28a8a",
+  "commit": "110b6a3",
   "release": "0.4.9",
   "mods": [
     {
@@ -26670,6 +26670,28 @@
       "statusLabel": "Works",
       "statusMeaning": "Tried in the game with Kiln.",
       "build": "development build 2026-11-28 (0964d67)"
+    },
+    {
+      "id": "lithium",
+      "layer": "dev",
+      "modrinth": "lithium",
+      "scanId": "lithium",
+      "name": "Lithium",
+      "version": "mc26.3-0.26.4-fabric",
+      "status": "works",
+      "works": "Starts and plays with its mixins applied; the game logic it optimizes is Horizon's own, in Rust.",
+      "note": "From Modrinth, unchanged",
+      "url": "https://modrinth.com/mod/lithium",
+      "checked": {
+        "kiln": "main",
+        "commit": "7ad2021232f6eb26c63a4a46d5fd326c6faabaa2",
+        "date": "2026-11-29",
+        "horizon": "Nightly 2026-11-04 · 3fb4c31",
+        "by": "kiln/proof.py on the Linux PC"
+      },
+      "statusLabel": "Works",
+      "statusMeaning": "Tried in the game with Kiln.",
+      "build": "development build 2026-11-29 (7ad2021)"
     }
   ]
 }
