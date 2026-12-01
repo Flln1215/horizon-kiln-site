@@ -10,11 +10,11 @@
  "description": "Arrows fly through glass and shatter it, anvils smash it, entities can break through it — with 3D physics shards on impact.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-29 (6f66e0c1) (71 classes, 177 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-11-30 (a9f46b9f) (71 classes, 177 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-11-30",
-  "kiln": "development build 2026-11-29 (6f66e0c1)",
+  "date": "2026-12-01",
+  "kiln": "development build 2026-11-30 (a9f46b9f)",
   "file": "Saros-Better-Glass-Fabric-26.3-1.13.jar",
   "published": "2026-11-29"
  },

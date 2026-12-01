@@ -10,11 +10,11 @@
  "description": "Grants sheep a small armor bonus while they still have their wool.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-29 (6f66e0c1) (7 classes, 8 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-11-30 (a9f46b9f) (7 classes, 8 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-11-30",
-  "kiln": "development build 2026-11-29 (6f66e0c1)",
+  "date": "2026-12-01",
+  "kiln": "development build 2026-11-30 (a9f46b9f)",
   "file": "SheepArmor-fabric-MC26.3-26.3.0.1.jar",
   "published": "2026-09-28"
  },

@@ -1,13 +1,13 @@
 {
  "id": "rightsthrowingdiscs",
- "name": "Throwing Disc",
+ "name": "Vanilla Throwing Disc",
  "version": "1.2",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/rightsthrowingdiscs",
  "author": "RightHalfBrain",
- "description": "Adds the new Throwing Disc to Minecraft! :D",
+ "description": "Adds the throwing disc to Minecraft. Exactly like how the Vanilla game would do it.",
  "needs": [
   "ThrownItemRenderState.item",
   "LinearInterpolationHandler.create()",
@@ -17,8 +17,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-30",
-  "kiln": "development build 2026-11-29 (6f66e0c1)",
+  "date": "2026-12-01",
+  "kiln": "development build 2026-11-30 (a9f46b9f)",
   "file": "rights-throwing-discs-26.3-1.2.jar",
   "published": "2026-11-18"
  },

@@ -1,7 +1,7 @@
 {
  "schema": 2,
- "updated": "2026-11-30",
- "kiln": "development build 2026-11-29 (6f66e0c1)",
+ "updated": "2026-12-01",
+ "kiln": "development build 2026-11-30 (a9f46b9f)",
  "game": "26.3",
  "statuses": {
   "works": "Works",
@@ -17,7 +17,7 @@
   {
    "id": "lag",
    "name": "!lag",
-   "version": "4.0.2",
+   "version": "4.0.3",
    "status": "planned",
    "lacks": 13,
    "stage": "Minecraft's libraries and client API (0.2), Machines (0.4), Mixin (0.5)"
@@ -380,7 +380,7 @@
   {
    "id": "entity-model-features",
    "name": "[EMF] Entity Model Features",
-   "version": "3.3.13-fabric-26.3",
+   "version": "3.3.15-fabric-26.3",
    "status": "planned",
    "lacks": 2,
    "stage": "Minecraft's libraries and client API (0.2)"
@@ -1431,7 +1431,7 @@
   {
    "id": "affogato-core",
    "name": "Affogato Core",
-   "version": "26.3.13",
+   "version": "26.3.16",
    "status": "planned",
    "lacks": 17,
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)"
@@ -1705,6 +1705,13 @@
    "status": "not-checked"
   },
   {
+   "id": "alexs-more-mob-heads",
+   "name": "Alex's Mob Heads: 150+ Mob & Player Head Drops",
+   "version": "1.0.1+1.20.2+mod",
+   "status": "not-checked",
+   "candidate": true
+  },
+  {
    "id": "alexs-mobs-continued",
    "name": "Alex's Mobs Continued",
    "version": "2.3.0+26.3-fabric",
@@ -1933,10 +1940,10 @@
   {
    "id": "allium-essentials",
    "name": "Allium",
-   "version": "1.0.3+mc1.14-26.3-fabric",
+   "version": "1.0.4+mc1.14-26.3-fabric",
    "status": "planned",
    "note": "Server-side mod",
-   "lacks": 85,
+   "lacks": 101,
    "stage": "Code next to data (0.3), Machines (0.4)"
   },
   {
@@ -2355,7 +2362,7 @@
   {
    "id": "amymialib",
    "name": "Amy's Mialib",
-   "version": "2.2.6",
+   "version": "2.2.7",
    "status": "planned",
    "lacks": 22,
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
@@ -2942,7 +2949,7 @@
   {
    "id": "anti-creeper-grief",
    "name": "Anti Creeper Grief: No Creeper Block Damage",
-   "version": "2.0.0",
+   "version": "2.0.1+mod-1.21",
    "status": "not-checked"
   },
   {
@@ -3429,13 +3436,6 @@
    "status": "works",
    "works": "Food values on the HUD: holding food previews what it restores on the hunger bar.",
    "note": "From Modrinth, unchanged. Its saturation overlay draws too (the trace shows its ops) but the try's saturation was nil and its server-side sync (natural regeneration, ServerLevel.getGameRules) is not covered."
-  },
-  {
-   "id": "appleskinplusminus",
-   "name": "Appleskin+LungeFix",
-   "version": "1.3-26.3",
-   "status": "not-checked",
-   "candidate": true
   },
   {
    "id": "april-fools",
@@ -4978,7 +4978,7 @@
   {
    "id": "astral-travel",
    "name": "Astral Travel",
-   "version": "1.1.5+mod",
+   "version": "1.1.6+mod",
    "status": "may-work",
    "data": true
   },
@@ -5237,7 +5237,7 @@
   },
   {
    "id": "auracraft-at0m-w",
-   "name": "AuraCraft",
+   "name": "AuraCraft — Craft From Nearby Chests",
    "version": "1.1.0+26.3",
    "status": "planned",
    "lacks": 6,
@@ -5938,9 +5938,10 @@
   {
    "id": "autolapis",
    "name": "AutoLapis",
-   "version": "1.0.0",
-   "status": "not-checked",
-   "candidate": true
+   "version": "1.1.0",
+   "status": "planned",
+   "lacks": 1,
+   "stage": "Code next to data (0.3)"
   },
   {
    "id": "autologin-to-server",
@@ -6934,6 +6935,15 @@
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)"
   },
   {
+   "id": "bannerretrieval",
+   "name": "BannerRetrieval",
+   "version": "0.3.1+26.3",
+   "status": "planned",
+   "note": "Server-side mod",
+   "lacks": 1,
+   "stage": "Code next to data (0.3)"
+  },
+  {
    "id": "bannerstone",
    "name": "Bannerstone – Lodestone Waypoints",
    "version": "0.1.3",
@@ -7186,7 +7196,7 @@
   {
    "id": "bclib-neoforge",
    "name": "BCLib: New Dawn",
-   "version": "26.3.4-fabric",
+   "version": "26.3.5-fabric",
    "status": "planned",
    "lacks": 21,
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
@@ -7277,6 +7287,14 @@
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3)"
   },
   {
+   "id": "beaconextender",
+   "name": "BeaconExtender",
+   "version": "0.3.3+26.3",
+   "status": "planned",
+   "lacks": 1,
+   "stage": "Machines (0.4)"
+  },
+  {
    "id": "beacons-plus",
    "name": "Beacons Plus",
    "version": "1.1.0-Fabric",
@@ -7331,10 +7349,10 @@
   {
    "id": "beautified-chat-server",
    "name": "Beautified Chat [Server]",
-   "version": "26.3.0-4.0-fabric+forge+neo",
+   "version": "26.3.0-4.1-fabric+forge+neo",
    "status": "planned",
    "note": "Server-side mod",
-   "lacks": 1,
+   "lacks": 2,
    "stage": "Code next to data (0.3)"
   },
   {
@@ -7358,6 +7376,14 @@
    "status": "works",
    "works": "Beautify's decorative blocks (a trellis here) can be crafted, and its structures generate.",
    "note": "From Modrinth, unchanged; a new world needed (structures generate with new chunks)"
+  },
+  {
+   "id": "become-a-spider",
+   "name": "Become a Spider...",
+   "version": "1.0.0",
+   "status": "planned",
+   "lacks": 1,
+   "stage": "Minecraft's libraries and client API (0.2)"
   },
   {
    "id": "bedbugs",
@@ -8061,7 +8087,7 @@
   {
    "id": "better-crafts",
    "name": "Better Crafts",
-   "version": "2.0.0snapshot-105+mod",
+   "version": "2.0.0snapshot-106+mod",
    "status": "not-checked"
   },
   {
@@ -8082,7 +8108,7 @@
   {
    "id": "better-creeper-consent",
    "name": "Better Creeper Consent",
-   "version": "26.3-1.5.1-fabric",
+   "version": "26.3-1.6.0-fabric",
    "status": "planned",
    "lacks": 3,
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3)"
@@ -8172,7 +8198,7 @@
   {
    "id": "better-end-sky",
    "name": "Better End Sky",
-   "version": "0.3.1+26.3",
+   "version": "0.3.2+26.3",
    "status": "planned",
    "lacks": 1,
    "stage": "Minecraft's libraries and client API (0.2), Mixin (0.5)"
@@ -9478,7 +9504,7 @@
   {
    "id": "bettermodel",
    "name": "BetterModel",
-   "version": "3.8.0",
+   "version": "3.9.0-SNAPSHOT-555",
    "status": "planned",
    "note": "Server-side mod",
    "lacks": 66,
@@ -10109,7 +10135,7 @@
   {
    "id": "blazing-rods",
    "name": "Blazing Rods",
-   "version": "1.0.0+mod",
+   "version": "1.0.1+mod",
    "status": "not-checked"
   },
   {
@@ -11276,10 +11302,10 @@
   {
    "id": "boxclient",
    "name": "Box Client",
-   "version": "3.0.8",
+   "version": "3.0.9",
    "status": "planned",
-   "lacks": 8,
-   "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3)"
+   "lacks": 16,
+   "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)"
   },
   {
    "id": "box3-blocks",
@@ -12497,13 +12523,6 @@
    "stage": "Mixin (0.5)"
   },
   {
-   "id": "camerao",
-   "name": "Camerao",
-   "version": "1.0.0",
-   "status": "planned",
-   "stage": "Mixin (0.5)"
-  },
-  {
    "id": "camerapture",
    "name": "Camerapture",
    "version": "1.10.15+mc26.3",
@@ -12679,6 +12698,15 @@
    "candidate": true
   },
   {
+   "id": "cantixray",
+   "name": "CAntiXray",
+   "version": "2.0.0-26.3",
+   "status": "planned",
+   "note": "Server-side mod",
+   "lacks": 1,
+   "stage": "Code next to data (0.3), Mixin (0.5)"
+  },
+  {
    "id": "canyons-and-cliffs-and-biomes",
    "name": "Canyons_and_Cliffs_and_Biomes",
    "version": "1.5.0.14978.0",
@@ -12767,8 +12795,10 @@
   {
    "id": "capitals",
    "name": "Capital - money, business, casino",
-   "version": "1.1.4",
-   "status": "not-checked"
+   "version": "1.1.3",
+   "status": "planned",
+   "lacks": 2,
+   "stage": "Minecraft's libraries and client API (0.2), Mixin (0.5)"
   },
   {
    "id": "captcha",
@@ -12864,7 +12894,7 @@
   {
    "id": "carpet-aji-addition",
    "name": "Carpet Aji Addition",
-   "version": "v2.3.0-mc26.3",
+   "version": "v2.3.1-mc26.3",
    "status": "planned",
    "note": "Server-side mod",
    "lacks": 7,
@@ -16185,7 +16215,7 @@
   {
    "id": "collapsible-gamerules",
    "name": "Collapsible gamerules screen",
-   "version": "1.0.48+26.3",
+   "version": "1.0.49+26.3",
    "status": "planned",
    "lacks": 6,
    "stage": "Minecraft's libraries and client API (0.2)"
@@ -16202,6 +16232,13 @@
    "id": "collectall-ores-trees-and-crops",
    "name": "CollectAll - Ores, Trees and Crops",
    "version": "1.3.2",
+   "status": "not-checked",
+   "candidate": true
+  },
+  {
+   "id": "collection-book",
+   "name": "Collection Book",
+   "version": "1.3.2+26.3",
    "status": "not-checked",
    "candidate": true
   },
@@ -17007,9 +17044,9 @@
   {
    "id": "cad-editor",
    "name": "Component And Data Editor",
-   "version": "0.99.8+fabric-26.3",
+   "version": "0.100.3+fabric-26.3",
    "status": "planned",
-   "lacks": 86,
+   "lacks": 94,
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)"
   },
   {
@@ -20163,9 +20200,9 @@
   {
    "id": "custom-capes-swkgaming",
    "name": "Custom Capes",
-   "version": "4.1.0",
+   "version": "5.0.0.1",
    "status": "planned",
-   "lacks": 19,
+   "lacks": 21,
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)"
   },
   {
@@ -20296,7 +20333,7 @@
   {
    "id": "custom-hand-model",
    "name": "Custom Hand Model",
-   "version": "1.0.0",
+   "version": "1.0.1+26.3",
    "status": "planned",
    "stage": "Mixin (0.5)"
   },
@@ -20322,6 +20359,14 @@
    "status": "planned",
    "lacks": 2,
    "stage": "Minecraft's libraries and client API (0.2), Machines (0.4), Mixin (0.5)"
+  },
+  {
+   "id": "custom-music-disc-cmd",
+   "name": "Custom Music Disc",
+   "version": "1.1.2+26.3",
+   "status": "planned",
+   "lacks": 12,
+   "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3)"
   },
   {
    "id": "custom-nickname",
@@ -20728,6 +20773,13 @@
    "lacks": 17,
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
    "library": true
+  },
+  {
+   "id": "keymanager",
+   "name": "Cypher's Keybind Manager",
+   "version": "0.2.0",
+   "status": "not-checked",
+   "candidate": true
   },
   {
    "id": "cytooxientooltips",
@@ -21313,6 +21365,7 @@
    "name": "Death Back",
    "version": "0.1-Beta_Fabric",
    "status": "planned",
+   "note": "Server-side mod",
    "lacks": 3,
    "stage": "Code next to data (0.3)"
   },
@@ -21623,9 +21676,9 @@
   {
    "id": "decorationx-halloween",
    "name": "DecorationX: Halloween",
-   "version": "1.1.0+fabric-26.3",
+   "version": "1.1.1+fabric-26.3",
    "status": "planned",
-   "lacks": 20,
+   "lacks": 22,
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3)"
   },
   {
@@ -22072,10 +22125,11 @@
   {
    "id": "despawning-eggs-hatch",
    "name": "Despawning Eggs Hatch",
-   "version": "26.3.0-4.6-fabric+forge+neo",
-   "status": "not-checked",
+   "version": "26.3.0-5.0-fabric+forge+neo",
+   "status": "planned",
    "note": "Server-side mod",
-   "candidate": true
+   "lacks": 1,
+   "stage": "Code next to data (0.3)"
   },
   {
    "id": "despawningeggshatch",
@@ -22266,7 +22320,7 @@
   {
    "id": "diegesis-api",
    "name": "Diegesis",
-   "version": "1.0.0-beta.19.4+26.3-fabric",
+   "version": "1.0.0-beta.19.5+26.3-fabric",
    "status": "planned",
    "lacks": 6,
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
@@ -22781,7 +22835,7 @@
   {
    "id": "disc-jockey-plus",
    "name": "Disc Jockey Plus",
-   "version": "2.10.1",
+   "version": "2.10.2",
    "status": "planned",
    "lacks": 3,
    "stage": "Code next to data (0.3), Mixin (0.5)"
@@ -22967,8 +23021,9 @@
   {
    "id": "ketkets-displaycases",
    "name": "Display Cases",
-   "version": "0.5+mod",
-   "status": "not-checked"
+   "version": "0.6+mod",
+   "status": "not-checked",
+   "candidate": true
   },
   {
    "id": "display-cushions",
@@ -24799,9 +24854,9 @@
    "id": "easeon-ss-batbegone",
    "name": "EaseonSS - BatBegone",
    "version": "26.3.0.0+mc26.3",
-   "status": "not-checked",
-   "note": "Server-side mod",
-   "candidate": true
+   "status": "works",
+   "works": "Bats never spawn.",
+   "note": "From Modrinth, unchanged"
   },
   {
    "id": "easeon-ss-boneharvest",
@@ -27415,7 +27470,7 @@
   {
    "id": "endermans-null",
    "name": "EnderMan's Null",
-   "version": "1.4",
+   "version": "1.5",
    "status": "planned",
    "lacks": 11,
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3)"
@@ -27651,6 +27706,14 @@
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)"
   },
   {
+   "id": "enhanced-skyrecipes",
+   "name": "Enhanced SkyRecipes",
+   "version": "v0.6.0-mc26.3",
+   "status": "planned",
+   "lacks": 1,
+   "stage": "Minecraft's libraries and client API (0.2), Mixin (0.5)"
+  },
+  {
    "id": "enhanced-vq",
    "name": "Enhanced VQ",
    "version": "0.9.6-26.3",
@@ -27787,6 +27850,14 @@
    "status": "planned",
    "lacks": 1,
    "stage": "Minecraft's libraries and client API (0.2)"
+  },
+  {
+   "id": "entity-pin-cushions",
+   "name": "Entity Pin Cushions",
+   "version": "1.2",
+   "status": "planned",
+   "lacks": 5,
+   "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3)"
   },
   {
    "id": "entity-player-compat",
@@ -28440,6 +28511,14 @@
    "library": true
   },
   {
+   "id": "expandedbrewery",
+   "name": "Expanded Brewery",
+   "version": "3.0.0",
+   "status": "planned",
+   "lacks": 3,
+   "stage": "Code next to data (0.3)"
+  },
+  {
    "id": "expanded-potions",
    "name": "Expanded Potions",
    "version": "1.0.6+mod",
@@ -28811,7 +28890,7 @@
   {
    "id": "extendedend",
    "name": "Extended End",
-   "version": "2.0.2+mod",
+   "version": "2.1.0+mod",
    "status": "may-work",
    "data": true
   },
@@ -28840,19 +28919,19 @@
   {
    "id": "extended-wold-height-1024",
    "name": "Extended World Height (Y=1024)",
-   "version": "4.2+mod",
+   "version": "4.3+mod",
    "status": "not-checked"
   },
   {
    "id": "extended-world-height",
    "name": "Extended World Height (Y=2032)",
-   "version": "4.2+mod",
+   "version": "4.3+mod",
    "status": "not-checked"
   },
   {
    "id": "extended-wold-height-512",
    "name": "Extended World Height (Y=512)",
-   "version": "4.2+mod",
+   "version": "4.3+mod",
    "status": "not-checked"
   },
   {
@@ -28904,9 +28983,9 @@
   {
    "id": "extrabiome",
    "name": "Extrabiomes",
-   "version": "3.20.0-beta-1",
+   "version": "3.20.0-beta-2",
    "status": "planned",
-   "lacks": 53,
+   "lacks": 58,
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3)"
   },
   {
@@ -29748,9 +29827,9 @@
   {
    "id": "fantastic-wings",
    "name": "Fantastic Wings",
-   "version": "26.3.1",
+   "version": "26.3.2",
    "status": "planned",
-   "lacks": 7,
+   "lacks": 9,
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)"
   },
   {
@@ -30720,9 +30799,9 @@
   {
    "id": "fight-club",
    "name": "FIght Club",
-   "version": "1.1.0",
+   "version": "1.1.1",
    "status": "planned",
-   "lacks": 15,
+   "lacks": 17,
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)"
   },
   {
@@ -30949,7 +31028,7 @@
   {
    "id": "firecounter",
    "name": "FireWorkCounter",
-   "version": "1.2.3+mc26.3.fabric",
+   "version": "1.2.4+mc26.3.fabric",
    "status": "not-checked",
    "candidate": true
   },
@@ -31495,7 +31574,7 @@
   {
    "id": "flashbackturbo",
    "name": "Flashback Turbo",
-   "version": "0.6.2+26.3",
+   "version": "0.6.3+26.3",
    "status": "planned",
    "lacks": 1,
    "stage": "Minecraft's libraries and client API (0.2)"
@@ -32873,9 +32952,9 @@
   {
    "id": "friends-and-foes",
    "name": "Friends&Foes (Fabric/Quilt)",
-   "version": "fabric-5.0.5+mc26.3",
+   "version": "fabric-5.0.6+mc26.3",
    "status": "planned",
-   "lacks": 9,
+   "lacks": 15,
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)"
   },
   {
@@ -33679,7 +33758,7 @@
   {
    "id": "geyser",
    "name": "Geyser",
-   "version": "2.12.1-b1314",
+   "version": "2.12.1-b1317",
    "status": "planned",
    "note": "Server-side mod",
    "lacks": 38,
@@ -34028,7 +34107,7 @@
   {
    "id": "gla",
    "name": "GLA",
-   "version": "1.1.0",
+   "version": "1.1.1",
    "status": "planned",
    "lacks": 3,
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3)",
@@ -34501,10 +34580,11 @@
   {
    "id": "golem-forget-me-not",
    "name": "Golem Forget Me Not",
-   "version": "1.2.2",
+   "version": "1.3.0",
    "status": "planned",
    "note": "Server-side mod",
-   "stage": "Mixin (0.5)"
+   "lacks": 2,
+   "stage": "Code next to data (0.3), Mixin (0.5)"
   },
   {
    "id": "golem-loot",
@@ -34922,7 +35002,7 @@
   {
    "id": "grim-kingdoms-lost-structures-ruins-vanilla-edition",
    "name": "Grim kingdoms: Lost structures & ruins Vanilla Edition",
-   "version": "2.0.0+mod",
+   "version": "2.0.1+mod",
    "status": "may-work",
    "data": true
   },
@@ -35577,8 +35657,9 @@
    "id": "hardcore-revival",
    "name": "Hardcore Revival",
    "version": "26.3.0.1+fabric-26.3",
-   "status": "planned",
-   "stage": "Mixin (0.5)"
+   "status": "works",
+   "works": "Instead of dying the player is knocked out, unable to use blocks, and can be revived.",
+   "note": "From Modrinth, unchanged"
   },
   {
    "id": "hardcorerevive",
@@ -36117,7 +36198,7 @@
   {
    "id": "heartistica",
    "name": "Heartistica Health Indicator",
-   "version": "1.0.1",
+   "version": "1.0.2",
    "status": "planned",
    "lacks": 2,
    "stage": "Minecraft's libraries and client API (0.2)"
@@ -36492,7 +36573,7 @@
   {
    "id": "hidden-recipe-book",
    "name": "Hidden Recipe Book",
-   "version": "26.3.0-5.3-fabric+forge+neo",
+   "version": "26.3.0-6.0-fabric+forge+neo",
    "status": "not-checked",
    "candidate": true
   },
@@ -37592,6 +37673,15 @@
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)"
   },
   {
+   "id": "hrdatools",
+   "name": "HrdaTools",
+   "version": "2.0-Fabric",
+   "status": "planned",
+   "note": "Server-side mod",
+   "lacks": 8,
+   "stage": "Code next to data (0.3)"
+  },
+  {
    "id": "hts-treechop-recontinued",
    "name": "HT's TreeChop Recontinued + Polymer",
    "version": "1.0.1",
@@ -38281,9 +38371,9 @@
   {
    "id": "icon-modifier",
    "name": "icon modifier",
-   "version": "3.0.0+mc26.3",
+   "version": "3.0.1+mc26.3",
    "status": "planned",
-   "lacks": 7,
+   "lacks": 11,
    "stage": "Minecraft's libraries and client API (0.2), Mixin (0.5)"
   },
   {
@@ -40421,6 +40511,14 @@
    "stage": "Minecraft's libraries and client API (0.2), Mixin (0.5)"
   },
   {
+   "id": "iris-shaders-fps-limiter",
+   "name": "Iris Shaders FPS Limiter",
+   "version": "1.1.0+26.3-fabric",
+   "status": "planned",
+   "lacks": 1,
+   "stage": "Minecraft's libraries and client API (0.2), Mixin (0.5)"
+  },
+  {
    "id": "iris-shader-folder",
    "name": "Iris/Oculus Shader Folder",
    "version": "1.4.4-fabric",
@@ -40534,6 +40632,15 @@
    "version": "3.0.6+26.3+fabric",
    "status": "not-checked",
    "candidate": true
+  },
+  {
+   "id": "iseeitall",
+   "name": "ISIA",
+   "version": "1.1.0",
+   "status": "planned",
+   "note": "Server-side mod",
+   "lacks": 3,
+   "stage": "Code next to data (0.3)"
   },
   {
    "id": "iskander-rocket-mod",
@@ -42489,7 +42596,7 @@
   {
    "id": "keyboard-wizard-ce",
    "name": "Keyboard Wizard CE",
-   "version": "1.1.1",
+   "version": "1.1.2",
    "status": "not-checked",
    "candidate": true
   },
@@ -42539,7 +42646,7 @@
   {
    "id": "keystrokes-overlay-lua",
    "name": "KeyStrokes Overlay With Lua",
-   "version": "v2026.11.29.26.3",
+   "version": "2026.11.29.4+mc26.3.86a5bfd1",
    "status": "planned",
    "lacks": 4,
    "stage": "Minecraft's libraries and client API (0.2)"
@@ -42755,7 +42862,7 @@
   {
    "id": "knight-armor-and-weapons",
    "name": "Knight Armor and Weapons",
-   "version": "1.1.1-Fabric-mc26.3",
+   "version": "1.1.2-Fabric-mc26.3",
    "status": "planned",
    "lacks": 5,
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)"
@@ -44477,9 +44584,10 @@
   {
    "id": "liteconfig",
    "name": "Lite Config",
-   "version": "1.3.0-26.1",
-   "status": "not-checked",
-   "candidate": true,
+   "version": "1.4.0-26.1",
+   "status": "planned",
+   "lacks": 1,
+   "stage": "Code next to data (0.3)",
    "library": true
   },
   {
@@ -44626,7 +44734,7 @@
   {
    "id": "litematica-printer-hana",
    "name": "Litematica-Printer-Hana",
-   "version": "Hana-Dev528",
+   "version": "Hana-Dev529",
    "status": "not-checked"
   },
   {
@@ -47386,7 +47494,7 @@
   {
    "id": "mcpfabric",
    "name": "MCPFabric",
-   "version": "1.0.2+26.3",
+   "version": "1.0.3+26.3",
    "status": "planned",
    "lacks": 17,
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3)"
@@ -48459,7 +48567,7 @@
   {
    "id": "amtjmtgma",
    "name": "Minecraft: Ragebait Edition (AMTJMTGMA)",
-   "version": "1.42",
+   "version": "1.43",
    "status": "no-plans",
    "lacks": 1,
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)"
@@ -48710,16 +48818,17 @@
   {
    "id": "minigamesmod",
    "name": "MinigamesMod",
-   "version": "1.3.2+mc-26.3",
+   "version": "1.3.3+mc-26.3",
    "status": "planned",
-   "stage": "Mixin (0.5)"
+   "lacks": 1,
+   "stage": "Minecraft's libraries and client API (0.2), Mixin (0.5)"
   },
   {
    "id": "minihud",
    "name": "MiniHUD",
-   "version": "0.41.2",
+   "version": "0.41.3",
    "status": "planned",
-   "lacks": 40,
+   "lacks": 42,
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)"
   },
   {
@@ -48843,7 +48952,7 @@
   {
    "id": "misc-mining",
    "name": "Misc Mining",
-   "version": "1.10",
+   "version": "1.11",
    "status": "planned",
    "lacks": 2,
    "stage": "Minecraft's libraries and client API (0.2), Mixin (0.5)"
@@ -49069,12 +49178,6 @@
    "status": "not-checked"
   },
   {
-   "id": "mob-heads-tropical-fish",
-   "name": "Mob Heads: Tropical Fish",
-   "version": "v1.1.1+mod",
-   "status": "not-checked"
-  },
-  {
    "id": "mob-hearts",
    "name": "Mob Hearts",
    "version": "0.2.0+mod",
@@ -49272,7 +49375,7 @@
   {
    "id": "mobs-drop-spawn-eggs",
    "name": "Mobs Drop Spawn Eggs",
-   "version": "1.0.0+mod",
+   "version": "v1.1.0+mod",
    "status": "not-checked"
   },
   {
@@ -50411,13 +50514,6 @@
    "status": "not-checked"
   },
   {
-   "id": "alexs-more-mob-heads",
-   "name": "More Mob Heads: 150+ Mob & Player Head Drops",
-   "version": "1.0.0+1.20.2+mod",
-   "status": "not-checked",
-   "candidate": true
-  },
-  {
    "id": "more-mobs",
    "name": "More Mobs",
    "version": "1.5.11+mod",
@@ -51067,14 +51163,6 @@
    "stage": "Code next to data (0.3)"
   },
   {
-   "id": "mp3-music-disc",
-   "name": "Mp3 Music Disc",
-   "version": "1.0.0-alpha",
-   "status": "planned",
-   "lacks": 1,
-   "stage": "Code next to data (0.3)"
-  },
-  {
    "id": "mpkmod-2",
    "name": "MPKMod 2",
    "version": "2.3.5",
@@ -51320,6 +51408,12 @@
    "status": "planned",
    "lacks": 11,
    "stage": "Code next to data (0.3), Mixin (0.5)"
+  },
+  {
+   "id": "multitools-and-more",
+   "name": "Multitools and more",
+   "version": "1.2.2",
+   "status": "not-checked"
   },
   {
    "id": "multiverse-dimensions",
@@ -52448,7 +52542,7 @@
   {
    "id": "netherite-plus-mod",
    "name": "Netherite Plus Mod",
-   "version": "3.0.2",
+   "version": "3.0.4",
    "status": "planned",
    "lacks": 14,
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)"
@@ -52788,6 +52882,13 @@
    "stage": "Code next to data (0.3)"
   },
   {
+   "id": "crossbow-reload-indicator",
+   "name": "nikothana's Crossbow Reload Indicator",
+   "version": "1.0.2+26.3",
+   "status": "not-checked",
+   "candidate": true
+  },
+  {
    "id": "nilcord",
    "name": "Nilcord",
    "version": "5.1+26.3+fabric",
@@ -52964,7 +53065,7 @@
   {
    "id": "no-build-limit",
    "name": "No Build Limit",
-   "version": "v3.1.1+mod",
+   "version": "v3.1.2+mod",
    "status": "not-checked"
   },
   {
@@ -53029,7 +53130,7 @@
   {
    "id": "no-creeper-grief",
    "name": "No Creeper Grief",
-   "version": "v1.3.0.0+mod",
+   "version": "v1.3.0.1+mod",
    "status": "not-checked"
   },
   {
@@ -53058,6 +53159,14 @@
    "status": "works",
    "works": "Server command /nocroptrample: status and switches of the prevention of trampling crops by players and mobs.",
    "note": "From Modrinth, unchanged"
+  },
+  {
+   "id": "no-damage-tilt",
+   "name": "No Damage Tilt",
+   "version": "1.0.0",
+   "status": "planned",
+   "lacks": 1,
+   "stage": "Code next to data (0.3)"
   },
   {
    "id": "no-darkness",
@@ -53160,6 +53269,13 @@
    "id": "no-debug-screen",
    "name": "No F3/Debug Screen",
    "version": "1.0.5+mod",
+   "status": "not-checked",
+   "candidate": true
+  },
+  {
+   "id": "nflfg",
+   "name": "No Farlands Fluid Generation (NFLFG)",
+   "version": "1.0.0",
    "status": "not-checked",
    "candidate": true
   },
@@ -54230,9 +54346,9 @@
   {
    "id": "nomowanderer",
    "name": "NoMoWanderer",
-   "version": "v2.2.0",
+   "version": "v2.2.1",
    "status": "planned",
-   "lacks": 10,
+   "lacks": 14,
    "stage": "Code next to data (0.3)"
   },
   {
@@ -55872,10 +55988,10 @@
   {
    "id": "open-parties-and-claims",
    "name": "Open Parties and Claims",
-   "version": "fabric-26.3-0.33.0",
+   "version": "fabric-26.3-0.34.1",
    "status": "planned",
-   "lacks": 11,
-   "stage": "Code next to data (0.3), Mixin (0.5)",
+   "lacks": 15,
+   "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
    "library": true
   },
   {
@@ -56356,6 +56472,14 @@
    "status": "not-checked"
   },
   {
+   "id": "oregclient",
+   "name": "OregClient",
+   "version": "2.1.0",
+   "status": "planned",
+   "lacks": 7,
+   "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)"
+  },
+  {
    "id": "orelibrary",
    "name": "OreLibrary",
    "version": "1.3.2",
@@ -56366,9 +56490,10 @@
   {
    "id": "oretracker",
    "name": "OreTracker",
-   "version": "1.0.1+mc26.3",
-   "status": "not-checked",
-   "candidate": true
+   "version": "1.0.9+mc26.3",
+   "status": "planned",
+   "lacks": 4,
+   "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3)"
   },
   {
    "id": "orevein",
@@ -56550,6 +56675,14 @@
    "status": "planned",
    "lacks": 4,
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)"
+  },
+  {
+   "id": "overlay-mod",
+   "name": "Overlay HUD Mod",
+   "version": "3.0.0",
+   "status": "planned",
+   "lacks": 1,
+   "stage": "Code next to data (0.3), Mixin (0.5)"
   },
   {
    "id": "overlaytweaks",
@@ -56864,6 +56997,14 @@
    "status": "planned",
    "lacks": 4,
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)"
+  },
+  {
+   "id": "palas-item-clear",
+   "name": "Pala's Item Clear",
+   "version": "0.1.3+26.3-fabric",
+   "status": "not-checked",
+   "note": "Server-side mod",
+   "candidate": true
   },
   {
    "id": "paladins-furniture",
@@ -57190,6 +57331,12 @@
    "version": "1.4.4",
    "status": "planned",
    "stage": "Mixin (0.5)"
+  },
+  {
+   "id": "particle-toggler",
+   "name": "Particle Toggler",
+   "version": "1.0.3",
+   "status": "not-checked"
   },
   {
    "id": "particle-tweaker",
@@ -57624,7 +57771,7 @@
   {
    "id": "peptics-atlas-map",
    "name": "Peptic's Atlas Map",
-   "version": "1.6.2+26.3",
+   "version": "1.6.4+26.3",
    "status": "planned",
    "lacks": 2,
    "stage": "Code next to data (0.3)"
@@ -57778,9 +57925,10 @@
   {
    "id": "persistent-inventory-search",
    "name": "Persistent Inventory Search",
-   "version": "26.3.0-2.0-fabric+forge+neo",
+   "version": "26.3.0-3.0-fabric+forge+neo",
    "status": "planned",
-   "stage": "Mixin (0.5)"
+   "lacks": 1,
+   "stage": "Minecraft's libraries and client API (0.2), Mixin (0.5)"
   },
   {
    "id": "persistent-options",
@@ -58195,7 +58343,7 @@
   {
    "id": "pianolib",
    "name": "PianoLib",
-   "version": "1.3.1+DJP2.10.1",
+   "version": "1.3.2+DJP2.10.2",
    "status": "not-checked",
    "candidate": true
   },
@@ -59097,8 +59245,9 @@
   {
    "id": "ketkets-player-shops",
    "name": "Player Shops",
-   "version": "4.7+mod",
-   "status": "not-checked"
+   "version": "4.8+mod",
+   "status": "not-checked",
+   "candidate": true
   },
   {
    "id": "player-sit",
@@ -59402,6 +59551,13 @@
    "status": "planned",
    "lacks": 10,
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)"
+  },
+  {
+   "id": "plushie-extravaganza",
+   "name": "Plushie Extravaganza",
+   "version": "0.1.0",
+   "status": "not-checked",
+   "candidate": true
   },
   {
    "id": "plushiefriends",
@@ -59778,7 +59934,7 @@
   {
    "id": "polynametag",
    "name": "PolyNametag (Nametags)",
-   "version": "v1.2.7",
+   "version": "v1.3.0",
    "status": "planned",
    "lacks": 2,
    "stage": "Code next to data (0.3), Mixin (0.5)"
@@ -61023,8 +61179,10 @@
   {
    "id": "purescale",
    "name": "Purescale",
-   "version": "1.3.0",
-   "status": "not-checked"
+   "version": "1.3.5+mc26.3",
+   "status": "planned",
+   "lacks": 5,
+   "stage": "Minecraft's libraries and client API (0.2), Mixin (0.5)"
   },
   {
    "id": "purevanilla",
@@ -62325,7 +62483,7 @@
   {
    "id": "random-block-drop",
    "name": "Random Block Drops",
-   "version": "3.5+mod",
+   "version": "4.0+mod",
    "status": "not-checked"
   },
   {
@@ -62621,7 +62779,7 @@
   {
    "id": "rare-recipes",
    "name": "Rare Recipes: Craftable Saddle, Name Tag, Horse Armor & more",
-   "version": "1.0.0+heartsea-1.20.2+mod",
+   "version": "1.0.2+1.20.2+mod",
    "status": "not-checked",
    "candidate": true
   },
@@ -62802,7 +62960,7 @@
   {
    "id": "re-animal",
    "name": "Re:Animal",
-   "version": "0.6.19+26.3",
+   "version": "0.6.20+26.3",
    "status": "planned",
    "lacks": 108,
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)"
@@ -63360,7 +63518,7 @@
   {
    "id": "record-players-the-jukebox-reimagined",
    "name": "Record Players - The Jukebox Reimagined",
-   "version": "5.2.3+mod",
+   "version": "5.2.4+mod",
    "status": "not-checked"
   },
   {
@@ -64611,10 +64769,9 @@
   {
    "id": "retouch-brush",
    "name": "Retouch Brush",
-   "version": "1.0.3+26.3-Fabric",
+   "version": "1.1.23+26.3-Fabric",
    "status": "planned",
-   "note": "Server-side mod",
-   "lacks": 1,
+   "lacks": 2,
    "stage": "Code next to data (0.3), Mixin (0.5)"
   },
   {
@@ -64820,7 +64977,7 @@
   {
    "id": "rftools-dimensions",
    "name": "RFTools Dimensions",
-   "version": "26.3-15.0.0-fabric",
+   "version": "26.3-15.0.1-fabric",
    "status": "planned",
    "lacks": 18,
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)"
@@ -65795,7 +65952,7 @@
   {
    "id": "safra",
    "name": "Safra",
-   "version": "3.2",
+   "version": "3.3",
    "status": "planned",
    "lacks": 7,
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3)"
@@ -67545,7 +67702,7 @@
   {
    "id": "serverflared",
    "name": "ServerFlared",
-   "version": "1.2.0-stable.1+26.3-fabric",
+   "version": "1.2.1-stable.1+26.3-fabric",
    "status": "planned",
    "note": "Server-side mod",
    "stage": "Mixin (0.5)"
@@ -67634,7 +67791,7 @@
   {
    "id": "servux",
    "name": "Servux",
-   "version": "0.12.2",
+   "version": "0.12.3",
    "status": "planned",
    "note": "Server-side mod",
    "lacks": 6,
@@ -69640,7 +69797,7 @@
   {
    "id": "simple-smithing-overhaul",
    "name": "Simple Smithing Overhaul",
-   "version": "2.10.6+26.3",
+   "version": "2.10.8+26.3",
    "status": "planned",
    "lacks": 4,
    "stage": "Code next to data (0.3), Machines (0.4), Mixin (0.5)"
@@ -70761,7 +70918,7 @@
   {
    "id": "skyblock-overhaul",
    "name": "Skyblock Overhaul (SBO)",
-   "version": "0.8.1-beta.1-26.3",
+   "version": "0.8.1-beta.2-26.3",
    "status": "planned",
    "lacks": 6,
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)"
@@ -70785,7 +70942,7 @@
   {
    "id": "skyblocksimplechat",
    "name": "Skyblock Simple Chat",
-   "version": "1.12",
+   "version": "1.13",
    "status": "planned",
    "stage": "Mixin (0.5)"
   },
@@ -70886,7 +71043,7 @@
   {
    "id": "skyupplus",
    "name": "SkyUP+",
-   "version": "e32-v5",
+   "version": "e32-v6",
    "status": "planned",
    "lacks": 6,
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)"
@@ -71604,6 +71761,13 @@
    "status": "not-checked"
   },
   {
+   "id": "smooth-boot",
+   "name": "Smooth Boot",
+   "version": "1.0.0",
+   "status": "planned",
+   "stage": "Mixin (0.5)"
+  },
+  {
    "id": "smoothcamera",
    "name": "Smooth Camera",
    "version": "1.2.1",
@@ -72079,7 +72243,7 @@
   {
    "id": "snowy-spirits",
    "name": "Snowy Spirits",
-   "version": "0.7.0",
+   "version": "0.7.1",
    "status": "planned",
    "lacks": 8,
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)"
@@ -72290,6 +72454,14 @@
    "stage": "Code next to data (0.3)"
   },
   {
+   "id": "solid-mobs",
+   "name": "Solid Mobs",
+   "version": "1.9",
+   "status": "planned",
+   "lacks": 2,
+   "stage": "Code next to data (0.3)"
+  },
+  {
    "id": "solitude",
    "name": "Solitude",
    "version": "0.0.2+26.3",
@@ -72371,7 +72543,7 @@
   {
    "id": "sorted",
    "name": "Sorted - Inventory & Chest Sorting, Quick Stack",
-   "version": "0.1.48+26.3",
+   "version": "0.1.49+26.3",
    "status": "planned",
    "lacks": 4,
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)"
@@ -72628,7 +72800,7 @@
   {
    "id": "sparkles-morpher",
    "name": "Sparkle's Morpher",
-   "version": "2.4.0",
+   "version": "2.4.0-b2",
    "status": "planned",
    "lacks": 73,
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)"
@@ -73027,7 +73199,7 @@
   {
    "id": "spelunkers-dream",
    "name": "Spelunkers Dream",
-   "version": "1.1.1+mod",
+   "version": "1.1.2+mod",
    "status": "may-work",
    "data": true
   },
@@ -75026,6 +75198,15 @@
    "note": "From Modrinth, unchanged; a new world needed (structures generate with new chunks)"
   },
   {
+   "id": "structures-plus-ii",
+   "name": "Structures Plus II",
+   "version": "2.0.0+fabric-26.3",
+   "status": "planned",
+   "note": "Server-side mod",
+   "lacks": 3,
+   "stage": "Code next to data (0.3)"
+  },
+  {
    "id": "structures-spawn-biomes-fix",
    "name": "Structures' spawn biomes fix",
    "version": "1.0+mod",
@@ -75065,7 +75246,7 @@
   {
    "id": "sturdy-styles",
    "name": "Sturdy Styles",
-   "version": "1.2.0",
+   "version": "1.3.0",
    "status": "planned",
    "lacks": 2,
    "stage": "Minecraft's libraries and client API (0.2), Mixin (0.5)"
@@ -75970,9 +76151,9 @@
   {
    "id": "tacops",
    "name": "TacOps",
-   "version": "1.2.0",
+   "version": "1.3.0",
    "status": "planned",
-   "lacks": 18,
+   "lacks": 19,
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)"
   },
   {
@@ -76234,7 +76415,7 @@
   {
    "id": "td-hearts",
    "name": "TD-Hearts",
-   "version": "1.4.0",
+   "version": "1.4.1",
    "status": "planned",
    "lacks": 6,
    "stage": "Minecraft's libraries and client API (0.2), Mixin (0.5)"
@@ -76250,7 +76431,7 @@
   {
    "id": "td-shulkertooltip",
    "name": "TD-ShulkerTooltip",
-   "version": "1.1.1",
+   "version": "1.1.2",
    "status": "planned",
    "lacks": 6,
    "stage": "Minecraft's libraries and client API (0.2)"
@@ -76404,6 +76585,13 @@
    "stage": "Code next to data (0.3)"
   },
   {
+   "id": "teleportplayerassist",
+   "name": "Teleport Player Assist",
+   "version": "1.0.7",
+   "status": "planned",
+   "stage": "Mixin (0.5)"
+  },
+  {
    "id": "teleportation-shrines",
    "name": "Teleportation Shrines",
    "version": "m1.2.1",
@@ -76537,6 +76725,12 @@
    "status": "planned",
    "lacks": 3,
    "stage": "Code next to data (0.3), Machines (0.4), Mixin (0.5)"
+  },
+  {
+   "id": "terratophilic",
+   "name": "Terratophilic",
+   "version": "1.0.0",
+   "status": "not-checked"
   },
   {
    "id": "terravacuum",
@@ -77033,6 +77227,14 @@
    "candidate": true
   },
   {
+   "id": "the-rettington-companion",
+   "name": "The Rettington Companion",
+   "version": "2.6.0+26.3",
+   "status": "planned",
+   "lacks": 4,
+   "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)"
+  },
+  {
    "id": "the-return-of-the-killer-rabbit-of-caerbannog",
    "name": "The Return of the Killer Rabbit of Caerbannog",
    "version": "1.2.1+mod",
@@ -77092,6 +77294,14 @@
    "status": "planned",
    "lacks": 11,
    "stage": "Code next to data (0.3), Mixin (0.5)"
+  },
+  {
+   "id": "the-sound-of-walking",
+   "name": "The Sound Of Walking (A.K.A. Presence Footsteps Lite)",
+   "version": "1.0.0+mc26.3",
+   "status": "planned",
+   "lacks": 4,
+   "stage": "Minecraft's libraries and client API (0.2), Mixin (0.5)"
   },
   {
    "id": "speedrunner-mod",
@@ -77440,14 +77650,6 @@
    "version": "1.1.1",
    "status": "planned",
    "stage": "Mixin (0.5)"
-  },
-  {
-   "id": "rightsthrowingdiscs",
-   "name": "Throwing Disc",
-   "version": "1.2",
-   "status": "planned",
-   "lacks": 3,
-   "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3)"
   },
   {
    "id": "throwing-disc-backport",
@@ -79151,13 +79353,6 @@
    "candidate": true
   },
   {
-   "id": "tpa-tinmoli",
-   "name": "Tpa-Tinmoli",
-   "version": "1.0.7",
-   "status": "planned",
-   "stage": "Mixin (0.5)"
-  },
-  {
    "id": "tpatools",
    "name": "TPATools",
    "version": "1.2.2+mc26.3",
@@ -79804,7 +79999,7 @@
   {
    "id": "trident-all-weather-channeling",
    "name": "Trident All Weather Channeling",
-   "version": "v2.2.1+mod",
+   "version": "v2.2.2+mod",
    "status": "not-checked"
   },
   {
@@ -79978,6 +80173,12 @@
    "status": "planned",
    "lacks": 21,
    "stage": "Minecraft's libraries and client API (0.2), Mixin (0.5)"
+  },
+  {
+   "id": "mob-heads-tropical-fish",
+   "name": "Tropical Fish Heads",
+   "version": "v1.1.1+mod",
+   "status": "not-checked"
   },
   {
    "id": "trt-minecart",
@@ -80279,9 +80480,9 @@
   {
    "id": "tweakeroo",
    "name": "Tweakeroo",
-   "version": "0.30.1",
+   "version": "0.30.2",
    "status": "planned",
-   "lacks": 9,
+   "lacks": 10,
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)"
   },
   {
@@ -80368,6 +80569,13 @@
    "version": "26.3-0.4.15",
    "status": "planned",
    "stage": "Mixin (0.5)"
+  },
+  {
+   "id": "uglifier",
+   "name": "Uglifier",
+   "version": "5.0.0",
+   "status": "not-checked",
+   "candidate": true
   },
   {
    "id": "uhc-prime",
@@ -80799,12 +81007,20 @@
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)"
   },
   {
+   "id": "underground-beacon",
+   "name": "Underground Beacon",
+   "version": "1.0.2+26.3",
+   "status": "planned",
+   "stage": "Mixin (0.5)"
+  },
+  {
    "id": "underground-beacons",
    "name": "Underground Beacons",
-   "version": "26.3.0-1.2-fabric+forge+neo",
+   "version": "26.3.0-1.3-fabric+forge+neo",
    "status": "planned",
    "note": "Server-side mod",
-   "stage": "Mixin (0.5)"
+   "lacks": 1,
+   "stage": "Machines (0.4), Mixin (0.5)"
   },
   {
    "id": "underground-darkness",
@@ -81903,6 +82119,14 @@
    "note": "From Modrinth, unchanged; a new world needed (structures generate with new chunks)"
   },
   {
+   "id": "rightsthrowingdiscs",
+   "name": "Vanilla Throwing Disc",
+   "version": "1.2",
+   "status": "planned",
+   "lacks": 3,
+   "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3)"
+  },
+  {
    "id": "vanilla-tooltips",
    "name": "Vanilla Tooltips",
    "version": "3.0.0",
@@ -82060,7 +82284,7 @@
   {
    "id": "variants-cit",
    "name": "Variants-CIT",
-   "version": "5.8.1+26.3",
+   "version": "5.8.2+26.3",
    "status": "planned",
    "lacks": 8,
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
@@ -82657,7 +82881,7 @@
   {
    "id": "viking-armor-and-weapons",
    "name": "Viking Armor and Weapons",
-   "version": "1.1.0-Fabric-mc26.3",
+   "version": "1.1.1-Fabric-mc26.3",
    "status": "planned",
    "lacks": 7,
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3)"
@@ -82849,8 +83073,9 @@
    "id": "villager-names-serilum",
    "name": "Villager Names",
    "version": "26.3.0-9.0-fabric+forge+neo",
-   "status": "planned",
-   "stage": "Mixin (0.5)"
+   "status": "works",
+   "works": "Gives every villager a name, shown over its head, when it joins the world.",
+   "note": "From Modrinth, unchanged"
   },
   {
    "id": "villager-notes",
@@ -83615,7 +83840,7 @@
   {
    "id": "vanilla-outsider-better-dogs",
    "name": "VO: Better Dogs",
-   "version": "5.0.67+26.3",
+   "version": "5.0.68+26.3",
    "status": "planned",
    "lacks": 15,
    "stage": "Code next to data (0.3), Mixin (0.5)"
@@ -84538,9 +84763,9 @@
   {
    "id": "waypointer",
    "name": "Waypointer",
-   "version": "1.14.0",
+   "version": "1.15.0",
    "status": "planned",
-   "lacks": 12,
+   "lacks": 15,
    "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)"
   },
   {
@@ -84687,7 +84912,7 @@
   {
    "id": "webgui",
    "name": "WebGUI",
-   "version": "2.0.0+mc26.3-fabric",
+   "version": "2.0.1+mc26.3-fabric",
    "status": "planned",
    "lacks": 1,
    "stage": "Minecraft's libraries and client API (0.2)"
@@ -85061,10 +85286,10 @@
   {
    "id": "wilder-flowers",
    "name": "Wilder Flowers",
-   "version": "1.2.0+26.3-fabric",
+   "version": "1.3.0+26.3-fabric",
    "status": "planned",
-   "lacks": 1,
-   "stage": "Code next to data (0.3)"
+   "lacks": 2,
+   "stage": "Code next to data (0.3), Mixin (0.5)"
   },
   {
    "id": "wilder-wild",
@@ -85949,7 +86174,7 @@
   {
    "id": "worldweaver-neoforge",
    "name": "WorldWeaver: New Dawn",
-   "version": "26.3.6-fabric",
+   "version": "26.3.7-fabric",
    "status": "planned",
    "stage": "Mixin (0.5)",
    "library": true
@@ -86335,6 +86560,13 @@
    "status": "not-checked"
   },
   {
+   "id": "xp-bottle-optimizer",
+   "name": "Xp Bottle Optimizer",
+   "version": "26.X",
+   "status": "not-checked",
+   "candidate": true
+  },
+  {
    "id": "xp-bottles-recipe",
    "name": "XP Bottles Recipe",
    "version": "1.0+mod",
@@ -86697,7 +86929,7 @@
   {
    "id": "ytparty",
    "name": "YT Party",
-   "version": "mod-2026-11-27-174",
+   "version": "mod-2026-11-30-176",
    "status": "planned",
    "lacks": 5,
    "stage": "Minecraft's libraries and client API (0.2)"
@@ -86904,10 +87136,10 @@
   {
    "id": "zocular",
    "name": "Zocular",
-   "version": "2.4.0+26.3",
+   "version": "2.6.0+26.3",
    "status": "planned",
-   "lacks": 1,
-   "stage": "Code next to data (0.3), Mixin (0.5)"
+   "lacks": 3,
+   "stage": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)"
   },
   {
    "id": "zombie-apocalypse-drops",

@@ -10,11 +10,11 @@
  "description": "Fixes vanilla bug where withers forget their targets. Can also prevent blue skulls.",
  "needs": [],
  "roadmap": "",
- "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers. Everything its code calls is covered by Kiln development build 2026-11-29 (6f66e0c1) (18 classes, 19 members). Not run yet.",
+ "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers. Everything its code calls is covered by Kiln development build 2026-11-30 (a9f46b9f) (18 classes, 19 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-11-30",
-  "kiln": "development build 2026-11-29 (6f66e0c1)",
+  "date": "2026-12-01",
+  "kiln": "development build 2026-11-30 (a9f46b9f)",
   "file": "wither_cage_fix-1.6.2+MC26.1-26.3.x.jar",
   "published": "2026-09-26"
  },

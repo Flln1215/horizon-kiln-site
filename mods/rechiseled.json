@@ -13,8 +13,8 @@
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-11-30",
-  "kiln": "development build 2026-11-29 (6f66e0c1)",
+  "date": "2026-12-01",
+  "kiln": "development build 2026-11-30 (a9f46b9f)",
   "file": "rechiseled-1.2.6a-fabric-mc26.3.jar",
   "published": "2026-10-06"
  },
@@ -57,8 +57,8 @@
  "note": "From Modrinth, unchanged",
  "checked": {
   "kiln": "main",
-  "commit": "21131fb6c19a1ee2632c0b48411633effd539953",
-  "date": "2026-11-24",
+  "commit": "f2ad21de5b0d7a6e823406b7fb47c92efd351d2a",
+  "date": "2026-11-29",
   "horizon": "Nightly 2026-11-04 · 3fb4c31",
   "by": "kiln/proof.py on the Linux PC"
  }

@@ -1,7 +1,7 @@
 {
  "id": "tacops",
  "name": "TacOps",
- "version": "1.2.0",
+ "version": "1.3.0",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -9,7 +9,8 @@
  "author": "TheDarkTeri",
  "description": "A mechanical, server-verified tactical FPS mod for Fabric featuring realistic ballistics, corner peeking, modular attachments, and a 3D Gunsmith Workbench.",
  "needs": [
-  "Mixin: 12 points inside the game's methods",
+  "Mixin: 13 points inside the game's methods",
+  "MultiPlayerGameMode.releaseUsingItem()",
   "RenderPipelines.LIGHTNING_SNIPPET",
   "EntityRenderState.addGeckolibData()",
   "LivingEntityRenderState.addGeckolibData()",
@@ -33,10 +34,10 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-30",
-  "kiln": "development build 2026-11-29 (6f66e0c1)",
-  "file": "TacOps-1.2.0.jar",
-  "published": "2026-11-24"
+  "date": "2026-12-01",
+  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "file": "TacOps-1.3.0.jar",
+  "published": "2026-11-30"
  },
  "reports": {
   "works": 0,
@@ -46,8 +47,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-25",
-  "kiln": "development build 2026-11-25 (8dfda948)",
+  "date": "2026-12-01",
+  "kiln": "development build 2026-11-30 (a9f46b9f)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -70,5 +71,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 18
+ "lacks": 19
 }

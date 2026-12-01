@@ -1,7 +1,7 @@
 {
  "id": "cad-editor",
  "name": "Component And Data Editor",
- "version": "0.99.8+fabric-26.3",
+ "version": "0.100.3+fabric-26.3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -10,13 +10,20 @@
  "description": "In-game visual editor for Minecraft item components, blocks, entities, players, and a local item vault with live 3D previews.",
  "needs": [
   "an access widener",
-  "Mixin: 1 point inside the game's methods",
+  "Mixin: 2 points inside the game's methods",
   "net.minecraft.core.registries.codec.RegistryFileCodec",
+  "net.minecraft.nbt.NbtAccounterException",
   "net.minecraft.network.chat.FontDescription.AtlasSprite",
   "net.minecraft.world.level.block.DoubleBlockCombiner",
   "net.minecraft.world.level.block.DoubleBlockCombiner.BlockType",
   "org.lwjgl.openal.AL10",
   "org.lwjgl.openal.AL11",
+  "org.lwjgl.sdl.SDLDialog",
+  "org.lwjgl.sdl.SDLError",
+  "org.lwjgl.sdl.SDL_DialogFileCallback",
+  "org.lwjgl.sdl.SDL_DialogFileFilter",
+  "org.lwjgl.sdl.SDL_DialogFileFilter.Buffer",
+  "org.lwjgl.stb.STBImage",
   "org.lwjgl.stb.STBVorbis",
   "org.lwjgl.stb.STBVorbisInfo",
   "org.lwjgl.system.MemoryUtil",
@@ -30,7 +37,6 @@
   "FontDescription.DEFAULT",
   "PlayerAdvancements.flushDirty()",
   "ServerLevel.getEntityInAnyDimension()",
-  "ServerPlayer.isWithinEntityInteractionRange()",
   "ServerPlayer.mayInteract()",
   "ServerPlayerGameMode.setGameModeForPlayer()",
   "PlayerList.advancements",
@@ -38,29 +44,23 @@
   "ServerRecipeBook.copyOverData()",
   "ServerRecipeBook.pack()",
   "ExtraCodecs.RESOURCE_PATH_CODEC",
+  "DataFixTypes.update()",
   "Entity.setComponent()",
   "EntityReference.codec()",
   "EntityType.onlyOpCanSetNbt()",
+  "EquipmentSlot.getFilterBit()",
   "EquipmentTable.CODEC",
   "EquipmentTable.DROP_CHANCES_CODEC",
-  "LivingEntity.canUseSlot()",
-  "Attribute.isClientSyncable()",
-  "AttributeInstance.<init>()",
-  "AttributeInstance.getPermanentModifiers()",
-  "AttributeInstance.replaceFrom()",
-  "AttributeInstance.Packed.CODEC",
-  "AbstractChestedHorse.getInventorySize()",
-  "AbstractHorse.canUseSlot()",
-  "and 29 more"
+  "and 36 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-30",
-  "kiln": "development build 2026-11-29 (6f66e0c1)",
-  "file": "cadeditor-fabric-26.3-0.99.8.jar",
-  "published": "2026-11-12"
+  "date": "2026-12-01",
+  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "file": "cadeditor-fabric-26.3-0.100.3.jar",
+  "published": "2026-11-30"
  },
  "reports": {
   "works": 0,
@@ -70,8 +70,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-01",
+  "kiln": "development build 2026-11-30 (a9f46b9f)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -92,5 +92,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels"
  },
- "lacks": 86
+ "lacks": 94
 }

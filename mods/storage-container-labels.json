@@ -10,11 +10,11 @@
  "description": "Displays labels above/around named storage containers like chests, barrels, Shulker boxes and more.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-29 (6f66e0c1) (81 classes, 130 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-11-30 (a9f46b9f) (81 classes, 130 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-11-30",
-  "kiln": "development build 2026-11-29 (6f66e0c1)",
+  "date": "2026-12-01",
+  "kiln": "development build 2026-11-30 (a9f46b9f)",
   "file": "storage-container-labels-1.8.1+26.3.jar",
   "published": "2026-11-01"
  },

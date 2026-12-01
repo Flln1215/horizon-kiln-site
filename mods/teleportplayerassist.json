@@ -1,11 +1,11 @@
 {
- "id": "tpa-tinmoli",
- "name": "Tpa-Tinmoli",
+ "id": "teleportplayerassist",
+ "name": "Teleport Player Assist",
  "version": "1.0.7",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
- "url": "https://modrinth.com/mod/tpa-tinmoli",
+ "url": "https://modrinth.com/mod/teleportplayerassist",
  "author": "Tinmoli",
  "description": "A Minecraft server-side mod that adds various teleportation-related commands, such as /home, /tpa, /rtp,and /back.",
  "needs": [
@@ -15,8 +15,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-30",
-  "kiln": "development build 2026-11-29 (6f66e0c1)",
+  "date": "2026-12-01",
+  "kiln": "development build 2026-11-30 (a9f46b9f)",
   "file": "tpa-fabric-26.3-v1.0.7.jar",
   "published": "2026-09-27"
  },

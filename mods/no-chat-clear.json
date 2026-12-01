@@ -10,11 +10,11 @@
  "description": "This mod prevents your chat from being cleared!",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-29 (6f66e0c1) (2 classes, 0 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-11-30 (a9f46b9f) (2 classes, 0 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-11-30",
-  "kiln": "development build 2026-11-29 (6f66e0c1)",
+  "date": "2026-12-01",
+  "kiln": "development build 2026-11-30 (a9f46b9f)",
   "file": "nochatclearmod-1.0.0+26.1.jar",
   "published": "2026-03-25"
  },

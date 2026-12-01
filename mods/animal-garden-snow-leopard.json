@@ -10,11 +10,11 @@
  "description": "This mod adds the ghost of the mountains, the snow leopard as a tamable animal into the snowy biomes.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-29 (6f66e0c1) (66 classes, 116 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-11-30 (a9f46b9f) (66 classes, 116 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-11-30",
-  "kiln": "development build 2026-11-29 (6f66e0c1)",
+  "date": "2026-12-01",
+  "kiln": "development build 2026-11-30 (a9f46b9f)",
   "file": "animalgarden-snowleopard-1.0.1-fabric-26.3-0.161.0.jar",
   "published": "2026-09-21"
  },

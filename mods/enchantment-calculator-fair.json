@@ -10,11 +10,11 @@
  "description": "Client-side mod that helps you find the most cost-effective way to combine enchantments on your items",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-29 (6f66e0c1) (39 classes, 89 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-11-30 (a9f46b9f) (39 classes, 89 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-11-30",
-  "kiln": "development build 2026-11-29 (6f66e0c1)",
+  "date": "2026-12-01",
+  "kiln": "development build 2026-11-30 (a9f46b9f)",
   "file": "enchantmentcalculator-2.0.1+26.3-fair-play.jar",
   "published": "2026-11-11"
  },

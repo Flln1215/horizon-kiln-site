@@ -10,11 +10,11 @@
  "description": "Adds gravity to fluids. Supports modded fluids and allows liquids to fall through waterloggable blocks. Can restrict vertical fall limit to fluid spread distance.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-29 (6f66e0c1) (42 classes, 88 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-11-30 (a9f46b9f) (42 classes, 88 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-11-30",
-  "kiln": "development build 2026-11-29 (6f66e0c1)",
+  "date": "2026-12-01",
+  "kiln": "development build 2026-11-30 (a9f46b9f)",
   "file": "ffwaterfalls-0.4.0+26.3-fabric.jar",
   "published": "2026-10-07"
  },

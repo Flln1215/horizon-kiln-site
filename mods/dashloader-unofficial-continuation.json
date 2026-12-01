@@ -44,8 +44,8 @@
  "evidence": "",
  "library": true,
  "scanned": {
-  "date": "2026-11-30",
-  "kiln": "development build 2026-11-29 (6f66e0c1)",
+  "date": "2026-12-01",
+  "kiln": "development build 2026-11-30 (a9f46b9f)",
   "file": "dashloader-5.1.0-beta.9.8+26.3.jar",
   "published": "2026-10-04"
  },

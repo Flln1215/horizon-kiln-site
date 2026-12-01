@@ -10,11 +10,11 @@
  "description": "Fixes Minecraft's text fields to use native macOS keyboard shortcuts, i.e. ⌘+Arrow jumps to line start/end, ⌥+Arrow jumps by word, etc.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-29 (6f66e0c1) (6 classes, 13 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-11-30 (a9f46b9f) (6 classes, 13 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-11-30",
-  "kiln": "development build 2026-11-29 (6f66e0c1)",
+  "date": "2026-12-01",
+  "kiln": "development build 2026-11-30 (a9f46b9f)",
   "file": "macos-chat-fixes-1.0.1.jar",
   "published": "2026-09-24"
  },

@@ -10,11 +10,11 @@
  "description": "See barriers with the press of a key. There is no registry mismatch meaning you can use it in singleplayer without others needing the mod. Like visible barriers but only barriers",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-29 (6f66e0c1) (18 classes, 15 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-11-30 (a9f46b9f) (18 classes, 15 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-11-30",
-  "kiln": "development build 2026-11-29 (6f66e0c1)",
+  "date": "2026-12-01",
+  "kiln": "development build 2026-11-30 (a9f46b9f)",
   "file": "VisualBarriers-1.1-26.3.jar",
   "published": "2026-09-15"
  },

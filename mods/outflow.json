@@ -7,7 +7,7 @@
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/outflow",
  "author": "k8bus",
- "description": "Physics-driven worldgen hydrology & glaciology for Fabric. Solves Priority-Flood lakes at any altitude, Shallow Ice Approximation (SIA) alpine glaciers, ice-dammed basins, calving cliffs, Voronoi floes, and bare rock cliffs.",
+ "description": "Physics-driven hydrology and glaciology for Fabric. Forms true mountain lakes at any altitude, flowing alpine glaciers, high-altitude icefields, ice-dammed basins, calving cliffs, drifting floes, and bare rock cliffs.",
  "needs": [
   "an access widener",
   "Mixin: 1 point inside the game's methods",
@@ -31,8 +31,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-11-30",
-  "kiln": "development build 2026-11-29 (6f66e0c1)",
+  "date": "2026-12-01",
+  "kiln": "development build 2026-11-30 (a9f46b9f)",
   "file": "outflow-0.0.1-Beta.9.jar",
   "published": "2026-11-25"
  },

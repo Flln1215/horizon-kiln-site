@@ -10,11 +10,11 @@
  "description": "Wireless redstone for Minecraft 26.1.x. Pair transmitter and receiver blocks by channel + frequency — no wire, no spaghetti. Up to 128 blocks of range by default, configurable.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-29 (6f66e0c1) (116 classes, 191 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-11-30 (a9f46b9f) (116 classes, 191 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-11-30",
-  "kiln": "development build 2026-11-29 (6f66e0c1)",
+  "date": "2026-12-01",
+  "kiln": "development build 2026-11-30 (a9f46b9f)",
   "file": "wirelessredstone-fabric-0.3.0.jar",
   "published": "2026-09-21"
  },

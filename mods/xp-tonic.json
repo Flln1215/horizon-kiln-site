@@ -10,11 +10,11 @@
  "description": "XP boost effect is now implemented. Potion of XP Boost can be obtained as a hostile mob rare drop. Drink it and every point of experience you gain is multiplied from mob kills to ore, furnaces, fishing...",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-29 (6f66e0c1) (39 classes, 63 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-11-30 (a9f46b9f) (39 classes, 63 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-11-30",
-  "kiln": "development build 2026-11-29 (6f66e0c1)",
+  "date": "2026-12-01",
+  "kiln": "development build 2026-11-30 (a9f46b9f)",
   "file": "betterexp-fabric-26.3-1.1.0.jar",
   "published": "2026-10-03"
  },
