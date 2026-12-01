@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "updated": "2026-12-01",
-  "commit": "8cd5e3a",
+  "commit": "573669b",
   "release": "0.4.9",
   "mods": [
     {
@@ -27000,6 +27000,28 @@
       "statusLabel": "Works",
       "statusMeaning": "Tried in the game with Kiln.",
       "build": "development build 2026-11-29 (2c9d3e6)"
+    },
+    {
+      "id": "emotecraft",
+      "layer": "dev",
+      "modrinth": "emotecraft",
+      "scanId": "emotecraft",
+      "name": "Emotecraft",
+      "version": "3.5.0-b.build.179",
+      "status": "works",
+      "works": "Its emote wheel (B) and emote list open with the bundled emotes; the emotes' animations on the player are not drawn yet.",
+      "note": "From Modrinth, unchanged",
+      "url": "https://modrinth.com/mod/emotecraft",
+      "checked": {
+        "kiln": "main",
+        "commit": "7cce6323b5783450f7ace1e2dba02bbdbd0127b1",
+        "date": "2026-12-01",
+        "horizon": "Nightly 2026-11-04 · 3fb4c31",
+        "by": "kiln/proof.py on the Linux PC"
+      },
+      "statusLabel": "Works",
+      "statusMeaning": "Tried in the game with Kiln.",
+      "build": "development build 2026-12-01 (7cce632)"
     },
     {
       "id": "visuality",
