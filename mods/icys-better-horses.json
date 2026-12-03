@@ -13,7 +13,6 @@
   "net.minecraft.world.inventory.HorseInventoryMenu.1",
   "net.minecraft.world.inventory.HorseInventoryMenu.2",
   "AbstractHorseRenderer.<init>()",
-  "AgeableMobRenderer.<init>()",
   "DonkeyRenderState.hasChest",
   "EntityRenderState.addGeckolibData()",
   "EntityRenderState.getOrDefaultGeckolibData()",
@@ -47,8 +46,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "file": "icys-better-horses-2.1.8-fab-26.3.jar",
   "published": "2026-10-29"
  },
@@ -85,5 +84,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
  },
- "lacks": 32
+ "lacks": 31
 }

@@ -10,11 +10,11 @@
  "description": "Automatically switches your camera perspective when swimming, flying, riding, or crawling.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-30 (a9f46b9f) (16 classes, 24 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-03 (573669bf) (16 classes, 24 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "file": "dynamicview-fabric-26.3-1.4.0.jar",
   "published": "2026-09-17"
  },

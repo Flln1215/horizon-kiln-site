@@ -49,14 +49,14 @@
   "org.lwjgl.vulkan.VkImageBlit",
   "org.lwjgl.vulkan.VkImageBlit.Buffer",
   "org.lwjgl.vulkan.VkImageCreateInfo",
-  "and 29 more"
+  "and 28 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "file": "fsr-reloaded-2.2.1.jar",
   "published": "2026-11-28"
  },
@@ -86,5 +86,5 @@
   "java",
   "minecraft"
  ],
- "lacks": 69
+ "lacks": 68
 }

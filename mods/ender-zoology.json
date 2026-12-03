@@ -28,7 +28,6 @@
   "AbstractHorseRenderer.<init>()",
   "AbstractHorseRenderer.isShaking()",
   "AbstractSkeletonRenderer.<init>()",
-  "AgeableMobRenderer.<init>()",
   "WolfRenderer.extractRenderState()",
   "ZombieRenderer.<init>()",
   "WolfRenderState.headRollAngle",
@@ -50,14 +49,15 @@
   "Projectile.spawnProjectileUsingShoot()",
   "ItemStack.canBreakBlockInAdventureMode()",
   "Enchantment.Builder.withEffect()",
-  "and 4 more"
+  "EnchantmentHelper.updateEnchantments()",
+  "and 3 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "file": "enderzoology-v26.3.1-mc26.3.x+fabric.jar",
   "published": "2026-09-28"
  },
@@ -91,5 +91,5 @@
   "class": "partial",
   "why": "data pack files (recipes, loot, tags) stay"
  },
- "lacks": 44
+ "lacks": 43
 }

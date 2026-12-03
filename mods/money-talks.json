@@ -9,15 +9,14 @@
  "author": "DingleTheRat",
  "description": "An economy mod that adds coins, wallets, shops, and much more! With enough coins, you can get some pretty good stuff.",
  "needs": [
-  "EntityReference.get()",
   "BlockBehaviour.asItem()"
  ],
  "roadmap": "Code next to data (0.3)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "file": "moneytalks-1.4.1.jar",
   "published": "2026-10-05"
  },
@@ -51,5 +50,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); data pack files (recipes, loot, tags) stay"
  },
- "lacks": 2
+ "lacks": 1
 }

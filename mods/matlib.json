@@ -1,7 +1,7 @@
 {
  "id": "matlib",
  "name": "MatLib",
- "version": "fabric-1.0.1+26.3",
+ "version": "fabric-1.0.2+26.3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -15,6 +15,7 @@
   "net.minecraft.network.protocol.login.custom.DiscardedQueryPayload",
   "net.minecraft.server.MinecraftServer.ServerResourcePackInfo",
   "ClientHandshakePacketListenerImpl.connection",
+  "ServerLevel.broadcastDamageEvent()",
   "ServerGamePacketListenerImpl.disconnect()",
   "Inventory.tick()"
  ],
@@ -22,10 +23,10 @@
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
-  "file": "matlib-1.0.1+26.3-fabric.jar",
-  "published": "2026-11-18"
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
+  "file": "matlib-1.0.2+26.3-fabric.jar",
+  "published": "2026-12-01"
  },
  "reports": {
   "works": 0,
@@ -35,8 +36,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-19",
-  "kiln": "development build 2026-11-19 (aec290a0)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -55,5 +56,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own"
  },
- "lacks": 6
+ "lacks": 7
 }

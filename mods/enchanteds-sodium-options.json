@@ -1,7 +1,7 @@
 {
  "id": "enchanteds-sodium-options",
  "name": "Enchanted's Sodium Options",
- "version": "1.4.1+0.9.2-mc26.3-fabric",
+ "version": "1.4.2+0.9.3-mc26.3-fabric",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -9,16 +9,18 @@
  "author": "enchanted-games",
  "description": "Changes Sodium's video settings screen to match the style of vanilla screens better",
  "needs": [
-  "Mixin: 4 points inside the game's methods"
+  "Mixin: 4 points inside the game's methods",
+  "AbstractSliderButton.resetToDefault()",
+  "Button.resetToDefault()"
  ],
- "roadmap": "Mixin (0.5)",
+ "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
-  "file": "enchanteds_sodium_options-1.4.1+0.9.2-mc26.3-fabric.jar",
-  "published": "2026-11-06"
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
+  "file": "enchanteds_sodium_options-1.4.2+0.9.3-mc26.3-fabric.jar",
+  "published": "2026-12-02"
  },
  "reports": {
   "works": 0,
@@ -28,8 +30,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -49,5 +51,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes"
  },
- "lacks": 0
+ "lacks": 2
 }

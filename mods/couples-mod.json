@@ -1,0 +1,53 @@
+{
+ "id": "couples-mod",
+ "name": "Couples Mod",
+ "version": "1.0.4",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/couples-mod",
+ "author": "Linceros",
+ "description": "Bring romance to your server! Date players by gifting bouquets, track your love in an Anniversary Journal, and level up your relationship through kisses and gifts. Reach level 10 to marry your partner for permanent saturation buffs and bonus XP!",
+ "needs": [
+  "SoundEvents.CAT_PURREOW_BABY"
+ ],
+ "roadmap": "Code next to data (0.3)",
+ "evidence": "Not run: Java did not start.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
+  "file": "couplesmod-fabric-26.3-1.0.4.jar",
+  "published": "2026-12-01"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "run": {
+  "passed": false,
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "main": 1,
+  "client": 1
+ },
+ "mixins": true,
+ "depends": [
+  "fabric-api",
+  "fabricloader",
+  "java",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "partial",
+  "why": "registers blocks, items or entities (they stay, inert); has network channels; data pack files (recipes, loot, tags) stay"
+ },
+ "lacks": 1
+}

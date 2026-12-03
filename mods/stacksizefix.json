@@ -15,8 +15,8 @@
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "file": "stacksizefix-1.0.0+26.1-fabric.jar",
   "published": "2026-04-01"
  },

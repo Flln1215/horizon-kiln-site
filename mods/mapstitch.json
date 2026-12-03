@@ -19,7 +19,6 @@
   "CartographyTableMenu.container",
   "ItemUtils.onContainerDestroyed()",
   "MapItem.update()",
-  "BundleContents.asMutable()",
   "BundleContents.Mutable.tryTransfer()",
   "EnchantmentHelper.updateEnchantments()",
   "MapColor.Brightness.id",
@@ -32,8 +31,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "file": "mapstitch-fabric-1.2.2+26.3.jar",
   "published": "2026-11-29"
  },
@@ -69,5 +68,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 16
+ "lacks": 15
 }

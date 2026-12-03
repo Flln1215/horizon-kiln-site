@@ -10,11 +10,11 @@
  "description": "This Minecraft Mod allows you to dye planks and other wood blocks any colour! Each vanilla dye colour has it's own planks, doors, etc. - My first ever MC mod.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-30 (a9f46b9f) (42 classes, 73 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-03 (573669bf) (42 classes, 73 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "file": "dyablewoodmod-1.0-26.3.jar",
   "published": "2026-11-10"
  },

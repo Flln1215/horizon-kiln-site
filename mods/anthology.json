@@ -20,7 +20,6 @@
   "net.minecraft.client.renderer.state.level.WorldBorderRenderState",
   "net.minecraft.world.level.pathfinder.PathFinder",
   "org.lwjgl.opengl.GL15",
-  "Std140Builder.onStack()",
   "RenderSystem.resizeAllAutoStorageIndexBuffers()",
   "TransientMemory.uploadGpu()",
   "Camera.setPosition()",
@@ -50,14 +49,15 @@
   "ChunkLoadingRenderState.addedEmptySections",
   "ChunkLoadingRenderState.addedLoadedChunks",
   "ChunkLoadingRenderState.loadedExpectedChunks",
-  "and 23 more"
+  "ChunkLoadingRenderState.removedEmptySections",
+  "and 22 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "file": "anthology-1.0.9+26.3-fabric.jar",
   "published": "2026-11-22"
  },
@@ -90,5 +90,5 @@
   "class": "restart",
   "why": "@modify-args and @redirect and @wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels"
  },
- "lacks": 63
+ "lacks": 62
 }

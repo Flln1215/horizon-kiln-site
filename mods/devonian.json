@@ -26,7 +26,6 @@
   "net.minecraft.server.RunningOnDifferentThreadException",
   "org.lwjgl.sdl.SDLClipboard",
   "org.lwjgl.system.MemoryUtil",
-  "Std140Builder.onStack()",
   "PipelineCache.clear()",
   "VertexConsumer.setNormal()",
   "Gui.openChatAndAddText()",
@@ -51,14 +50,15 @@
   "Style.<init>()",
   "PacketFlow.id()",
   "CommonPacketTypes.CLIENTBOUND_PING",
+  "ClientboundAnimatePacket.getAction()",
   "and 35 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "file": "devonian-1.37.9.jar",
   "published": "2026-11-16"
  },
@@ -92,5 +92,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-method and @wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 76
+ "lacks": 75
 }

@@ -24,7 +24,6 @@
   "SkeletonModel.setupAnim()",
   "AbstractSkeletonRenderer.<init>()",
   "AbstractSkeletonRenderer.extractRenderState()",
-  "AgeableMobRenderer.<init>()",
   "CreeperRenderState.isPowered",
   "CreeperRenderState.swelling",
   "VegetationPlacements.PATCH_BERRY_COMMON",
@@ -48,8 +47,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "file": "promenade-fabric-6.0.2.jar",
   "published": "2026-10-15"
  },
@@ -82,5 +81,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); generates in the world"
  },
- "lacks": 32
+ "lacks": 31
 }

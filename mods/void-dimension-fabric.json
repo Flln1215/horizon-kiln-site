@@ -35,7 +35,6 @@
   "SkullModelBase.State.animationPos",
   "SkullModelBase.State.xRot",
   "SkullModelBase.State.yRot",
-  "AgeableMobRenderer.<init>()",
   "HumanoidMobRenderer.<init>()",
   "SpiderRenderer.<init>()",
   "ArmedEntityRenderState.extractArmedEntityRenderState()",
@@ -49,14 +48,15 @@
   "RenderTypes.breezeWind()",
   "BlockPos.withinManhattan()",
   "EntityDataSerializers.RESOLVABLE_PROFILE",
-  "and 30 more"
+  "ServerLevel.canSpreadFireAround()",
+  "and 29 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "file": "void-dimension-1.0.9.jar",
   "published": "2026-11-25"
  },
@@ -90,5 +90,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); generates in the world"
  },
- "lacks": 70
+ "lacks": 69
 }

@@ -1,0 +1,40 @@
+{
+ "id": "joinleavemessages",
+ "name": "Join Leave Messages",
+ "version": "2.1.0+fabric-26.3",
+ "status": "not-checked",
+ "statusLabel": "Not checked",
+ "statusMeaning": "In the catalogue, not checked yet.",
+ "url": "https://modrinth.com/mod/joinleavemessages",
+ "author": "Phelms215",
+ "description": "Turn off, bring back or customise join and leave messages: first-join, rename and private welcomes, colours, and any language. Server-side, Fabric and NeoForge.",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers. Everything its code calls is covered by Kiln development build 2026-12-03 (573669bf) (17 classes, 26 members). Not run yet.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
+  "file": "joinleavemessages-fabric-26.3-2.1.0.jar",
+  "published": "2026-12-02"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "entrypoints": {
+  "server": 1
+ },
+ "mixins": true,
+ "depends": [
+  "fabricloader",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "safe",
+  "why": "only events, HUD, keys, commands and guarded mixin handlers"
+ },
+ "lacks": 0
+}

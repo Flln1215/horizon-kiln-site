@@ -1,7 +1,7 @@
 {
  "id": "bettermodel",
  "name": "BetterModel",
- "version": "3.9.0-SNAPSHOT-555",
+ "version": "3.9.0-SNAPSHOT-557",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -56,10 +56,10 @@
  "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers.",
  "library": true,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
-  "file": "bettermodel-3.9.0-SNAPSHOT-555+26.3-fabric.jar",
-  "published": "2026-11-30"
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
+  "file": "bettermodel-3.9.0-SNAPSHOT-557+26.3-fabric.jar",
+  "published": "2026-12-03"
  },
  "reports": {
   "works": 0,
@@ -69,11 +69,11 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "ticks": 0,
   "hud": false,
-  "why": "could not run: <urlopen error _ssl.c:1067: The handshake operation timed out>"
+  "why": "Java did not start"
  },
  "entrypoints": {
   "main": 1

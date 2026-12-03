@@ -1,7 +1,7 @@
 {
  "id": "ragdoll-deaths",
  "name": "Ragdoll Deaths",
- "version": "1.2.1+fabric-26.2-26.3",
+ "version": "1.2.2-beta+fabric-26.2-26.3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -9,57 +9,16 @@
  "author": "Frostfleee",
  "description": "When killed, mobs and players become real physics ragdolls that react to how they died. Client-side and purely visual.",
  "needs": [
-  "Mixin: 12 points inside the game's methods",
-  "net.minecraft.client.model.object.projectile.ArrowModel",
-  "net.minecraft.client.renderer.entity.layers.SulfurCubeInnerLayer",
-  "net.minecraft.client.renderer.entity.state.PolarBearRenderState",
-  "OptionsList.addBig()",
-  "OptionsList.applyUnsavedChanges()",
-  "ModelLayers.ARROW",
-  "BreezeRenderState.inhale",
-  "BreezeRenderState.longJump",
-  "BreezeRenderState.shoot",
-  "BreezeRenderState.slide",
-  "BreezeRenderState.slideBack",
-  "CamelRenderState.dashAnimationState",
-  "CamelRenderState.sitAnimationState",
-  "CamelRenderState.sitPoseAnimationState",
-  "CamelRenderState.sitUpAnimationState",
-  "EquineRenderState.animateTail",
-  "EquineRenderState.eatAnimation",
-  "EquineRenderState.feedingAnimation",
-  "EquineRenderState.standAnimation",
-  "FelineRenderState.isCrouching",
-  "FelineRenderState.isSitting",
-  "FelineRenderState.isSprinting",
-  "FelineRenderState.lieDownAmount",
-  "FelineRenderState.lieDownAmountTail",
-  "FelineRenderState.relaxStateOneAmount",
-  "FoxRenderState.crouchAmount",
-  "FoxRenderState.headRollAngle",
-  "FoxRenderState.isCrouching",
-  "FoxRenderState.isFaceplanted",
-  "FoxRenderState.isPouncing",
-  "FoxRenderState.isSitting",
-  "FoxRenderState.isSleeping",
-  "GoatRenderState.rammingXHeadRot",
-  "GuardianRenderState.attackTargetPosition",
-  "GuardianRenderState.lookAtPosition",
-  "IllagerRenderState.isRiding",
-  "PandaRenderState.isEating",
-  "PandaRenderState.isScared",
-  "PandaRenderState.isSitting",
-  "PandaRenderState.isSneezing",
-  "and 20 more"
+  "OptionsList.applyUnsavedChanges()"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
+ "roadmap": "Minecraft's libraries and client API (0.2)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
-  "file": "Ragdoll Deaths v1.2.1 - Fabric 26.2-26.3.jar",
-  "published": "2026-11-22"
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
+  "file": "Ragdoll Deaths v1.2.2-beta - Fabric 26.2-26.3.jar",
+  "published": "2026-12-01"
  },
  "reports": {
   "works": 0,
@@ -69,8 +28,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-23",
-  "kiln": "development build 2026-11-23 (5434d019)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -79,10 +38,10 @@
   "client": 1,
   "modmenu": 1
  },
- "mixins": true,
+ "mixins": false,
  "depends": [
-  "fabric-api",
   "fabricloader",
+  "frostfleeelib",
   "java",
   "minecraft"
  ],
@@ -90,5 +49,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes"
  },
- "lacks": 60
+ "lacks": 1
 }

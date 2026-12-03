@@ -18,7 +18,6 @@
   "net.minecraft.world.entity.monster.illager.AbstractIllager.RaiderOpenDoorGoal",
   "net.minecraft.world.entity.raid.Raider.HoldGroundAttackGoal",
   "IllagerModel.setupAnim()",
-  "IllagerRenderer.<init>()",
   "ArmedEntityRenderState.extractArmedEntityRenderState()",
   "IllagerRenderState.isRiding",
   "IllagerRenderState.maxCrossbowChargeDuration",
@@ -37,8 +36,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "file": "takesapillage-fabric-1.0.13+mc26.3.jar",
   "published": "2026-11-23"
  },
@@ -72,5 +71,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; generates in the world"
  },
- "lacks": 21
+ "lacks": 20
 }

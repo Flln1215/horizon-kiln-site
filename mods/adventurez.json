@@ -23,7 +23,6 @@
   "net.minecraft.world.level.pathfinder.PathFinder",
   "SpriteMapper.defaultNamespaceApply()",
   "AbstractHorseRenderer.<init>()",
-  "AgeableMobRenderer.<init>()",
   "HumanoidMobRenderer.<init>()",
   "IronGolemRenderState.crackiness",
   "RenderTypes.dragonRays()",
@@ -50,14 +49,15 @@
   "ItemStack.is()",
   "MerchantOffer.addToSpecialPriceDiff()",
   "Level.explode()",
-  "and 8 more"
+  "Level.globalLevelEvent()",
+  "and 7 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "file": "adventurez-fabric-1.6.0+26.3.jar",
   "published": "2026-11-20"
  },
@@ -92,5 +92,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
  },
- "lacks": 48
+ "lacks": 47
 }

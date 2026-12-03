@@ -10,11 +10,11 @@
  "description": "A mod that aims to improve the Nether Portal visuals",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-30 (a9f46b9f) (75 classes, 130 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-03 (573669bf) (75 classes, 130 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "file": "Countered's Nether Portals 1.1.1-26.3-fabric.jar",
   "published": "2026-10-20"
  },

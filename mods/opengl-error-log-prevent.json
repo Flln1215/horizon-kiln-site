@@ -1,0 +1,49 @@
+{
+ "id": "opengl-error-log-prevent",
+ "name": "OpenGL Error log prevent",
+ "version": "1.4.1",
+ "status": "not-checked",
+ "statusLabel": "Not checked",
+ "statusMeaning": "In the catalogue, not checked yet.",
+ "url": "https://modrinth.com/mod/opengl-error-log-prevent",
+ "author": "MINGYUNTIANS",
+ "description": "Blocked a large number of repeated OpenGL errors that may occur in each version log from 1.13.2 to 26.3, equivalent to preventing MC-148346 from flooding the screen log",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-03 (573669bf) (11 classes, 14 members). Not run yet.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
+  "file": "OpenGL_Error_log_prevent-1.4.1_fabric_forge_neoforge.jar",
+  "published": "2026-09-25"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "run": {
+  "passed": false,
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "client": 1
+ },
+ "mixins": false,
+ "depends": [
+  "fabricloader",
+  "java",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "partial",
+  "why": "runs threads of its own"
+ },
+ "lacks": 0
+}

@@ -14,7 +14,6 @@
   "BannerRenderState.baseColor",
   "BannerRenderState.patterns",
   "BannerRenderState.phase",
-  "AgeableMobRenderer.<init>()",
   "DonkeyRenderState.hasChest",
   "EquineRenderState.standAnimation",
   "Entity.spawnAtLocation()",
@@ -26,8 +25,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "file": "MoreBannerFeatures-2.4.1+26.3-fabric.jar",
   "published": "2026-11-12"
  },
@@ -58,5 +57,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); data pack files (recipes, loot, tags) stay"
  },
- "lacks": 11
+ "lacks": 10
 }

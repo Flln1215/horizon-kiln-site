@@ -20,7 +20,6 @@
   "net.minecraft.world.level.EntityBasedExplosionDamageCalculator",
   "net.minecraft.world.level.SimpleExplosionDamageCalculator",
   "net.minecraft.world.level.chunk.status.ChunkStatusTasks",
-  "AgeableMobRenderer.<init>()",
   "ParticlesRenderState.add()",
   "EntityBoundSoundInstance.entity",
   "ChatType.bind()",
@@ -51,14 +50,15 @@
   "TamableAnimal.getRootOwner()",
   "WalkAnimationState.setSpeed()",
   "MemoryModuleType.DIG_COOLDOWN",
-  "and 12 more"
+  "FlyingPathNavigation.canUpdatePath()",
+  "and 11 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "file": "lifeseries-1.5.11+26.3-fabric.jar",
   "published": "2026-11-14"
  },
@@ -82,5 +82,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own"
  },
- "lacks": 52
+ "lacks": 51
 }

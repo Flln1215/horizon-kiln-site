@@ -10,15 +10,14 @@
  "description": "Chested Horses and Dual riding for servers! plus some other purely client side tweaks!",
  "needs": [
   "Mixin: 5 points inside the game's methods",
-  "AgeableMobRenderer.<init>()",
   "Containers.dropContents()"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
+ "roadmap": "Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "file": "simple-horse-qol-1.0.2.jar",
   "published": "2026-09-16"
  },
@@ -52,5 +51,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes; has network channels"
  },
- "lacks": 2
+ "lacks": 1
 }

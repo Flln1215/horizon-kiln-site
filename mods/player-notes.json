@@ -10,11 +10,11 @@
  "description": "Manage notes about players by using commands and clickable actions. Optional name tag and tablist highlight.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-30 (a9f46b9f) (34 classes, 53 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-03 (573669bf) (34 classes, 53 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "file": "PlayerNotes-1.5.5+26.3.jar",
   "published": "2026-09-17"
  },

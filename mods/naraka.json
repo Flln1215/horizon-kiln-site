@@ -28,7 +28,6 @@
   "net.minecraft.world.level.EntityBasedExplosionDamageCalculator",
   "net.minecraft.world.level.levelgen.feature.ReplaceBlockFeature",
   "net.minecraft.world.level.levelgen.placement.FeaturePlacer",
-  "Std140Builder.onStack()",
   "ResourceHandle.invalid()",
   "RenderPassDescriptor.Builder.withColorAttachment()",
   "TagPredicate.matches()",
@@ -51,14 +50,15 @@
   "ServerPlayer.addPostEffect()",
   "ServerPlayer.removePostEffect()",
   "ServerPlayer.sendPostEffects()",
+  "SoundEvents.BREEZE_WIND_CHARGE_BURST",
   "and 37 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "file": "naraka-fabric-26.3-1.1.6.jar",
   "published": "2026-11-29"
  },
@@ -95,5 +95,5 @@
   "class": "restart",
   "why": "@modify-args into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; generates in the world"
  },
- "lacks": 202
+ "lacks": 201
 }

@@ -25,7 +25,6 @@
   "org.lwjgl.sdl.SDL_HapticDirection",
   "org.lwjgl.sdl.SDL_HapticEffect",
   "org.lwjgl.system.MemoryUtil",
-  "Std140Builder.onStack()",
   "Lighting.UBO_SIZE",
   "GlStateManager._glBlitFrameBuffer()",
   "GlStateManager.getFrameBuffer()",
@@ -53,8 +52,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "file": "kurumamod-fabric-26.3-2.2.0.jar",
   "published": "2026-11-21"
  },
@@ -87,5 +86,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 38
+ "lacks": 37
 }

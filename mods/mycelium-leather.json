@@ -10,7 +10,6 @@
  "description": "This mod adds an additional way to get leather and ink without harming (passive) mobs.",
  "needs": [
   "net.minecraft.world.level.levelgen.feature.AbstractHugeMushroomFeature",
-  "AgeableMobRenderer.<init>()",
   "EntityProcessor.NOP",
   "EntityType.STREAM_CODEC",
   "Projectile.spawnProjectileUsingShoot()",
@@ -22,12 +21,12 @@
   "BaseEntityBlock.isEnabled()",
   "Block.popResourceFromFace()"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3)",
+ "roadmap": "Code next to data (0.3)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "file": "mycelium-leather-1.2.1-26.3.jar",
   "published": "2026-09-25"
  },
@@ -61,5 +60,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); generates in the world"
  },
- "lacks": 12
+ "lacks": 11
 }

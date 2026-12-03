@@ -26,7 +26,6 @@
   "Axolotl.Variant.getId()",
   "Player.isJumping()",
   "BundleItem.getFullnessDisplay()",
-  "BundleContents.asMutable()",
   "TrialSpawnerBlock.STATE",
   "LevelStorageSource.LevelDirectory.resourcePath()",
   "LevelSummary.getInfo()",
@@ -42,8 +41,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "file": "better_client-11.2.1.jar",
   "published": "2026-11-29"
  },
@@ -77,5 +76,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes"
  },
- "lacks": 26
+ "lacks": 25
 }

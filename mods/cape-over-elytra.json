@@ -10,11 +10,11 @@
  "description": "Keeps your cape visible by hiding the equipped elytra model on the client.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-30 (a9f46b9f) (26 classes, 32 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-03 (573669bf) (26 classes, 32 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "file": "hide-elytra-for-cape-1.2.2+26.3.jar",
   "published": "2026-09-21"
  },

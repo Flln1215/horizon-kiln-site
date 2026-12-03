@@ -51,14 +51,14 @@
   "ModelLayers.GHAST",
   "ModelLayers.GIANT",
   "ModelLayers.GUARDIAN",
-  "and 39 more"
+  "and 38 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "file": "more-babies-26.3+3.1.2-fabric.jar",
   "published": "2026-09-25"
  },
@@ -92,5 +92,5 @@
   "class": "restart",
   "why": "@modify-args and @redirect into the game's classes; registers blocks, items or entities (they stay, inert); data pack files (recipes, loot, tags) stay"
  },
- "lacks": 79
+ "lacks": 78
 }

@@ -10,7 +10,6 @@
  "description": "Allows players to view a list of materials for multiple litematic files simultaneously within a single window.",
  "needs": [
   "net.minecraft.client.renderer.chunk.ChunkSectionsToRender.DrawSeparate",
-  "Std140Builder.onStack()",
   "GlobalSettingsUniform.UBO_SIZE",
   "BlockPos.min()",
   "EnvironmentAttributeSystem.Builder.addDefaultLayers()"
@@ -19,8 +18,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "file": "litematlist-v1.7.7-mc26.3.jar",
   "published": "2026-11-17"
  },
@@ -55,5 +54,5 @@
   "class": "partial",
   "why": "runs threads of its own"
  },
- "lacks": 5
+ "lacks": 4
 }

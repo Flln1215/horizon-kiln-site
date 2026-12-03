@@ -24,7 +24,6 @@
   "SpiderModel.createSpiderBodyLayer()",
   "AbstractSkeletonRenderer.<init>()",
   "AbstractZombieRenderer.<init>()",
-  "AgeableMobRenderer.<init>()",
   "SpiderRenderer.<init>()",
   "BiomeTags.create()",
   "AbstractSkeleton.getArrow()",
@@ -35,8 +34,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "file": "nemos-creatures-26.3-2.0.3.jar",
   "published": "2026-10-07"
  },
@@ -70,5 +69,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); generates in the world"
  },
- "lacks": 19
+ "lacks": 18
 }

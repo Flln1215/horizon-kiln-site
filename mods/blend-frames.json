@@ -13,15 +13,14 @@
   "com.mojang.blaze3d.framegraph.FrameGraphBuilder.Inspector",
   "TransientMemory.allocateGpuMapped()",
   "FrontendCommandEncoder.isInRenderPass()",
-  "Minecraft.windowSurface()",
   "GameRenderState.framerateLimit"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "file": "blend-frames-fabric-26.3-1.7.2.jar",
   "published": "2026-11-28"
  },
@@ -56,5 +55,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes"
  },
- "lacks": 5
+ "lacks": 4
 }

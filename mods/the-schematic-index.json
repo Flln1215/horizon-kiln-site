@@ -15,7 +15,6 @@
   "org.lwjgl.sdl.SDL_DialogFileFilter",
   "org.lwjgl.sdl.SDL_DialogFileFilter.Buffer",
   "org.lwjgl.system.MemoryUtil",
-  "Std140Builder.onStack()",
   "Lighting.UBO_SIZE",
   "CursorType.createStandardCursor()",
   "GlyphRenderTypes.createForColorTexture()",
@@ -32,8 +31,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "file": "schematicindex-0.8.5+26.3.jar",
   "published": "2026-11-14"
  },
@@ -68,5 +67,5 @@
   "class": "partial",
   "why": "runs threads of its own"
  },
- "lacks": 18
+ "lacks": 17
 }

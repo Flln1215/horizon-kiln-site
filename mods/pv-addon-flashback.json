@@ -10,15 +10,14 @@
  "description": "Compatibility add-on for Plasmo Voice and Flashback that allows you to record voice chat with Flashback.",
  "needs": [
   "an access widener",
-  "ClientNetworkingImpl.getAddon()",
-  "SoundEngine.library"
+  "ClientNetworkingImpl.getAddon()"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
+ "roadmap": "Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "file": "pv-addon-flashback-1.0.0-beta.10+26.1.1.jar",
   "published": "2026-08-25"
  },
@@ -53,5 +52,5 @@
   "class": "partial",
   "why": "has network channels"
  },
- "lacks": 2
+ "lacks": 1
 }

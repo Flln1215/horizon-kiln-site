@@ -10,11 +10,11 @@
  "description": "Allows mods to register commands using the Cloud Command Framework",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-30 (a9f46b9f) (10 classes, 9 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-03 (573669bf) (10 classes, 9 members). Not run yet.",
  "library": true,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "file": "cloud-fabric-2.1.0.jar",
   "published": "2026-09-16"
  },

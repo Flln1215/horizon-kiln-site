@@ -10,11 +10,11 @@
  "description": "Bundles several helpful quality-of-life features for HeroBlocks: a Furnace Overlay, Quests Overlay, a Farm Timer including display/history, and a map preview in tooltips. All modules can be fine-tuned in the in-game config menu.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-30 (a9f46b9f) (134 classes, 463 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-03 (573669bf) (134 classes, 463 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "file": "heroblocks-mods-1.2.2.jar",
   "published": "2026-11-26"
  },

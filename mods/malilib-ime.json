@@ -10,11 +10,11 @@
  "description": "Unofficial add-on that makes IME (Japanese/Chinese/Korean) input work in MaLiLib mods like Litematica, MiniHUD and Tweakeroo. / Litematica等MaLiLib系MODで日本語入力(IME)を使えるようにする非公式アドオン",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-30 (a9f46b9f) (7 classes, 8 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-03 (573669bf) (7 classes, 8 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "file": "malilibime-1.1.1.jar",
   "published": "2026-09-24"
  },

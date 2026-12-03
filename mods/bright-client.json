@@ -1,7 +1,7 @@
 {
  "id": "bright-client",
  "name": "Bright Client",
- "version": "1.1.96+mc26.3",
+ "version": "1.1.110+mc26.3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -9,7 +9,7 @@
  "author": "Blibli",
  "description": "A lightweight Fabric client mod focused on chat translation and useful client-side features.",
  "needs": [
-  "Mixin: 7 points inside the game's methods",
+  "Mixin: 8 points inside the game's methods",
   "net.minecraft.client.renderer.ScreenEffectRenderer",
   "org.lwjgl.sdl.SDLMisc",
   "Window.selectCursor()",
@@ -22,10 +22,10 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
-  "file": "bright-client-1.1.96+mc26.3.jar",
-  "published": "2026-11-26"
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
+  "file": "bright-client-1.1.110+mc26.3.jar",
+  "published": "2026-12-03"
  },
  "reports": {
   "works": 0,
@@ -35,8 +35,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-27",
-  "kiln": "development build 2026-11-26 (cdf45c68)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"

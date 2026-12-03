@@ -1,7 +1,7 @@
 {
  "id": "xeno",
  "name": "Xeno",
- "version": "0.2.5",
+ "version": "0.2.6",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -14,10 +14,12 @@
   "net.fabricmc.fabric.api.client.renderer.v1.render.ExtraLightCoordsUtil",
   "net.minecraft.client.gui.components.debug.DebugEntryMemory",
   "net.minecraft.client.gui.components.debug.DebugEntrySimplePerformanceImpactors",
-  "net.minecraft.client.renderer.Octree",
+  "net.minecraft.client.renderer.DynamicGpuData.IndexedDraw",
   "net.minecraft.client.renderer.Octree.Leaf",
-  "net.minecraft.client.renderer.SectionOcclusionGraph.Node",
+  "net.minecraft.client.renderer.ScreenEffectRenderer",
   "net.minecraft.client.renderer.block.dispatch.WeightedVariants",
+  "net.minecraft.client.renderer.chunk.ChunkSectionsToRender.DrawIndirect",
+  "net.minecraft.client.renderer.chunk.ChunkSectionsToRender.GpuMultiDrawIndexedIndirect",
   "net.minecraft.client.renderer.chunk.SectionRenderDispatcher.RenderSection.CompileTask",
   "net.minecraft.client.renderer.chunk.SectionRenderDispatcher.RenderSection.ResortTransparencyTask",
   "net.minecraft.client.renderer.chunk.SectionRenderDispatcher.RenderSection.SectionTask",
@@ -25,6 +27,8 @@
   "net.minecraft.server.packs.VanillaPackResourcesBuilder",
   "net.minecraft.util.FileSystemUtil",
   "org.lwjgl.system.MemoryUtil",
+  "RenderSystem.AutoStorageIndexBuffer.requestIndexCount()",
+  "CompactVectorArray.contents",
   "MutableQuadView.minLightmap()",
   "MutableQuadView.translate()",
   "QuadEmitter.baseIndex()",
@@ -36,31 +40,27 @@
   "Options.isRestartRequiredToApplyVideoSettings()",
   "PreferredGraphicsApi.caption()",
   "PrioritizeChunkUpdates.caption()",
+  "RotatingSectionStorage.getValue()",
+  "RotatingSectionStorage.getValue()",
   "BindGroupLayouts.CHUNK_SECTION",
   "BindGroupLayouts.TERRAIN_INFO",
   "LevelRenderer.isChunkRenderingUsingMultiDrawIndirect()",
   "ViewArea.getViewDistance()",
   "ViewArea.maxSectionY()",
-  "ViewArea.maxY()",
   "ViewArea.minSectionY()",
-  "ViewArea.minY()",
+  "ViewArea.sectionCount()",
+  "ViewArea.size()",
   "SectionCompiler.compile()",
-  "SectionCompiler.Results.blockEntities",
-  "SectionCompiler.Results.renderedLayers",
-  "SectionCompiler.Results.transparencyState",
-  "SectionCompiler.Results.visibilitySet",
-  "SectionRenderDispatcher.RenderSection.getBoundingBox()",
-  "SectionRenderDispatcher.RenderSection.index",
-  "and 10 more"
+  "and 11 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
-  "file": "Xeno-0.2.5+mc26.3(release-fabric).jar",
-  "published": "2026-11-27"
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
+  "file": "Xeno-0.2.6+mc26.3(release-fabric).jar",
+  "published": "2026-12-02"
  },
  "reports": {
   "works": 0,
@@ -70,8 +70,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-28",
-  "kiln": "development build 2026-11-27 (90fcc9da)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -91,5 +91,5 @@
   "class": "restart",
   "why": "@overwrite and @wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 50
+ "lacks": 51
 }

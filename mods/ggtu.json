@@ -32,7 +32,6 @@
   "org.lwjgl.system.MemoryUtil",
   "org.lwjgl.system.Platform",
   "org.lwjgl.system.windows.WindowsLibrary",
-  "Minecraft.windowSurface()",
   "SDLVideo.SDL_GetCurrentDisplayMode()",
   "SDLVideo.SDL_GetPrimaryDisplay()"
  ],
@@ -40,8 +39,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "file": "NeoGGTU-1.2.3+mc26.3.jar",
   "published": "2026-11-21"
  },
@@ -76,5 +75,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes; runs threads of its own"
  },
- "lacks": 25
+ "lacks": 24
 }

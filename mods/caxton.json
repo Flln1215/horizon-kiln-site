@@ -17,7 +17,6 @@
   "net.minecraft.client.gui.font.providers.GlyphProviderDefinition.Conditional",
   "net.minecraft.network.chat.SubStringSource",
   "org.lwjgl.system.Platform",
-  "Std140Builder.onStack()",
   "Minecraft.fontFilterFishy",
   "StringSplitter.plainIndexAtWidth()",
   "TextFieldHelper.getSelectionPos()",
@@ -30,8 +29,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "file": "caxton-fabric-26.3-1.2.0-alpha.3.jar",
   "published": "2026-10-23"
  },
@@ -63,5 +62,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 14
+ "lacks": 13
 }

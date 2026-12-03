@@ -1,0 +1,66 @@
+{
+ "id": "flying-carpet",
+ "name": "Flying Carpet",
+ "version": "0.2.2",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/flying-carpet",
+ "author": "darkstarworks",
+ "description": "Turn Cushions into Flying Carpets",
+ "needs": [
+  "Mixin: 1 point inside the game's methods",
+  "net.minecraft.client.model.object.cushion.CushionModel",
+  "net.minecraft.client.renderer.entity.state.CushionRenderState",
+  "ModelLayers.CUSHION",
+  "EntityDataSerializers.DYE_COLOR",
+  "SoundEvents.CUSHION_PLACE",
+  "Mob.removePassenger()",
+  "Mob.tickRidden()",
+  "Mob.travelFlying()",
+  "Player.isJumping()",
+  "Items.CUSHION",
+  "Vec3.atCenterOfWithY()"
+ ],
+ "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
+ "evidence": "Not run: Java did not start.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
+  "file": "flying-carpet-fabric-0.2.2.jar",
+  "published": "2026-12-02"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "run": {
+  "passed": false,
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "main": 1,
+  "client": 1,
+  "modmenu": 1,
+  "jei_mod_plugin": 1
+ },
+ "mixins": true,
+ "depends": [
+  "fabric-api",
+  "fabricloader",
+  "java",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "restart",
+  "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); data pack files (recipes, loot, tags) stay"
+ },
+ "lacks": 11
+}

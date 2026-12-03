@@ -10,11 +10,11 @@
  "description": "Client-side Fabric HUD editor with movable modules, privacy-safe settings sharing, and Minecraft 1.21–26.3 support.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-11-30 (a9f46b9f) (102 classes, 214 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-03 (573669bf) (102 classes, 214 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "file": "HudFabric-1.0.9-9-26.3.jar",
   "published": "2026-11-13"
  },

@@ -1,7 +1,7 @@
 {
  "id": "easy-brewing",
  "name": "Easy Brewing",
- "version": "26.3.0.0",
+ "version": "26.3.0.1",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -11,16 +11,18 @@
  "needs": [
   "an access widener",
   "net.minecraft.util.ExtraCodecs.StrictUnboundedMapCodec",
-  "ExtraCodecs.strictUnboundedMap()"
+  "ExtraCodecs.strictUnboundedMap()",
+  "PotionIngredient.isPotionInput()",
+  "ItemLike.get()"
  ],
  "roadmap": "Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-01",
-  "kiln": "development build 2026-11-30 (a9f46b9f)",
-  "file": "easybrewing-fabric-26.3-26.3.0.0.jar",
-  "published": "2026-09-16"
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
+  "file": "easybrewing-fabric-26.3-26.3.0.1.jar",
+  "published": "2026-12-02"
  },
  "reports": {
   "works": 0,
@@ -30,8 +32,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-03",
+  "kiln": "development build 2026-12-03 (573669bf)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -51,5 +53,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 2
+ "lacks": 4
 }
