@@ -728,7 +728,7 @@ def oauth_identity(p, code, verifier):
 
 NAV = (("/index.html#how", "How it works"), ("/index.html#browser", "Mod browser"), ("/index.html#news", "What's new"),
        ("/index.html#roadmap", "Roadmap"), ("/index.html#faq", "FAQ"), ("/index.html#contact", "Contact"),
-       ("/mods.html", "Mods"), ("https://github.com/Manager1215/horizon-kiln", "GitHub"))
+       ("/mods.html", "Mods"), ("https://github.com/Flln1215/horizon-kiln", "GitHub"))
 
 PAGE = """<!doctype html>
 <html lang="en">
@@ -772,20 +772,20 @@ PAGE = """<!doctype html>
     <div>
       <p class="footer-brand">Kiln</p>
       <p>Java mods in Horizon.</p>
-      <p>License: <a href="https://github.com/Manager1215/horizon-kiln/blob/main/LICENSE">GPL-3.0</a> (0.1.0-alpha was MIT).</p>
+      <p>License: <a href="https://github.com/Flln1215/horizon-kiln/blob/main/LICENSE">GPL-3.0</a> (0.1.0-alpha was MIT).</p>
       <p>The GPL keeps Kiln open, not people away: to use its work in your project, or just to talk, write to <a href="mailto:horizonkiln@gmail.com">horizonkiln@gmail.com</a> or Discord <strong>manager1215</strong>.</p>
     </div>
     <nav aria-label="Project links">
       <ul>
         <li><a href="/index.html">Home</a></li>
         <li><a href="/mods.html">Supported mods</a></li>
-        <li><a href="https://github.com/Manager1215/horizon-kiln">Source on GitHub</a></li>
+        <li><a href="https://github.com/Flln1215/horizon-kiln">Source on GitHub</a></li>
       </ul>
     </nav>
     <nav aria-label="Documents">
       <ul>
-        <li><a href="https://github.com/Manager1215/horizon-kiln/releases">Releases</a></li>
-        <li><a href="https://github.com/Manager1215/horizon-kiln/blob/main/INSTALL.md">Install guide (INSTALL.md)</a></li>
+        <li><a href="https://github.com/Flln1215/horizon-kiln/releases">Releases</a></li>
+        <li><a href="https://github.com/Flln1215/horizon-kiln/blob/main/INSTALL.md">Install guide (INSTALL.md)</a></li>
         <li><a href="https://github.com/horizon-rust/horizon">Horizon</a></li>
       </ul>
     </nav>

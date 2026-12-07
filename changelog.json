@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "source": "https://github.com/Manager1215/horizon-kiln/blob/main/CHANGELOG.md",
+  "source": "https://github.com/Flln1215/horizon-kiln/blob/main/CHANGELOG.md",
   "releases": [
     {
       "version": "0.4.8",
       "date": "2026-11-20",
-      "url": "https://github.com/Manager1215/horizon-kiln/releases/tag/v0.4.8",
+      "url": "https://github.com/Flln1215/horizon-kiln/releases/tag/v0.4.8",
       "summary": "Kiln 0.4.8, on Horizon Nightly 2026-11-04 · 3fb4c31, as 0.4.6: REI and Architectury's mods, a player's first hour, and more stand-ins (a 0.4.7 was never published on its own, so it is in here). The testbench: 156 of 156 probes in the game (kiln/proof.py), and the same 156 in Minecraft 26.3 with Fabric (0.4.6 had 149). Tested on Linux only: Java in the game's process, the overlay and the crash window have not run on macOS or Windows yet.",
       "items": [
         "A player's first hour.",
@@ -21,7 +21,7 @@
     {
       "version": "0.4.6",
       "date": "2026-11-18",
-      "url": "https://github.com/Manager1215/horizon-kiln/releases/tag/v0.4.6",
+      "url": "https://github.com/Flln1215/horizon-kiln/releases/tag/v0.4.6",
       "summary": "Kiln 0.4.6, on Horizon Nightly 2026-11-04 · 3fb4c31, as 0.4.5: everything merged since 0.4.5, with no one headline. The testbench: 149 of 149 probes in the game (kiln/proof.py), and the same 149 in Minecraft 26.3 with Fabric (0.4.5 had 139). Tested on Linux only: Java in the game's process, the overlay and the crash window have not run on macOS or Windows yet.",
       "items": [
         "Tech Reborn's machines go further.",
@@ -38,7 +38,7 @@
     {
       "version": "0.4.5",
       "date": "2026-11-14",
-      "url": "https://github.com/Manager1215/horizon-kiln/releases/tag/v0.4.5",
+      "url": "https://github.com/Flln1215/horizon-kiln/releases/tag/v0.4.5",
       "summary": "Kiln 0.4.5, on Horizon Nightly 2026-11-04 · 3fb4c31, as 0.4.1: Kiln's overlay, Java inside the game, and what a mod that breaks the game gets. The testbench: 139 of 139 probes in the game (kiln/proof.py). Tested on Linux only: Java in the game's process, the overlay and the crash window have not run on macOS or Windows yet.",
       "items": [
         "JEI (Just Enough Items) works in the game.",
@@ -71,7 +71,7 @@
     {
       "version": "0.4.1",
       "date": "2026-11-09",
-      "url": "https://github.com/Manager1215/horizon-kiln/releases/tag/v0.4.1",
+      "url": "https://github.com/Flln1215/horizon-kiln/releases/tag/v0.4.1",
       "summary": "Kiln 0.4.1 fixes 0.4.0's known issues: a mod's translated chat lines show again, and a mod's packet that Java answers late is handled instead of dropped. The five structure mods 0.4.0 listed as broken weren't.",
       "items": [
         "A mod's translated chat lines show again: Quick Resource Pack's R says \"No resource pack configured\".",
@@ -83,7 +83,7 @@
     {
       "version": "0.4.0",
       "date": "2026-11-08",
-      "url": "https://github.com/Manager1215/horizon-kiln/releases/tag/v0.4.0",
+      "url": "https://github.com/Flln1215/horizon-kiln/releases/tag/v0.4.0",
       "summary": "Kiln 0.4.0 applies Java mods' mixins with the Mixin library itself, runs Tech Reborn's machines through their cables and hands one machine's output to the next, carries mods' own packets between the player, the server and a friend on LAN, and lets mods' keys be bound in Options > Mods.",
       "items": [
         "Mixin, every kind: mods' mixins are applied by FabricMC's Mixin and MixinExtras, as under Fabric. The game's methods mods hook most run where the game runs them, the HUD's layers among them, and mods that are only mixins (Minimal Armor HUD) run.",
@@ -100,7 +100,7 @@
     {
       "version": "0.3.0",
       "date": "2026-11-04",
-      "url": "https://github.com/Manager1215/horizon-kiln/releases/tag/v0.3.0",
+      "url": "https://github.com/Flln1215/horizon-kiln/releases/tag/v0.3.0",
       "summary": "Kiln 0.3.0 runs a block mod from Modrinth whose blocks Horizon's mod browser carries, declares the blocks and items the browser leaves out so a LAN guest sees them, gives each Java mod its own switch in Options > Mods, and runs Tech Reborn's first machines. With Kiln Speedrun Timer 0.2.0, on Horizon Nightly 2026-11-04 · 3fb4c31; tested in the game on macOS (Apple Silicon), Kiln's tests also on Linux.",
       "items": [
         "A block mod from Modrinth: SpongeSucc (Lava Sponge), installed through Horizon's mod browser (its blocks) with its jar in kiln/mods (its code). A lava sponge placed beside lava takes it up and turns into a hot lava sponge.",
@@ -116,7 +116,7 @@
     {
       "version": "0.2.0",
       "date": "2026-11-04",
-      "url": "https://github.com/Manager1215/horizon-kiln/releases/tag/v0.2.0",
+      "url": "https://github.com/Flln1215/horizon-kiln/releases/tag/v0.2.0",
       "summary": "Kiln 0.2.0 runs a mod from Modrinth unchanged, brings structure mods into Horizon's worlds, and runs the code of mods Horizon's mod browser marks Partly. With Kiln Speedrun Timer 0.2.0, on Horizon Nightly 2026-11-01 · c9d474d; tested on macOS (Apple Silicon) and on Windows 11 from a fresh install.",
       "items": [
         "A mod from Modrinth, unchanged: Show FPS 2.0.0 runs through Kiln, its FPS counter on the HUD. Kiln runs mods' main entrypoints too, as Fabric does.",
@@ -132,7 +132,7 @@
     {
       "version": "0.1.1-alpha",
       "date": "2026-11-02",
-      "url": "https://github.com/Manager1215/horizon-kiln/releases/tag/v0.1.1-alpha",
+      "url": "https://github.com/Flln1215/horizon-kiln/releases/tag/v0.1.1-alpha",
       "summary": "Kiln 0.1.1 and Kiln Speedrun Timer 0.1.1-alpha: the fixes since the first alpha, proven on Horizon Nightly 2026-11-01 · c9d474d (0.1.0 was pinned to 2026-10-29 · 5e391eb).",
       "items": [
         "Kiln: a stuck Java mod no longer freezes the game: commands go to Java through a bounded queue, and Kiln stops Java with a line in chat when a mod hasn't read them for about a minute.",
@@ -153,7 +153,7 @@
     {
       "version": "0.1.0-alpha",
       "date": "2026-10-29",
-      "url": "https://github.com/Manager1215/horizon-kiln/releases/tag/v0.1.0-alpha",
+      "url": "https://github.com/Flln1215/horizon-kiln/releases/tag/v0.1.0-alpha",
       "summary": "First alpha: Kiln 0.1.0 and Kiln Speedrun Timer 0.1.0-alpha. Install: INSTALL.md. Tested on macOS (Apple Silicon) with Horizon Nightly 2026-10-29 · 5e391eb; the timer also in Minecraft 26.3 with Fabric (./gradlew runClientGameTest).",
       "items": [
         "Kiln 0.1.0 runs Fabric client mods in Horizon.",

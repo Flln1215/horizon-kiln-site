@@ -4,7 +4,7 @@
     python3 .github/scripts/build-data.py --catalogue /tmp/catalogue --out .
 
 The catalogue (mods.json, mods/<id>.json, stats.json; with --catalogue-dev the development layer is folded in) comes from the `catalogue` branch of
-https://github.com/Manager1215/horizon-kiln, checked out into --catalogue by the workflow; the
+https://github.com/Flln1215/horizon-kiln, checked out into --catalogue by the workflow; the
 changelog is read from CHANGELOG.md on main, with release links checked against the tags. A
 prerelease (0.2.0-beta.1) leaves the list once its release (0.2.0) is in it, and
 changelog-overrides.json in the site folder gives a release the summary and items the site shows
@@ -30,7 +30,7 @@ import sys
 import tempfile
 import urllib.request
 
-REPO = "Manager1215/horizon-kiln"
+REPO = "Flln1215/horizon-kiln"
 CHANGELOG_URL = "https://raw.githubusercontent.com/%s/main/CHANGELOG.md" % REPO
 STATUSES = {"works", "may-work", "planned", "no-plans", "not-checked", "doesnt-work", "in-development"}
 ID = re.compile(r"^[a-z0-9][a-z0-9-]{0,80}$")

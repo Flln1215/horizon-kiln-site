@@ -1,5 +1,5 @@
 # Rebuilds the mod catalogue pages and uploads the site.
-# Inputs: the catalogue branch of Manager1215/horizon-kiln, and this repo's catalogue-dev and
+# Inputs: the catalogue branch of Flln1215/horizon-kiln, and this repo's catalogue-dev and
 # hand-checks branches, which the Kiln repos push to. Runs when they send a dispatch, every
 # morning as a fallback, and by hand.
 name: Site data
@@ -30,8 +30,8 @@ jobs:
       - name: Fetch the release catalogue
         id: release
         run: |
-          if git ls-remote --exit-code --heads https://github.com/Manager1215/horizon-kiln.git catalogue >/dev/null 2>&1; then
-            git clone -q --depth 1 --branch catalogue https://github.com/Manager1215/horizon-kiln.git /tmp/catalogue
+          if git ls-remote --exit-code --heads https://github.com/Flln1215/horizon-kiln.git catalogue >/dev/null 2>&1; then
+            git clone -q --depth 1 --branch catalogue https://github.com/Flln1215/horizon-kiln.git /tmp/catalogue
             echo "folder=/tmp/catalogue" >> "$GITHUB_OUTPUT"
           fi
 
