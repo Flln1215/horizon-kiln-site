@@ -1,0 +1,53 @@
+{
+ "id": "villagerviewer",
+ "name": "Villager Inventory Viewer",
+ "version": "1.0.2",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/villagerviewer",
+ "author": "PtolemaicQueen",
+ "description": "VillagerViewer allows players to view and edit a villager's inventory by sneaking and right-clicking on them with a stick (configurable).",
+ "needs": [
+  "Player.isWithinEntityInteractionRange()"
+ ],
+ "roadmap": "Code next to data (0.3)",
+ "evidence": "Not run: Java did not start.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "VillagerViewer-1.0.2+26.3.jar",
+  "published": "2026-12-12"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "run": {
+  "passed": false,
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "main": 1,
+  "client": 1
+ },
+ "mixins": false,
+ "depends": [
+  "fabric-api",
+  "fabricloader",
+  "java",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "partial",
+  "why": "has network channels"
+ },
+ "lacks": 1
+}

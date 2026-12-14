@@ -1,7 +1,7 @@
 {
  "id": "fps-display-plus",
  "name": "FPS Display +",
- "version": "1.6.1",
+ "version": "1.6.2",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
@@ -10,13 +10,13 @@
  "description": "A easy-to-use FPS display mod with infinite customizability.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-03 (573669bf) (23 classes, 29 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (23 classes, 29 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "fpsdisplay-1.6.1.jar",
-  "published": "2026-11-25"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "fpsdisplay-1.6.2.jar",
+  "published": "2026-12-09"
  },
  "reports": {
   "works": 0,
@@ -26,8 +26,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-25",
-  "kiln": "development build 2026-11-25 (8dfda948)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"

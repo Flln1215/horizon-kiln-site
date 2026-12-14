@@ -1,7 +1,7 @@
 {
  "id": "xenaddons",
  "name": "XenAddons",
- "version": "1.5.1",
+ "version": "1.5.3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -11,31 +11,53 @@
  "needs": [
   "Mixin: 3 points inside the game's methods",
   "net.fabricmc.fabric.api.client.message.v1.ClientReceiveMessageEvents.GameCanceled",
+  "org.apache.commons.compress.archivers.tar.TarArchiveEntry",
+  "org.apache.commons.compress.archivers.tar.TarArchiveInputStream",
   "org.lwjgl.nanovg.NSVGImage",
   "org.lwjgl.nanovg.NVGColor",
   "org.lwjgl.nanovg.NVGPaint",
   "org.lwjgl.nanovg.NanoSVG",
   "org.lwjgl.nanovg.NanoVG",
   "org.lwjgl.nanovg.NanoVGGL3",
+  "org.lwjgl.opengl.GL",
   "org.lwjgl.opengl.GL33C",
+  "org.lwjgl.opengl.GLCapabilities",
+  "org.lwjgl.sdl.SDLError",
+  "org.lwjgl.sdl.SDL_WindowEvent",
   "org.lwjgl.stb.STBImage",
+  "org.lwjgl.system.FunctionProvider",
   "org.lwjgl.system.MemoryUtil",
+  "org.lwjgl.system.SharedLibrary",
   "ClientReceiveMessageEvents.GAME_CANCELED",
   "Options.chatLineSpacing()",
   "RenderTypes.debugFilledBox()",
   "DustParticleOptions.getColor()",
   "SoundEvents.NOTE_BLOCK_HARP",
   "WeightedPressurePlateBlock.POWER",
-  "SDLMouse.SDL_GetWindowRelativeMouseMode()"
+  "SDLMouse.SDL_GetWindowRelativeMouseMode()",
+  "SDLVideo.SDL_CreateWindow()",
+  "SDLVideo.SDL_DestroyWindow()",
+  "SDLVideo.SDL_GL_CreateContext()",
+  "SDLVideo.SDL_GL_DestroyContext()",
+  "SDLVideo.SDL_GL_GetCurrentContext()",
+  "SDLVideo.SDL_GL_GetCurrentWindow()",
+  "SDLVideo.SDL_GL_GetProcAddress()",
+  "SDLVideo.SDL_GL_LoadLibrary()",
+  "SDLVideo.SDL_GL_MakeCurrent()",
+  "SDLVideo.SDL_GL_ResetAttributes()",
+  "SDLVideo.SDL_GL_SetAttribute()",
+  "SDLVideo.SDL_GL_UnloadLibrary()",
+  "SDLVideo.SDL_GetWindowID()",
+  "SDL_Event.window()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "xenaddons-1.5.1-mc26.3.jar",
-  "published": "2026-12-02"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "xenaddons-1.5.3-mc26.3.jar",
+  "published": "2026-12-09"
  },
  "reports": {
   "works": 0,
@@ -45,8 +67,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -68,5 +90,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes; runs threads of its own"
  },
- "lacks": 17
+ "lacks": 39
 }

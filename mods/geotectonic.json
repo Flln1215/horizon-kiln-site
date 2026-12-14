@@ -1,22 +1,22 @@
 {
  "id": "geotectonic",
  "name": "GeoTectonic",
- "version": "2.2.0",
+ "version": "2.4.0",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
  "url": "https://modrinth.com/mod/geotectonic",
  "author": "Alkeari",
- "description": "Vanilla's tangle of noodle caves is gone. In its place the underground is solid rock cut by eight hand-designed cave systems, each with its own shape, biome rules and reward for finding it.",
+ "description": "GeoTectonic removes vanilla's noodle caves. The underground is solid rock with eight hand-designed cave systems, each with its own shape, biome rules and reward for finding it.",
  "needs": [],
  "roadmap": "",
  "evidence": "No classes at the top level of the file (only nested jars); not scanned.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "GeoTectonic-2.2.0-FABRIC.jar",
-  "published": "2026-11-12"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "GeoTectonic-2.4.0-FABRIC.jar",
+  "published": "2026-12-13"
  },
  "reports": {
   "works": 0,
@@ -27,12 +27,11 @@
  "entrypoints": {},
  "mixins": false,
  "depends": [
-  "fabric-api",
   "fabricloader"
  ],
  "softOff": {
-  "class": "restart",
-  "why": "@redirect into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; generates in the world"
+  "class": "partial",
+  "why": "registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; generates in the world"
  },
  "lacks": 0
 }

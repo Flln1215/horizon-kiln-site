@@ -1,0 +1,39 @@
+{
+ "id": "mbs-moogs-bountiful-structures",
+ "name": "MBS - Moog's Bountiful Structures",
+ "version": "1.1.0",
+ "status": "may-work",
+ "statusLabel": "Should work",
+ "statusMeaning": "Its content is data; Kiln 0.2.0 generates its structures in Horizon's worlds. Not tried in the game.",
+ "url": "https://modrinth.com/mod/mbs-moogs-bountiful-structures",
+ "author": "FinnDog_123",
+ "description": "A vanilla style structure mod adding ~150 structures built for the Biomes O' Plenty mod",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers. Data only, with 308 structure files: Kiln 0.2.0 generates structures from data in Horizon's worlds. Not tried in the game.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "MoogsBountifulStructures-universal-1.21-1.1.0.jar",
+  "published": "2026-12-05"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "entrypoints": {},
+ "mixins": false,
+ "depends": [
+  "biomesoplenty",
+  "fabric-resource-loader-v0",
+  "moogs_structures"
+ ],
+ "softOff": {
+  "class": "partial",
+  "why": "generates in the world"
+ },
+ "lacks": 0
+}

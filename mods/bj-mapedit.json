@@ -1,0 +1,80 @@
+{
+ "id": "bj-mapedit",
+ "name": "BJ-MapEdit",
+ "version": "1.28.1+mc26.3",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/bj-mapedit",
+ "author": "ErinDax",
+ "description": "This mod is designed to provide convenient assistance for map makers and datapack creators.",
+ "needs": [
+  "Mixin: 2 points inside the game's methods",
+  "org.lwjgl.sdl.SDLDialog",
+  "org.lwjgl.sdl.SDLProperties",
+  "org.lwjgl.sdl.SDL_DialogFileCallback",
+  "org.lwjgl.sdl.SDL_DialogFileFilter",
+  "org.lwjgl.sdl.SDL_DialogFileFilter.Buffer",
+  "org.lwjgl.stb.STBImage",
+  "org.lwjgl.system.MemoryUtil",
+  "CommandSuggestions.isVisible()",
+  "CommandSuggestions.setAllowHiding()",
+  "CommandSuggestions.showSuggestions()",
+  "BookViewScreen.BOOK_LOCATION",
+  "BookViewScreen.BookAccess.getPageCount()",
+  "ItemModelResolver.appendItemLayers()",
+  "DataComponentExactPredicate.asPatch()",
+  "FontDescription.DEFAULT",
+  "ArmorStand.setBodyPose()",
+  "ArmorStand.setLeftArmPose()",
+  "ArmorStand.setLeftLegPose()",
+  "ArmorStand.setRightArmPose()",
+  "ArmorStand.setRightLegPose()",
+  "ItemFrame.setItem()",
+  "Villager.setOffers()",
+  "CraftingRecipe.group()",
+  "CraftingRecipe.showNotification()",
+  "Recipe.group()",
+  "SignBlock.getWoodType()",
+  "GameRule.argument()"
+ ],
+ "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
+ "evidence": "Not run: Java did not start.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "bjmapedit-fabric-1.28.1+mc26.3.jar",
+  "published": "2026-12-07"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "run": {
+  "passed": false,
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "main": 1,
+  "client": 1
+ },
+ "mixins": true,
+ "depends": [
+  "fabric-api",
+  "fabricloader",
+  "java",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "restart",
+  "why": "@redirect into the game's classes; has network channels"
+ },
+ "lacks": 27
+}

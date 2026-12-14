@@ -1,7 +1,7 @@
 {
  "id": "viaaprilfools",
  "name": "ViaAprilFools",
- "version": "4.2.3",
+ "version": "4.3.0",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
@@ -10,13 +10,13 @@
  "description": "ViaVersion addon to add support for some notable Minecraft snapshots.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-03 (573669bf) (6 classes, 22 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (6 classes, 22 members). Not run yet.",
  "library": true,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "ViaAprilFools-4.2.3.jar",
-  "published": "2026-09-18"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "ViaAprilFools-4.3.0.jar",
+  "published": "2026-12-11"
  },
  "reports": {
   "works": 0,

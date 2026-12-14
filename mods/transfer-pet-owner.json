@@ -1,22 +1,22 @@
 {
  "id": "transfer-pet-owner",
  "name": "Transfer Pet",
- "version": "v2.2.0.0+mod",
+ "version": "v2.3.1+mod",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
  "url": "https://modrinth.com/mod/transfer-pet-owner",
  "author": "Jodek",
- "description": "Give your tamed pets (dogs, cats, horses and more) to another player",
+ "description": "Give your pets to another player",
  "needs": [],
  "roadmap": "",
  "evidence": "Data only, no Java code: Horizon's mod browser imports its data; nothing for Kiln to run.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "transfer-pet-owner-v2.2.0.0.jar",
-  "published": "2026-09-28"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "transfer-pet-owner-v2.3.1.jar",
+  "published": "2026-12-08"
  },
  "reports": {
   "works": 0,

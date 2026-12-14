@@ -1,7 +1,7 @@
 {
  "id": "christmas-season",
  "name": "Christmas Season",
- "version": "2.7.1",
+ "version": "2.8.0",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -14,17 +14,17 @@
   "SnowGolem.setPumpkin()",
   "ItemFrame.setItem()",
   "AbstractCandleBlock.extinguish()",
-  "ChestBlockEntity.applyComponents()",
+  "RandomizableContainerBlockEntity.applyComponents()",
   "ChunkAccess.fillBiomesFromNoise()"
  ],
  "roadmap": "Code next to data (0.3), Machines (0.4)",
  "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "ChristmasSeason-Fabric-2.7.1.jar",
-  "published": "2026-12-02"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "ChristmasSeason-Fabric-2.8.0.jar",
+  "published": "2026-12-08"
  },
  "reports": {
   "works": 0,

@@ -1,7 +1,7 @@
 {
  "id": "better-hanging-signs",
  "name": "Better Hanging Signs",
- "version": "6.4+mod",
+ "version": "6.5+mod",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
@@ -10,13 +10,13 @@
  "description": "It will enable your hanging signs to hold items. Better than just text, isn't it?",
  "needs": [],
  "roadmap": "",
- "evidence": "Data only, no Java code: Horizon's mod browser imports its data; nothing for Kiln to run.",
+ "evidence": "Its code calls nothing in Minecraft or the Fabric API that Kiln would have to provide. Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "better-hanging-signs-6.4.jar",
-  "published": "2026-09-15"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "hsings-v6.5+mod.jar",
+  "published": "2026-12-09"
  },
  "reports": {
   "works": 0,

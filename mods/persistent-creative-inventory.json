@@ -1,0 +1,37 @@
+{
+ "id": "persistent-creative-inventory",
+ "name": "Persistent Creative Inventory",
+ "version": "1.0.1",
+ "status": "not-checked",
+ "statusLabel": "Not checked",
+ "statusMeaning": "In the catalogue, not checked yet.",
+ "url": "https://modrinth.com/mod/persistent-creative-inventory",
+ "author": "Snownee",
+ "description": "Restore the location of the creative inventory you last scrolled to.",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "No classes and no data in the file; not scanned.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "PersistentCreativeInventory-1.0.1.jar",
+  "published": "2025-04-26"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "entrypoints": {},
+ "mixins": false,
+ "depends": [
+  "kiwi"
+ ],
+ "softOff": {
+  "class": "safe",
+  "why": "no code"
+ },
+ "lacks": 0
+}

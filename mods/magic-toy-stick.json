@@ -1,7 +1,7 @@
 {
  "id": "magic-toy-stick",
  "name": "Magic Toy Stick",
- "version": "1.1.2-26.3",
+ "version": "1.1.3-26.4",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -9,16 +9,18 @@
  "author": "downloadableduck",
  "description": "Adds the Magic Toy Stick to your game, a destructive weapon based off of the Magic Toy Stick from Hypixel.",
  "needs": [
+  "net.minecraft.client.core.registries.BuiltInClientRegistries",
+  "EntityRenderers.register()",
   "Player.isJumping()"
  ],
- "roadmap": "Code next to data (0.3)",
+ "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "magic-toy-stick-1.1.2-26.3.jar",
-  "published": "2026-09-17"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "magic-toy-stick-1.1.3-26.4.jar",
+  "published": "2026-12-09"
  },
  "reports": {
   "works": 0,
@@ -28,8 +30,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -49,5 +51,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); data pack files (recipes, loot, tags) stay"
  },
- "lacks": 1
+ "lacks": 3
 }

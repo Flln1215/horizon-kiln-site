@@ -1,0 +1,50 @@
+{
+ "id": "donutsmp-session-profit",
+ "name": "DonutSMP Session Profit",
+ "version": "1.3.0",
+ "status": "not-checked",
+ "statusLabel": "Not checked",
+ "statusMeaning": "In the catalogue, not checked yet.",
+ "url": "https://modrinth.com/mod/donutsmp-session-profit",
+ "author": "savxzthc",
+ "description": "A draggable DonutSMP profit HUD with an animated aurora design, tracking your session from exact in game balance checks.",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (39 classes, 70 members). Not run yet.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "session-profit-tracker-manual-mc26.3-1.3.0.jar",
+  "published": "2026-12-14"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "run": {
+  "passed": false,
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "client": 1
+ },
+ "mixins": false,
+ "depends": [
+  "fabric-api",
+  "fabricloader",
+  "java",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "safe",
+  "why": "only events, HUD, keys, commands and guarded mixin handlers"
+ },
+ "lacks": 0
+}

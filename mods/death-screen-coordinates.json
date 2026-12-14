@@ -1,7 +1,7 @@
 {
  "id": "death-screen-coordinates",
  "name": "death screen coordinates",
- "version": "1.0.1",
+ "version": "1.0.2",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
@@ -10,13 +10,13 @@
  "description": "This project adds cords to the death screen",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-03 (573669bf) (37 classes, 56 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (38 classes, 67 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "deathcoordsmod-1.0.1.jar",
-  "published": "2026-10-12"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "deathcoordsmod-1.0.2.jar",
+  "published": "2026-12-03"
  },
  "reports": {
   "works": 0,
@@ -26,14 +26,15 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
  },
  "entrypoints": {
-  "main": 1
+  "client": 1,
+  "modmenu": 1
  },
  "mixins": true,
  "depends": [

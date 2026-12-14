@@ -1,0 +1,28 @@
+{
+ "id": "renderra",
+ "name": "Renderra",
+ "version": "0.7.1+26.3",
+ "status": "not-checked",
+ "statusLabel": "Not checked",
+ "statusMeaning": "In the catalogue, not checked yet.",
+ "url": "https://modrinth.com/mod/renderra",
+ "author": "CJDev",
+ "description": "Video Playback Mod, which enables streaming and displaying videos directly within Minecraft, for both modded and Vanilla Clients.",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "file too big to scan (78873635 bytes)",
+ "library": false,
+ "scanned": {
+  "date": "",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "renderra-0.7.1+26.3.jar",
+  "published": "2026-12-06"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "lacks": 0
+}

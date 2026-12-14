@@ -1,7 +1,7 @@
 {
  "id": "simplemultiplayerping",
  "name": "SimpleMultiplayerPing",
- "version": "2",
+ "version": "3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -9,16 +9,17 @@
  "author": "zeesea",
  "description": "Client-side Minecraft ping mod for multiplayer servers like Hypixel. Mark locations and communicate with teammates using quick pings and a ping wheel. No server installation required.",
  "needs": [
+  "Mixin: 1 point inside the game's methods",
   "EditBox.setCentered()"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2)",
+ "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "file": "simple-multiplayer-ping-26.3.jar",
-  "published": "2026-10-20"
+  "published": "2026-12-05"
  },
  "reports": {
   "works": 0,
@@ -28,8 +29,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"

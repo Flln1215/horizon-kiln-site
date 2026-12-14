@@ -1,7 +1,7 @@
 {
  "id": "houseki",
  "name": "Houseki",
- "version": "v5.4.0+26.3",
+ "version": "v5.4.1+26.3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -9,20 +9,22 @@
  "author": "AnyaPizza",
  "description": "A mod that adds new ores and things that try to replicate their real-life counterparts!",
  "needs": [
+  "Mixin: 4 points inside the game's methods",
   "MobEffect.applyEffectTick()",
   "PlacementInfo.create()",
   "IronBarsBlock.getVisualShape()",
   "TransparentBlock.getVisualShape()",
+  "BlockEntity.getItem()",
   "TagEntry.expandTag()"
  ],
- "roadmap": "Code next to data (0.3)",
+ "roadmap": "Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "houseki-v5.4.0+26.3.jar",
-  "published": "2026-11-16"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "houseki-fabric-v5.4.1+26.3.jar",
+  "published": "2026-12-13"
  },
  "reports": {
   "works": 0,
@@ -32,20 +34,21 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-17",
-  "kiln": "development build 2026-11-17 (2aabcd3)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
  },
  "entrypoints": {
+  "atlas": 1,
   "main": 1,
   "fabric-datagen": 1,
   "jei_mod_plugin": 1,
   "rei_client": 1,
   "client": 1
  },
- "mixins": false,
+ "mixins": true,
  "depends": [
   "fabric-api",
   "fabricloader",
@@ -53,8 +56,8 @@
   "minecraft"
  ],
  "softOff": {
-  "class": "partial",
-  "why": "registers blocks, items or entities (they stay, inert); generates in the world"
+  "class": "restart",
+  "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); generates in the world"
  },
- "lacks": 5
+ "lacks": 6
 }

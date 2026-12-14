@@ -1,0 +1,37 @@
+{
+ "id": "throwing-discs-theduckinblue",
+ "name": "Throwing Disc's",
+ "version": "1.2mod",
+ "status": "not-checked",
+ "statusLabel": "Not checked",
+ "statusMeaning": "In the catalogue, not checked yet.",
+ "url": "https://modrinth.com/mod/throwing-discs-theduckinblue",
+ "author": "TheDuckInBlue",
+ "description": "Adds Throwing Disc's to the game",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "Data only, no Java code: Horizon's mod browser imports its data; nothing for Kiln to run.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "throwing-discs-theduckinblue-1.2.jar",
+  "published": "2026-12-02"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "entrypoints": {},
+ "mixins": false,
+ "depends": [
+  "fabric-resource-loader-v0"
+ ],
+ "softOff": {
+  "class": "partial",
+  "why": "data pack files (recipes, loot, tags) stay; resource pack files stay"
+ },
+ "lacks": 0
+}

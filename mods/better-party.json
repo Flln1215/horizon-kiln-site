@@ -1,7 +1,7 @@
 {
  "id": "better-party",
  "name": "Better Party",
- "version": "1.2.0",
+ "version": "1.2.2",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
@@ -10,13 +10,13 @@
  "description": "Better Party brings a polished MMORPG-style party system to Minecraft with public and private groups, party chat, friendly-fire protection, nearby XP sharing, and a fully customizable live HUD.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-03 (573669bf) (156 classes, 384 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (157 classes, 447 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "better-party-fabric-26.3-1.2.0.jar",
-  "published": "2026-11-20"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "better-party-fabric-26.3-1.2.2.jar",
+  "published": "2026-12-12"
  },
  "reports": {
   "works": 0,
@@ -26,8 +26,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-21",
-  "kiln": "development build 2026-11-21 (3f1dc50b)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"

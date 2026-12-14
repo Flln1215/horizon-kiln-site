@@ -1,7 +1,7 @@
 {
  "id": "tick-sync",
  "name": "Tick Sync",
- "version": "1.4.0",
+ "version": "2.2.1",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
@@ -10,13 +10,13 @@
  "description": "Reduces the delay between server packets and client ticks.\n\n서버에서 도착한 패킷과 클라이언트 틱 사이의 딜레이를 완화합니다.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-03 (573669bf) (33 classes, 53 members). Not run yet.",
+ "evidence": "No classes at the top level of the file (only nested jars); not scanned.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "Tick Sync-1.4.0 - 26.2.jar",
-  "published": "2026-08-08"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "Tick Sync-2.2.1.jar",
+  "published": "2026-12-11"
  },
  "reports": {
   "works": 0,
@@ -25,11 +25,13 @@
   "latest": []
  },
  "entrypoints": {},
- "mixins": true,
- "depends": [],
+ "mixins": false,
+ "depends": [
+  "ticksync-impl"
+ ],
  "softOff": {
-  "class": "safe",
-  "why": "only events, HUD, keys, commands and guarded mixin handlers"
+  "class": "partial",
+  "why": "runs threads of its own; has network channels"
  },
  "lacks": 0
 }

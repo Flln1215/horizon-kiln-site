@@ -1,7 +1,7 @@
 {
  "id": "instrumental-mobs",
  "name": "Instrumental Mobs",
- "version": "14.0.1",
+ "version": "14.0.2",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -10,6 +10,7 @@
  "description": "Giving instruments to Minecraft mobs since 2018",
  "needs": [
   "an access widener",
+  "net.fabricmc.fabric.impl.creativetab.FabricCreativeModeTabBuilderImpl",
   "BiomeSelectors.spawnsOneOf()",
   "ModelLayers.CREEPER",
   "ModelLayers.CREEPER_ARMOR",
@@ -22,32 +23,43 @@
   "ModelLayers.ZOMBIE",
   "ModelLayers.ZOMBIE_BABY",
   "EndermanModel.setupAnim()",
+  "SkeletonModel.getArm()",
   "SkeletonModel.setupAnim()",
   "AbstractZombieRenderer.<init>()",
   "AbstractZombieRenderer.extractRenderState()",
   "AbstractZombieRenderer.scale()",
   "ArmedEntityRenderState.extractArmedEntityRenderState()",
+  "CreeperRenderState.isPowered",
+  "CreeperRenderState.swelling",
   "EndermanRenderState.getMainHandItemState()",
+  "GhastRenderState.isCharging",
   "SkeletonRenderState.isAggressive",
   "SkeletonRenderState.isHoldingBow",
   "SkeletonRenderState.isShaking",
   "LivingEntity.PLAYER_NOT_WEARING_DISGUISE_ITEM",
   "LivingEntity.getTicksUsingItem()",
+  "MeleeAttackGoal.canPerformAttack()",
+  "MeleeAttackGoal.ticksUntilNextAttack",
   "NearestAttackableTargetGoal.setTarget()",
   "Turtle.BABY_ON_LAND_SELECTOR",
-  "Ghast.createAttributes()",
-  "Zombie.canBreakDoors()",
-  "AbstractHurtingProjectile.defineSynchedData()",
-  "EnchantmentHelper.doPostAttackEffectsWithItemSource()"
+  "Creeper.explosionRadius",
+  "Creeper.getDropChance()",
+  "Creeper.spawnLingeringCloud()",
+  "Enderman.getDropChance()",
+  "Enderman.isLookingAtMe()",
+  "Enderman.lastStareSound",
+  "Enderman.setBeingStaredAt()",
+  "Enderman.teleport()",
+  "and 14 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "InstrumentalMobs-fabric-26.3-14.0.1.jar",
-  "published": "2026-09-30"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "InstrumentalMobs-fabric-26.3-14.0.2.jar",
+  "published": "2026-12-09"
  },
  "reports": {
   "works": 0,
@@ -57,8 +69,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -81,5 +93,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); generates in the world"
  },
- "lacks": 29
+ "lacks": 54
 }

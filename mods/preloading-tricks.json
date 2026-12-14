@@ -1,0 +1,67 @@
+{
+ "id": "preloading-tricks",
+ "name": "Preloading Tricks",
+ "version": "3.8.0",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/preloading-tricks",
+ "author": "settingdust",
+ "description": "A developer tool for early loader access, class transformation, and preloading hacks.",
+ "needs": [
+  "net.fabricmc.loader.impl.discovery.ClasspathModCandidateFinder",
+  "net.fabricmc.loader.impl.discovery.ModCandidateFinder",
+  "net.fabricmc.loader.impl.discovery.ModCandidateFinder.ModCandidateConsumer",
+  "net.fabricmc.loader.impl.discovery.ModDiscoverer",
+  "net.fabricmc.loader.impl.discovery.ModResolutionException",
+  "net.fabricmc.loader.impl.discovery.ModResolver",
+  "net.fabricmc.loader.impl.discovery.RuntimeModRemapper",
+  "net.fabricmc.loader.impl.launch.knot.Knot",
+  "net.fabricmc.loader.impl.metadata.DependencyOverrides",
+  "net.fabricmc.loader.impl.metadata.VersionOverrides",
+  "net.fabricmc.loader.impl.util.version.StringVersion",
+  "FabricLoaderImpl.dumpNonFabricMods()",
+  "FabricLoaderImpl.getGameProvider()",
+  "FabricLoaderImpl.getModsInternal()",
+  "ModCandidateImpl.copyToDir()",
+  "ModCandidateImpl.getLocalPath()",
+  "ModCandidateImpl.getMetadata()",
+  "ModCandidateImpl.getNestedMods()",
+  "ModCandidateImpl.getOriginPaths()",
+  "ModCandidateImpl.getParentMods()",
+  "ModCandidateImpl.getPaths()",
+  "ModCandidateImpl.getProvides()",
+  "ModCandidateImpl.hasPath()",
+  "ModCandidateImpl.isBuiltin()",
+  "ModCandidateImpl.setPaths()",
+  "FabricGuiEntry.displayCriticalError()",
+  "Log.info()"
+ ],
+ "roadmap": "Minecraft's libraries and client API (0.2)",
+ "evidence": "",
+ "library": true,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "preloading-tricks-3.8.0.jar",
+  "published": "2026-12-08"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "entrypoints": {},
+ "mixins": true,
+ "depends": [
+  "fabric-api",
+  "fabricloader",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "safe",
+  "why": "only events, HUD, keys, commands and guarded mixin handlers"
+ },
+ "lacks": 27
+}

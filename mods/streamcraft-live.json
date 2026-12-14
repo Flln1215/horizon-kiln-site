@@ -1,7 +1,7 @@
 {
  "id": "streamcraft-live",
  "name": "StreamCraft Live",
- "version": "0.39.0+mc26.3-fabric",
+ "version": "0.43.1+mc26.3-fabric",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
@@ -10,13 +10,13 @@
  "description": "StreamCraft Live brings real-time video streaming into Minecraft. NOTICE! Make sure you download your OS-specific version. Now available for Windows, Mac (arm64/intel), Linux and Android.",
  "needs": [],
  "roadmap": "",
- "evidence": "file too big to scan (64404883 bytes)",
+ "evidence": "file too big to scan (64581331 bytes)",
  "library": false,
  "scanned": {
   "date": "2026-12-01",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "streamcraft-0.39.0+mc26.3.jar",
-  "published": "2026-12-01"
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "streamcraft-0.43.1+mc26.3.jar",
+  "published": "2026-12-10"
  },
  "reports": {
   "works": 0,

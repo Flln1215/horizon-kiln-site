@@ -1,0 +1,39 @@
+{
+ "id": "ad2g2t-begone",
+ "name": "AD2G2T Begone!",
+ "version": "1.0.1",
+ "status": "not-checked",
+ "statusLabel": "Not checked",
+ "statusMeaning": "In the catalogue, not checked yet.",
+ "url": "https://modrinth.com/mod/ad2g2t-begone",
+ "author": "battlestickk",
+ "description": "Removes andesite, diorite, dirt, granite, gravel and tuff from underground world generation.",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "Data only, no Java code: Horizon's mod browser imports its data; nothing for Kiln to run.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "AD2G2T Begone! 1.0.1 for 1.21.5-26.3 (mod).jar",
+  "published": "2026-12-04"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "entrypoints": {},
+ "mixins": false,
+ "depends": [
+  "fabricloader",
+  "java",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "partial",
+  "why": "generates in the world"
+ },
+ "lacks": 0
+}

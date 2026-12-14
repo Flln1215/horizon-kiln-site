@@ -1,7 +1,7 @@
 {
  "id": "life-series-dev",
  "name": "Life Series Dev",
- "version": "fabric-1.5.11.9+finallife-beta2+",
+ "version": "fabric-1.5.11.9+finallife-beta3+",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -10,8 +10,9 @@
  "description": "Development versions of the Life Series mod.",
  "needs": [
   "an access widener",
-  "Mixin: 35 points inside the game's methods",
+  "Mixin: 38 points inside the game's methods",
   "net.minecraft.client.animation.definitions.WardenAnimation",
+  "net.minecraft.client.particle.DripParticle.HoneyFallAndLandParticle",
   "net.minecraft.client.renderer.entity.SnowGolemRenderer",
   "net.minecraft.network.chat.ResolutionContext.Builder",
   "net.minecraft.server.commands.GameRuleCommand",
@@ -22,6 +23,9 @@
   "net.minecraft.world.level.EntityBasedExplosionDamageCalculator",
   "net.minecraft.world.level.SimpleExplosionDamageCalculator",
   "net.minecraft.world.level.chunk.status.ChunkStatusTasks",
+  "Camera.NearPlane.getPointOnPlane()",
+  "RenderPipelines.TRACY_BLIT",
+  "EntityRenderDispatcher.options",
   "ParticlesRenderState.add()",
   "AbstractSoundInstance.soundEvent",
   "EntityBoundSoundInstance.entity",
@@ -39,28 +43,24 @@
   "ServerPlayer.getTabListDisplayName()",
   "ServerPlayer.getTabListOrder()",
   "ServerGamePacketListenerImpl.disconnect()",
+  "SoundEvents.CROSSBOW_LOADING_END",
   "SoundEvents.NOTE_BLOCK_DIDGERIDOO",
+  "SoundEvents.TRIDENT_RIPTIDE_1",
   "BlockTags.POLAR_BEAR_IMMUNE_TO",
   "ARGB.color()",
   "ServerClockManager.createFullSyncPacket()",
   "DamageSources.anvil()",
   "DamageSources.explosion()",
-  "DamageSources.lightningBolt()",
-  "DamageSources.wither()",
-  "DamageTypes.OUTSIDE_BORDER",
-  "Entity.canBeHitByProjectile()",
-  "EntityFluidInteraction.isInFluid()",
-  "EntityType.Builder.immuneTo()",
-  "and 23 more"
+  "and 30 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "lifeseries-1.5.11.9+finallife-beta2+26.3-fabric.jar",
-  "published": "2026-12-02"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "lifeseries-1.5.11.9+finallife-beta3+26.3-fabric.jar",
+  "published": "2026-12-10"
  },
  "reports": {
   "works": 0,
@@ -82,5 +82,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own"
  },
- "lacks": 63
+ "lacks": 70
 }

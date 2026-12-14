@@ -1,0 +1,45 @@
+{
+ "id": "deepslate-instamine",
+ "name": "Deepslate Instamine",
+ "version": "2.6.3_release_fabric_26.3",
+ "status": "not-checked",
+ "statusLabel": "Not checked",
+ "statusMeaning": "In the catalogue, not checked yet.",
+ "url": "https://modrinth.com/mod/deepslate-instamine",
+ "author": "nicguzzo",
+ "description": "instamine deepslate and other blocks with eff5 haste2 netherite pickaxe, deepslate generator",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (45 classes, 69 members). Not run yet.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "DeepslateInstamine_2.6.3_release_fabric_26.3.jar",
+  "published": "2026-12-10"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "run": {
+  "passed": false,
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "main": 1
+ },
+ "mixins": true,
+ "depends": [],
+ "softOff": {
+  "class": "partial",
+  "why": "data pack files (recipes, loot, tags) stay"
+ },
+ "lacks": 0
+}

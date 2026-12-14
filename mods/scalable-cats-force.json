@@ -1,7 +1,7 @@
 {
  "id": "scalable-cats-force",
  "name": "Scalable Cat's Force",
- "version": "6.0.0",
+ "version": "7.0.0",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
@@ -10,13 +10,13 @@
  "description": "Scala library for mods",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-03 (573669bf) (2 classes, 1 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (2 classes, 1 members). Not run yet.",
  "library": true,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "scalable-cats-force-fabric-6.0.0.jar",
-  "published": "2026-09-19"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "scalable-cats-force-fabric-7.0.0.jar",
+  "published": "2026-12-11"
  },
  "reports": {
   "works": 0,

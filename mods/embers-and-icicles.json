@@ -1,13 +1,13 @@
 {
  "id": "embers-and-icicles",
  "name": "Embers and Icicles",
- "version": "1.0.9+26.3-fabric",
+ "version": "1.1.1+26.3-fabric",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/embers-and-icicles",
  "author": "Cassian",
- "description": "An expansion on Fire and Ice, featuring status effects for Burning and Freezing and backports from 26.4.",
+ "description": "An expansion on Fire and Ice, featuring status effects for Burning and Freezing and backports Ice Caves, blocks, and Frostbites from the 26.4 Deep Freeze drop.",
  "needs": [
   "Mixin: 8 points inside the game's methods",
   "net.fabricmc.fabric.api.advancement.v1.AdvancementEvents",
@@ -24,7 +24,9 @@
   "ConversionParams.single()",
   "Turtle.BABY_ON_LAND_SELECTOR",
   "FallingBlockEntity.setHurtsEntities()",
+  "Monster.convertTo()",
   "Zombie.convertTo()",
+  "Zombie.swingForAttack()",
   "Projectile.mayBreak()",
   "Projectile.mayInteract()",
   "GameRules.PROJECTILES_CAN_BREAK_BLOCKS",
@@ -40,10 +42,10 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "embers_and_icicles-1.0.9+26.3-fabric.jar",
-  "published": "2026-11-06"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "embers_and_icicles-1.1.1+26.3-fabric.jar",
+  "published": "2026-12-08"
  },
  "reports": {
   "works": 0,
@@ -53,8 +55,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -62,10 +64,13 @@
  "entrypoints": {
   "main": 1,
   "client": 1,
-  "fabric-datagen": 1
+  "fabric-datagen": 1,
+  "rrv_client": 1,
+  "emi": 1
  },
  "mixins": true,
  "depends": [
+  "asphodel_api",
   "fabric-api",
   "fabricloader"
  ],
@@ -73,5 +78,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); generates in the world"
  },
- "lacks": 25
+ "lacks": 27
 }

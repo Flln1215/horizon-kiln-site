@@ -1,0 +1,66 @@
+{
+ "id": "fps-booster-command",
+ "name": "Fps Booster Command",
+ "version": "1.1.1",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/fps-booster-command",
+ "author": "UnicornMaster",
+ "description": "This mod adds 1 simple command /fps max which increases your fps by a ton",
+ "needs": [
+  "net.fabricmc.fabric.api.client.command.v2.ClientCommandManager",
+  "net.minecraft.class_124",
+  "net.minecraft.class_2561",
+  "net.minecraft.class_310",
+  "net.minecraft.class_315",
+  "net.minecraft.class_4063",
+  "net.minecraft.class_4066",
+  "net.minecraft.class_5250",
+  "net.minecraft.class_5365",
+  "net.minecraft.class_702",
+  "net.minecraft.class_7172",
+  "net.minecraft.class_746",
+  "net.minecraft.class_757",
+  "net.minecraft.class_897"
+ ],
+ "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3)",
+ "evidence": "Not run: Java did not start.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "fps-booster-1.1.1.jar",
+  "published": "2025-10-05"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "run": {
+  "passed": false,
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "main": 1,
+  "client": 1
+ },
+ "mixins": true,
+ "depends": [
+  "fabric-api",
+  "fabricloader",
+  "java",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "safe",
+  "why": "only events, HUD, keys, commands and guarded mixin handlers"
+ },
+ "lacks": 14
+}

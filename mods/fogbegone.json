@@ -7,7 +7,7 @@
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/fogbegone",
  "author": "Skorlex",
- "description": "Tweak underwater, lava fogs, disable status effect fogs (Blindness & Darkness), and remove Overworld, Nether, End environmental fogs as well as border fog. In short: no fog!",
+ "description": "Tweak underwater, lava fogs, snow powder, disable status effect fogs (Blindness & Darkness), and remove Overworld, Nether, End environmental fogs as well as border fog. In short: no fog!",
  "needs": [
   "Mixin: 2 points inside the game's methods",
   "OptionsList.addSmall()",
@@ -17,8 +17,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "file": "fogbegone-1.2.0+26.3.jar",
   "published": "2026-09-15"
  },

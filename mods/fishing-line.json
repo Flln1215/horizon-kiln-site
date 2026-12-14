@@ -1,0 +1,58 @@
+{
+ "id": "fishing-line",
+ "name": "Fishing Line",
+ "version": "26.6+26.3",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/fishing-line",
+ "author": "NymNux",
+ "description": "Custom fishing line color with dynamic key frames",
+ "needs": [
+  "Mixin: 1 point inside the game's methods",
+  "RenderTypes.linesTranslucentNoDepthWrite()",
+  "MutableComponent.withoutShadow()"
+ ],
+ "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
+ "evidence": "Not run: Java did not start.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "fishing-line-26.6+26.3.jar",
+  "published": "2026-12-11"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "run": {
+  "passed": false,
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "client": 1,
+  "modmenu": 1
+ },
+ "mixins": true,
+ "depends": [
+  "fabric-api",
+  "fabricloader",
+  "java",
+  "minecraft",
+  "modmenu",
+  "nymnux-bland-ui",
+  "yet_another_config_lib_v3"
+ ],
+ "softOff": {
+  "class": "restart",
+  "why": "@wrap-operation into the game's classes"
+ },
+ "lacks": 2
+}

@@ -1,22 +1,36 @@
 {
  "id": "multitools-and-more",
  "name": "Multitools and more",
- "version": "1.2.2",
- "status": "not-checked",
- "statusLabel": "Not checked",
- "statusMeaning": "In the catalogue, not checked yet.",
+ "version": "1.2.5",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/multitools-and-more",
  "author": "sam25uel",
  "description": "It's a mod with multitools, new dimensions, and a bit more. It's my first mod.",
- "needs": [],
- "roadmap": "",
- "evidence": "file too big to scan (62857439 bytes)",
+ "needs": [
+  "an access widener",
+  "Mixin: 1 point inside the game's methods",
+  "net.minecraft.world.level.levelgen.feature.treedecorators.CocoaDecorator",
+  "BlockTransformer.transformBlock()",
+  "LivingEntity.getArrowCount()",
+  "LivingEntity.setArrowCount()",
+  "LivingEntity.shouldDropExperience()",
+  "LivingEntity.wasExperienceConsumed()",
+  "AbstractArrow.doKnockback()",
+  "AbstractArrow.doPostHurtEffects()",
+  "AbstractArrow.setCritArrow()",
+  "ToolMaterial.applyToolProperties()",
+  "RotatedPillarBlock.rotatePillar()"
+ ],
+ "roadmap": "Code next to data (0.3), Mixin (0.5)",
+ "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "multitools-1.2.2-fabric-26.3.jar",
-  "published": "2026-11-30"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "multitools-1.2.5-fabric-26.3.jar",
+  "published": "2026-12-13"
  },
  "reports": {
   "works": 0,
@@ -24,5 +38,28 @@
   "broken": 0,
   "latest": []
  },
- "lacks": 0
+ "run": {
+  "passed": false,
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "main": 1,
+  "client": 1
+ },
+ "mixins": true,
+ "depends": [
+  "fabric-api",
+  "fabricloader",
+  "java",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "restart",
+  "why": "@wrap-method into the game's classes; registers blocks, items or entities (they stay, inert); generates in the world"
+ },
+ "lacks": 11
 }

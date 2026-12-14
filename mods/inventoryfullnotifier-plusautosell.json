@@ -1,0 +1,35 @@
+{
+ "id": "inventoryfullnotifier-plusautosell",
+ "name": "Inventory FULL Notifier + Autosell",
+ "version": "InventoryNotifier+Autosell-v10",
+ "status": "not-checked",
+ "statusLabel": "Not checked",
+ "statusMeaning": "In the catalogue, not checked yet.",
+ "url": "https://modrinth.com/mod/inventoryfullnotifier-plusautosell",
+ "author": "jcwd",
+ "description": "A lightweight client-side Fabric mod that notifies you when your inventory is full and helps with auto-selling!",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (50 classes, 118 members). Not run yet.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "IFN+Autosell-V10.jar",
+  "published": "2026-12-11"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "entrypoints": {},
+ "mixins": false,
+ "depends": [],
+ "softOff": {
+  "class": "safe",
+  "why": "only events, HUD, keys, commands and guarded mixin handlers"
+ },
+ "lacks": 0
+}

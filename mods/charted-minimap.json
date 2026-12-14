@@ -1,0 +1,70 @@
+{
+ "id": "charted-minimap",
+ "name": "Charted – Minimap, World Map & Waypoints",
+ "version": "0.2.0+26.3",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/charted-minimap",
+ "author": "L4stIdi0t",
+ "description": "A minimap, world map and waypoints, and an online map of your world in any browser, filled in live with friends, with pings. Client-side: works on any server and on Realms, with nothing installed there.",
+ "needs": [
+  "Mixin: 12 points inside the game's methods",
+  "net.minecraft.client.waypoints.ClientWaypointManager",
+  "org.lwjgl.system.MemoryUtil",
+  "ClientPacketListener.getWaypointManager()",
+  "SoundEvents.NOTE_BLOCK_BIT",
+  "ARGB.setBrightness()",
+  "LevelHeightAccessor.create()",
+  "TrackedWaypoint.distanceSquared()",
+  "TrackedWaypoint.id()",
+  "TrackedWaypoint.yawAngleToCamera()"
+ ],
+ "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
+ "evidence": "Not run: Java did not start.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "charted-fabric-0.2.0+26.3.jar",
+  "published": "2026-12-08"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "run": {
+  "passed": false,
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "main": 1,
+  "client": 1
+ },
+ "mixins": true,
+ "depends": [
+  "fabric-api",
+  "fabricloader",
+  "java",
+  "minecraft",
+  "voxelsprout_account",
+  "voxelsprout_core",
+  "voxelsprout_feedback",
+  "voxelsprout_hooks",
+  "voxelsprout_onboarding",
+  "voxelsprout_render",
+  "voxelsprout_rules",
+  "voxelsprout_ui"
+ ],
+ "softOff": {
+  "class": "restart",
+  "why": "@modify-arg Kiln doesn't guard; runs threads of its own; has network channels"
+ },
+ "lacks": 9
+}

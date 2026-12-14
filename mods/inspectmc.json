@@ -7,7 +7,7 @@
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/inspectmc",
  "author": "LevelsFR",
- "description": "Inspect blocks, entities, biomes, registries, datapacks and runtime data in-game, then export diagnostics to JSON, CSV, Excel and ZIP.",
+ "description": "In-game inspection and debugging tools for mod developers, datapack creators and server administrators.",
  "needs": [
   "EntityType.canSpawnFarFromPlayer()",
   "EntityType.trackDeltas()"
@@ -16,8 +16,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "file": "inspectmc-fabric-mc26.3-1.0.0.jar",
   "published": "2026-09-19"
  },

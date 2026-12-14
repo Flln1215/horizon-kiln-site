@@ -1,7 +1,7 @@
 {
  "id": "handson-vanilla",
  "name": "Hands-On Vanilla",
- "version": "1.2.6+26.3-fabric",
+ "version": "1.4.0+26.3-fabric",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -9,8 +9,11 @@
  "author": "Pocky-l",
  "description": "Craft and smelt with your own hands, right on the crafting table and the furnace. Client-side: works on any server.",
  "needs": [
+  "Mixin: 1 point inside the game's methods",
   "net.minecraft.client.multiplayer.ClientRecipeContainer",
+  "net.minecraft.client.renderer.blockentity.CampfireRenderer",
   "net.minecraft.client.renderer.blockentity.LecternRenderer",
+  "net.minecraft.client.renderer.blockentity.state.CampfireRenderState",
   "net.minecraft.client.renderer.blockentity.state.LecternRenderState",
   "net.minecraft.tags.BannerPatternTags",
   "ClientRecipeBook.getCollection()",
@@ -18,10 +21,18 @@
   "ClientRecipeBook.willHighlight()",
   "BookViewScreen.EMPTY_ACCESS",
   "BookViewScreen.BookAccess.getPageCount()",
+  "HorseInventoryScreen.<init>()",
   "Sheets.BANNER_PATTERN_BASE",
   "BlockStateModelDispatcher.instantiate()",
   "EnchantTableRenderer.BOOK_TEXTURE",
+  "LlamaRenderState.bodyItem",
   "RenderTypes.bannerPattern()",
+  "EntityTypeTags.CAN_EQUIP_SADDLE",
+  "EntityTypeTags.CAN_WEAR_HORSE_ARMOR",
+  "ItemTags.NOTE_BLOCK_TOP_INSTRUMENTS",
+  "AbstractChestedHorse.getInventoryColumns()",
+  "AbstractHorse.canUseSlot()",
+  "AbstractHorse.getInventoryColumns()",
   "Inventory.findSlotMatchingCraftingIngredient()",
   "StackedItemContents.canCraft()",
   "StackedItemContents.getBiggestCraftableStack()",
@@ -39,26 +50,16 @@
   "RecipePropertySet.SMITHING_ADDITION",
   "RecipePropertySet.SMITHING_BASE",
   "RecipePropertySet.SMITHING_TEMPLATE",
-  "RecipePropertySet.SMOKER_INPUT",
-  "SelectableRecipe.SingleInputSet.acceptsInput()",
-  "BannerPatternLayers.Builder.add()",
-  "EnchantingTableBlockEntity.flip",
-  "EnchantingTableBlockEntity.flipA",
-  "EnchantingTableBlockEntity.flipT",
-  "EnchantingTableBlockEntity.oFlip",
-  "EnchantingTableBlockEntity.oOpen",
-  "EnchantingTableBlockEntity.oRot",
-  "EnchantingTableBlockEntity.open",
-  "and 2 more"
+  "and 15 more"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4)",
+ "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "handson_vanilla-fabric-26.3-1.2.6.jar",
-  "published": "2026-11-26"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "handson_vanilla-fabric-26.3-1.4.0.jar",
+  "published": "2026-12-13"
  },
  "reports": {
   "works": 0,
@@ -68,8 +69,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-27",
-  "kiln": "development build 2026-11-26 (cdf45c68)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -77,6 +78,7 @@
  "entrypoints": {
   "client": 1,
   "jei_mod_plugin": 1,
+  "modmenu": 1,
   "fabric-gametest": 1
  },
  "mixins": true,
@@ -91,5 +93,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 42
+ "lacks": 55
 }

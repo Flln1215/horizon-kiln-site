@@ -1,7 +1,7 @@
 {
  "id": "packforge",
  "name": "PackForge - Optimized Resource Pack Loading Time",
- "version": "1.4.2",
+ "version": "1.4.3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -10,29 +10,53 @@
  "description": "Faster resourcepack reloads and atlas overflow recovery for large resource packs.",
  "needs": [
   "an access widener",
-  "Mixin: 18 points inside the game's methods",
+  "Mixin: 21 points inside the game's methods",
   "com.mojang.blaze3d.font.SpaceProvider",
   "com.mojang.blaze3d.font.SpaceProvider.Definition",
   "com.mojang.blaze3d.font.TrueTypeGlyphProvider",
   "net.minecraft.client.gui.font.AllMissingGlyphProvider",
   "net.minecraft.client.gui.font.CodepointMap.Output",
   "net.minecraft.client.gui.font.glyphs.SpecialGlyphs",
+  "net.minecraft.client.renderer.DynamicGpuData.IndexedDraw",
+  "net.minecraft.client.renderer.chunk.ChunkSectionsToRender.DrawIndirect",
+  "net.minecraft.client.renderer.chunk.ChunkSectionsToRender.DrawSeparate",
+  "net.minecraft.client.renderer.chunk.ChunkSectionsToRender.GpuMultiDrawIndexedIndirect",
   "org.lwjgl.system.MemoryUtil",
+  "RenderSystem.AutoStorageIndexBuffer.requestIndexCount()",
   "Options.japaneseGlyphVariants()",
   "CodepointMap.forEach()",
   "FontOption.Filter.apply()",
+  "DynamicGpuData.writeChunkSectionCommands()",
+  "DynamicGpuData.writeChunkSectionsInstanced()",
+  "BlockModelLighter.clearCache()",
+  "BlockModelLighter.enableCaching()",
+  "ModelBlockRenderer.tesselateBlock()",
+  "SectionCompiler.Results.blockEntities",
+  "SectionCompiler.Results.renderedLayers",
+  "SectionCompiler.Results.transparencyState",
+  "SectionCompiler.Results.visibilitySet",
+  "RenderSetup.RenderSetupBuilder.setOutline()",
+  "RenderTypes.itemCutoutGlint()",
+  "RenderTypes.itemCutoutGlintSpecial()",
+  "RenderTypes.itemTranslucentGlint()",
+  "RenderTypes.itemTranslucentGlintSpecial()",
+  "OptionsRenderState.chunkSectionFadeInTime",
   "SpriteContents.<init>()",
-  "ExtraCodecs.CODEPOINT",
-  "Util.maxAllowedExecutorThreads()"
+  "SpriteContents.transparency()",
+  "TextureAtlas.clearTextureData()",
+  "TextureAtlas.maxSupportedTextureSize()",
+  "SpriteSourceList.list()",
+  "SpriteSourceList.load()",
+  "ExtraCodecs.CODEPOINT"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "packforge-fabric-1.4.2-mc26.1-26.3.jar",
-  "published": "2026-11-13"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "packforge-fabric-1.4.3-mc26.1-26.3.jar",
+  "published": "2026-12-12"
  },
  "reports": {
   "works": 0,
@@ -42,15 +66,15 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
  },
  "entrypoints": {
   "main": 1,
-  "client": 1,
+  "client": 2,
   "modmenu": 1
  },
  "mixins": true,
@@ -63,5 +87,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-method and @wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 13
+ "lacks": 37
 }

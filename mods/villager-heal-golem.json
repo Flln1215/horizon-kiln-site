@@ -1,22 +1,22 @@
 {
  "id": "villager-heal-golem",
  "name": "Villager Heal Golem",
- "version": "1.8.0+mod",
+ "version": "1.9.0+mod",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
  "url": "https://modrinth.com/mod/villager-heal-golem",
  "author": "Nat_68",
- "description": "Villagers now take care of Iron Golems, helping them stay strong and ready to defend the village. [1.21.9 - 26.3]",
+ "description": "Villagers now take care of Iron Golems, helping them stay strong and ready to defend the village. [1.20.x - 26.4.x]",
  "needs": [],
  "roadmap": "",
  "evidence": "Data only, no Java code: Horizon's mod browser imports its data; nothing for Kiln to run.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "villager-heal-golem-1.8.0.jar",
-  "published": "2026-11-17"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "villager-heal-golem-1.9.0.jar",
+  "published": "2026-12-10"
  },
  "reports": {
   "works": 0,

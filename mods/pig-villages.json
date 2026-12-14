@@ -7,7 +7,7 @@
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/pig-villages",
  "author": "Bogdan_Tokarev",
- "description": "Pig-people villages to your world, allowing you to trade carrots for enchanted items",
+ "description": "A new structure and mobs - villages of pigmans - will appear in the world",
  "needs": [
   "ModelLayers.ZOMBIE",
   "SubmitNodeCollector.submitModelPart()",
@@ -18,8 +18,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "file": "pigfolk-villages-26.3-universal-1.9.4.jar",
   "published": "2026-11-08"
  },

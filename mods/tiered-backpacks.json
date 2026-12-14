@@ -1,7 +1,7 @@
 {
  "id": "tiered-backpacks",
  "name": "Tiered Backpacks",
- "version": "1.0.22+26.3",
+ "version": "1.0.23+26.3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -11,17 +11,16 @@
  "needs": [
   "an access widener",
   "Mixin: 2 points inside the game's methods",
-  "net.minecraft.world.inventory.ShulkerBoxSlot",
-  "org.lwjgl.sdl.SDLKeycode"
+  "net.minecraft.world.inventory.ShulkerBoxSlot"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Machines (0.4), Mixin (0.5)",
+ "roadmap": "Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "tiered_backpacks-fabric-1.0.22+26.3.jar",
-  "published": "2026-11-29"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "tiered_backpacks-fabric-1.0.23+26.3.jar",
+  "published": "2026-12-09"
  },
  "reports": {
   "works": 0,
@@ -31,8 +30,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-30",
-  "kiln": "development build 2026-11-29 (6f66e0c1)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -55,5 +54,5 @@
   "class": "restart",
   "why": "@wrap-method into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 2
+ "lacks": 1
 }

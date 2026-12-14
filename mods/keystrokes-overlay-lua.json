@@ -1,13 +1,13 @@
 {
  "id": "keystrokes-overlay-lua",
  "name": "KeyStrokes Overlay With Lua",
- "version": "2026.12.02.0+mc26.3.5af15194",
+ "version": "2026.12.07.10+mc26.3.ef1f5e4f",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/keystrokes-overlay-lua",
  "author": "AltRossell",
- "description": "High-FPS native Dear ImGui keystrokes & mouse overlay for Fabric (1.19.4-26.3) with limitless Lua themes and live hot-reloading.",
+ "description": "High-FPS native Dear ImGui keystrokes & mouse overlay for Fabric (1.20-26.3) with limitless Lua themes and live hot-reloading.",
  "needs": [
   "org.lwjgl.sdl.SDLScancode",
   "SDLMouse.SDL_BUTTON_X1MASK",
@@ -17,10 +17,10 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "keystrokes-overlay-lua-2026.12.02.0+mc26.3.5af15194.jar",
-  "published": "2026-12-02"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "keystrokes-overlay-lua-2026.12.07.10+mc26.3.ef1f5e4f.jar",
+  "published": "2026-12-07"
  },
  "reports": {
   "works": 0,
@@ -30,8 +30,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"

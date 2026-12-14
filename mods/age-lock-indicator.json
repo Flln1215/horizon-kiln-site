@@ -1,22 +1,24 @@
 {
  "id": "age-lock-indicator",
  "name": "Age Lock Indicator",
- "version": "2.0.0",
- "status": "not-checked",
- "statusLabel": "Not checked",
- "statusMeaning": "In the catalogue, not checked yet.",
+ "version": "2.1.0",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/age-lock-indicator",
  "author": "Daimy",
  "description": "See which baby mobs are age-locked with customizable icons, outlines, and particles. Fully client-side, lightweight, and configurable.",
- "needs": [],
- "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-03 (573669bf) (51 classes, 98 members). Not run yet.",
+ "needs": [
+  "QuadParticleRenderState.renderRotatedQuad()"
+ ],
+ "roadmap": "Minecraft's libraries and client API (0.2)",
+ "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "age-lock-indicator-2.0.0-mc26.3.jar",
-  "published": "2026-10-10"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "age-lock-indicator-2.1.0-mc26.3-fabric.jar",
+  "published": "2026-12-10"
  },
  "reports": {
   "works": 0,
@@ -26,8 +28,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -47,5 +49,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 0
+ "lacks": 1
 }

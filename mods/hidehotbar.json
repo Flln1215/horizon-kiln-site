@@ -5,50 +5,16 @@
  "status": "works",
  "statusLabel": "Works",
  "statusMeaning": "Tried in the game with Kiln.",
- "url": "https://modrinth.com/mod/hidehotbar",
- "author": "tunderwood89",
- "description": "Lets you hide the hotbar automatically!",
  "needs": [],
- "roadmap": "",
- "evidence": "",
- "library": false,
- "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "hidehotbar-1.0-26.3.jar",
-  "published": "2026-10-04"
- },
  "reports": {
   "works": 0,
   "partly": 0,
   "broken": 0,
   "latest": []
  },
- "run": {
-  "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
-  "ticks": 0,
-  "hud": false,
-  "why": "Java did not start"
- },
- "entrypoints": {
-  "main": 1,
-  "modmenu": 1
- },
- "mixins": true,
- "depends": [
-  "fabricloader",
-  "java",
-  "minecraft"
- ],
- "softOff": {
-  "class": "safe",
-  "why": "only events, HUD, keys, commands and guarded mixin handlers"
- },
- "lacks": 0,
  "works": "The hotbar is hidden automatically when unused.",
  "note": "From Modrinth, unchanged",
+ "url": "https://modrinth.com/mod/hidehotbar",
  "checked": {
   "kiln": "main",
   "commit": "d6a7668e3f9385df96adf6e064275a1f4a4d4d98",

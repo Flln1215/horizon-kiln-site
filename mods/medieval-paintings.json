@@ -1,0 +1,39 @@
+{
+ "id": "medieval-paintings",
+ "name": "Medieval Paintings",
+ "version": "7.1+fabric-1.21-26.4",
+ "status": "not-checked",
+ "statusLabel": "Not checked",
+ "statusMeaning": "In the catalogue, not checked yet.",
+ "url": "https://modrinth.com/mod/medieval-paintings",
+ "author": "TheGreatZin",
+ "description": "Adds new Medieval-Fantasy style Paintings to the game!",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "Data only, no Java code: Horizon's mod browser imports its data; nothing for Kiln to run.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "medieval_paintings-fabric-1.21-26.4-7.1.jar",
+  "published": "2026-12-11"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "entrypoints": {},
+ "mixins": false,
+ "depends": [
+  "fabric-api",
+  "fabricloader",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "partial",
+  "why": "data pack files (recipes, loot, tags) stay; resource pack files stay"
+ },
+ "lacks": 0
+}

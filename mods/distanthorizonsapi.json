@@ -1,7 +1,7 @@
 {
  "id": "distanthorizonsapi",
  "name": "Distant Horizons API",
- "version": "7.2.0",
+ "version": "7.3.0",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
@@ -10,13 +10,13 @@
  "description": "Don't Download Unless You Are A Developer.\nThis is automatically included in the DH mod jar.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-03 (573669bf) (3 classes, 8 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (3 classes, 8 members). Not run yet.",
  "library": true,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "DistantHorizonsApi-7.2.0.jar",
-  "published": "2026-09-21"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "DistantHorizonsApi-7.3.0.jar",
+  "published": "2026-12-03"
  },
  "reports": {
   "works": 0,

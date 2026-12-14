@@ -1,7 +1,7 @@
 {
  "id": "game-rules",
  "name": "Game Rules",
- "version": "2.0.1+26.3-fabric",
+ "version": "2.0.3+26.3-fabric",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -10,17 +10,23 @@
  "description": "Modify game rules in your existing worlds.",
  "needs": [
   "Mixin: 1 point inside the game's methods",
+  "Renderable.getRectangle()",
+  "Renderable.mouseClicked()",
+  "Renderable.mouseReleased()",
+  "Renderable.mouseScrolled()",
+  "Renderable.setPosition()",
   "GameRule.category()",
+  "GameRule.deserialize()",
   "LevelStorageSource.LevelStorageAccess.getLevelDirectory()"
  ],
- "roadmap": "Code next to data (0.3), Mixin (0.5)",
+ "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "gamerulesmod-fabric-2.0.1+26.3.jar",
-  "published": "2026-09-18"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "gamerulesmod-fabric-2.0.3+26.3.jar",
+  "published": "2026-12-11"
  },
  "reports": {
   "works": 0,
@@ -30,8 +36,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -50,5 +56,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; has network channels"
  },
- "lacks": 2
+ "lacks": 8
 }

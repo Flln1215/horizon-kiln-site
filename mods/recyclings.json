@@ -1,22 +1,22 @@
 {
  "id": "recyclings",
  "name": "Recycling",
- "version": "5.2.7+mod",
+ "version": "5.3.0+mod",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
  "url": "https://modrinth.com/mod/recyclings",
  "author": "Nat_68",
- "description": "Recycled your armor and tools [1.16.x - 26.3]",
+ "description": "Recycled your armor and tools [1.16.x - 26.4.x]",
  "needs": [],
  "roadmap": "",
  "evidence": "Its code calls nothing in Minecraft or the Fabric API that Kiln would have to provide. Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "recyclings-5.2.7.jar",
-  "published": "2026-11-17"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "recyclings-5.3.0.jar",
+  "published": "2026-12-10"
  },
  "reports": {
   "works": 0,

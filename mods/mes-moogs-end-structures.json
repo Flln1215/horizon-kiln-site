@@ -1,7 +1,7 @@
 {
  "id": "mes-moogs-end-structures",
  "name": "MES - Moog's End Structures",
- "version": "2.1.1",
+ "version": "2.2.1",
  "status": "may-work",
  "statusLabel": "Should work",
  "statusMeaning": "Its content is data; Kiln 0.2.0 generates its structures in Horizon's worlds. Not tried in the game.",
@@ -10,13 +10,13 @@
  "description": "Lots of Vanilla styled structrues to fill up the end dimension with life!",
  "needs": [],
  "roadmap": "",
- "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers. Data only, with 140 structure files: Kiln 0.2.0 generates structures from data in Horizon's worlds. Not tried in the game.",
+ "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers. Data only, with 234 structure files: Kiln 0.2.0 generates structures from data in Horizon's worlds. Not tried in the game.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "MoogsEndStructures-universal-1.21-2.1.1.jar",
-  "published": "2026-09-17"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "MoogsEndStructures-universal-1.21-2.2.1.jar",
+  "published": "2026-12-09"
  },
  "reports": {
   "works": 0,

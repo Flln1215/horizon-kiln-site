@@ -1,0 +1,59 @@
+{
+ "id": "tierview",
+ "name": "Tier View",
+ "version": "1.10.3+26.3-fabric",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/tierview",
+ "author": "Ifuto",
+ "description": "Display PvP tiers (MCTiers, PvPTiers, SubTiers, HQ Rank, MCPVP Rank, JPTiers, and Central Tier List)",
+ "needs": [
+  "Mixin: 4 points inside the game's methods",
+  "org.lwjgl.PointerBuffer",
+  "org.lwjgl.stb.STBImage",
+  "org.lwjgl.system.MemoryUtil",
+  "FontDescription.DEFAULT",
+  "MemoryStack.UTF8()",
+  "MemoryStack.mallocPointer()"
+ ],
+ "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
+ "evidence": "Not run: Java did not start.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "tierview-fabric-26.3-1.10.3+mc26.3.jar",
+  "published": "2026-12-13"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "run": {
+  "passed": false,
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "client": 1,
+  "modmenu": 1
+ },
+ "mixins": true,
+ "depends": [
+  "fabric-api",
+  "fabricloader",
+  "java",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "restart",
+  "why": "@redirect and @wrap-operation into the game's classes; runs threads of its own"
+ },
+ "lacks": 6
+}

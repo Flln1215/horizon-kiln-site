@@ -1,7 +1,7 @@
 {
  "id": "imc-origins",
  "name": "ImmersionCraft Origins",
- "version": "1.2.2",
+ "version": "2.42",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
@@ -10,13 +10,13 @@
  "description": "Immersion Craft Season 3's Mod that adds 9 races with abilities, strengths and weaknesses.",
  "needs": [],
  "roadmap": "",
- "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers. Everything its code calls is covered by Kiln development build 2026-12-03 (573669bf) (72 classes, 128 members). Not run yet.",
+ "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers. Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (52 classes, 109 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "IMC-Origins-1.0.0.jar",
-  "published": "2026-09-24"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "IMC Orgins 2.42.jar",
+  "published": "2026-12-13"
  },
  "reports": {
   "works": 0,
@@ -26,8 +26,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -35,12 +35,16 @@
  "entrypoints": {
   "main": 1
  },
- "mixins": true,
+ "mixins": false,
  "depends": [
   "fabric-api",
   "fabricloader",
   "java",
   "minecraft"
  ],
+ "softOff": {
+  "class": "safe",
+  "why": "only events, HUD, keys, commands and guarded mixin handlers"
+ },
  "lacks": 0
 }

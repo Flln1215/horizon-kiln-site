@@ -1,7 +1,7 @@
 {
  "id": "exotelcraft",
  "name": "Exotelcraft",
- "version": "6.6.1",
+ "version": "6.7.0",
  "status": "no-plans",
  "statusLabel": "No plans yet",
  "statusMeaning": "Calls something that is not on Kiln's roadmap yet. Parts of it may already run.",
@@ -13,9 +13,6 @@
   "Mixin: 171 points inside the game's methods",
   "com.mojang.jtracy.DiscontinuousFrame",
   "com.mojang.realmsclient.client.Request",
-  "com.mojang.realmsclient.util.TextRenderingUtils",
-  "com.mojang.realmsclient.util.TextRenderingUtils.Line",
-  "com.mojang.realmsclient.util.TextRenderingUtils.LineSegment",
   "net.minecraft.advancements.predicates.FluidPredicate.Builder",
   "net.minecraft.advancements.predicates.LightPredicate.Builder",
   "net.minecraft.client.gui.contextualbar.ContextualBar",
@@ -51,16 +48,19 @@
   "net.minecraft.client.resources.WaypointStyleManager",
   "net.minecraft.client.resources.metadata.animation.VillagerMetadataSection",
   "net.minecraft.client.resources.metadata.animation.VillagerMetadataSection.Hat",
+  "net.minecraft.client.server.LanServerDetection",
+  "net.minecraft.client.server.LanServerDetection.LanServerDetector",
+  "net.minecraft.client.server.LanServerDetection.LanServerList",
   "and 80 more"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
+ "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "Exotelcraft-6.6.1-for-MC-26.3.jar",
-  "published": "2026-09-20"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "Exotelcraft-6.7.0-for-MC-26.3.jar",
+  "published": "2026-12-12"
  },
  "reports": {
   "works": 0,
@@ -78,5 +78,5 @@
   "class": "restart",
   "why": "@modify-args and @overwrite and @redirect and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; generates in the world"
  },
- "lacks": 870
+ "lacks": 1116
 }

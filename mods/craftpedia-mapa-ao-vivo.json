@@ -1,0 +1,64 @@
+{
+ "id": "craftpedia-mapa-ao-vivo",
+ "name": "CraftPedia: mapa ao vivo",
+ "version": "1.2.1+26.3",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/craftpedia-mapa-ao-vivo",
+ "author": "JUMP3R",
+ "description": "Mostra o mapa do seu mundo e quem está online, ao vivo, no site do CraftPedia. Shows your world's map and who is online, live, on the CraftPedia website.",
+ "needs": [
+  "net.fabricmc.fabric.api.message.v1.ServerMessageEvents.CommandMessage",
+  "net.fabricmc.fabric.api.message.v1.ServerMessageEvents.GameMessage",
+  "ServerMessageEvents.COMMAND_MESSAGE",
+  "ServerMessageEvents.GAME_MESSAGE",
+  "AdvancementType.createAnnouncement()",
+  "ChatType.EMOTE_COMMAND",
+  "ChatType.SAY_COMMAND",
+  "MinecraftServer.getRespawnData()",
+  "CompoundContainer.contains()",
+  "Panda.getMainGene()",
+  "ChunkGenerator.getTypeNameForDataFixer()",
+  "Team.getDeathMessageVisibility()"
+ ],
+ "roadmap": "Code next to data (0.3)",
+ "evidence": "Not run: Java did not start.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "craftpedia-fabric-1.2.1+26.3.jar",
+  "published": "2026-10-03"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "run": {
+  "passed": false,
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "main": 1,
+  "client": 1
+ },
+ "mixins": false,
+ "depends": [
+  "fabric-api",
+  "fabricloader",
+  "java",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "partial",
+  "why": "runs threads of its own"
+ },
+ "lacks": 12
+}

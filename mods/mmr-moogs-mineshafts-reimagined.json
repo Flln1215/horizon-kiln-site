@@ -1,7 +1,7 @@
 {
  "id": "mmr-moogs-mineshafts-reimagined",
  "name": "MMR - Moog's Mineshafts Reimagined",
- "version": "1.1.0",
+ "version": "1.2.1",
  "status": "may-work",
  "statusLabel": "Should work",
  "statusMeaning": "Its content is data; Kiln 0.2.0 generates its structures in Horizon's worlds. Not tried in the game.",
@@ -10,13 +10,13 @@
  "description": "Large and complex mineshafts themed for various biomes and dimensions. Filled with loot and mobs",
  "needs": [],
  "roadmap": "",
- "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers. Data only, with 711 structure files: Kiln 0.2.0 generates structures from data in Horizon's worlds. Not tried in the game.",
+ "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers. Data only, with 772 structure files: Kiln 0.2.0 generates structures from data in Horizon's worlds. Not tried in the game.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "MoogsMineshaftsReimagined-universal-1.21-1.1.0.jar",
-  "published": "2026-10-01"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "MoogsMineshaftsReimagined-universal-1.21-1.2.1.jar",
+  "published": "2026-12-09"
  },
  "reports": {
   "works": 0,

@@ -1,7 +1,7 @@
 {
  "id": "fabric-gui-imgui",
  "name": "Fabric Gui ImGui",
- "version": "26.3-1.2.1+imgui.1.92.7.1",
+ "version": "26.3-1.3.0+imgui.1.92.7.1",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -23,10 +23,10 @@
  "evidence": "",
  "library": true,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "fabric-gui-imgui-26.3-1.2.1+imgui.1.92.7.1.jar",
-  "published": "2026-09-27"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "fabric-gui-imgui-26.3-1.3.0+imgui.1.92.7.1-mc.jar",
+  "published": "2026-12-09"
  },
  "reports": {
   "works": 0,

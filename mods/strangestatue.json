@@ -1,7 +1,7 @@
 {
  "id": "strangestatue",
  "name": "Strange Statue",
- "version": "26.3",
+ "version": "1.1",
  "status": "may-work",
  "statusLabel": "Should work",
  "statusMeaning": "Its content is data; Kiln 0.2.0 generates its structures in Horizon's worlds. Not tried in the game.",
@@ -10,11 +10,11 @@
  "description": "This mod ads an strange statue to the game...",
  "needs": [],
  "roadmap": "",
- "evidence": "Data only, with 2 structure files: Kiln 0.2.0 generates structures from data in Horizon's worlds. Not tried in the game.",
+ "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers. Data only, with 2 structure files: Kiln 0.2.0 generates structures from data in Horizon's worlds. Not tried in the game.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "file": "strange_statue_mod_26_3.jar",
   "published": "2026-10-17"
  },

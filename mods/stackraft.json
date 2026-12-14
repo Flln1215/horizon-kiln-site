@@ -1,7 +1,7 @@
 {
  "id": "stackraft",
  "name": "Stackraft",
- "version": "2.4+mod",
+ "version": "2.5+mod",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
@@ -13,10 +13,10 @@
  "evidence": "Its code calls nothing in Minecraft or the Fabric API that Kiln would have to provide. Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "stackraft-v2.4+mod.jar",
-  "published": "2026-09-15"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "stackraft-v2.5+mod.jar",
+  "published": "2026-12-09"
  },
  "reports": {
   "works": 0,

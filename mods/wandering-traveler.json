@@ -1,22 +1,22 @@
 {
  "id": "wandering-traveler",
  "name": "Wandering Traveler",
- "version": "1.6.0+fabric",
+ "version": "2.0.0+fabric",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
  "url": "https://modrinth.com/mod/wandering-traveler",
  "author": "ChillPavz",
- "description": "Shows an RPG-style title in hand made 3D art whenever you enter a new biome or dimension. Comes with 67 titles for vanilla dimensions and biomes, supports modded biomes and works without a resource pack",
+ "description": "Shows an RPG-style title in hand made 3D art whenever you enter a new biome or dimension. Comes with over 100 titles for biomes and dimensions, vanilla and modded, and works without a resource pack",
  "needs": [],
  "roadmap": "",
  "evidence": "No classes at the top level of the file (only nested jars); not scanned.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "wanderingtraveler-fabric-1.6.0.jar",
-  "published": "2026-10-18"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "wanderingtraveler-fabric-2.0.0.jar",
+  "published": "2026-12-10"
  },
  "reports": {
   "works": 0,

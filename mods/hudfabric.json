@@ -1,22 +1,32 @@
 {
  "id": "hudfabric",
  "name": "HudFabric",
- "version": "1.0.9-9",
- "status": "not-checked",
- "statusLabel": "Not checked",
- "statusMeaning": "In the catalogue, not checked yet.",
+ "version": "1.1.0-9",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/hudfabric",
  "author": "ABC_Nova",
- "description": "Client-side Fabric HUD editor with movable modules, privacy-safe settings sharing, and Minecraft 1.21–26.3 support.",
- "needs": [],
- "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-03 (573669bf) (102 classes, 214 members). Not run yet.",
+ "description": "Client-side Fabric HUD by Nova (ABC_Nova) with a configurable editor and privacy-safe layout sharing; MIT licensed for Minecraft 1.21–26.4.",
+ "needs": [
+  "Mixin: 3 points inside the game's methods",
+  "org.lwjgl.sdl.SDLDialog",
+  "org.lwjgl.sdl.SDLProperties",
+  "org.lwjgl.sdl.SDL_DialogFileCallback",
+  "org.lwjgl.sdl.SDL_DialogFileFilter",
+  "org.lwjgl.sdl.SDL_DialogFileFilter.Buffer",
+  "org.lwjgl.system.MemoryUtil",
+  "StyledFormat.SIDEBAR_DEFAULT",
+  "PlayerScoreEntry.formatValue()"
+ ],
+ "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
+ "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "HudFabric-1.0.9-9-26.3.jar",
-  "published": "2026-11-13"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "HudFabric-1.1.0-9-26.3.jar",
+  "published": "2026-12-10"
  },
  "reports": {
   "works": 0,
@@ -26,8 +36,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -44,8 +54,8 @@
   "minecraft"
  ],
  "softOff": {
-  "class": "safe",
-  "why": "only events, HUD, keys, commands and guarded mixin handlers"
+  "class": "restart",
+  "why": "@redirect into the game's classes; runs threads of its own"
  },
- "lacks": 0
+ "lacks": 8
 }

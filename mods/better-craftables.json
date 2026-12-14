@@ -1,7 +1,7 @@
 {
  "id": "better-craftables",
  "name": "Better Craftables",
- "version": "v8.0.0+mod",
+ "version": "v8.1.0+mod",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
@@ -13,10 +13,10 @@
  "evidence": "Data only, no Java code: Horizon's mod browser imports its data; nothing for Kiln to run.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "BetterCraftables_v8.0.0+mod_mc26.3.jar",
-  "published": "2026-09-15"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "BetterCraftables_v8.1.0+mod_mc26.3-26.4.jar",
+  "published": "2026-12-08"
  },
  "reports": {
   "works": 0,

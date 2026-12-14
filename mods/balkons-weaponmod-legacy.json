@@ -1,7 +1,7 @@
 {
  "id": "balkons-weaponmod-legacy",
  "name": "Balkon's WeaponMod: Legacy",
- "version": "Fabric-26.3-1.25.2",
+ "version": "Fabric-26.3-1.26.0",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -16,7 +16,6 @@
   "net.minecraft.world.item.ProjectileItem.PositionFunction",
   "net.minecraft.world.level.ServerExplosion.StackCollector",
   "Camera.NearPlane.getPointOnPlane()",
-  "MultiPlayerGameMode.attack()",
   "EntityRenderDispatcher.options",
   "DefaultDispenseItemBehavior.playSound()",
   "ClientboundGameEventPacket.PLAY_ARROW_HIT_SOUND",
@@ -29,14 +28,21 @@
   "LivingEntity.invulnerableTime",
   "LivingEntity.setArrowCount()",
   "Creeper.ignite()",
+  "AbstractArrow.findHitEntity()",
+  "AbstractArrow.getEffectSource()",
+  "AbstractArrow.inGroundTime",
+  "AbstractArrow.shakeTime",
   "Boat.addAdditionalSaveData()",
   "Boat.defineSynchedData()",
   "Item.Properties.arch$tab()",
+  "ProjectileItem.createDispenseConfig()",
   "ProjectileItem.shoot()",
   "EnchantmentHelper.doPostAttackEffectsWithItemSource()",
   "EnchantmentHelper.modifyKnockback()",
   "EnchantmentHelper.onProjectileSpawned()",
+  "EnchantmentHelper.updateEnchantments()",
   "ServerExplosion.addOrAppendStack()",
+  "Block.arch$holder()",
   "BlockState.entityInside()",
   "BlockState.onExplosionHit()"
  ],
@@ -44,10 +50,10 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "weaponmod-fabric-26.3-1.25.2.jar",
-  "published": "2026-10-20"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "weaponmod-fabric-26.3-1.26.0.jar",
+  "published": "2026-12-04"
  },
  "reports": {
   "works": 0,
@@ -57,8 +63,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -78,5 +84,5 @@
   "class": "partial",
   "why": "data pack files (recipes, loot, tags) stay"
  },
- "lacks": 29
+ "lacks": 35
 }

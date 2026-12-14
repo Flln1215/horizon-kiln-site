@@ -1,7 +1,7 @@
 {
  "id": "glowing-eyeblossom",
  "name": "Glowing Eyeblossom",
- "version": "1.4.1",
+ "version": "1.4.2",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -16,10 +16,10 @@
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "glowing-eyeblossom-fabric-mc26.2-1.4.1.jar",
-  "published": "2026-08-16"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "glowing-eyeblossom-fabric-mc26.2-1.4.2.jar",
+  "published": "2026-12-11"
  },
  "reports": {
   "works": 0,

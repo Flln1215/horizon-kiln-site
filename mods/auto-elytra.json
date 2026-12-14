@@ -1,7 +1,7 @@
 {
  "id": "auto-elytra",
  "name": "Auto Elytra",
- "version": "2.0.0U26.3.X",
+ "version": "2.0.0U26.3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -15,8 +15,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "file": "AE_2.0.0U26.3.X.jar",
   "published": "2026-11-29"
  },

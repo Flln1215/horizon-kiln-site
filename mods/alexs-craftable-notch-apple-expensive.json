@@ -1,0 +1,37 @@
+{
+ "id": "alexs-craftable-notch-apple-expensive",
+ "name": "Expensive Craftable Notch Apple: Hard Golden Apple Recipe",
+ "version": "1.0.0+1.20.2+mod",
+ "status": "not-checked",
+ "statusLabel": "Not checked",
+ "statusMeaning": "In the catalogue, not checked yet.",
+ "url": "https://modrinth.com/mod/alexs-craftable-notch-apple-expensive",
+ "author": "AlexGodly",
+ "description": "Craft the Enchanted Golden Apple with an expensive, late-game recipe: 4 blocks of gold, 4 blocks of diamond and a golden apple. Data pack and mod, 1.13 to 26.3.",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "Data only, no Java code: Horizon's mod browser imports its data; nothing for Kiln to run.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "alexs-craftable-notch-apple-expensive-1.0.0+1.20.2.jar",
+  "published": "2026-12-06"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "entrypoints": {},
+ "mixins": false,
+ "depends": [
+  "fabric-resource-loader-v0"
+ ],
+ "softOff": {
+  "class": "partial",
+  "why": "data pack files (recipes, loot, tags) stay"
+ },
+ "lacks": 0
+}

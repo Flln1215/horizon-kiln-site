@@ -1,0 +1,58 @@
+{
+ "id": "creeper-confetti",
+ "name": "Creeper Confetti",
+ "version": "5.2.1-fabric",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/creeper-confetti",
+ "author": "SR2610",
+ "description": "Replacing Creeper Explosions with harmless Confetti since 2014",
+ "needs": [
+  "GameTestHelper.assertBlockNotPresent()",
+  "GameTestHelper.assertValueEqual()",
+  "GameTestHelper.runAfterDelay()",
+  "GameTestHelper.setBlock()",
+  "GameTestHelper.spawnWithNoFreeWill()",
+  "Creeper.ignite()"
+ ],
+ "roadmap": "Code next to data (0.3)",
+ "evidence": "Not run: Java did not start.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "creeperconfetti-fabric-26.3-5.2.1.jar",
+  "published": "2026-12-05"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "run": {
+  "passed": false,
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "main": 1,
+  "client": 1
+ },
+ "mixins": true,
+ "depends": [
+  "fabric-api",
+  "fabricloader",
+  "java",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "partial",
+  "why": "registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
+ },
+ "lacks": 6
+}

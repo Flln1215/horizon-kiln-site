@@ -1,7 +1,7 @@
 {
  "id": "irissearch",
  "name": "Iris & Oculus Search",
- "version": "1.8.4-fabric",
+ "version": "1.9.0-fabric",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -24,10 +24,10 @@
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "IrisSearch-1.8.4-fabric.jar",
-  "published": "2026-10-31"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "IrisSearch-1.9.0-fabric.jar",
+  "published": "2026-12-09"
  },
  "reports": {
   "works": 0,

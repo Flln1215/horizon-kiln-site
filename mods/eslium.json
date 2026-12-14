@@ -1,7 +1,7 @@
 {
  "id": "eslium",
  "name": "Eslium",
- "version": "4.9.0-alpha",
+ "version": "4.10.2-alpha",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -14,11 +14,29 @@
   "net.minecraft.client.multiplayer.PingDebugMonitor",
   "net.minecraft.network.PacketProcessor.ListenerAndPacket",
   "Connection.genericsFtw()",
+  "DamageSources.explosion()",
   "Entity.removalReason",
   "Entity.updateDataBeforeSync()",
   "EndCrystal.setShowBottom()",
   "EndCrystal.time",
+  "Player.attackVisualEffects()",
+  "Player.autoSpinAttackDmg",
+  "Player.baseDamageScaleFactor()",
+  "Player.canCriticalAttack()",
+  "Player.cannotAttack()",
+  "Player.cannotAttackWithItem()",
+  "Player.causeExtraKnockback()",
+  "Player.createAttackSource()",
+  "Player.damageStatsAndHearts()",
+  "Player.deflectProjectile()",
+  "Player.doSweepAttack()",
+  "Player.getEnchantedDamage()",
+  "Player.getKnockback()",
+  "Player.isSweepAttack()",
+  "Player.itemAttackInteraction()",
+  "Player.playServerSideSound()",
   "AbstractMinecart.createMinecart()",
+  "Item.getAttackDamageBonus()",
   "MinecartItem.type",
   "Block.isEnabled()"
  ],
@@ -26,10 +44,10 @@
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "eslium-4.9.0-alpha+26.3.jar",
-  "published": "2026-10-19"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "eslium-4.10.2-alpha+26.3.jar",
+  "published": "2026-12-12"
  },
  "reports": {
   "works": 0,
@@ -48,5 +66,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes"
  },
- "lacks": 10
+ "lacks": 28
 }

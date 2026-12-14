@@ -1,7 +1,7 @@
 {
  "id": "ultramove",
  "name": "Ultramove",
- "version": "0.8b_mod",
+ "version": "0.8.1b_mod",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
@@ -13,10 +13,10 @@
  "evidence": "Data only, no Java code: Horizon's mod browser imports its data; nothing for Kiln to run.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "file": "ultramove-0.8b.jar",
-  "published": "2026-09-15"
+  "published": "2026-12-10"
  },
  "reports": {
   "works": 0,

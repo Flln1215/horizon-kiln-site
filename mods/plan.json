@@ -1,7 +1,7 @@
 {
  "id": "plan",
  "name": "Plan | Player Analytics",
- "version": "5.9+build.3904+fabric",
+ "version": "5.9+build.3945+fabric",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -9,7 +9,7 @@
  "author": "AuroraLS3",
  "description": "The Ultimate Tool to monitor Minecraft player activity! Bukkit/Sponge/Bungee/Velocity support.",
  "needs": [
-  "Mixin: 3 points inside the game's methods",
+  "Mixin: 4 points inside the game's methods",
   "net.minecraft.network.protocol.handshake.ClientIntentionPacket",
   "net.minecraft.server.commands.KickCommand",
   "net.minecraft.server.dedicated.DedicatedPlayerList",
@@ -26,10 +26,10 @@
  "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "PlanFabric-5.9-build-3904.jar",
-  "published": "2026-11-22"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "PlanFabric-5.9-dev-build-3945.jar",
+  "published": "2026-12-12"
  },
  "reports": {
   "works": 0,

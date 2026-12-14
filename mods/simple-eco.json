@@ -1,7 +1,7 @@
 {
  "id": "simple-eco",
- "name": "Lightweight Simple Eco",
- "version": "3.2-enhanced+26.3-fabric",
+ "name": "Simple Economy",
+ "version": "3.3-sb-enhanced+26.3-fabric",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -9,17 +9,16 @@
  "author": "TAMIR-STUDIO",
  "description": "💰 Simple Eco - The Ultimate Lightweight SMP Economy Mod\n\nTurn your server into a full economy: shops, player trading, auctions, orders, homes, teleport menus and more!\n\n🐞 Bug reports & benchmarks: simpleeco.82-70-209-101.sslip.io",
  "needs": [
-  "an access widener",
-  "ServerPlayer.getIpAddress()"
+  "an access widener"
  ],
- "roadmap": "Code next to data (0.3), Mixin (0.5)",
+ "roadmap": "Mixin (0.5)",
  "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "SimpleEco-Fabric-3.2-Enhanced+26.3.jar",
-  "published": "2026-11-28"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "SimpleEco-Fabric-3.3-Super-Bloated-Enhanced+26.3.jar",
+  "published": "2026-12-08"
  },
  "reports": {
   "works": 0,
@@ -29,8 +28,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-29",
-  "kiln": "development build 2026-11-28 (fa6bd802)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -49,5 +48,5 @@
   "class": "partial",
   "why": "runs threads of its own; has network channels"
  },
- "lacks": 1
+ "lacks": 0
 }

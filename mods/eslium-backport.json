@@ -1,0 +1,70 @@
+{
+ "id": "eslium-backport",
+ "name": "Eslium Backport",
+ "version": "4.10.0-alpha-26.3",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/eslium-backport",
+ "author": "sz_co",
+ "description": "Predicts server actions : general latency/ping effects optimizer now available on Minecraft 1.14 through 26.4",
+ "needs": [
+  "an access widener",
+  "Mixin: 3 points inside the game's methods",
+  "net.minecraft.client.multiplayer.PingDebugMonitor",
+  "net.minecraft.network.PacketProcessor.ListenerAndPacket",
+  "Connection.genericsFtw()",
+  "DamageSources.explosion()",
+  "Entity.removalReason",
+  "Entity.updateDataBeforeSync()",
+  "EndCrystal.setShowBottom()",
+  "EndCrystal.time",
+  "Player.attackVisualEffects()",
+  "Player.autoSpinAttackDmg",
+  "Player.baseDamageScaleFactor()",
+  "Player.canCriticalAttack()",
+  "Player.cannotAttack()",
+  "Player.cannotAttackWithItem()",
+  "Player.causeExtraKnockback()",
+  "Player.createAttackSource()",
+  "Player.damageStatsAndHearts()",
+  "Player.deflectProjectile()",
+  "Player.doSweepAttack()",
+  "Player.getEnchantedDamage()",
+  "Player.getKnockback()",
+  "Player.isSweepAttack()",
+  "Player.itemAttackInteraction()",
+  "Player.playServerSideSound()",
+  "AbstractMinecart.createMinecart()",
+  "Item.getAttackDamageBonus()",
+  "MinecartItem.type",
+  "Block.isEnabled()"
+ ],
+ "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
+ "evidence": "",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "eslium-4.10.0-alpha+26.3.jar",
+  "published": "2026-12-12"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "entrypoints": {},
+ "mixins": true,
+ "depends": [
+  "fabricloader",
+  "java",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "restart",
+  "why": "@redirect into the game's classes"
+ },
+ "lacks": 28
+}

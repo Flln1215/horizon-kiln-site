@@ -1,7 +1,7 @@
 {
  "id": "where-hwdgaf",
  "name": "where",
- "version": "2.2.0",
+ "version": "2.4.1",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -9,21 +9,24 @@
  "author": "hwdgaf",
  "description": "beam, player locator bar, text display indicators for compass, lodestone and recovery compass, treasure, structure, abandoned camp maps for vanilla minecraft better navigation",
  "needs": [
+  "net.minecraft.client.gui.contextualbar.LocatorBar",
   "net.minecraft.client.waypoints.ClientWaypointManager",
   "ClientPacketListener.getWaypointManager()",
   "RenderTypes.debugFilledBox()",
   "TrackedWaypoint.empty()",
+  "TrackedWaypoint.id()",
   "TrackedWaypoint.setPosition()",
+  "TrackedWaypoint.yawAngleToCamera()",
   "WaypointStyleAssets.DEFAULT"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "exotherm-but-where-universal-2.2.0 (latest).jar",
-  "published": "2026-11-20"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "exotherm-but-where-universal-2.4.1 (latest).jar",
+  "published": "2026-12-09"
  },
  "reports": {
   "works": 0,
@@ -33,8 +36,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-21",
-  "kiln": "development build 2026-11-21 (3f1dc50b)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -53,5 +56,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 6
+ "lacks": 9
 }

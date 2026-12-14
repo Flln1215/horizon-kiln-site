@@ -1,0 +1,37 @@
+{
+ "id": "alexs-dragon-drops",
+ "name": "Dragon Drops: Elytra, Egg & Head Every Kill",
+ "version": "1.0.0+1.20.2+mod",
+ "status": "not-checked",
+ "statusLabel": "Not checked",
+ "statusMeaning": "In the catalogue, not checked yet.",
+ "url": "https://modrinth.com/mod/alexs-dragon-drops",
+ "author": "AlexGodly",
+ "description": "The Ender Dragon drops an elytra, a dragon egg, a dragon head and 16 dragon breath every time, and more with Looting. Data pack and mod, 1.14 to 26.3.",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "Its code calls nothing in Minecraft or the Fabric API that Kiln would have to provide. Not run yet.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "dragon_drops_1.0.0_mod_1.20.2-26.3.jar",
+  "published": "2026-11-30"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "entrypoints": {},
+ "mixins": false,
+ "depends": [
+  "fabric-resource-loader-v0"
+ ],
+ "softOff": {
+  "class": "partial",
+  "why": "data pack files (recipes, loot, tags) stay"
+ },
+ "lacks": 0
+}

@@ -1,0 +1,93 @@
+{
+ "id": "andromeda",
+ "name": "Andromeda",
+ "version": "2.5.0+mc26.3+fabric",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/andromeda",
+ "author": "zenfyr",
+ "description": "Highly configurable, modular tweaks/additions mod!",
+ "needs": [
+  "an access widener",
+  "Mixin: 59 points inside the game's methods",
+  "net.minecraft.client.gui.screens.debug.GameModeSwitcherScreen.GameModeSlot",
+  "net.minecraft.client.renderer.state.gui.TiledBlitRenderState",
+  "net.minecraft.core.dispenser.MinecartDispenseItemBehavior",
+  "net.minecraft.world.entity.ai.gossip.GossipContainer",
+  "net.minecraft.world.entity.ai.gossip.GossipType",
+  "net.minecraft.world.entity.vehicle.minecart.OldMinecartBehavior",
+  "net.minecraft.world.inventory.ItemCombinerMenuSlotDefinition.Builder",
+  "net.minecraft.world.level.levelgen.feature.EndSpikeFeature.SpikeCacheLoader",
+  "GameModeSwitcherScreen.slots",
+  "ClientBundleTooltip.<init>()",
+  "MinecraftServer.pulsar$getReloadListener()",
+  "ServerLevel.am$get()",
+  "ServerLevel.getDragons()",
+  "TemptGoal.calmDown",
+  "TemptGoal.targetingConditions",
+  "Bee.setStayOutOfHiveCountdown()",
+  "Bee.BeePollinateGoal.hasPollinatedLongEnough()",
+  "EndCrystal.showsBottom()",
+  "FallingBlockEntity.<init>()",
+  "ItemEntity.DATA_ITEM",
+  "ItemEntity.setNeverPickUp()",
+  "WanderingTrader.setWanderTarget()",
+  "AbstractMinecart.createMinecart()",
+  "AbstractMinecart.getMaxSpeed()",
+  "MinecartFurnace.fuel",
+  "MinecartFurnace.push",
+  "AbstractFurnaceMenu.isLit()",
+  "ItemCombinerMenuSlotDefinition.create()",
+  "ResultContainer.awardUsedRecipes()",
+  "DamageResistant.isResistantTo()",
+  "Level.am$get()",
+  "Level.explode()",
+  "BeehiveBlockEntity.IGNORED_BEE_TAGS",
+  "BeehiveBlockEntity.getBees()",
+  "ChunkAccess.problemPath()",
+  "LootContextParamSets.ENTITY_INTERACT",
+  "Vec3.atLowerCornerWithOffset()"
+ ],
+ "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
+ "evidence": "Not run: Java did not start.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "andromeda-fabric-2.5.0+mc26.3.jar",
+  "published": "2026-12-09"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "run": {
+  "passed": false,
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "server": 1,
+  "client": 1,
+  "main": 1,
+  "modmenu": 1
+ },
+ "mixins": true,
+ "depends": [
+  "fabric-api",
+  "fabricloader",
+  "minecraft",
+  "pulsar"
+ ],
+ "softOff": {
+  "class": "restart",
+  "why": "@redirect and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; generates in the world"
+ },
+ "lacks": 37
+}

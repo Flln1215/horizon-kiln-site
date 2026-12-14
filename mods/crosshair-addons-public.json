@@ -1,7 +1,7 @@
 {
  "id": "crosshair-addons-public",
  "name": "Crosshair Addons Public",
- "version": "2.2.2+26.3",
+ "version": "2.2.3+26.3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -9,16 +9,17 @@
  "author": "Walksy",
  "description": "Provides helpful icons around the crosshair when certain conditions are met.",
  "needs": [
+  "Mixin: 1 point inside the game's methods",
   "ClientboundGameEventPacket.PLAY_ARROW_HIT_SOUND"
  ],
- "roadmap": "Code next to data (0.3)",
+ "roadmap": "Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "CrosshairAddons-2.2.2+26.3.jar",
-  "published": "2026-11-11"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "CrosshairAddons-2.2.3+26.3.jar",
+  "published": "2026-12-11"
  },
  "reports": {
   "works": 0,
@@ -28,8 +29,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -46,8 +47,8 @@
   "walksylib"
  ],
  "softOff": {
-  "class": "safe",
-  "why": "only events, HUD, keys, commands and guarded mixin handlers"
+  "class": "restart",
+  "why": "@wrap-method into the game's classes"
  },
  "lacks": 1
 }

@@ -7,7 +7,7 @@
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/headbrowser",
  "author": "TheVoidBlock",
- "description": "Client side mod to browse and get over 80,000 unique Minecraft heads",
+ "description": "Browse over 80,000 unique Minecraft heads straight from your Minecraft client!",
  "needs": [
   "Mixin: 3 points inside the game's methods",
   "WorldDataConfiguration.DEFAULT"
@@ -16,8 +16,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "file": "headbrowser-3.0.0+26.3.jar",
   "published": "2026-11-28"
  },

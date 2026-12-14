@@ -1,7 +1,7 @@
 {
  "id": "buildcraftrefabricated",
  "name": "BuildCraft Refabricated",
- "version": "26.10.15+mc26.3",
+ "version": "26.12.9+mc26.3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -24,6 +24,7 @@
   "FilteringStorage.insertOnlyOf()",
   "RecipeBookComponent.<init>()",
   "RenderPipelines.DEBUG_QUADS",
+  "RenderPipelines.OIT_DEBUG_QUADS",
   "BlockEntityRenderer.shouldRender()",
   "ItemModelResolver.appendItemLayers()",
   "RenderTypes.debugFilledBox()",
@@ -31,30 +32,34 @@
   "RenderTypes.linesTranslucent()",
   "RenderTypes.linesTranslucentNoDepthWrite()",
   "SpriteContents.transparency()",
+  "DataComponentHolder.is()",
+  "DataComponentHolder.is()",
+  "DataComponentHolder.is()",
+  "DataComponentHolder.is()",
   "PatchedDataComponentMap.hasNonDefault()",
   "PatchedDataComponentMap.set()",
+  "NbtAccounter.uncompressedQuota()",
   "ExtraCodecs.optionalEmptyMap()",
-  "LinearInterpolationHandler.create()",
-  "BedBlock.getConnectedDirection()",
-  "WallHangingSignBlock.FACING",
-  "FlowingFluid.getFlow()",
-  "FlowingFluid.getHeight()",
-  "FlowingFluid.getShape()",
-  "FlowingFluid.getSpreadDelay()",
-  "FlowingFluid.tick()",
-  "Node.cameFrom",
-  "Node.f",
-  "Node.g",
-  "Node.h"
+  "Clearable.clearRemoved()",
+  "Clearable.getBlockPos()",
+  "Clearable.getBlockState()",
+  "Clearable.getLevel()",
+  "Clearable.isRemoved()",
+  "Clearable.level",
+  "Clearable.loadWithComponents()",
+  "Clearable.saveCustomOnly()",
+  "Clearable.setChanged()",
+  "Clearable.setRemoved()",
+  "and 24 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "BCRefabricated-26.10.15+mc26.3.jar",
-  "published": "2026-10-15"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "BCRefabricated-26.12.9+mc26.3.jar",
+  "published": "2026-12-09"
  },
  "reports": {
   "works": 0,
@@ -64,8 +69,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -87,7 +92,7 @@
  ],
  "softOff": {
   "class": "restart",
-  "why": "@redirect into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
+  "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; generates in the world"
  },
- "lacks": 36
+ "lacks": 64
 }

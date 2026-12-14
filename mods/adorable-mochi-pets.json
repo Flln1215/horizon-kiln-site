@@ -1,7 +1,7 @@
 {
  "id": "adorable-mochi-pets",
  "name": "Mochi Pets",
- "version": "0.32.4+26.3",
+ "version": "0.34.3+26.3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -9,6 +9,7 @@
  "author": "emreconf",
  "description": "Raise your own Mochi: a chubby red-panda companion that levels up, guards you, mines, carries your loot and even becomes a rideable dragon. 24 colours, 46 animations, hand-drawn effects.",
  "needs": [
+  "Mixin: 1 point inside the game's methods",
   "FabricParticleTypes.complex()",
   "ConventionalBiomeTags.IS_CAVE",
   "ConventionalBiomeTags.IS_DRY",
@@ -31,34 +32,34 @@
   "ConventionalBiomeTags.IS_WINDSWEPT",
   "Screenshot.grab()",
   "BatModel.setupAnim()",
+  "AllayModel.setupAnim()",
   "DolphinModel.setupAnim()",
+  "ModelLayers.ALLAY",
   "ModelLayers.BAT",
   "ModelLayers.DOLPHIN",
+  "ModelLayers.PHANTOM",
   "ModelLayers.SKELETON",
+  "PhantomModel.setupAnim()",
   "SkeletonModel.setupAnim()",
   "SkeletonModel.translateToHand()",
+  "AllayRenderState.holdingAnimationProgress",
+  "AllayRenderState.isDancing",
+  "AllayRenderState.isSpinning",
+  "AllayRenderState.spinningProgress",
   "DolphinRenderState.isMoving",
+  "PhantomRenderState.flapTime",
+  "PhantomRenderState.size",
   "SkeletonRenderState.isHoldingBow",
-  "EntityDataSerializers.OPTIONAL_BLOCK_POS",
-  "ServerLevel.areEntitiesActuallyLoadedAndTicking()",
-  "ServerLevel.getEntityInAnyDimension()",
-  "ServerPlayer.getLastClientInput()",
-  "ServerPlayer.mayInteract()",
-  "BiomeTags.IS_SAVANNA",
-  "BiomeTags.SPAWNS_COLD_VARIANT_FARM_ANIMALS",
-  "DamageTypes.CRAMMING",
-  "DamageTypes.DRY_OUT",
-  "AreaEffectCloud.isWaiting()",
-  "and 16 more"
+  "and 20 more"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3)",
+ "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "mochipets-0.32.4+26.3.jar",
-  "published": "2026-11-22"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "mochipets-0.34.3+26.3.jar",
+  "published": "2026-12-11"
  },
  "reports": {
   "works": 0,
@@ -68,8 +69,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-23",
-  "kiln": "development build 2026-11-23 (5434d019)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -82,7 +83,7 @@
   "jei_mod_plugin": 1,
   "voicechat": 1
  },
- "mixins": false,
+ "mixins": true,
  "depends": [
   "fabric-api",
   "fabricloader",
@@ -94,5 +95,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; generates in the world"
  },
- "lacks": 56
+ "lacks": 64
 }

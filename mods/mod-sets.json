@@ -1,0 +1,38 @@
+{
+ "id": "mod-sets",
+ "name": "Mod Sets",
+ "version": "2.2.4",
+ "status": "not-checked",
+ "statusLabel": "Not checked",
+ "statusMeaning": "In the catalogue, not checked yet.",
+ "url": "https://modrinth.com/mod/mod-sets",
+ "author": "settingdust",
+ "description": "Control mods loading with gui. Useful for modpack and server with optional function. And also for geeks want to control mods without file operating.",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (9 classes, 17 members). Not run yet.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "mod-sets-2.2.4.jar",
+  "published": "2026-12-10"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "entrypoints": {},
+ "mixins": false,
+ "depends": [
+  "fabricloader",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "safe",
+  "why": "only events, HUD, keys, commands and guarded mixin handlers"
+ },
+ "lacks": 0
+}

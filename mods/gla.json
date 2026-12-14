@@ -1,7 +1,7 @@
 {
  "id": "gla",
  "name": "GLA",
- "version": "1.1.2",
+ "version": "1.2.0",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -11,16 +11,17 @@
  "needs": [
   "net.minecraft.launchwrapper.ITweaker",
   "org.lwjgl.opengl.GL",
+  "org.lwjgl.sdl.SDLHints",
   "org.lwjgl.system.Configuration"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3)",
  "evidence": "",
  "library": true,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "gla-1.1.2.jar",
-  "published": "2026-12-02"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "gla-1.2.0.jar",
+  "published": "2026-12-09"
  },
  "reports": {
   "works": 0,
@@ -37,5 +38,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 3
+ "lacks": 4
 }

@@ -1,31 +1,62 @@
 {
  "id": "wywf",
  "name": "WyWF",
- "version": "1.4.1+26.3",
+ "version": "2.0.1+26.3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/wywf",
  "author": "mermagudyan",
- "description": "Minecraft seed finder right in the world creation menu in the seed input field",
+ "description": "Minecraft seed finder with a visual query builder, interactive 2D and 3D world previews, and local server verification (and the seed input field)",
  "needs": [
   "an access widener",
+  "Mixin: 3 points inside the game's methods",
+  "net.minecraft.client.gui.screens.worldselection.WorldCreationContext.OptionsModifier",
+  "net.minecraft.client.renderer.state.gui.PanoramaRenderState",
+  "org.lwjgl.system.MemoryUtil",
+  "CreateWorldScreen.createFromExisting()",
+  "CreateWorldScreen.createTempDataPackDirFromExistingWorld()",
+  "WorldCreationContext.withOptions()",
+  "WorldCreationUiState.getGameRules()",
   "WorldCreationUiState.getSeed()",
+  "WorldCreationUiState.isBonusChest()",
+  "WorldCreationUiState.isDebug()",
+  "WorldCreationUiState.isGenerateStructures()",
   "WorldCreationUiState.setSeed()",
+  "WorldOpenFlows.createLevelFromExistingSettings()",
+  "WorldOpenFlows.recreateWorldData()",
+  "WorldSelectionList.getSelectedOpt()",
+  "GuiRenderState.panoramaRenderState",
+  "IntegratedServer.getRespawnData()",
+  "IntegratedServer.onServerCrash()",
+  "MinecraftServer.spin()",
+  "ReloadableServerResources.fullRegistries()",
+  "LoggingLevelLoadListener.forSingleplayer()",
+  "LevelHeightAccessor.create()",
+  "WorldDataConfiguration.CODEC",
+  "BiomeManager.withDifferentSource()",
   "BiomeSource.findBiomeHorizontal()",
+  "ChunkGeneratorStructureState.possibleStructureSets()",
+  "ChunkStatus.CODEC",
+  "RegionFileVersion.VERSION_CUSTOM",
+  "PersistentEntitySectionManager.processPendingLoads()",
+  "PersistentEntitySectionManager.updateChunkStatus()",
+  "WorldDimensions.CODEC",
   "DensitySampler.bind()",
   "DensitySampler.Bound.sampleVolume()",
   "ConcentricRingsStructurePlacement.count()",
-  "StructurePlacement.applyAdditionalChunkRestrictions()"
+  "StructurePlacement.applyAdditionalChunkRestrictions()",
+  "LevelStorageSource.LevelStorageAccess.getLevelDirectory()",
+  "LevelStorageSource.LevelStorageAccess.renameLevel()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "wywf-1.4.1+26.3.jar",
-  "published": "2026-09-15"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "wywf-2.0.1+26.3.jar",
+  "published": "2026-12-11"
  },
  "reports": {
   "works": 0,
@@ -35,8 +66,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -47,6 +78,7 @@
  },
  "mixins": true,
  "depends": [
+  "diylib",
   "fabric-api",
   "fabricloader",
   "java",
@@ -56,5 +88,5 @@
   "class": "partial",
   "why": "runs threads of its own"
  },
- "lacks": 7
+ "lacks": 37
 }

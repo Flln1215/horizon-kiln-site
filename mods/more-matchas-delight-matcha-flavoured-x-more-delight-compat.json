@@ -1,7 +1,7 @@
 {
  "id": "more-matchas-delight-matcha-flavoured-x-more-delight-compat",
  "name": "More Matcha's Delight",
- "version": "1.2+mod",
+ "version": "2+mod",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
@@ -10,13 +10,13 @@
  "description": "This is an addon for an addon which enables you to use More Delight's food with Matcha's own regeneration system!",
  "needs": [],
  "roadmap": "",
- "evidence": "Data only, no Java code: Horizon's mod browser imports its data; nothing for Kiln to run.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (11 classes, 7 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "MoreMatchaDelight.jar",
-  "published": "2026-11-22"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "more-matchas-delight-2.jar",
+  "published": "2026-12-08"
  },
  "reports": {
   "works": 0,
@@ -24,14 +24,28 @@
   "broken": 0,
   "latest": []
  },
- "entrypoints": {},
- "mixins": false,
+ "run": {
+  "passed": false,
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "main": 1,
+  "client": 1
+ },
+ "mixins": true,
  "depends": [
-  "fabric-resource-loader-v0"
+  "fabric-api",
+  "fabricloader",
+  "java",
+  "minecraft"
  ],
  "softOff": {
-  "class": "partial",
-  "why": "data pack files (recipes, loot, tags) stay"
+  "class": "safe",
+  "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
  "lacks": 0
 }

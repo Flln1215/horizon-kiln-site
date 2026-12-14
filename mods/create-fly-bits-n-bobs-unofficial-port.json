@@ -1,7 +1,7 @@
 {
  "id": "create-fly-bits-n-bobs-unofficial-port",
  "name": "Create Fly: Bits 'n' Bobs",
- "version": "2.3.5.3+fly-mc26.3",
+ "version": "2.3.5.4+fly-mc26.3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -17,18 +17,19 @@
   "NamespacedSchema.<init>()",
   "NamespacedSchema.registerBlockEntities()",
   "NamespacedSchema.registerEntities()",
-  "SDLMouse.SDL_HideCursor()",
-  "SDLMouse.SDL_ShowCursor()",
+  "HorizontalDirectionalBlock.withBlockEntityDo()",
+  "SDLKeyboard.SDL_GetKeyboardFocus()",
+  "SDLMouse.SDL_SetWindowRelativeMouseMode()",
   "SDLMouse.SDL_WarpMouseInWindow()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "CreateBitsnBobs-2.3.5.3+fly-mc26.3.jar",
-  "published": "2026-11-09"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "CreateBitsnBobs-2.3.5.4+fly-mc26.3.jar",
+  "published": "2026-12-12"
  },
  "reports": {
   "works": 0,
@@ -38,8 +39,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -62,5 +63,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 10
+ "lacks": 11
 }

@@ -1,7 +1,7 @@
 {
  "id": "fishingfrenzy",
  "name": "Fishing Frenzy",
- "version": "1.2.3-26.3-fabric",
+ "version": "2.0.0-26.3-fabric",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -9,26 +9,31 @@
  "author": "VgLevelUp",
  "description": "Introduces a dynamic fishing experience inspired by Stardew Valley and Terraria. This mod adds new fishing rods, baits, and a variety of new fish with unique spawning conditions and fishing loot requirements.",
  "needs": [
-  "Mixin: 1 point inside the game's methods",
+  "Mixin: 4 points inside the game's methods",
   "FishingRodHookedTrigger.trigger()",
+  "SubmitNodeCollector.submitModelPart()",
+  "BiomeTags.REDUCED_WATER_AMBIENT_SPAWNS",
   "AbstractSchoolingFish.createAttributes()",
+  "AbstractSchoolingFish.dropFromLootTable()",
   "FishingHook.<init>()",
+  "FishingHook.pullEntity()",
   "FishingHook.retrieve()",
   "ItemUtils.onContainerDestroyed()",
   "BundleContents.Mutable.removeOne()",
   "BundleContents.Mutable.tryTransfer()",
   "EnchantmentHelper.getFishingLuckBonus()",
   "EnchantmentHelper.getFishingTimeReduction()",
-  "GameEvent.ITEM_INTERACT_START"
+  "GameEvent.ITEM_INTERACT_START",
+  "LootParams.getLuck()"
  ],
- "roadmap": "Code next to data (0.3), Mixin (0.5)",
+ "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "fishingfrenzy-fabric-26.3-1.2.3.jar",
-  "published": "2026-10-16"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "fishingfrenzy-fabric-26.3-2.0.0.jar",
+  "published": "2026-12-14"
  },
  "reports": {
   "works": 0,
@@ -38,8 +43,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -48,6 +53,9 @@
   "main": 1,
   "client": 1,
   "modmenu": 1,
+  "jei_mod_plugin": 1,
+  "emi": 1,
+  "rei_client": 1,
   "fabric-datagen": 1
  },
  "mixins": true,
@@ -62,5 +70,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes; generates in the world"
  },
- "lacks": 10
+ "lacks": 15
 }

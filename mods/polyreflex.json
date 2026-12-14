@@ -1,7 +1,7 @@
 {
  "id": "polyreflex",
  "name": "PolyReflex (Reflex / Anti-Lag / Hit-Reg)",
- "version": "0.2.1",
+ "version": "0.2.4",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -39,24 +39,26 @@
   "org.lwjgl.vulkan.VkSemaphoreCreateInfo",
   "org.lwjgl.vulkan.VkSemaphoreTypeCreateInfo",
   "org.lwjgl.vulkan.VkSemaphoreWaitInfo",
+  "org.lwjgl.vulkan.VkSubmitInfo",
   "org.lwjgl.vulkan.VkSubmitInfo2",
   "org.lwjgl.vulkan.VkSubmitInfo2.Buffer",
   "org.lwjgl.vulkan.VkSurfaceCapabilitiesKHR",
   "org.lwjgl.vulkan.VkSwapchainCreateInfoKHR",
+  "org.lwjgl.vulkan.VkTimelineSemaphoreSubmitInfo",
   "MemoryStack.UTF8()",
   "MemoryStack.ints()",
   "MemoryStack.longs()",
   "MemoryStack.mallocPointer()",
-  "MemoryStack.ncalloc()"
+  "and 1 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2)",
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "polyreflex-0.2.1+26.3.jar",
-  "published": "2026-11-16"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "polyreflex-0.2.4+26.3.jar",
+  "published": "2026-12-12"
  },
  "reports": {
   "works": 0,
@@ -64,15 +66,16 @@
   "broken": 0,
   "latest": []
  },
- "entrypoints": {},
+ "entrypoints": {
+  "polydium-vulkan": 1
+ },
  "mixins": true,
  "depends": [
-  "fabricloader",
-  "minecraft"
+  "fabricloader"
  ],
  "softOff": {
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 39
+ "lacks": 41
 }

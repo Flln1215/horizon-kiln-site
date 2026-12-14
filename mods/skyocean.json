@@ -1,7 +1,7 @@
 {
  "id": "skyocean",
  "name": "SkyOcean",
- "version": "1.18.2",
+ "version": "1.19.0",
  "status": "no-plans",
  "statusLabel": "No plans yet",
  "statusMeaning": "Calls something that is not on Kiln's roadmap yet. Parts of it may already run.",
@@ -10,8 +10,9 @@
  "description": "A lightweight Hypixel SkyBlock QOL mod that aims to improve the experience without modifying too heavily",
  "needs": [
   "an access widener",
-  "Mixin: 96 points inside the game's methods",
+  "Mixin: 98 points inside the game's methods",
   "com.mojang.authlib.services.MinecraftServicesKeyInfo",
+  "com.mojang.blaze3d.platform.ClipboardManager",
   "com.mojang.text2speech.Narrator",
   "net.minecraft.client.multiplayer.ServerData.ServerPackStatus",
   "net.minecraft.client.particle.HugeExplosionParticle",
@@ -20,6 +21,7 @@
   "net.minecraft.world.level.block.DoubleBlockCombiner",
   "net.minecraft.world.level.block.DoubleBlockCombiner.BlockType",
   "Std140Builder.putIVec2()",
+  "InventoryScreen.skyocean$getRecipeBookComponent()",
   "ServerData.setResourcePackStatus()",
   "LocalPlayer.getActivePostEffects()",
   "LocalPlayer.setActivePostEffects()",
@@ -49,18 +51,16 @@
   "SalmonRenderState.variant",
   "SheepRenderState.isJebSheep",
   "SheepRenderState.isSheared",
-  "SheepRenderState.woolColor",
-  "ShulkerRenderState.color",
-  "and 26 more"
+  "and 29 more"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
+ "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "SkyOcean-1.18.2-26.3.jar",
-  "published": "2026-10-17"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "SkyOcean-1.19.0-26.3.jar",
+  "published": "2026-12-05"
  },
  "reports": {
   "works": 0,
@@ -70,8 +70,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -100,5 +100,5 @@
   "class": "restart",
   "why": "@modify-args and @wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 66
+ "lacks": 72
 }

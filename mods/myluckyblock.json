@@ -1,7 +1,7 @@
 {
  "id": "myluckyblock",
  "name": "MyLuckyBlock",
- "version": "2.9.0-26.3-Fabric",
+ "version": "3.0.0-26.3-Fabric",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -10,6 +10,7 @@
  "description": "Add a lucky block that players can break to trigger random events.(400+ events)",
  "needs": [
   "net.fabricmc.fabric.impl.resource.ResourceLoaderImpl",
+  "TagParser.parseCompoundAsArgument()",
   "ServerLevel.explode()",
   "MinecartCommandBlock.getCommandBlock()",
   "StructurePlaceSettings.setKnownShape()",
@@ -19,10 +20,10 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "myluckyblock-fabric-26.3-2.9.0.jar",
-  "published": "2026-09-16"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "myluckyblock-fabric-26.3-3.0.0.jar",
+  "published": "2026-12-13"
  },
  "reports": {
   "works": 0,
@@ -32,14 +33,17 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
  },
  "entrypoints": {
-  "main": 1
+  "main": 1,
+  "client": 1,
+  "modmenu": 1,
+  "jei_mod_plugin": 1
  },
  "mixins": true,
  "depends": [
@@ -50,7 +54,7 @@
  ],
  "softOff": {
   "class": "partial",
-  "why": "registers blocks, items or entities (they stay, inert); generates in the world"
+  "why": "registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
  },
- "lacks": 5
+ "lacks": 6
 }

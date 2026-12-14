@@ -1,0 +1,47 @@
+{
+ "id": "block-outline-nymnux",
+ "name": "Block Outline",
+ "version": "26.6+26.3",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/block-outline-nymnux",
+ "author": "NymNux",
+ "description": "custom block outline, only color & width, clean",
+ "needs": [
+  "Mixin: 1 point inside the game's methods"
+ ],
+ "roadmap": "Mixin (0.5)",
+ "evidence": "",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "block-outline-26.6+26.3.jar",
+  "published": "2026-12-11"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "entrypoints": {
+  "modmenu": 1
+ },
+ "mixins": true,
+ "depends": [
+  "fabric-api",
+  "fabricloader",
+  "java",
+  "minecraft",
+  "modmenu",
+  "nymnux-bland-ui",
+  "yet_another_config_lib_v3"
+ ],
+ "softOff": {
+  "class": "safe",
+  "why": "only events, HUD, keys, commands and guarded mixin handlers"
+ },
+ "lacks": 0
+}

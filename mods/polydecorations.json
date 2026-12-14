@@ -1,7 +1,7 @@
 {
  "id": "polydecorations",
  "name": "PolyDecorations",
- "version": "0.13.4+26.3",
+ "version": "0.13.5+26.3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -24,33 +24,43 @@
   "Entity.removePassenger()",
   "Leashable.tickLeash()",
   "AttributeInstance.<init>()",
+  "ArmorStand.DEFAULT_BODY_POSE",
+  "ArmorStand.DEFAULT_HEAD_POSE",
+  "ArmorStand.DEFAULT_LEFT_ARM_POSE",
+  "ArmorStand.DEFAULT_LEFT_LEG_POSE",
+  "ArmorStand.DEFAULT_RIGHT_ARM_POSE",
+  "ArmorStand.DEFAULT_RIGHT_LEG_POSE",
   "ArmorStand.addAdditionalSaveData()",
+  "ArmorStand.brokenByAnything()",
+  "ArmorStand.causeDamage()",
+  "ArmorStand.kill()",
+  "ArmorStand.lastHit",
   "ArmorStand.setBodyPose()",
   "ArmorStand.setLeftArmPose()",
   "ArmorStand.setLeftLegPose()",
   "ArmorStand.setRightArmPose()",
   "ArmorStand.setRightLegPose()",
+  "ArmorStand.setShowArms()",
   "ArmorStand.setSmall()",
   "HangingEntity.addAdditionalSaveData()",
   "HangingEntity.onClientRemoval()",
+  "HangingEntity.recalculateBoundingBox()",
   "HangingEntity.setDirectionRaw()",
+  "HangingEntity.survives()",
   "LeashFenceKnotEntity.addAdditionalSaveData()",
   "LeashFenceKnotEntity.dropItem()",
-  "Projectile.mayInteract()",
-  "SignApplicator.canApplyToSign()",
-  "CraftingRecipe.defaultCraftingReminder()",
-  "BlockState.getBlockSupportShape()",
-  "EntityTypeTest.forExactClass()",
-  "GameEvent.ENTITY_DAMAGE"
+  "LeashFenceKnotEntity.dropLeash()",
+  "LeashFenceKnotEntity.isLeashed()",
+  "and 17 more"
  ],
  "roadmap": "Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "polydecorations-0.13.4+26.3.jar",
-  "published": "2026-10-21"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "polydecorations-0.13.5+26.3.jar",
+  "published": "2026-12-13"
  },
  "reports": {
   "works": 0,
@@ -60,8 +70,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -84,5 +94,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 31
+ "lacks": 57
 }

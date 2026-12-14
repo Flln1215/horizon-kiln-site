@@ -1,7 +1,7 @@
 {
  "id": "vexbot",
  "name": "VexBot",
- "version": "3.2.5+mc26.3",
+ "version": "3.3.16+mc26.3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -10,9 +10,8 @@
  "description": "Super smart Minecraft bots For PvP In any gamemode.",
  "needs": [
   "an access widener",
-  "Mixin: 20 points inside the game's methods",
+  "Mixin: 23 points inside the game's methods",
   "net.minecraft.network.protocol.handshake.ClientIntentionPacket",
-  "net.minecraft.server.commands.data.EntityDataAccessor",
   "net.minecraft.server.network.ServerHandshakePacketListenerImpl",
   "net.minecraft.server.waypoints.ServerWaypointManager",
   "ChannelFutureListener.CLOSE",
@@ -21,8 +20,10 @@
   "ArgumentTypeInfos.unpack()",
   "NbtIo.readUnnamedTag()",
   "NbtIo.writeUnnamedTag()",
+  "ClientboundClearDialogPacket.INSTANCE",
   "ClientboundShowDialogPacket.CONTEXT_FREE_STREAM_CODEC",
   "PlayerAdvancements.reload()",
+  "ServerScoreboard.forAllObjectives()",
   "ChunkHolder.getChunkIfPresent()",
   "DistanceManager.addPlayer()",
   "DistanceManager.removePlayer()",
@@ -32,35 +33,34 @@
   "ServerLevel.broadcastDamageEvent()",
   "ServerLevel.collidesWithSuffocatingBlock()",
   "ServerLevel.findSupportingBlock()",
-  "ServerLevel.getCollisions()",
   "ServerLevel.getWaypointManager()",
   "ServerLevel.noBorderCollision()",
   "ServerLevel.noEntityCollision()",
   "ServerLevel.playSeededSound()",
   "ServerLevel.playSeededSound()",
+  "ServerPlayer.DATA_LIVING_ENTITY_FLAGS",
+  "ServerPlayer.addAdditionalSaveData()",
+  "ServerPlayer.applyItemBlocking()",
+  "ServerPlayer.canPlayerFitWithinBlocksAndEntitiesWhen()",
+  "ServerPlayer.checkSupportingBlock()",
   "ServerPlayer.crit()",
+  "ServerPlayer.getDeathSound()",
+  "ServerPlayer.getJumpPower()",
+  "ServerPlayer.indicateDamage()",
   "ServerPlayer.isTransmittingWaypoint()",
-  "TicketType.PLAYER_SIMULATION",
-  "ServerGamePacketListenerImpl.getRemoteAddress()",
-  "ServerGamePacketListenerImpl.handlePlayerAction()",
-  "ServerGamePacketListenerImpl.markClientUnloadedAfterDeath()",
-  "UserBanList.getEntries()",
-  "SoundEvents.TRIDENT_RIPTIDE_3",
-  "DamageTypeTags.NO_IMPACT",
-  "StringUtil.trimChatMessage()",
-  "DamageSource.scalesWithDifficulty()",
-  "MobEffectInstance.onMobHurt()",
-  "LivingEntity.getSecondsToDisableBlocking()",
-  "and 15 more"
+  "ServerPlayer.mainSupportingBlockPos",
+  "ServerPlayer.maybeBackOffFromEdge()",
+  "ServerPlayer.onAttributeUpdated()",
+  "and 23 more"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
+ "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers.",
  "library": true,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "vexbot-3.2.5+mc26.3.jar",
-  "published": "2026-11-18"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "vexbot-3.3.16+mc26.3.jar",
+  "published": "2026-12-12"
  },
  "reports": {
   "works": 0,
@@ -70,8 +70,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-19",
-  "kiln": "development build 2026-11-19 (aec290a0)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -91,5 +91,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes; runs threads of its own; has network channels"
  },
- "lacks": 55
+ "lacks": 74
 }

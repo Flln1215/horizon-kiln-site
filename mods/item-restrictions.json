@@ -1,0 +1,56 @@
+{
+ "id": "item-restrictions",
+ "name": "Item Restrictions",
+ "version": "22.1.1",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/item-restrictions",
+ "author": "DAQEM",
+ "description": "Data driven item restriction library based on Arc Lib.",
+ "needs": [
+  "Mixin: 2 points inside the game's methods",
+  "JsonDeserializer.getIdentifier()",
+  "JsonDeserializer.getOptionalItemStackTemplate()",
+  "AbstractContainerEventHandler.renderCantCraftMessage()"
+ ],
+ "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
+ "evidence": "Not run: Java did not start.",
+ "library": true,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "itemrestrictions-fabric-22.1.1.jar",
+  "published": "2026-12-13"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "run": {
+  "passed": false,
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "main": 1
+ },
+ "mixins": true,
+ "depends": [
+  "arc",
+  "fabric-api",
+  "knot",
+  "minecraft",
+  "yamlconfig"
+ ],
+ "softOff": {
+  "class": "safe",
+  "why": "only events, HUD, keys, commands and guarded mixin handlers"
+ },
+ "lacks": 3
+}

@@ -1,7 +1,7 @@
 {
  "id": "mercurizer",
  "name": "Mercurizer",
- "version": "0.9.2+mc26.3-1.2",
+ "version": "26.3-1.0.2+0.9.4",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -10,6 +10,7 @@
  "description": "Better performance for low-end PCs, potato PCs. Possibly on mobile, and also on some mid- or high-end PCs",
  "needs": [
   "an access widener",
+  "Mixin: 3 points inside the game's methods",
   "org.lwjgl.PointerBuffer",
   "org.lwjgl.opengl.GL",
   "org.lwjgl.opengl.GL11",
@@ -17,6 +18,7 @@
   "org.lwjgl.opengl.GL20",
   "org.lwjgl.opengl.GL30",
   "org.lwjgl.opengl.GL31",
+  "org.lwjgl.opengl.GL32C",
   "org.lwjgl.opengl.GL43",
   "org.lwjgl.system.MemoryUtil",
   "org.lwjgl.vulkan.VK10",
@@ -48,18 +50,17 @@
   "org.lwjgl.vulkan.VkQueueFamilyProperties",
   "org.lwjgl.vulkan.VkQueueFamilyProperties.Buffer",
   "org.lwjgl.vulkan.VkSubmitInfo",
-  "MemoryStack.floats()",
-  "MemoryStack.mallocPointer()",
-  "and 1 more"
+  "Window.getActiveVideoMode()",
+  "and 4 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "mercurizer-fabric-0.9.2+mc26.3-1.2.jar",
-  "published": "2026-10-20"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "mercurizer-26.3-1.0.2+0.9.4.jar",
+  "published": "2026-12-13"
  },
  "reports": {
   "works": 0,
@@ -69,8 +70,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -85,8 +86,8 @@
   "sodium"
  ],
  "softOff": {
-  "class": "partial",
-  "why": "runs threads of its own"
+  "class": "restart",
+  "why": "@wrap-operation into the game's classes; runs threads of its own; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 41
+ "lacks": 44
 }

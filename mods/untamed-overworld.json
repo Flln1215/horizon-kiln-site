@@ -1,0 +1,37 @@
+{
+ "id": "untamed-overworld",
+ "name": "Untamed Overworld",
+ "version": "1.0.3",
+ "status": "not-checked",
+ "statusLabel": "Not checked",
+ "statusMeaning": "In the catalogue, not checked yet.",
+ "url": "https://modrinth.com/mod/untamed-overworld",
+ "author": "fishlifeform",
+ "description": "A worldgen datapack that aims to give vanilla biomes a total makeover, whilst ensuring that they don't lose their original character.",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "Data only, no Java code: Horizon's mod browser imports its data; nothing for Kiln to run.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "UntamedOverworld26.3.jar",
+  "published": "2026-12-13"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "entrypoints": {},
+ "mixins": false,
+ "depends": [
+  "fabric-resource-loader-v0"
+ ],
+ "softOff": {
+  "class": "partial",
+  "why": "generates in the world"
+ },
+ "lacks": 0
+}

@@ -1,0 +1,44 @@
+{
+ "id": "vehicle-reeling",
+ "name": "Vehicle Reeling",
+ "version": "1.0.2+fabric",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/vehicle-reeling",
+ "author": "UserTeemu",
+ "description": "Reel vehicles ridden by players using fishing rods!",
+ "needs": [
+  "net.minecraft.class_1297",
+  "net.minecraft.class_1536",
+  "net.minecraft.class_1657",
+  "net.minecraft.class_1937"
+ ],
+ "roadmap": "Code next to data (0.3)",
+ "evidence": "",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "vehicle_reeling-fabric-1.0.2.jar",
+  "published": "2026-12-08"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "entrypoints": {},
+ "mixins": true,
+ "depends": [
+  "fabricloader",
+  "java",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "safe",
+  "why": "only events, HUD, keys, commands and guarded mixin handlers"
+ },
+ "lacks": 4
+}

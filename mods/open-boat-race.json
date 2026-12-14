@@ -1,0 +1,57 @@
+{
+ "id": "open-boat-race",
+ "name": "Open Boat Race",
+ "version": "1.0.3+26.3",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/open-boat-race",
+ "author": "abaan404",
+ "description": "A configurable, open-source server-side ice boat racing mod built using the Nucleoid project!",
+ "needs": [
+  "Mixin: 1 point inside the game's methods",
+  "SoundEvents.NOTE_BLOCK_BIT",
+  "SoundEvents.NOTE_BLOCK_DIDGERIDOO",
+  "NoteBlock.getPitchFromNote()",
+  "AABB.intersects()"
+ ],
+ "roadmap": "Code next to data (0.3), Mixin (0.5)",
+ "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "boatrace-1.0.3+26.3.jar",
+  "published": "2026-12-13"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "run": {
+  "passed": false,
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "main": 1
+ },
+ "mixins": true,
+ "depends": [
+  "fabric-api",
+  "fabricloader",
+  "java",
+  "minecraft",
+  "plasmid"
+ ],
+ "softOff": {
+  "class": "partial",
+  "why": "registers blocks, items or entities (they stay, inert); data pack files (recipes, loot, tags) stay"
+ },
+ "lacks": 4
+}

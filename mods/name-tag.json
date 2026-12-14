@@ -1,22 +1,22 @@
 {
  "id": "name-tag",
- "name": "Name Tag (Craft & Drops)",
- "version": "v2.2.0.0+mod",
+ "name": "Name Tag Drops",
+ "version": "v3.0.1+mod",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
  "url": "https://modrinth.com/mod/name-tag",
  "author": "Jodek",
- "description": "Craft name tags from paper and a nugget. Named mobs drop their name tag when killed",
+ "description": "Entities drop their name tag on death",
  "needs": [],
  "roadmap": "",
  "evidence": "Data only, no Java code: Horizon's mod browser imports its data; nothing for Kiln to run.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "name-tag-v2.2.0.0.jar",
-  "published": "2026-09-28"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "name-tag-v3.0.1.jar",
+  "published": "2026-12-11"
  },
  "reports": {
   "works": 0,

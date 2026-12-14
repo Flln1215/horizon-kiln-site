@@ -1,7 +1,7 @@
 {
  "id": "disableinsecurechattoast",
  "name": "Disable Insecure Chat Toast",
- "version": "1.2.1",
+ "version": "1.2.2",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -15,10 +15,10 @@
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "disableinsecurechattoast-fabric-mc26.1-1.2.1.jar",
-  "published": "2026-08-16"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "disableinsecurechattoast-fabric-mc26.1-1.2.2.jar",
+  "published": "2026-12-11"
  },
  "reports": {
   "works": 0,
@@ -34,8 +34,8 @@
   "minecraft"
  ],
  "softOff": {
-  "class": "restart",
-  "why": "@redirect into the game's classes"
+  "class": "safe",
+  "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
  "lacks": 0
 }

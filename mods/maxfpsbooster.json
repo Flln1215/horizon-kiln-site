@@ -1,6 +1,6 @@
 {
  "id": "maxfpsbooster",
- "name": "Max FPS booster for fabric",
+ "name": "Max FPS booster",
  "version": "1.1.1",
  "status": "planned",
  "statusLabel": "Planned",
@@ -15,8 +15,8 @@
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "file": "max-fps-booster-1.1.0.jar",
   "published": "2026-11-11"
  },

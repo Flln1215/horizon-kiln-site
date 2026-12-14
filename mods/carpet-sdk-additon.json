@@ -1,0 +1,55 @@
+{
+ "id": "carpet-sdk-additon",
+ "name": "Carpet SDK Additon",
+ "version": "v0.4.3+pr.12",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/carpet-sdk-additon",
+ "author": "ren-zaifei",
+ "description": "Carpet SDK Addition is a Fabric-based extension for the Carpet mod. It builds upon the original Carpet mod by introducing a series of practical rules, making server operation more efficient and gameplay more diverse and enjoyable.",
+ "needs": [
+  "an access widener",
+  "Mixin: 4 points inside the game's methods",
+  "net.minecraft.world.entity.monster.zombie.Zombie.ZombieAttackTurtleEggGoal",
+  "ServerRecipeBook.contains()",
+  "TheEndGatewayBlockEntity.teleportCooldown"
+ ],
+ "roadmap": "Code next to data (0.3), Machines (0.4), Mixin (0.5)",
+ "evidence": "Not run: Java did not start.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "carpet-sdk-addition-mc26.3-v0.4.3+pr.12.jar",
+  "published": "2026-12-12"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "run": {
+  "passed": false,
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "main": 1
+ },
+ "mixins": true,
+ "depends": [
+  "carpet",
+  "fabricloader",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "safe",
+  "why": "only events, HUD, keys, commands and guarded mixin handlers"
+ },
+ "lacks": 3
+}

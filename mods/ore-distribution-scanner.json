@@ -1,22 +1,22 @@
 {
  "id": "ore-distribution-scanner",
  "name": "Ore Distribution Scanner",
- "version": "2.3.0",
+ "version": "2.3.1",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
  "url": "https://modrinth.com/mod/ore-distribution-scanner",
  "author": "Alkeari",
- "description": "Stop guessing which Y level to strip-mine. Scan the terrain you have already got, then look any ore up in JEI, EMI or REI and read its real depth distribution for your world, your seed and your modpack.",
+ "description": "Stop guessing which Y level to mine at. Scan the terrain you already have. Then look up any ore in JEI, EMI or REI to see how deep it is found in your world, your seed and your modpack.",
  "needs": [],
  "roadmap": "",
  "evidence": "No classes at the top level of the file (only nested jars); not scanned.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "OreDistributionScanner-2.3.0-FABRIC.jar",
-  "published": "2026-11-12"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "OreDistributionScanner-2.3.1-FABRIC.jar",
+  "published": "2026-12-13"
  },
  "reports": {
   "works": 0,

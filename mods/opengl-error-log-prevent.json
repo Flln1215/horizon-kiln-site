@@ -10,11 +10,11 @@
  "description": "Blocked a large number of repeated OpenGL errors that may occur in each version log from 1.13.2 to 26.3, equivalent to preventing MC-148346 from flooding the screen log",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-03 (573669bf) (11 classes, 14 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (11 classes, 14 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "file": "OpenGL_Error_log_prevent-1.4.1_fabric_forge_neoforge.jar",
   "published": "2026-09-25"
  },

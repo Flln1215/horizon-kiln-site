@@ -1,0 +1,60 @@
+{
+ "id": "aries",
+ "name": "Aries",
+ "version": "26.3+2.1.4",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/aries",
+ "author": "voidedaries",
+ "description": "A modern Fabric Quality of Life mod for Hypixel SkyBlock, featuring configurable tools, a clean UI, and helpful features to improve your gameplay experience.",
+ "needs": [
+  "an access widener",
+  "Mixin: 12 points inside the game's methods",
+  "com.mojang.authlib.services.MinecraftServicesKeyInfo",
+  "net.minecraft.client.renderer.ScreenEffectRenderer",
+  "net.minecraft.server.dialog.Dialogs",
+  "Minecraft.emergencySaveAndCrash()",
+  "LocalPlayer.isWithinEntityInteractionRange()"
+ ],
+ "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
+ "evidence": "Not run: Java did not start.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "Aries-26.3+2.1.4.jar",
+  "published": "2026-12-08"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "run": {
+  "passed": false,
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "fabric-datagen": 1,
+  "client": 1,
+  "main": 1,
+  "modmenu": 1
+ },
+ "mixins": true,
+ "depends": [
+  "fabric-api",
+  "fabricloader",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "restart",
+  "why": "@modify-args and @redirect and @wrap-operation into the game's classes; runs threads of its own"
+ },
+ "lacks": 5
+}

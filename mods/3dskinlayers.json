@@ -1,7 +1,7 @@
 {
  "id": "3dskinlayers",
  "name": "3D Skin Layers",
- "version": "1.11.4",
+ "version": "1.12.0",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -10,16 +10,18 @@
  "description": "Render the player skin layer in 3d!",
  "needs": [
   "Mixin: 2 points inside the game's methods",
-  "net.minecraft.client.renderer.special.PlayerHeadSpecialRenderer"
+  "net.minecraft.client.renderer.special.PlayerHeadSpecialRenderer",
+  "ClientModInitializer.config",
+  "ClientModInitializer.onInitialize()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "skinlayers3d-fabric-1.11.4-mc26.3.jar",
-  "published": "2026-10-18"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "skinlayers3d-fabric-1.12.0-mc26.3.jar",
+  "published": "2026-12-09"
  },
  "reports": {
   "works": 0,
@@ -29,8 +31,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -48,5 +50,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; runs threads of its own; has network channels"
  },
- "lacks": 1
+ "lacks": 3
 }

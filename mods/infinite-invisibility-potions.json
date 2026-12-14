@@ -13,10 +13,10 @@
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "inf_inv_potions_1.1.jar",
-  "published": "2026-09-17"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "infinite-invisibility-potions-1.1.jar",
+  "published": "2026-12-08"
  },
  "reports": {
   "works": 0,
@@ -24,24 +24,10 @@
   "broken": 0,
   "latest": []
  },
- "run": {
-  "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
-  "ticks": 0,
-  "hud": false,
-  "why": "Java did not start"
- },
- "entrypoints": {
-  "main": 1,
-  "client": 1
- },
- "mixins": true,
+ "entrypoints": {},
+ "mixins": false,
  "depends": [
-  "fabric-api",
-  "fabricloader",
-  "java",
-  "minecraft"
+  "fabric-resource-loader-v0"
  ],
  "softOff": {
   "class": "partial",

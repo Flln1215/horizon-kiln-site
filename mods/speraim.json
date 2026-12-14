@@ -1,7 +1,7 @@
 {
  "id": "speraim",
  "name": "speraim",
- "version": "1.15.5+26.3",
+ "version": "2.0",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -9,7 +9,8 @@
  "author": "xiaohuhuguai",
  "description": "修复mc的长矛手感\nFix the spear feel",
  "needs": [
-  "Mixin: 4 points inside the game's methods",
+  "Mixin: 7 points inside the game's methods",
+  "ServerPlayer.cannotAttackWithItem()",
   "ServerPlayer.getHeadLookAngle()",
   "SoundEvents.SPEAR_ATTACK",
   "SoundEvents.SPEAR_HIT",
@@ -19,21 +20,23 @@
   "SoundEvents.SPEAR_WOOD_USE",
   "LivingEntity.rememberStabbedEntity()",
   "LivingEntity.stabAttack()",
+  "LivingEntity.swingAndResetAttackStrength()",
   "Player.causeExtraKnockback()",
   "ProjectileUtil.getHitEntitiesAlong()",
   "AttackRange.defaultFor()",
   "KineticWeapon.Condition.ofAttackerSpeed()",
   "KineticWeapon.Condition.ofRelativeSpeed()",
+  "PiercingWeapon.attack()",
   "PiercingWeapon.canHitEntity()"
  ],
  "roadmap": "Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "spearaim-1.15.5+26.3.jar",
-  "published": "2026-10-18"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "spearaim-2.0+26.3.jar",
+  "published": "2026-12-12"
  },
  "reports": {
   "works": 0,
@@ -43,15 +46,16 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
  },
  "entrypoints": {
   "main": 1,
-  "client": 1
+  "client": 1,
+  "modmenu": 1
  },
  "mixins": true,
  "depends": [
@@ -62,7 +66,7 @@
  ],
  "softOff": {
   "class": "restart",
-  "why": "@redirect into the game's classes"
+  "why": "@redirect into the game's classes; has network channels"
  },
- "lacks": 15
+ "lacks": 18
 }

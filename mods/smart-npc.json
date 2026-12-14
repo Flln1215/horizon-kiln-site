@@ -1,7 +1,7 @@
 {
  "id": "smart-npc",
  "name": "Smart NPC [Fabric & Forge & NeoForge]",
- "version": "4.0.3",
+ "version": "4.0.4",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -26,9 +26,11 @@
   "AvatarRenderState.arrowCount",
   "AvatarRenderState.ticksUsingItem()",
   "FishingHookRenderState.lineOriginOffset",
+  "FilterMask.isEmpty()",
   "ServerboundMovePlayerPacket.hasPosition()",
   "ServerboundMovePlayerPacket.hasRotation()",
   "EntityDataSerializers.RESOLVABLE_PROFILE",
+  "ServerLevel.getRaidAt()",
   "LivingEntity.getSecondsToDisableBlocking()",
   "PathfinderMob.applyItemBlocking()",
   "PathfinderMob.awardKillScore()",
@@ -49,18 +51,16 @@
   "RangedAttackMob.chunkPosition()",
   "RangedAttackMob.clearFire()",
   "RangedAttackMob.discard()",
-  "RangedAttackMob.distanceTo()",
-  "RangedAttackMob.distanceToSqr()",
   "and 26 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "SmartNPC-fabric-26.3-4.0.3.jar",
-  "published": "2026-11-21"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "SmartNPC-fabric-26.3-4.0.4.jar",
+  "published": "2026-12-07"
  },
  "reports": {
   "works": 0,
@@ -70,13 +70,14 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-22",
-  "kiln": "development build 2026-11-21 (7ae1d6b0)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
  },
  "entrypoints": {
+  "modmenu": 1,
   "main": 1,
   "client": 1
  },
@@ -93,5 +94,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; generates in the world"
  },
- "lacks": 184
+ "lacks": 190
 }

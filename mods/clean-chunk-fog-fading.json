@@ -1,0 +1,54 @@
+{
+ "id": "clean-chunk-fog-fading",
+ "name": "Clean Chunk/Fog Fading",
+ "version": "2.0",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/clean-chunk-fog-fading",
+ "author": "WilxMC",
+ "description": "Highly customizable fog inspired by Minecraft 26.4’s smooth blending, with separate controls for water, lava, and powdered snow.",
+ "needs": [
+  "Mixin: 7 points inside the game's methods",
+  "RenderPassDescriptor.Builder.withColorAttachment()",
+  "FrontendRenderPass.setUniform()",
+  "CloudRenderer.prepare()",
+  "CloudRenderer.render()",
+  "CloudRenderer.renderOit()",
+  "LevelRenderer.hasRenderedAllSections()",
+  "ShaderDefines.withOverrides()",
+  "OptionsRenderState.cloudRange",
+  "OptionsRenderState.cloudStatus",
+  "LevelRenderState.cloudColor",
+  "LevelRenderState.cloudHeight"
+ ],
+ "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
+ "evidence": "",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "Clean Chunk-Fog Fading-26.3-1.0.jar",
+  "published": "2026-12-13"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "entrypoints": {
+  "modmenu": 1
+ },
+ "mixins": true,
+ "depends": [
+  "fabricloader",
+  "java",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "restart",
+  "why": "@redirect into the game's classes"
+ },
+ "lacks": 11
+}

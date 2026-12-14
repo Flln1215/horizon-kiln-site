@@ -1,7 +1,7 @@
 {
  "id": "mine-little-pony",
  "name": "Mine Little Pony",
- "version": "4.16.6+26.3",
+ "version": "4.16.7+26.3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -28,39 +28,39 @@
   "MinecraftProfileTextures.EMPTY",
   "RenderSystem.queueFencedTask()",
   "ClientLoginConnectionEvents.INIT",
+  "HumanoidModel.getArm()",
   "QuadrupedModel.createBodyMesh()",
+  "PigModel.head",
   "PigModel.setupAnim()",
   "ModelLayers.PARROT",
   "ModelLayers.PLAYER_CAPE",
   "ModelPart.offsetScale()",
   "ArmorStandModel.setupAnim()",
   "ElytraModel.setupAnim()",
+  "SkullModel.head",
+  "SkullModelBase.State.animationPos",
   "SkullModelBase.State.xRot",
   "SkullModelBase.State.yRot",
   "PlayerCapeModel.setupAnim()",
+  "PlayerModel.getArm()",
+  "PlayerModel.getRenderList()",
+  "PlayerModel.init()",
   "PlayerModel.setupAnim()",
+  "PlayerModel.transform()",
+  "PlayerModel.transformAccessory()",
+  "PlayerModel.transformHeldItem()",
   "PlayerModel.translateToHand()",
   "PlayerSkinRenderCache.lookup()",
-  "RenderPipelines.OIT_EYES",
-  "SubmitNodeCollector.submitModelPart()",
-  "CopperGolemStatueRenderState.direction",
-  "CopperGolemStatueRenderState.oxidationState",
-  "CopperGolemStatueRenderState.pose",
-  "SkullBlockRenderState.animationProgress",
-  "SkullBlockRenderState.skullType",
-  "ArmorStandRenderer.DEFAULT_SKIN_LOCATION",
-  "EntityRenderDispatcher.options",
-  "FishingHookRenderer.getHoldingArm()",
   "and 34 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "minelittlepony-4.16.6+26.3.jar",
-  "published": "2026-09-19"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "minelittlepony-4.16.7+26.3.jar",
+  "published": "2026-12-13"
  },
  "reports": {
   "works": 0,
@@ -70,8 +70,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -95,5 +95,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels"
  },
- "lacks": 93
+ "lacks": 119
 }

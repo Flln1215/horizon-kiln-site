@@ -1,12 +1,12 @@
 {
  "id": "towsercats-autolan",
  "name": "TowserCat's AutoLan",
- "version": "1.0",
+ "version": "1.0.0",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/towsercats-autolan",
- "author": "ezraseibert",
+ "author": "TowserCat",
  "description": "This mod immediately opens a world to Lan as you open the world to port 25565.  Thats it.  You can then set gamemode and such using vanilla commands or turn off lan after it automatically opens to lan.",
  "needs": [
   "IntegratedServer.publishServer()"
@@ -15,8 +15,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "file": "towsersautolan-1.0.0.jar",
   "published": "2026-10-04"
  },

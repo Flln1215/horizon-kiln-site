@@ -1,7 +1,7 @@
 {
  "id": "europium-mod",
  "name": "Europium",
- "version": "2.0.1",
+ "version": "3.0.0",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
@@ -10,13 +10,13 @@
  "description": "Europium — Expand Minecraft's visual customization with configurable colors, particles, and rendering options.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-03 (573669bf) (28 classes, 56 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (45 classes, 75 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "europium-2.2.0 - Copy.jar",
-  "published": "2026-11-14"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "europium-3.0.0.jar",
+  "published": "2026-12-12"
  },
  "reports": {
   "works": 0,
@@ -24,15 +24,23 @@
   "broken": 0,
   "latest": []
  },
+ "run": {
+  "passed": false,
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
  "entrypoints": {
-  "sodium:config_api_user": 1
+  "client": 1
  },
  "mixins": true,
  "depends": [
+  "fabric-api",
   "fabricloader",
   "java",
-  "minecraft",
-  "sodium"
+  "minecraft"
  ],
  "softOff": {
   "class": "safe",

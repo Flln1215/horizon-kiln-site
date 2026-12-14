@@ -1,0 +1,55 @@
+{
+ "id": "ftt",
+ "name": "Final Tinted Touch (FTT)",
+ "version": "2.1.0+26.3",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/ftt",
+ "author": "Nosam08",
+ "description": "A mod that optimizes the enchantment order of your equipment.",
+ "needs": [
+  "an access widener",
+  "net.minecraft.world.inventory.GrindstoneMenu.4"
+ ],
+ "roadmap": "Machines (0.4), Mixin (0.5)",
+ "evidence": "Not run: Java did not start.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "enchantmaxxing-2.1.0+26.3.jar",
+  "published": "2026-12-12"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "run": {
+  "passed": false,
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "client": 1,
+  "walksylib": 1
+ },
+ "mixins": true,
+ "depends": [
+  "fabric-api",
+  "fabricloader",
+  "java",
+  "minecraft",
+  "walksylib"
+ ],
+ "softOff": {
+  "class": "partial",
+  "why": "runs threads of its own"
+ },
+ "lacks": 1
+}

@@ -1,7 +1,7 @@
 {
  "id": "litematlist",
  "name": "LitematList",
- "version": "1.7.7",
+ "version": "1.7.10",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -10,6 +10,7 @@
  "description": "Allows players to view a list of materials for multiple litematic files simultaneously within a single window.",
  "needs": [
   "net.minecraft.client.renderer.chunk.ChunkSectionsToRender.DrawSeparate",
+  "ClientLevel.getEntityInAnyDimension()",
   "GlobalSettingsUniform.UBO_SIZE",
   "BlockPos.min()",
   "EnvironmentAttributeSystem.Builder.addDefaultLayers()"
@@ -18,10 +19,10 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "litematlist-v1.7.7-mc26.3.jar",
-  "published": "2026-11-17"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "litematlist-v1.7.10-mc26.3.jar",
+  "published": "2026-12-10"
  },
  "reports": {
   "works": 0,
@@ -31,8 +32,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-18",
-  "kiln": "development build 2026-11-18 (d1387ddf)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -54,5 +55,5 @@
   "class": "partial",
   "why": "runs threads of its own"
  },
- "lacks": 4
+ "lacks": 5
 }

@@ -1,22 +1,22 @@
 {
  "id": "mini-block-cutter",
  "name": "Mini Block Cutter",
- "version": "1.0.0+mod",
+ "version": "v1.1.0+mod",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
  "url": "https://modrinth.com/mod/mini-block-cutter",
  "author": "Jodek",
- "description": "Turn blocks and items into mini blocks with the stonecutter. Hundreds of decorative heads, all survival-friendly",
+ "description": "Turn blocks and items into mini blocks with the stonecutter",
  "needs": [],
  "roadmap": "",
  "evidence": "Data only, no Java code: Horizon's mod browser imports its data; nothing for Kiln to run.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "mini-block-cutter-1.0.0.jar",
-  "published": "2026-11-25"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "mini-block-cutter-v1.1.0.jar",
+  "published": "2026-12-10"
  },
  "reports": {
   "works": 0,

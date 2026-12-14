@@ -7,14 +7,14 @@
  "statusMeaning": "In the catalogue, not checked yet.",
  "url": "https://modrinth.com/mod/floating-item-display",
  "author": "DRECUBED",
- "description": "Sneak-Interact with Vertical Item Frames to Display Floating Items",
+ "description": "Sneak-Interact with item frames to display items in their dropped form",
  "needs": [],
  "roadmap": "",
  "evidence": "Data only, no Java code: Horizon's mod browser imports its data; nothing for Kiln to run.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "file": "floating-item-display-1.0.0.jar",
   "published": "2026-10-30"
  },

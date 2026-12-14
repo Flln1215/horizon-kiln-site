@@ -1,7 +1,7 @@
 {
  "id": "craft-config",
  "name": "Craft Config Lib",
- "version": "1.1.13+26.3-fabric",
+ "version": "1.1.17+26.3-fabric",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
@@ -10,13 +10,13 @@
  "description": "A client-side configuration library that supports presets and built-in keybinds.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-03 (573669bf) (96 classes, 270 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (95 classes, 327 members). Not run yet.",
  "library": true,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "craft_config-1.1.13+26.3-fabric.jar",
-  "published": "2026-09-16"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "craft_config-1.1.17+26.3-fabric.jar",
+  "published": "2026-12-10"
  },
  "reports": {
   "works": 0,
@@ -26,8 +26,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -35,10 +35,12 @@
  "entrypoints": {
   "main": 1,
   "client": 1,
+  "fabric-datagen": 1,
   "modmenu": 1
  },
  "mixins": true,
  "depends": [
+  "craft_config",
   "fabric-api",
   "fabricloader",
   "java",

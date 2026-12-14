@@ -1,7 +1,7 @@
 {
  "id": "macos-input-fixes",
  "name": "MacOS Input Fixes",
- "version": "1.16",
+ "version": "1.17",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
@@ -13,10 +13,10 @@
  "evidence": "No classes at the top level of the file (only nested jars); not scanned.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "macos-input-fixes-1.16.jar",
-  "published": "2026-10-05"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "macos-input-fixes-1.17.jar",
+  "published": "2026-12-13"
  },
  "reports": {
   "works": 0,

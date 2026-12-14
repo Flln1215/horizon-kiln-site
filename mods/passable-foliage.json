@@ -1,0 +1,54 @@
+{
+ "id": "passable-foliage",
+ "name": "Passable Foliage",
+ "version": "26.3.0+fabric",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/passable-foliage",
+ "author": "Snownee",
+ "description": "Remove collision from leaves",
+ "needs": [
+  "an access widener",
+  "Mixin: 1 point inside the game's methods",
+  "LivingEntity.isJumping()",
+  "Block.isCollisionShapeFullBlock()"
+ ],
+ "roadmap": "Code next to data (0.3), Mixin (0.5)",
+ "evidence": "Not run: Java did not start.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "PassableFoliage-mc26.3-Fabric-26.3.0.jar",
+  "published": "2026-12-08"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "run": {
+  "passed": false,
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "main": 1,
+  "fabric-datagen": 1
+ },
+ "mixins": true,
+ "depends": [
+  "kiwi",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "restart",
+  "why": "@wrap-method into the game's classes; data pack files (recipes, loot, tags) stay"
+ },
+ "lacks": 2
+}

@@ -1,0 +1,47 @@
+{
+ "id": "dark-sky-nymnux",
+ "name": "Dark Sky",
+ "version": "26.6+26.3",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/dark-sky-nymnux",
+ "author": "NymNux",
+ "description": "Change the sky color to dark if it's too bright for you",
+ "needs": [
+  "Mixin: 2 points inside the game's methods"
+ ],
+ "roadmap": "Mixin (0.5)",
+ "evidence": "",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "dark-sky-26.6+26.3.jar",
+  "published": "2026-12-11"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "entrypoints": {
+  "modmenu": 1
+ },
+ "mixins": true,
+ "depends": [
+  "fabric-api",
+  "fabricloader",
+  "java",
+  "minecraft",
+  "modmenu",
+  "nymnux-bland-ui",
+  "yet_another_config_lib_v3"
+ ],
+ "softOff": {
+  "class": "restart",
+  "why": "@wrap-operation into the game's classes"
+ },
+ "lacks": 0
+}

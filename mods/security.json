@@ -1,7 +1,7 @@
 {
  "id": "security",
  "name": "Security",
- "version": "26.3-0.1.7-alpha",
+ "version": "26.3-0.2.0",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -13,43 +13,39 @@
   "ExtendedMenuProvider.getBlockState()",
   "ExtendedMenuProvider.getLevel()",
   "ExtendedMenuProvider.hasLevel()",
-  "ExtendedMenuProvider.isOwnedBy()",
-  "ExtendedMenuProvider.isOwnedBy()",
+  "ExtendedMenuProvider.hasOwnerAccess()",
   "ExtendedMenuProvider.level",
+  "ExtendedMenuProvider.recognizesAsOwner()",
   "ExtendedMenuProvider.setChanged()",
   "ExtendedMenuProvider.worldPosition",
   "RenderTypes.leash()",
   "ServerboundContainerClosePacket.getContainerId()",
   "DamageSources.lava()",
-  "DamageSources.lightningBolt()",
   "Inventory.placeItemBackInInventory()",
   "AbstractContainerMenu.setRemoteSlot()",
-  "BaseEntityBlock.removeConnections()",
-  "ButtonBlock.removeConnections()",
-  "ButtonBlock.sendWireSignal()",
+  "EnchantmentHelper.hasAnyEnchantments()",
+  "ButtonBlock.updateWireReceivers()",
   "DispenserBlock.TRIGGERED",
   "DispenserBlock.getDispenseMethod()",
   "DoorBlock.WIRE_POWERED",
-  "DoorBlock.removeConnections()",
+  "DoorBlock.isWirePowered()",
   "LeverBlock.POWERED",
-  "LeverBlock.removeConnections()",
-  "LeverBlock.sendWireSignal()",
+  "LeverBlock.updateWireReceivers()",
   "TrapDoorBlock.WIRE_POWERED",
+  "TrapDoorBlock.isWirePowered()",
   "TrapDoorBlock.playSound()",
-  "TrapDoorBlock.removeConnections()",
-  "BlockEntity.isOwnedBy()",
-  "BlockEntity.isOwnedBy()",
-  "BlockEntity.isOwnedBy()",
+  "BlockEntity.hasOwnerAccess()",
+  "BlockEntity.recognizesAsOwner()",
   "DispenserBlockEntity.getRandomSlot()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "security-26.3-0.1.7-alpha.jar",
-  "published": "2026-11-23"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "security-26.3-0.2.0.jar",
+  "published": "2026-12-13"
  },
  "reports": {
   "works": 0,
@@ -59,8 +55,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-24",
-  "kiln": "development build 2026-11-24 (73dc2fb1)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -81,5 +77,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 32
+ "lacks": 28
 }

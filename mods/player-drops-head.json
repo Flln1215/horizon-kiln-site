@@ -1,22 +1,22 @@
 {
  "id": "player-drops-head",
  "name": "Player Drops Head",
- "version": "v3.7.1+mod",
+ "version": "v3.7.3.1+mod",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
  "url": "https://modrinth.com/mod/player-drops-head",
  "author": "Jodek",
- "description": "Players drop their head when they die. Get your own or any player head by command. Configurable for servers",
+ "description": "Players drop their head when they die",
  "needs": [],
  "roadmap": "",
  "evidence": "Data only, no Java code: Horizon's mod browser imports its data; nothing for Kiln to run.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "player-drops-head-v3.7.1.jar",
-  "published": "2026-10-14"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "player-drops-head-v3.7.3.1.jar",
+  "published": "2026-12-08"
  },
  "reports": {
   "works": 0,

@@ -1,7 +1,7 @@
 {
  "id": "iris",
  "name": "Iris Shaders",
- "version": "1.11.7+26.3-fabric",
+ "version": "1.12.3+26.3-fabric",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -10,22 +10,26 @@
  "description": "A modern shader pack loader for Minecraft intended to be compatible with existing OptiFine shader packs",
  "needs": [
   "an access widener",
-  "Mixin: 48 points inside the game's methods",
+  "Mixin: 53 points inside the game's methods",
+  "com.mojang.renderpearl.backend.vulkan.VulkanDebug.Enabled",
+  "com.mojang.renderpearl.backend.vulkan.VulkanFeatureSets",
+  "com.mojang.renderpearl.backend.vulkan.VulkanQueryPool",
+  "com.mojang.renderpearl.backend.vulkan.VulkanRenderPipeline",
   "com.mojang.renderpearl.frontend.shaders.PipelineBuilder",
   "net.minecraft.client.quickplay.QuickPlay",
   "net.minecraft.client.renderer.LightmapRenderStateExtractor",
   "net.minecraft.client.renderer.ScreenEffectRenderer",
   "net.minecraft.client.renderer.blockentity.TheEndGatewayRenderer",
   "net.minecraft.client.renderer.debug.ChunkBorderRenderer",
-  "org.lwjgl.BufferUtils",
   "org.lwjgl.PointerBuffer",
   "org.lwjgl.opengl.AMDDebugOutput",
+  "org.lwjgl.opengl.ARBBaseInstance",
   "org.lwjgl.opengl.ARBClearTexture",
   "org.lwjgl.opengl.ARBDebugOutput",
   "org.lwjgl.opengl.ARBDirectStateAccess",
   "org.lwjgl.opengl.ARBDrawBuffersBlend",
   "org.lwjgl.opengl.ARBParallelShaderCompile",
-  "org.lwjgl.opengl.ARBShaderImageLoadStore",
+  "org.lwjgl.opengl.ARBTextureBufferRange",
   "org.lwjgl.opengl.ARBTextureSwizzle",
   "org.lwjgl.opengl.ATIMeminfo",
   "org.lwjgl.opengl.EXTShaderImageLoadStore",
@@ -34,6 +38,7 @@
   "org.lwjgl.opengl.GL11C",
   "org.lwjgl.opengl.GL12C",
   "org.lwjgl.opengl.GL13C",
+  "org.lwjgl.opengl.GL14C",
   "org.lwjgl.opengl.GL15C",
   "org.lwjgl.opengl.GL20",
   "org.lwjgl.opengl.GL20C",
@@ -41,26 +46,21 @@
   "org.lwjgl.opengl.GL30",
   "org.lwjgl.opengl.GL30C",
   "org.lwjgl.opengl.GL31C",
-  "org.lwjgl.opengl.GL32",
   "org.lwjgl.opengl.GL32C",
   "org.lwjgl.opengl.GL33C",
+  "org.lwjgl.opengl.GL40C",
   "org.lwjgl.opengl.GL41C",
   "org.lwjgl.opengl.GL42C",
-  "org.lwjgl.opengl.GL43",
-  "org.lwjgl.opengl.GL43C",
-  "org.lwjgl.opengl.GL45C",
-  "org.lwjgl.opengl.GL46C",
-  "org.lwjgl.opengl.GLCapabilities",
-  "and 29 more"
+  "and 70 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "iris-fabric-1.11.7+mc26.3.jar",
-  "published": "2026-09-30"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "iris-fabric-1.12.3+mc26.3.jar",
+  "published": "2026-12-05"
  },
  "reports": {
   "works": 0,
@@ -81,5 +81,5 @@
   "class": "restart",
   "why": "@modify-args and @redirect and @wrap-method and @wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 69
+ "lacks": 244
 }

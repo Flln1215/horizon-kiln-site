@@ -1,0 +1,70 @@
+{
+ "id": "fetzis-displays",
+ "name": "Fetzi's Displays",
+ "version": "1.2.0",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/fetzis-displays",
+ "author": "Fetzi",
+ "description": "Ever wanted to display your Items in a more special way? Now you can!",
+ "needs": [
+  "an access widener",
+  "AbstractEquineModel.createBodyMesh()",
+  "SynchedEntityData.Builder.build()",
+  "Entity.addPassenger()",
+  "Entity.getDismountLocationForPassenger()",
+  "PlacementInfo.create()",
+  "Block.arch$registryName()",
+  "EntityBlock.defaultBlockState()",
+  "EntityBlock.getStateDefinition()",
+  "EntityBlock.playerWillDestroy()",
+  "EntityBlock.popResource()",
+  "EntityBlock.registerDefaultState()",
+  "EntityBlock.stateDefinition",
+  "EntityBlock.useItemOn()",
+  "RandomizableContainerBlockEntity.setComponents()"
+ ],
+ "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
+ "evidence": "Not run: Java did not start.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "fetzisdisplays-fabric-1.2.0-26.3.jar",
+  "published": "2026-12-06"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "run": {
+  "passed": false,
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "main": 1,
+  "client": 1,
+  "jei_mod_plugin": 1,
+  "rei_client": 1
+ },
+ "mixins": true,
+ "depends": [
+  "architectury",
+  "fabric-api",
+  "fabricloader",
+  "java",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "partial",
+  "why": "data pack files (recipes, loot, tags) stay"
+ },
+ "lacks": 14
+}

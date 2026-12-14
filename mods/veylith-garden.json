@@ -7,16 +7,16 @@
  "statusMeaning": "Its content is data; Kiln 0.2.0 generates its structures in Horizon's worlds. Not tried in the game.",
  "url": "https://modrinth.com/mod/veylith-garden",
  "author": "SkyArchitec",
- "description": "This datapack adds a unique structure belonging to the Veylith Botanists, bringing their signature style into your Minecraft world! Compatibility: versions 1.20 through 26.3.",
+ "description": "This datapack adds a unique structure belonging to the Veylith Botanists, bringing their signature style into your Minecraft world! Compatibility: versions 1.20 through 26.4",
  "needs": [],
  "roadmap": "",
  "evidence": "Data only, with 13 structure files: Kiln 0.2.0 generates structures from data in Horizon's worlds. Not tried in the game.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "file": "veylith-garden-1.0.jar",
-  "published": "2026-11-05"
+  "published": "2026-12-13"
  },
  "reports": {
   "works": 0,

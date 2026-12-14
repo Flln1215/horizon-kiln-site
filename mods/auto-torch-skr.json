@@ -7,7 +7,7 @@
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/auto-torch-skr",
  "author": "sakurakugu",
- "description": "[1.7.10~26.3] Automatically places torches in selected areas or near the player, with a client-side light level overlay for identifying mob-spawnable blocks. 在选定区域或玩家附近自动放置火把，并提供客户端光照等级显示，快速定位可能刷怪的位置。(AutoTorch、自动插火把、自动火把）",
+ "description": "[1.7.10~26.4] Automatically places torches in selected areas or near the player, with a client-side light level overlay for identifying mob-spawnable blocks. 在选定区域或玩家附近自动放置火把，并提供客户端光照等级显示，快速定位可能刷怪的位置。(AutoTorch、自动插火把、自动火把）",
  "needs": [
   "RenderTypes.debugFilledBox()",
   "RenderTypes.linesTranslucent()",
@@ -20,8 +20,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "file": "autotorch-v1.11.0-mc26.3-fabric.jar",
   "published": "2026-11-28"
  },

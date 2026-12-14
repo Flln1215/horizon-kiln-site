@@ -1,0 +1,60 @@
+{
+ "id": "interchat",
+ "name": "InterChat",
+ "version": "1.0.0-alpha.1+26.3-fabric",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/interchat",
+ "author": "acrylic-style",
+ "description": "Cross-server chat mod for Minecraft.",
+ "needs": [
+  "Mixin: 1 point inside the game's methods",
+  "ClientModInitializer.getScreenshots()",
+  "ClientModInitializer.reconnect()",
+  "ServerNameResolver.resolveAddress()",
+  "Connection.connect()",
+  "Connection.initiateServerboundPlayConnection()",
+  "ClientboundHelloPacket.shouldAuthenticate()"
+ ],
+ "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
+ "evidence": "Not run: Java did not start.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "InterChatMod-fabric-26.3-1.0.0-alpha.1.jar",
+  "published": "2026-12-09"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "run": {
+  "passed": false,
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "client": 1,
+  "modmenu": 1
+ },
+ "mixins": true,
+ "depends": [
+  "cloth-config",
+  "fabric-api",
+  "fabricloader",
+  "java",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "partial",
+  "why": "runs threads of its own"
+ },
+ "lacks": 6
+}

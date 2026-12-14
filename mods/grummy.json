@@ -1,13 +1,13 @@
 {
  "id": "grummy",
  "name": "Grummy",
- "version": "1.1.1",
+ "version": "2.0.4",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/grummy",
  "author": "Foui_",
- "description": "This mod turns your player model upside down !",
+ "description": "This mod turns your player model upside down ! Entirely Compatible with Oneclient (works in the oneclient Lobby screen) ONECLIENT NOT REQUIRED.",
  "needs": [
   "OptionsList.addSmall()"
  ],
@@ -15,10 +15,10 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "Grummy1.1.1.jar",
-  "published": "2026-09-18"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "grummy-2.0.4-mc26.3.jar",
+  "published": "2026-12-13"
  },
  "reports": {
   "works": 0,
@@ -28,8 +28,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"

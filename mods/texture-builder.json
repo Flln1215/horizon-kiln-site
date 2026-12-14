@@ -7,7 +7,7 @@
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/texture-builder",
  "author": "PA9",
- "description": "PA9 Texture Builder is a client-side Fabric mod for Minecraft Java Edition 26.2 that automates weighted block texture variation while building, working in survival, creative, and vanilla multiplayer.",
+ "description": "PA9 Texture Builder is a client-side Fabric mod for Minecraft Java Edition 26.4 that automates weighted block texture variation while building, working in survival, creative, and vanilla multiplayer.",
  "needs": [
   "MultiPlayerGameMode.handlePickItemFromBlock()"
  ],
@@ -15,8 +15,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "file": "texture-builder - 26.3 - 1.1.0.jar",
   "published": "2026-10-25"
  },

@@ -1,7 +1,7 @@
 {
  "id": "automobility-autoradio",
  "name": "Automobility: Autoradio",
- "version": "1.1.1+26.3",
+ "version": "1.1.2+26.3",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
@@ -10,13 +10,13 @@
  "description": "Car radio, MP3/Ogg/AAC+ internet stations, 55 tracks, custom music, shared queues, linked speakers and soundbars for Automobility.",
  "needs": [],
  "roadmap": "",
- "evidence": "file too big to scan (145404956 bytes)",
+ "evidence": "file too big to scan (145467535 bytes)",
  "library": false,
  "scanned": {
   "date": "",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "automobility-autoradio-1.1.1+26.3.jar",
-  "published": "2026-10-23"
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "automobility-autoradio-1.1.2+26.3.jar",
+  "published": "2026-12-13"
  },
  "reports": {
   "works": 0,

@@ -1,7 +1,7 @@
 {
  "id": "colossal-chests-2",
  "name": "Colossal Chests 2",
- "version": "26.3-1.0.0-86",
+ "version": "26.3-1.0.0-88",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -33,18 +33,22 @@
   "MemoryModuleType.TRANSPORT_ITEMS_COOLDOWN_TICKS",
   "ItemEntity.setNeverPickUp()",
   "BaseEntityBlock.getLightDampening()",
+  "BaseEntityBlock.popResourceFromFace()",
   "BaseEntityBlock.propagatesSkylightDown()",
+  "Block.FORMED",
   "Block.getLightDampening()",
-  "Block.propagatesSkylightDown()"
+  "Block.propagatesSkylightDown()",
+  "EntityBlock.FORMED",
+  "BaseContainerBlockEntity.applyComponents()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "colossalchests2-26.3-fabric-1.0.0-86.jar",
-  "published": "2026-11-15"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "colossalchests2-26.3-fabric-1.0.0-88.jar",
+  "published": "2026-12-12"
  },
  "reports": {
   "works": 0,
@@ -54,8 +58,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-17",
-  "kiln": "development build 2026-11-17 (2aabcd3)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -74,5 +78,5 @@
   "class": "partial",
   "why": "generates in the world"
  },
- "lacks": 26
+ "lacks": 30
 }

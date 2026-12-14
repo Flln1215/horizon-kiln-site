@@ -13,10 +13,10 @@
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "craft-spawn-eggs-v2.4.0.0.jar",
-  "published": "2026-09-28"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "craft-spawn-eggs-v2.5.1.jar",
+  "published": "2026-12-10"
  },
  "reports": {
   "works": 0,

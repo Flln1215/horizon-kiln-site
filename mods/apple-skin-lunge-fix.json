@@ -1,0 +1,42 @@
+{
+ "id": "apple-skin-lunge-fix",
+ "name": "AppleSkin Lunge Fix",
+ "version": "1.1.2+mc26.3",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/apple-skin-lunge-fix",
+ "author": "SirCool145",
+ "description": "Fixes AppleSkin’s saturation display not updating immediately after using a spear lunge.",
+ "needs": [
+  "Mixin: 2 points inside the game's methods"
+ ],
+ "roadmap": "Mixin (0.5)",
+ "evidence": "",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "apple-skin-fix-1.1.2+mc26.3.jar",
+  "published": "2026-12-12"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "entrypoints": {},
+ "mixins": true,
+ "depends": [
+  "appleskin",
+  "fabricloader",
+  "java",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "restart",
+  "why": "@wrap-operation into the game's classes"
+ },
+ "lacks": 0
+}

@@ -1,0 +1,91 @@
+{
+ "id": "underground-worlds",
+ "name": "Underground Worlds",
+ "version": "3.2.2-26.3",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/underground-worlds",
+ "author": "HexagonNico",
+ "description": "Adds underground biomes and underground dungeons, as well as some above ground structures, in a modular and configurable way.",
+ "needs": [
+  "Mixin: 3 points inside the game's methods",
+  "net.minecraft.client.particle.DripParticle.SporeBlossomFallProvider",
+  "net.minecraft.client.particle.SuspendedParticle.SporeBlossomAirProvider",
+  "net.minecraft.world.entity.monster.Guardian.GuardianAttackGoal",
+  "net.minecraft.world.level.block.DoubleBlockCombiner",
+  "net.minecraft.world.level.block.DoubleBlockCombiner.Combiner",
+  "net.minecraft.world.level.block.DoubleBlockCombiner.NeighborCombineResult",
+  "ModelLayers.BOGGED",
+  "ModelLayers.BOGGED_OUTER_LAYER",
+  "ModelLayers.CONDUIT_CAGE",
+  "ModelLayers.CONDUIT_EYE",
+  "ModelLayers.CONDUIT_SHELL",
+  "ModelLayers.CONDUIT_WIND",
+  "ModelLayers.ZOMBIE",
+  "ModelLayers.ZOMBIE_BABY",
+  "MultiblockChestResources.map()",
+  "MultiblockChestResources.select()",
+  "SubmitNodeCollector.submitModelPart()",
+  "ChestRenderer.LAYERS",
+  "AbstractSkeletonRenderer.<init>()",
+  "AbstractSkeletonRenderer.extractRenderState()",
+  "AbstractZombieRenderer.<init>()",
+  "GuardianRenderer.extractRenderState()",
+  "BoggedRenderState.isSheared",
+  "GuardianRenderState.lookAtPosition",
+  "GuardianRenderState.lookDirection",
+  "ParticleUtils.spawnParticlesOnBlockFaces()",
+  "DifficultyInstance.isHard()",
+  "DamageSources.stalagmite()",
+  "Guardian.createAttributes()",
+  "Bogged.dropFromShearingLootTable()",
+  "Bogged.getArrow()",
+  "Bogged.setSheared()",
+  "Projectile.mayBreak()",
+  "Projectile.mayInteract()",
+  "MapDecorations.EMPTY",
+  "CaveVines.SHAPE"
+ ],
+ "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
+ "evidence": "Not run: Java did not start.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "undergroundworlds-fabric-3.2.2-26.3.jar",
+  "published": "2026-12-08"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "run": {
+  "passed": false,
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "main": 1,
+  "client": 1,
+  "terrablender": 1
+ },
+ "mixins": true,
+ "depends": [
+  "fabric-api",
+  "fabricloader",
+  "forgeconfigapiport",
+  "java",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "restart",
+  "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); generates in the world"
+ },
+ "lacks": 36
+}

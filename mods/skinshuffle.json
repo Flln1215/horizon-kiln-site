@@ -1,7 +1,7 @@
 {
  "id": "skinshuffle",
  "name": "Skin Shuffle",
- "version": "2.14.0+26.3-fabric",
+ "version": "2.15.1+26.3-fabric",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -10,14 +10,20 @@
  "description": "Effortless in-game skin customization and management—change, store, and customize your skins with SkinShuffle. Instant skin changes available on compatible servers.",
  "needs": [
   "an access widener",
-  "Mixin: 15 points inside the game's methods",
+  "Mixin: 8 points inside the game's methods",
   "com.mojang.authlib.services.MinecraftServicesUserApiService",
+  "net.fabricmc.fabric.api.client.gametest.v1.FabricClientGameTest",
   "net.minecraft.client.gui.render.pip.GuiEntityRenderer",
   "net.minecraft.client.quickplay.QuickPlay",
+  "net.minecraft.gametest.framework.FunctionGameTestInstance",
+  "net.minecraft.gametest.framework.TestEnvironmentDefinition.AllOf",
   "net.minecraft.util.PngInfo",
   "org.apache.commons.validator.routines.UrlValidator",
   "NativeImage.getPixelABGR()",
-  "Minecraft.doRunTask()",
+  "ClientGameTestContext.takeScreenshot()",
+  "TestDedicatedServerConnection.waitForChunksRender()",
+  "TestServerConnection.waitForChunksRender()",
+  "TestWorldBuilder.createServer()",
   "AvatarRenderState.arrowCount",
   "AvatarRenderState.fallFlyingTimeInTicks",
   "AvatarRenderState.flyingYRot",
@@ -27,16 +33,19 @@
   "AvatarRenderState.stingerCount",
   "SkinManager.capeTextures",
   "SkinManager.TextureCache.getOrLoad()",
+  "Registries.TEST_ENVIRONMENT",
+  "Registries.TEST_INSTANCE",
+  "GameTestHelper.runAfterDelay()",
   "ServerEntity.addPairing()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "skinshuffle-2.14.0+26.3-fabric.jar",
-  "published": "2026-09-15"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "skinshuffle-2.15.1+26.3-fabric.jar",
+  "published": "2026-12-09"
  },
  "reports": {
   "works": 0,
@@ -47,7 +56,8 @@
  "entrypoints": {
   "yumi:client_init": 1,
   "yumi:init": 1,
-  "modmenu": 1
+  "modmenu": 1,
+  "fabric-client-gametest": 1
  },
  "mixins": true,
  "depends": [
@@ -58,7 +68,7 @@
  ],
  "softOff": {
   "class": "restart",
-  "why": "@redirect and @wrap-operation into the game's classes; runs threads of its own; has network channels"
+  "why": "@redirect and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; generates in the world"
  },
- "lacks": 17
+ "lacks": 26
 }

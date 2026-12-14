@@ -1,7 +1,7 @@
 {
  "id": "asteroid",
  "name": "Asteroid",
- "version": "0.4.2",
+ "version": "0.4.3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -10,7 +10,7 @@
  "description": "A utility client mod, but with only the utilities.\n\nOnly modules like freecam, fullbright, auto tool and better inventory remain.\n\nUtilities such as tracers or xray require OP or singleplayer to use.",
  "needs": [
   "an access widener",
-  "Mixin: 80 points inside the game's methods",
+  "Mixin: 79 points inside the game's methods",
   "com.mojang.renderpearl.frontend.shaders.PipelineBuilder",
   "io.netty.handler.proxy.Socks4ProxyHandler",
   "io.netty.handler.proxy.Socks5ProxyHandler",
@@ -42,25 +42,25 @@
   "net.minecraft.network.protocol.status.StatusProtocols",
   "net.minecraft.server.commands.data.EntityDataAccessor",
   "net.minecraft.util.Crypt.SaltSupplier",
+  "net.minecraft.util.PngInfo",
   "net.minecraft.util.SignatureValidator",
   "org.lwjgl.BufferUtils",
   "org.lwjgl.opengl.GL11C",
   "org.lwjgl.sdl.SDLDialog",
   "org.lwjgl.sdl.SDLError",
   "org.lwjgl.sdl.SDLKeycode",
-  "org.lwjgl.sdl.SDL_DialogFileFilter",
-  "org.lwjgl.sdl.SDL_DialogFileFilter.Buffer",
-  "org.lwjgl.stb.STBImage",
-  "and 69 more"
+  "org.lwjgl.sdl.SDLScancode",
+  "org.lwjgl.sdl.SDL_DialogFileCallback",
+  "and 72 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "asteroid-0.4.2.jar",
-  "published": "2026-10-18"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "asteroid-0.4.3.jar",
+  "published": "2026-12-07"
  },
  "reports": {
   "works": 0,
@@ -70,8 +70,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -90,5 +90,5 @@
   "class": "restart",
   "why": "@modify-args and @redirect and @wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 312
+ "lacks": 314
 }

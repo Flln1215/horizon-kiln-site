@@ -1,7 +1,7 @@
 {
  "id": "packed-packs",
  "name": "Packed Packs",
- "version": "2.4.0+26.3",
+ "version": "2.5.0+26.3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -15,6 +15,7 @@
   "net.minecraft.server.packs.repository.PackDetector",
   "org.lwjgl.sdl.SDLScancode",
   "ModResourcePackCreator.RESOURCE_PACK_SOURCE",
+  "Renderable.setPosition()",
   "FocusNavigationEvent.ArrowNavigation.with()",
   "ScreenRectangle.overlapsInAxis()",
   "Pack.openMetadata()",
@@ -25,10 +26,10 @@
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "packed_packs-fabric-2.4.0+26.3.jar",
-  "published": "2026-11-14"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "packed_packs-fabric-2.5.0+26.3.jar",
+  "published": "2026-12-06"
  },
  "reports": {
   "works": 0,
@@ -38,7 +39,7 @@
  },
  "entrypoints": {
   "modmenu": 1,
-  "packed_packs": 5
+  "packed_packs": 4
  },
  "mixins": true,
  "depends": [
@@ -52,5 +53,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 10
+ "lacks": 11
 }

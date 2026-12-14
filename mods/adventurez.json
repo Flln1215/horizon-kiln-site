@@ -1,7 +1,7 @@
 {
  "id": "adventurez",
  "name": "AdventureZ",
- "version": "1.6.0+26.3-fabric",
+ "version": "1.6.2+26.3-fabric",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -21,6 +21,7 @@
   "net.minecraft.world.level.levelgen.feature.TemplateFeature",
   "net.minecraft.world.level.levelgen.feature.TemplateFeature.TemplateEntry",
   "net.minecraft.world.level.pathfinder.PathFinder",
+  "HumanoidModel.getArm()",
   "SpriteMapper.defaultNamespaceApply()",
   "AbstractHorseRenderer.<init>()",
   "HumanoidMobRenderer.<init>()",
@@ -37,29 +38,28 @@
   "DamageSources.wither()",
   "MobEffect.onMobRemoved()",
   "Mob.getDismountLocationForPassenger()",
+  "Mob.getMotionDirection()",
+  "Mob.reapplyPosition()",
   "Mob.tickRidden()",
+  "Mob.travelFlying()",
+  "PathfinderMob.addPersistentAngerSaveData()",
+  "PathfinderMob.fixupDimensions()",
+  "PathfinderMob.readPersistentAngerSaveData()",
+  "PathfinderMob.reapplyPosition()",
+  "PathfinderMob.setTimeToRemainAngry()",
   "PathfinderMob.swingForAttack()",
-  "RandomStrollGoal.getPosition()",
-  "RangedBowAttackGoal.setMinAttackInterval()",
-  "MemoryModuleType.UNIVERSAL_ANGER",
-  "GroundPathNavigation.isStableDestination()",
-  "Monster.populateDefaultEquipmentSlots()",
-  "DismountHelper.offsetsForDirection()",
-  "ItemStack.interactLivingEntity()",
-  "ItemStack.is()",
-  "MerchantOffer.addToSpecialPriceDiff()",
-  "Level.explode()",
-  "Level.globalLevelEvent()",
-  "and 7 more"
+  "PathfinderMob.updatePersistentAnger()",
+  "MeleeAttackGoal.canPerformAttack()",
+  "and 31 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "adventurez-fabric-1.6.0+26.3.jar",
-  "published": "2026-11-20"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "adventurez-fabric-1.6.2+26.3.jar",
+  "published": "2026-12-12"
  },
  "reports": {
   "works": 0,
@@ -69,8 +69,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-21",
-  "kiln": "development build 2026-11-21 (3f1dc50b)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -92,5 +92,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
  },
- "lacks": 47
+ "lacks": 71
 }

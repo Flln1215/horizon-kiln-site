@@ -23,8 +23,8 @@
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "file": "eg_particle_interactions-0.10.5+26.3-fabric.jar",
   "published": "2026-10-10"
  },

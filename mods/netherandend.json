@@ -1,7 +1,7 @@
 {
  "id": "netherandend",
  "name": "Nether & End",
- "version": "1.8.5-26.3",
+ "version": "1.8.7-26.3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -10,29 +10,48 @@
  "description": "This mods aims at making the end and nether habitable",
  "needs": [
   "an access widener",
+  "net.minecraft.client.particle.SpellParticle.Provider",
+  "net.minecraft.world.entity.ai.gossip.GossipContainer",
   "net.minecraft.world.item.ProjectileItem.DispenseConfig",
   "net.minecraft.world.item.ProjectileItem.DispenseConfig.Builder",
   "net.minecraft.world.item.ProjectileItem.PositionFunction",
+  "ParticleTypes.register()",
   "ServerLevel.getRandomPlayer()",
   "Util.mapValues()",
+  "EnvironmentAttributes.MONSTERS_BURN",
   "InstantaneousMobEffect.applyEffectTick()",
-  "InstantaneousMobEffect.onEffectAdded()",
+  "ConversionParams.single()",
   "SlotAccess.of()",
+  "Camel.convertTo()",
+  "CamelHusk.setOwner()",
+  "Horse.convertTo()",
+  "ZombieHorse.setOwner()",
+  "Nautilus.convertTo()",
+  "Hoglin.convertTo()",
+  "AbstractPiglin.convertTo()",
+  "ZombieVillager.setGossips()",
+  "ZombieVillager.setTradeOffers()",
+  "ZombieVillager.setVillagerXp()",
+  "Villager.convertTo()",
+  "Villager.getGossips()",
   "ItemStack.consumeAndReturn()",
+  "AbstractCandleBlock.extinguish()",
+  "AbstractCandleBlock.isLit()",
+  "AbstractCandleBlock.setLit()",
   "Block.boxes()",
   "Block.cube()",
   "BonemealableBlock.getType()",
   "DispenserBlock.getDispensePosition()",
   "Shapes.rotateHorizontalAxis()"
  ],
- "roadmap": "Code next to data (0.3), Mixin (0.5)",
+ "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "netherandend-fabric-1.8.5-26.3.jar",
-  "published": "2026-09-26"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "netherandend-fabric-1.8.7-26.3.jar",
+  "published": "2026-12-13"
  },
  "reports": {
   "works": 0,
@@ -42,8 +61,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -64,5 +83,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); generates in the world"
  },
- "lacks": 14
+ "lacks": 33
 }

@@ -1,0 +1,35 @@
+{
+ "id": "playerlistheads",
+ "name": "PlayerListHeads",
+ "version": "2.1-26.3",
+ "status": "not-checked",
+ "statusLabel": "Not checked",
+ "statusMeaning": "In the catalogue, not checked yet.",
+ "url": "https://modrinth.com/mod/playerlistheads",
+ "author": "_PrometheuZ_",
+ "description": "Make tablist player heads visible even in offline mode",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "Its code calls nothing in Minecraft or the Fabric API that Kiln would have to provide. Not run yet.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "PlayerListHeads-2.1-26.3.jar",
+  "published": "2026-12-13"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "entrypoints": {},
+ "mixins": true,
+ "depends": [],
+ "softOff": {
+  "class": "restart",
+  "why": "@redirect into the game's classes"
+ },
+ "lacks": 0
+}

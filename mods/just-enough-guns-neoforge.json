@@ -1,7 +1,7 @@
 {
  "id": "just-enough-guns-neoforge",
- "name": "Just Enough Guns New(unofficial port)",
- "version": "1.8.4",
+ "name": "Overgunned (formerly Just Enough Guns New)",
+ "version": "1.8.5",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -20,7 +20,11 @@
   "ModelLayers.PHANTOM",
   "ArmedEntityRenderState.leftHandItemStack",
   "ArmedEntityRenderState.rightHandItemStack",
+  "EntityRenderState.addGeckolibData()",
+  "EntityRenderState.getOrDefaultGeckolibData()",
+  "PhantomRenderState.addGeckolibData()",
   "PhantomRenderState.flapTime",
+  "PhantomRenderState.getOrDefaultGeckolibData()",
   "PhantomRenderState.size",
   "TrackingItemStackRenderState.setOversizedInGui()",
   "ServerboundRecipeBookChangeSettingsPacket.getBookType()",
@@ -35,31 +39,27 @@
   "Entity.addPassenger()",
   "Entity.canBeHitByProjectile()",
   "Entity.getDismountLocationForPassenger()",
-  "Entity.pushFromExplosion()",
+  "Entity.moveTowardsClosestSpace()",
   "Entity.removePassenger()",
   "PathfinderMob.swingForAttack()",
   "ItemFrame.setItem()",
+  "Phantom.getUniqueFlapTickOffset()",
+  "Phantom.setPhantomSize()",
   "AbstractPiglin.setImmuneToZombification()",
   "DismountHelper.canDismountTo()",
   "SpawnEggItem.spawnOffspringFromSpawnEgg()",
   "ChargedProjectiles.isEmpty()",
   "RecipeManager.getSynchronizedItemProperties()",
-  "RecipeManager.getSynchronizedStonecutterRecipes()",
-  "Equippable.Builder.setAllowedEntities()",
-  "Equippable.Builder.setEquipOnInteract()",
-  "Level.findSupportingBlock()",
-  "AbstractCandleBlock.extinguish()",
-  "AbstractCandleBlock.isLit()",
-  "and 2 more"
+  "and 10 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "jegn-1.8.4+fabric26.3.jar",
-  "published": "2026-11-19"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "jegn-1.8.5+fabric26.3.jar",
+  "published": "2026-12-11"
  },
  "reports": {
   "works": 0,
@@ -69,8 +69,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-20",
-  "kiln": "development build 2026-11-20 (eda5a4a5)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -91,5 +91,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; generates in the world"
  },
- "lacks": 42
+ "lacks": 50
 }

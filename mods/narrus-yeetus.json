@@ -1,0 +1,40 @@
+{
+ "id": "narrus-yeetus",
+ "name": "NarrusYeetus",
+ "version": "1.3.0",
+ "status": "no-plans",
+ "statusLabel": "No plans yet",
+ "statusMeaning": "Calls something that is not on Kiln's roadmap yet. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/narrus-yeetus",
+ "author": "TheEnderCore",
+ "description": "Remove the pesky narrator and all the errors related to it.",
+ "needs": [
+  "com.mojang.text2speech.Narrator"
+ ],
+ "roadmap": "",
+ "evidence": "",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "NarrusYeetus-1.3.0.jar",
+  "published": "2025-10-06"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "entrypoints": {},
+ "mixins": true,
+ "depends": [
+  "fabricloader",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "safe",
+  "why": "only events, HUD, keys, commands and guarded mixin handlers"
+ },
+ "lacks": 1
+}

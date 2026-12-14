@@ -1,0 +1,54 @@
+{
+ "id": "chzk",
+ "name": "CHzK",
+ "version": "2.0.0",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/chzk",
+ "author": "Dachawon",
+ "description": "네이버 치지직의 채팅을 마인크래프트 채팅에 표시합니다. / Displays Naver CHZZK's chat in Minecraft chat.",
+ "needs": [
+  "net.minecraft.client.gui.font.providers.BitmapProvider.Definition",
+  "FontOption.Filter.ALWAYS_PASS",
+  "FontSet.reload()"
+ ],
+ "roadmap": "Minecraft's libraries and client API (0.2)",
+ "evidence": "Not run: Java did not start.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "chzk-2.0.0.jar",
+  "published": "2026-12-12"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "run": {
+  "passed": false,
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "client": 1
+ },
+ "mixins": false,
+ "depends": [
+  "fabric-api",
+  "fabricloader",
+  "java",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "partial",
+  "why": "runs threads of its own"
+ },
+ "lacks": 3
+}

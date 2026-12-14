@@ -1,7 +1,7 @@
 {
  "id": "ohmega",
  "name": "Ohmega",
- "version": "1.5.22",
+ "version": "1.5.23",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -14,16 +14,17 @@
   "GsonHelper.getType()",
   "GsonHelper.isNumberValue()",
   "AbstractContainerMenu.dropOrPlaceInInventory()",
+  "AbstractContainerMenu.stateId",
   "CraftingMenu.slotChangedCraftingGrid()"
  ],
  "roadmap": "Code next to data (0.3), Machines (0.4)",
  "evidence": "",
  "library": true,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "ohmega-1.5.22-fabric-mc26.3.jar",
-  "published": "2026-10-09"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "ohmega-1.5.23-fabric-mc26.3.jar",
+  "published": "2026-12-08"
  },
  "reports": {
   "works": 0,
@@ -38,5 +39,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 6
+ "lacks": 7
 }

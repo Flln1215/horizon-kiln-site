@@ -1,0 +1,39 @@
+{
+ "id": "worldedit-hang-fix",
+ "name": "WorldEdit Hang Fix",
+ "version": "v1.0.5-mc26.1.2",
+ "status": "not-checked",
+ "statusLabel": "Not checked",
+ "statusMeaning": "In the catalogue, not checked yet.",
+ "url": "https://modrinth.com/mod/worldedit-hang-fix",
+ "author": "fallen-breath",
+ "description": "A simple mod that prevents WorldEdit from hanging the Minecraft server when the server is stopping",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers. Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (3 classes, 3 members). Not run yet.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "worldedit-hang-fix-v1.0.5-mc26.1.2.jar",
+  "published": "2026-04-17"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "entrypoints": {},
+ "mixins": true,
+ "depends": [
+  "fabricloader",
+  "minecraft",
+  "worldedit"
+ ],
+ "softOff": {
+  "class": "partial",
+  "why": "runs threads of its own"
+ },
+ "lacks": 0
+}

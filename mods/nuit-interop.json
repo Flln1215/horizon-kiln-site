@@ -1,22 +1,25 @@
 {
  "id": "nuit-interop",
  "name": "Nuit Interop",
- "version": "mc26.3-1.0.0-beta.5+fabric",
- "status": "not-checked",
- "statusLabel": "Not checked",
- "statusMeaning": "In the catalogue, not checked yet.",
+ "version": "mc26.3-1.0.0+fabric",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/nuit-interop",
  "author": "FlashyReese",
  "description": "Nuit Interoperability for OptiFine/MCPatcher and legacy FabricSkyBoxes sky formats",
- "needs": [],
- "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-03 (573669bf) (102 classes, 266 members). Not run yet.",
+ "needs": [
+  "org.lwjgl.opengl.GL11",
+  "org.lwjgl.opengl.GL14"
+ ],
+ "roadmap": "Minecraft's libraries and client API (0.2)",
+ "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "nuit-interop-fabric-1.0.0-beta.5+mc26.3.jar",
-  "published": "2026-09-16"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "nuit-interop-fabric-1.0.0+mc26.3.jar",
+  "published": "2026-12-09"
  },
  "reports": {
   "works": 0,
@@ -26,8 +29,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -48,5 +51,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 0
+ "lacks": 2
 }

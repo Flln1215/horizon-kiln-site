@@ -1,0 +1,63 @@
+{
+ "id": "joy-of-painting",
+ "name": "Joy of Painting",
+ "version": "26.3-1.0.0",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/joy-of-painting",
+ "author": "xerca",
+ "description": "This mod lets you craft a blank canvas and a palette, with which you can paint your own pictures and hang them on a wall like the vanilla paintings.",
+ "needs": [
+  "an access widener",
+  "net.minecraft.util.datafix.schemas.V1460",
+  "RenderLayer.submit()",
+  "FriendlyByteBuf.readVarIntArray()",
+  "ItemStackComponentizationFix.ItemStackData.removeTag()",
+  "Entity.reapplyPosition()",
+  "HangingEntity.defineSynchedData()",
+  "HangingEntity.recalculateBoundingBox()",
+  "HangingEntity.setDirectionRaw()",
+  "HangingEntity.survives()",
+  "SDLMouse.SDL_HideCursor()",
+  "SDLMouse.SDL_ShowCursor()"
+ ],
+ "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
+ "evidence": "Not run: Java did not start.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "xercapaint-26.3-1.0.0.jar",
+  "published": "2026-12-12"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "run": {
+  "passed": false,
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "client": 1,
+  "main": 1
+ },
+ "mixins": true,
+ "depends": [
+  "fabric-api",
+  "fabricloader",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "partial",
+  "why": "registers blocks, items or entities (they stay, inert); has network channels; data pack files (recipes, loot, tags) stay"
+ },
+ "lacks": 11
+}

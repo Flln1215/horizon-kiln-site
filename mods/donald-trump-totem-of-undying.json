@@ -1,0 +1,73 @@
+{
+ "id": "donald-trump-totem-of-undying",
+ "name": "Donald Trump Totem of undying.",
+ "version": "1.0.0",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/donald-trump-totem-of-undying.",
+ "author": "ScreamerNL",
+ "description": "This is a mod that makes the totem of undying Donald John Trump.",
+ "needs": [
+  "net.minecraft.class_1269",
+  "net.minecraft.class_1269.class_9857",
+  "net.minecraft.class_1303",
+  "net.minecraft.class_1309",
+  "net.minecraft.class_1542",
+  "net.minecraft.class_1657",
+  "net.minecraft.class_1747",
+  "net.minecraft.class_1750",
+  "net.minecraft.class_1752",
+  "net.minecraft.class_1799",
+  "net.minecraft.class_1838",
+  "net.minecraft.class_1928",
+  "net.minecraft.class_1928.class_4313",
+  "net.minecraft.class_1937",
+  "net.minecraft.class_2170",
+  "net.minecraft.class_2248",
+  "net.minecraft.class_2338",
+  "net.minecraft.class_2680",
+  "net.minecraft.class_3218",
+  "net.minecraft.class_3222",
+  "net.minecraft.class_3545"
+ ],
+ "roadmap": "Code next to data (0.3)",
+ "evidence": "Not run: Java did not start.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "donald_john_trump_totem-1.0.0-fabric-1.21.8.jar",
+  "published": "2026-01-31"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "run": {
+  "passed": false,
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "main": 1,
+  "client": 1
+ },
+ "mixins": true,
+ "depends": [
+  "fabric-api",
+  "fabricloader",
+  "java",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "safe",
+  "why": "only events, HUD, keys, commands and guarded mixin handlers"
+ },
+ "lacks": 21
+}

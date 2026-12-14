@@ -13,10 +13,10 @@
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "crop-and-kettle-v1.3.17.jar",
-  "published": "2026-10-11"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "crop-and-kettle-v1.4.jar",
+  "published": "2026-12-05"
  },
  "reports": {
   "works": 0,

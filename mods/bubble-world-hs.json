@@ -1,7 +1,7 @@
 {
  "id": "bubble-world-hs",
  "name": "bubble world hs",
- "version": "1.0.41",
+ "version": "1.1.0",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -12,6 +12,7 @@
   "Mixin: 5 points inside the game's methods",
   "net.minecraft.world.entity.npc.wanderingtrader.WanderingTraderSpawner",
   "net.minecraft.world.level.levelgen.structure.structures.SwampHutStructure",
+  "AbstractEndPortalRenderer.submitCube()",
   "TheEndPortalRenderer.TRANSFORMATION",
   "EndFeatures.END_PODIUM_INACTIVE",
   "TreeFeatures.MEGA_SPRUCE",
@@ -21,6 +22,7 @@
   "PistonBaseBlock.isPushable()",
   "BlockState.triggerEvent()",
   "ChunkAccess.setBlockEntity()",
+  "ChunkGenerator.getOrigin()",
   "ChunkGeneratorStructureState.createForNormal()",
   "ChunkGeneratorStructureState.possibleStructureSets()",
   "NoiseBasedChunkGenerator.addDebugScreenInfo()",
@@ -36,10 +38,10 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "bubble-world-fabric-26.3-1.0.41.jar",
-  "published": "2026-11-14"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "bubble-world-fabric-26.3-1.1.0.jar",
+  "published": "2026-12-11"
  },
  "reports": {
   "works": 0,
@@ -49,8 +51,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-17",
-  "kiln": "development build 2026-11-17 (2aabcd3)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -70,5 +72,5 @@
   "class": "restart",
   "why": "@redirect into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
  },
- "lacks": 21
+ "lacks": 23
 }

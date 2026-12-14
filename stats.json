@@ -1,194 +1,206 @@
 {
- "updated": "2026-12-03",
- "kiln": "development build 2026-12-03 (573669bf)",
+ "updated": "2026-12-14",
+ "kiln": "development build 2026-12-14 (4a693bd9)",
  "game": "26.3",
  "channel": "dev",
- "projects": 11277,
+ "projects": 11956,
  "counts": {
-  "planned": 5910,
-  "not-checked": 4294,
+  "planned": 6228,
+  "not-checked": 4650,
   "works": 1235,
-  "no-plans": 54,
-  "in-development": 2,
-  "may-work": 121,
-  "doesnt-work": 1
+  "no-plans": 55,
+  "may-work": 132,
+  "doesnt-work": 1,
+  "in-development": 2
  },
- "errors": 63,
+ "errors": 67,
  "top_missing": [
   {
    "symbol": "org/lwjgl/system/MemoryUtil",
-   "mods": 261
+   "mods": 297
   },
   {
    "symbol": "net/minecraft/client/renderer/ScreenEffectRenderer",
-   "mods": 128
+   "mods": 130
   },
   {
    "symbol": "org/lwjgl/sdl/SDLDialog",
-   "mods": 85
+   "mods": 95
   },
   {
    "symbol": "org/lwjgl/sdl/SDL_DialogFileFilter",
-   "mods": 83
+   "mods": 92
   },
   {
    "symbol": "org/lwjgl/sdl/SDL_DialogFileFilter$Buffer",
-   "mods": 83
-  },
-  {
-   "symbol": "net/minecraft/client/renderer/LightmapRenderStateExtractor",
-   "mods": 80
+   "mods": 91
   },
   {
    "symbol": "org/lwjgl/PointerBuffer",
-   "mods": 80
+   "mods": 87
   },
   {
    "symbol": "org/lwjgl/opengl/GL11",
-   "mods": 79
+   "mods": 86
+  },
+  {
+   "symbol": "net/minecraft/client/renderer/LightmapRenderStateExtractor",
+   "mods": 85
   },
   {
    "symbol": "org/lwjgl/sdl/SDLScancode",
-   "mods": 79
-  },
-  {
-   "symbol": "net/minecraft/util/EncoderCache$2",
-   "mods": 75
-  },
-  {
-   "symbol": "org/lwjgl/BufferUtils",
-   "mods": 65
+   "mods": 83
   },
   {
    "symbol": "org/lwjgl/sdl/SDL_DialogFileCallback",
-   "mods": 65
+   "mods": 77
   },
   {
-   "symbol": "net/minecraft/world/item/enchantment/EnchantmentHelper#updateEnchantments",
-   "mods": 62
+   "symbol": "net/minecraft/util/EncoderCache$2",
+   "mods": 76
   },
   {
    "symbol": "org/lwjgl/sdl/SDLError",
-   "mods": 60
+   "mods": 70
+  },
+  {
+   "symbol": "org/lwjgl/BufferUtils",
+   "mods": 69
+  },
+  {
+   "symbol": "net/minecraft/world/item/enchantment/EnchantmentHelper#updateEnchantments",
+   "mods": 64
   },
   {
    "symbol": "net/minecraft/network/protocol/game/ClientboundCommandsPacket$ArgumentNodeStub",
-   "mods": 59
-  },
-  {
-   "symbol": "net/minecraft/world/level/Level#explode",
-   "mods": 55
-  },
-  {
-   "symbol": "org/lwjgl/opengl/GL",
-   "mods": 54
-  },
-  {
-   "symbol": "net/minecraft/client/gui/contextualbar/ContextualBar",
-   "mods": 53
-  },
-  {
-   "symbol": "net/minecraft/client/renderer/debug/EntityHitboxDebugRenderer",
-   "mods": 53
-  },
-  {
-   "symbol": "net/minecraft/client/renderer/entity/HumanoidMobRenderer#<init>",
-   "mods": 53
-  },
-  {
-   "symbol": "net/minecraft/client/renderer/SubmitNodeCollector#submitModelPart",
-   "mods": 51
-  },
-  {
-   "symbol": "net/minecraft/server/level/ServerPlayer#getLastClientInput",
-   "mods": 50
+   "mods": 60
   },
   {
    "symbol": "net/minecraft/world/entity/LivingEntity#shouldDropExperience",
-   "mods": 50
+   "mods": 60
+  },
+  {
+   "symbol": "net/minecraft/world/level/Level#explode",
+   "mods": 60
+  },
+  {
+   "symbol": "org/lwjgl/opengl/GL",
+   "mods": 60
   },
   {
    "symbol": "net/minecraft/world/entity/LivingEntity#wasExperienceConsumed",
-   "mods": 49
+   "mods": 59
   },
   {
-   "symbol": "org/lwjgl/system/MemoryStack#UTF8",
-   "mods": 49
+   "symbol": "net/minecraft/client/renderer/SubmitNodeCollector#submitModelPart",
+   "mods": 58
   },
   {
-   "symbol": "net/minecraft/client/Screenshot#grab",
-   "mods": 48
+   "symbol": "net/minecraft/client/gui/contextualbar/ContextualBar",
+   "mods": 55
   },
   {
-   "symbol": "net/minecraft/client/multiplayer/MultiPlayerGameMode#startDestroyBlock",
-   "mods": 48
+   "symbol": "net/minecraft/client/renderer/entity/HumanoidMobRenderer#<init>",
+   "mods": 54
   },
   {
-   "symbol": "net/minecraft/client/waypoints/ClientWaypointManager",
-   "mods": 48
+   "symbol": "net/minecraft/client/renderer/debug/EntityHitboxDebugRenderer",
+   "mods": 52
   },
   {
-   "symbol": "net/minecraft/server/Main",
-   "mods": 48
+   "symbol": "net/minecraft/server/level/ServerPlayer#getLastClientInput",
+   "mods": 52
   },
   {
    "symbol": "org/lwjgl/opengl/GL30",
-   "mods": 48
+   "mods": 52
   },
   {
-   "symbol": "net/minecraft/core/registries/codec/RegistryFileCodec",
-   "mods": 47
-  },
-  {
-   "symbol": "net/minecraft/world/damagesource/DamageSources#explosion",
-   "mods": 47
+   "symbol": "org/lwjgl/system/MemoryStack#UTF8",
+   "mods": 52
   },
   {
    "symbol": "org/lwjgl/system/MemoryStack#mallocPointer",
+   "mods": 52
+  },
+  {
+   "symbol": "net/minecraft/client/waypoints/ClientWaypointManager",
+   "mods": 51
+  },
+  {
+   "symbol": "net/minecraft/client/multiplayer/MultiPlayerGameMode#startDestroyBlock",
+   "mods": 50
+  },
+  {
+   "symbol": "net/minecraft/world/damagesource/DamageSources#explosion",
+   "mods": 50
+  },
+  {
+   "symbol": "net/minecraft/server/Main",
+   "mods": 49
+  },
+  {
+   "symbol": "net/minecraft/core/registries/codec/RegistryFileCodec",
+   "mods": 48
+  },
+  {
+   "symbol": "org/lwjgl/openal/AL10",
+   "mods": 48
+  },
+  {
+   "symbol": "org/lwjgl/opengl/GLCapabilities",
+   "mods": 48
+  },
+  {
+   "symbol": "net/minecraft/client/Screenshot#grab",
    "mods": 47
   },
   {
    "symbol": "net/minecraft/network/PacketEncoder",
-   "mods": 45
+   "mods": 47
+  },
+  {
+   "symbol": "net/minecraft/client/gui/contextualbar/LocatorBar",
+   "mods": 46
+  },
+  {
+   "symbol": "net/minecraft/client/multiplayer/ClientPacketListener#getWaypointManager",
+   "mods": 46
+  },
+  {
+   "symbol": "org/lwjgl/sdl/SDLProperties",
+   "mods": 46
   },
   {
    "symbol": "net/fabricmc/fabric/api/resource/ResourceManagerHelper#registerBuiltinResourcePack",
-   "mods": 44
+   "mods": 45
+  },
+  {
+   "symbol": "net/minecraft/client/gui/contextualbar/ExperienceBar",
+   "mods": 45
+  },
+  {
+   "symbol": "net/minecraft/client/renderer/block/ModelBlockRenderer#tesselateBlock",
+   "mods": 45
   },
   {
    "symbol": "net/minecraft/class_310",
    "mods": 44
   },
   {
-   "symbol": "net/minecraft/client/gui/contextualbar/ExperienceBar",
+   "symbol": "net/minecraft/client/renderer/texture/SpriteContents#<init>",
    "mods": 44
   },
   {
-   "symbol": "net/minecraft/client/gui/contextualbar/LocatorBar",
-   "mods": 43
-  },
-  {
-   "symbol": "net/minecraft/client/multiplayer/ClientPacketListener#getWaypointManager",
-   "mods": 43
-  },
-  {
-   "symbol": "org/lwjgl/openal/AL10",
-   "mods": 43
+   "symbol": "net/minecraft/world/level/levelgen/PhantomSpawner",
+   "mods": 44
   },
   {
    "symbol": "net/fabricmc/fabric/impl/registry/sync/RegistrySyncManager",
-   "mods": 42
-  },
-  {
-   "symbol": "net/minecraft/client/renderer/block/ModelBlockRenderer#tesselateBlock",
-   "mods": 41
+   "mods": 43
   },
   {
    "symbol": "org/lwjgl/glfw/GLFW",
-   "mods": 41
-  },
-  {
-   "symbol": "org/lwjgl/opengl/GLCapabilities",
    "mods": 41
   },
   {
@@ -196,111 +208,147 @@
    "mods": 40
   },
   {
-   "symbol": "net/minecraft/client/renderer/texture/SpriteContents#<init>",
+   "symbol": "net/minecraft/client/gui/components/PlayerFaceExtractor#extractRenderState",
    "mods": 40
   },
   {
-   "symbol": "org/lwjgl/sdl/SDLProperties",
+   "symbol": "net/minecraft/network/chat/FontDescription#DEFAULT",
    "mods": 40
   },
   {
-   "symbol": "net/minecraft/world/level/levelgen/PhantomSpawner",
+   "symbol": "net/minecraft/server/level/ServerLevel#explode",
+   "mods": 40
+  },
+  {
+   "symbol": "net/minecraft/client/renderer/LevelEventHandler",
    "mods": 39
+  },
+  {
+   "symbol": "org/lwjgl/sdl/SDLKeycode",
+   "mods": 39
+  },
+  {
+   "symbol": "com/mojang/text2speech/Narrator",
+   "mods": 38
+  },
+  {
+   "symbol": "net/minecraft/client/model/player/PlayerModel#setupAnim",
+   "mods": 38
+  },
+  {
+   "symbol": "net/minecraft/network/protocol/common/custom/CustomPacketPayload$1",
+   "mods": 38
+  },
+  {
+   "symbol": "net/minecraft/network/syncher/SynchedEntityData$DataValue#create",
+   "mods": 38
+  },
+  {
+   "symbol": "net/minecraft/world/entity/ConversionParams#single",
+   "mods": 38
+  },
+  {
+   "symbol": "net/minecraft/world/item/component/ChargedProjectiles#isEmpty",
+   "mods": 38
   },
   {
    "symbol": "net/minecraft/world/level/pathfinder/PathFinder",
    "mods": 38
   },
   {
-   "symbol": "com/mojang/text2speech/Narrator",
-   "mods": 37
-  },
-  {
-   "symbol": "net/minecraft/client/gui/components/PlayerFaceExtractor#extractRenderState",
-   "mods": 37
-  },
-  {
-   "symbol": "net/minecraft/network/protocol/common/custom/CustomPacketPayload$1",
-   "mods": 37
-  },
-  {
-   "symbol": "net/minecraft/world/item/component/ChargedProjectiles#isEmpty",
-   "mods": 37
-  },
-  {
    "symbol": "org/lwjgl/sdl/SDLMouse#SDL_WarpMouseInWindow",
-   "mods": 37
+   "mods": 38
   },
   {
    "symbol": "net/fabricmc/fabric/impl/base/event/ArrayBackedEvent",
-   "mods": 36
-  },
-  {
-   "symbol": "net/minecraft/client/model/player/PlayerModel#setupAnim",
-   "mods": 36
-  },
-  {
-   "symbol": "net/minecraft/client/renderer/LevelEventHandler",
-   "mods": 36
-  },
-  {
-   "symbol": "net/minecraft/server/level/ServerLevel#explode",
-   "mods": 36
-  },
-  {
-   "symbol": "net/minecraft/world/entity/ConversionParams#single",
-   "mods": 36
-  },
-  {
-   "symbol": "org/lwjgl/sdl/SDLKeycode",
-   "mods": 36
-  },
-  {
-   "symbol": "net/minecraft/client/gui/components/OptionsList#addSmall",
-   "mods": 35
-  },
-  {
-   "symbol": "net/minecraft/network/syncher/SynchedEntityData$DataValue#create",
-   "mods": 35
-  },
-  {
-   "symbol": "net/minecraft/server/level/ServerLevel#getEntityInAnyDimension",
-   "mods": 35
-  },
-  {
-   "symbol": "net/minecraft/server/level/ServerPlayer$1",
-   "mods": 35
+   "mods": 37
   },
   {
    "symbol": "net/minecraft/world/item/ItemStack#consumeAndReturn",
-   "mods": 35
+   "mods": 37
+  },
+  {
+   "symbol": "net/minecraft/client/gui/components/OptionsList#addSmall",
+   "mods": 36
+  },
+  {
+   "symbol": "net/minecraft/server/level/ServerLevel#getEntityInAnyDimension",
+   "mods": 36
+  },
+  {
+   "symbol": "net/minecraft/server/level/ServerPlayer$1",
+   "mods": 36
+  },
+  {
+   "symbol": "net/minecraft/world/entity/vehicle/minecart/OldMinecartBehavior",
+   "mods": 36
+  },
+  {
+   "symbol": "org/lwjgl/opengl/GL15",
+   "mods": 36
   },
   {
    "symbol": "net/minecraft/class_2561",
+   "mods": 35
+  },
+  {
+   "symbol": "net/minecraft/world/entity/player/Inventory#contains",
+   "mods": 35
+  },
+  {
+   "symbol": "org/lwjgl/opengl/GL20",
+   "mods": 35
+  },
+  {
+   "symbol": "org/lwjgl/stb/STBImage",
+   "mods": 35
+  },
+  {
+   "symbol": "net/minecraft/tags/BiomeTags#IS_SAVANNA",
    "mods": 34
   },
   {
-   "symbol": "net/minecraft/network/chat/FontDescription#DEFAULT",
+   "symbol": "net/minecraft/world/level/storage/LevelStorageSource$LevelStorageAccess#getLevelDirectory",
    "mods": 34
+  },
+  {
+   "symbol": "org/lwjgl/opengl/GL11C",
+   "mods": 34
+  },
+  {
+   "symbol": "net/fabricmc/fabric/impl/registry/sync/trackers/StateIdTracker",
+   "mods": 33
   },
   {
    "symbol": "net/minecraft/client/gui/GuiGraphicsExtractor#textWithBackdrop",
    "mods": 33
   },
   {
-   "symbol": "net/minecraft/client/multiplayer/MultiPlayerGameMode#attack",
+   "symbol": "net/minecraft/client/renderer/rendertype/RenderTypes#linesTranslucent",
    "mods": 33
   },
   {
-   "symbol": "net/fabricmc/fabric/impl/registry/sync/trackers/StateIdTracker",
+   "symbol": "net/minecraft/world/level/WorldDataConfiguration#DEFAULT",
+   "mods": 33
+  },
+  {
+   "symbol": "net/minecraft/client/multiplayer/MultiPlayerGameMode#attack",
    "mods": 32
   },
   {
-   "symbol": "net/minecraft/world/entity/player/Inventory#contains",
+   "symbol": "net/minecraft/network/chat/Style#withoutShadow",
    "mods": 32
   },
   {
-   "symbol": "org/lwjgl/opengl/GL11C",
+   "symbol": "net/minecraft/server/network/ServerHandshakePacketListenerImpl",
+   "mods": 32
+  },
+  {
+   "symbol": "net/minecraft/world/effect/MobEffect#applyEffectTick",
+   "mods": 32
+  },
+  {
+   "symbol": "net/minecraft/world/item/Item#hurtEnemy",
    "mods": 32
   },
   {
@@ -308,108 +356,108 @@
    "mods": 31
   },
   {
-   "symbol": "net/minecraft/client/renderer/rendertype/RenderTypes#debugFilledBox",
-   "mods": 31
-  },
-  {
-   "symbol": "net/minecraft/network/chat/Style#withoutShadow",
-   "mods": 31
-  },
-  {
-   "symbol": "net/minecraft/world/effect/MobEffect#applyEffectTick",
-   "mods": 31
-  },
-  {
-   "symbol": "net/minecraft/world/entity/vehicle/minecart/OldMinecartBehavior",
-   "mods": 31
-  },
-  {
-   "symbol": "net/minecraft/world/item/Item#hurtEnemy",
-   "mods": 31
-  },
-  {
-   "symbol": "net/minecraft/world/level/storage/LevelStorageSource$LevelStorageAccess#getLevelDirectory",
-   "mods": 31
-  },
-  {
    "symbol": "net/minecraft/core/Registry$1",
-   "mods": 30
+   "mods": 31
   },
   {
    "symbol": "net/minecraft/network/codec/ByteBufCodecs$31",
-   "mods": 30
+   "mods": 31
   },
   {
    "symbol": "net/minecraft/network/codec/ByteBufCodecs$32",
-   "mods": 30
+   "mods": 31
   },
   {
    "symbol": "net/minecraft/network/codec/ByteBufCodecs$33",
-   "mods": 30
+   "mods": 31
   },
   {
-   "symbol": "net/minecraft/server/network/ServerHandshakePacketListenerImpl",
-   "mods": 30
-  },
-  {
-   "symbol": "net/minecraft/tags/BiomeTags#IS_SAVANNA",
-   "mods": 30
+   "symbol": "net/minecraft/world/entity/ai/attributes/AttributeInstance#addOrReplacePermanentModifier",
+   "mods": 31
   },
   {
    "symbol": "net/minecraft/world/inventory/ShulkerBoxSlot",
+   "mods": 31
+  },
+  {
+   "symbol": "net/minecraft/world/waypoints/TrackedWaypoint#id",
+   "mods": 31
+  },
+  {
+   "symbol": "net/minecraft/client/renderer/rendertype/RenderTypes#debugFilledBox",
    "mods": 30
   },
   {
-   "symbol": "net/minecraft/world/level/WorldDataConfiguration#DEFAULT",
+   "symbol": "net/minecraft/world/inventory/AbstractContainerMenu#setRemoteSlot",
    "mods": 30
   },
   {
-   "symbol": "org/lwjgl/opengl/GL15",
-   "mods": 30
+   "symbol": "net/minecraft/client/gui/render/pip/GuiEntityRenderer",
+   "mods": 29
+  },
+  {
+   "symbol": "net/minecraft/client/multiplayer/MultiPlayerGameMode#releaseUsingItem",
+   "mods": 29
   },
   {
    "symbol": "net/minecraft/client/renderer/fog/environment/LavaFogEnvironment",
    "mods": 29
   },
   {
-   "symbol": "net/minecraft/world/entity/ai/attributes/AttributeInstance#addOrReplacePermanentModifier",
-   "mods": 29
-  },
-  {
-   "symbol": "net/minecraft/world/level/storage/loot/LootTable#getRandomItems",
-   "mods": 29
-  },
-  {
-   "symbol": "org/lwjgl/stb/STBImage",
-   "mods": 29
-  },
-  {
-   "symbol": "net/minecraft/client/renderer/rendertype/RenderTypes#linesTranslucent",
-   "mods": 28
-  },
-  {
    "symbol": "net/minecraft/gametest/framework/GameTestHelper#setBlock",
-   "mods": 28
+   "mods": 29
   },
   {
    "symbol": "net/minecraft/world/damagesource/DamageSources#onFire",
-   "mods": 28
+   "mods": 29
+  },
+  {
+   "symbol": "net/minecraft/world/entity/projectile/arrow/AbstractArrow#setCritArrow",
+   "mods": 29
   },
   {
    "symbol": "net/minecraft/world/item/Item$Properties#requiredFeatures",
-   "mods": 28
+   "mods": 29
   },
   {
    "symbol": "net/minecraft/world/item/crafting/PlacementInfo#create",
+   "mods": 29
+  },
+  {
+   "symbol": "org/lwjgl/opengl/GL33C",
+   "mods": 29
+  },
+  {
+   "symbol": "net/fabricmc/fabric/api/resource/v1/reloader/SimpleReloadListener",
    "mods": 28
   },
   {
-   "symbol": "org/lwjgl/opengl/GL20",
+   "symbol": "net/minecraft/world/damagesource/DamageTypes#FREEZE",
    "mods": 28
   },
   {
-   "symbol": "net/minecraft/client/multiplayer/MultiPlayerGameMode#releaseUsingItem",
-   "mods": 27
+   "symbol": "net/minecraft/world/entity/WalkAnimationState#setSpeed",
+   "mods": 28
+  },
+  {
+   "symbol": "net/minecraft/world/entity/ai/gossip/GossipContainer",
+   "mods": 28
+  },
+  {
+   "symbol": "net/minecraft/world/entity/monster/Enderman$EndermanTakeBlockGoal",
+   "mods": 28
+  },
+  {
+   "symbol": "net/minecraft/world/entity/projectile/arrow/AbstractArrow#doPostHurtEffects",
+   "mods": 28
+  },
+  {
+   "symbol": "net/minecraft/world/level/block/LayeredCauldronBlock#lowerFillLevel",
+   "mods": 28
+  },
+  {
+   "symbol": "net/minecraft/world/level/storage/loot/LootTable#getRandomItems",
+   "mods": 28
   },
   {
    "symbol": "net/minecraft/client/renderer/item/ItemModelResolver#appendItemLayers",
@@ -420,7 +468,19 @@
    "mods": 27
   },
   {
-   "symbol": "net/minecraft/world/inventory/AbstractContainerMenu#setRemoteSlot",
+   "symbol": "net/minecraft/sounds/SoundEvents#NOTE_BLOCK_HARP",
+   "mods": 27
+  },
+  {
+   "symbol": "net/minecraft/util/datafix/schemas/V1460",
+   "mods": 27
+  },
+  {
+   "symbol": "net/minecraft/world/entity/ai/attributes/AttributeInstance#<init>",
+   "mods": 27
+  },
+  {
+   "symbol": "net/minecraft/world/entity/item/FallingBlockEntity#setHurtsEntities",
    "mods": 27
   },
   {
@@ -428,15 +488,11 @@
    "mods": 27
   },
   {
-   "symbol": "net/minecraft/world/waypoints/TrackedWaypoint#id",
+   "symbol": "org/lwjgl/sdl/SDLKeyboard#SDL_GetKeyFromScancode",
    "mods": 27
   },
   {
-   "symbol": "org/lwjgl/opengl/GL33C",
-   "mods": 27
-  },
-  {
-   "symbol": "net/fabricmc/fabric/api/resource/v1/reloader/SimpleReloadListener",
+   "symbol": "net/minecraft/class_2960",
    "mods": 26
   },
   {
@@ -444,23 +500,23 @@
    "mods": 26
   },
   {
+   "symbol": "net/minecraft/client/renderer/state/LightmapRenderState#brightness",
+   "mods": 26
+  },
+  {
+   "symbol": "net/minecraft/server/MinecraftServer#getRespawnData",
+   "mods": 26
+  },
+  {
    "symbol": "net/minecraft/world/damagesource/DamageSources#starve",
    "mods": 26
   },
   {
-   "symbol": "net/minecraft/world/damagesource/DamageTypes#FREEZE",
+   "symbol": "net/minecraft/world/entity/projectile/Projectile#mayInteract",
    "mods": 26
   },
   {
-   "symbol": "net/minecraft/world/entity/WalkAnimationState#setSpeed",
-   "mods": 26
-  },
-  {
-   "symbol": "net/minecraft/world/level/block/LayeredCauldronBlock#lowerFillLevel",
-   "mods": 26
-  },
-  {
-   "symbol": "net/minecraft/class_2960",
+   "symbol": "net/minecraft/class_1799",
    "mods": 25
   },
   {
@@ -468,19 +524,31 @@
    "mods": 25
   },
   {
-   "symbol": "net/minecraft/client/gui/render/pip/GuiEntityRenderer",
+   "symbol": "net/minecraft/client/renderer/entity/DisplayRenderer$TextDisplayRenderer",
    "mods": 25
   },
   {
-   "symbol": "net/minecraft/util/datafix/schemas/V1460",
+   "symbol": "net/minecraft/client/renderer/entity/state/ArmedEntityRenderState#leftHandItemStack",
    "mods": 25
   },
   {
-   "symbol": "net/minecraft/world/entity/ai/attributes/AttributeInstance#<init>",
+   "symbol": "net/minecraft/client/renderer/entity/state/ArmedEntityRenderState#rightHandItemStack",
    "mods": 25
   },
   {
-   "symbol": "net/minecraft/world/entity/projectile/Projectile#mayInteract",
+   "symbol": "net/minecraft/server/players/SleepStatus",
+   "mods": 25
+  },
+  {
+   "symbol": "net/minecraft/world/entity/decoration/ArmorStand#setShowArms",
+   "mods": 25
+  },
+  {
+   "symbol": "net/minecraft/world/entity/player/Inventory#removeItem",
+   "mods": 25
+  },
+  {
+   "symbol": "net/minecraft/world/item/component/CustomData#set",
    "mods": 25
   },
   {
@@ -488,7 +556,19 @@
    "mods": 25
   },
   {
-   "symbol": "net/minecraft/class_1799",
+   "symbol": "net/minecraft/world/level/block/DoubleBlockCombiner",
+   "mods": 25
+  },
+  {
+   "symbol": "net/minecraft/world/level/block/LeverBlock#POWERED",
+   "mods": 25
+  },
+  {
+   "symbol": "org/lwjgl/openal/ALC10",
+   "mods": 25
+  },
+  {
+   "symbol": "com/mojang/authlib/services/MinecraftServicesKeyInfo",
    "mods": 24
   },
   {
@@ -496,27 +576,59 @@
    "mods": 24
   },
   {
+   "symbol": "net/minecraft/client/gui/screens/worldselection/WorldOpenFlows#createFreshLevel",
+   "mods": 24
+  },
+  {
    "symbol": "net/minecraft/client/multiplayer/ServerData$ServerPackStatus",
    "mods": 24
   },
   {
-   "symbol": "net/minecraft/client/renderer/fog/environment/WaterFogEnvironment",
+   "symbol": "net/minecraft/client/renderer/RenderPipelines#DEBUG_QUADS",
    "mods": 24
   },
   {
-   "symbol": "net/minecraft/world/entity/ai/gossip/GossipContainer",
+   "symbol": "net/minecraft/network/chat/numbers/StyledFormat#SIDEBAR_DEFAULT",
    "mods": 24
   },
   {
-   "symbol": "net/minecraft/world/entity/item/FallingBlockEntity#setHurtsEntities",
+   "symbol": "net/minecraft/sounds/SoundEvents#HONEY_DRINK",
    "mods": 24
   },
   {
-   "symbol": "net/minecraft/world/entity/projectile/arrow/AbstractArrow#setCritArrow",
+   "symbol": "net/minecraft/world/entity/ai/gossip/GossipType",
    "mods": 24
   },
   {
-   "symbol": "net/minecraft/world/item/component/CustomData#set",
+   "symbol": "net/minecraft/world/inventory/ItemCombinerMenuSlotDefinition$Builder",
+   "mods": 24
+  },
+  {
+   "symbol": "net/minecraft/world/item/enchantment/EnchantmentHelper#doPostAttackEffectsWithItemSource",
+   "mods": 24
+  },
+  {
+   "symbol": "net/minecraft/world/level/levelgen/PatrolSpawner",
+   "mods": 24
+  },
+  {
+   "symbol": "org/lwjgl/openal/AL11",
+   "mods": 24
+  },
+  {
+   "symbol": "org/lwjgl/opengl/GL13",
+   "mods": 24
+  },
+  {
+   "symbol": "org/lwjgl/opengl/GL30C",
+   "mods": 24
+  },
+  {
+   "symbol": "org/lwjgl/opengl/GL33",
+   "mods": 24
+  },
+  {
+   "symbol": "org/lwjgl/vulkan/VkDevice",
    "mods": 24
   },
   {
@@ -524,63 +636,91 @@
    "mods": 23
   },
   {
-   "symbol": "net/fabricmc/fabric/api/object/builder/v1/entity/FabricEntityType",
+   "symbol": "com/mojang/renderpearl/backend/vulkan/VulkanConst#toVk",
    "mods": 23
   },
   {
-   "symbol": "net/fabricmc/fabric/api/object/builder/v1/entity/FabricEntityType$Builder",
+   "symbol": "com/mojang/renderpearl/backend/vulkan/VulkanDevice#vkDevice",
    "mods": 23
   },
   {
-   "symbol": "net/minecraft/client/renderer/RenderPipelines#DEBUG_QUADS",
+   "symbol": "net/fabricmc/fabric/api/event/lifecycle/v1/ServerLifecycleEvents#BEFORE_SAVE",
    "mods": 23
   },
   {
-   "symbol": "net/minecraft/client/renderer/entity/DisplayRenderer$TextDisplayRenderer",
+   "symbol": "net/fabricmc/fabric/api/event/lifecycle/v1/ServerLifecycleEvents$BeforeSave",
    "mods": 23
   },
   {
-   "symbol": "net/minecraft/client/renderer/entity/state/AvatarRenderState#leftHandItemStack",
+   "symbol": "net/minecraft/client/renderer/feature/TextFeatureRenderer$Content$Text",
    "mods": 23
   },
   {
-   "symbol": "net/minecraft/server/players/SleepStatus",
+   "symbol": "net/minecraft/client/renderer/fog/environment/WaterFogEnvironment",
    "mods": 23
   },
   {
-   "symbol": "net/minecraft/sounds/SoundEvents#HONEY_DRINK",
+   "symbol": "net/minecraft/client/renderer/state/level/WeatherRenderState",
    "mods": 23
   },
   {
-   "symbol": "net/minecraft/sounds/SoundEvents#NOTE_BLOCK_HARP",
+   "symbol": "net/minecraft/server/commands/MsgCommand",
    "mods": 23
   },
   {
-   "symbol": "net/minecraft/world/entity/decoration/ArmorStand#setShowArms",
+   "symbol": "net/minecraft/server/level/ServerChunkCache#addTicketAndLoadWithRadius",
    "mods": 23
   },
   {
-   "symbol": "net/minecraft/world/entity/player/Inventory#removeItem",
+   "symbol": "net/minecraft/util/datafix/schemas/NamespacedSchema#<init>",
    "mods": 23
   },
   {
-   "symbol": "net/minecraft/world/inventory/ItemCombinerMenuSlotDefinition$Builder",
+   "symbol": "net/minecraft/world/entity/LightningBolt#setCause",
    "mods": 23
   },
   {
-   "symbol": "net/minecraft/world/level/block/DoubleBlockCombiner",
+   "symbol": "net/minecraft/world/entity/monster/Creeper#getSwellDir",
    "mods": 23
   },
   {
-   "symbol": "org/lwjgl/sdl/SDLKeyboard#SDL_GetKeyFromScancode",
+   "symbol": "net/minecraft/world/level/block/BaseRailBlock#isRail",
    "mods": 23
   },
   {
-   "symbol": "com/mojang/authlib/services/MinecraftServicesKeyInfo",
+   "symbol": "net/minecraft/world/scores/PlayerScoreEntry#formatValue",
+   "mods": 23
+  },
+  {
+   "symbol": "org/lwjgl/opengl/GL12",
+   "mods": 23
+  },
+  {
+   "symbol": "org/lwjgl/system/Pointer",
+   "mods": 23
+  },
+  {
+   "symbol": "com/mojang/blaze3d/platform/Lighting#UBO_SIZE",
    "mods": 22
   },
   {
-   "symbol": "net/fabricmc/fabric/api/object/builder/v1/entity/FabricEntityType$Builder$Mob",
+   "symbol": "com/mojang/renderpearl/api/buffers/TransientMemory#uploadGpu",
+   "mods": 22
+  },
+  {
+   "symbol": "net/fabricmc/fabric/api/entity/FakePlayer#get",
+   "mods": 22
+  },
+  {
+   "symbol": "net/fabricmc/fabric/api/object/builder/v1/entity/FabricEntityType",
+   "mods": 22
+  },
+  {
+   "symbol": "net/fabricmc/fabric/api/object/builder/v1/entity/FabricEntityType$Builder",
+   "mods": 22
+  },
+  {
+   "symbol": "net/fabricmc/fabric/api/permission/v1/PermissionPredicates",
    "mods": 22
   },
   {
@@ -588,15 +728,27 @@
    "mods": 22
   },
   {
+   "symbol": "net/minecraft/client/gui/components/OptionsList#addBig",
+   "mods": 22
+  },
+  {
    "symbol": "net/minecraft/client/model/AnimationUtils",
    "mods": 22
   },
   {
-   "symbol": "net/minecraft/client/renderer/feature/TextFeatureRenderer$Content$Text",
+   "symbol": "net/minecraft/client/renderer/blockentity/BlockEntityRenderer#shouldRender",
    "mods": 22
   },
   {
-   "symbol": "net/minecraft/client/renderer/state/LightmapRenderState#brightness",
+   "symbol": "net/minecraft/client/renderer/entity/state/AvatarRenderState#leftHandItemStack",
+   "mods": 22
+  },
+  {
+   "symbol": "net/minecraft/client/renderer/entity/state/HumanoidRenderState#rightHandItemStack",
+   "mods": 22
+  },
+  {
+   "symbol": "net/minecraft/client/renderer/rendertype/RenderTypes#entitySolidGlint",
    "mods": 22
   },
   {
@@ -604,11 +756,15 @@
    "mods": 22
   },
   {
-   "symbol": "net/minecraft/server/MinecraftServer#getRespawnData",
+   "symbol": "net/minecraft/core/BlockPos#withinManhattan",
    "mods": 22
   },
   {
-   "symbol": "net/minecraft/util/datafix/schemas/NamespacedSchema#<init>",
+   "symbol": "net/minecraft/util/ARGB#setBrightness",
+   "mods": 22
+  },
+  {
+   "symbol": "net/minecraft/world/clock/ClockTimeMarkers",
    "mods": 22
   },
   {
@@ -616,204 +772,48 @@
    "mods": 22
   },
   {
-   "symbol": "net/minecraft/world/entity/monster/Creeper#getSwellDir",
+   "symbol": "net/minecraft/world/entity/npc/wanderingtrader/WanderingTraderSpawner",
    "mods": 22
-  },
-  {
-   "symbol": "net/minecraft/world/item/enchantment/EnchantmentHelper#doPostAttackEffectsWithItemSource",
-   "mods": 22
-  },
-  {
-   "symbol": "net/minecraft/world/level/levelgen/PatrolSpawner",
-   "mods": 22
-  },
-  {
-   "symbol": "org/lwjgl/openal/AL11",
-   "mods": 22
-  },
-  {
-   "symbol": "org/lwjgl/openal/ALC10",
-   "mods": 22
-  },
-  {
-   "symbol": "org/lwjgl/opengl/GL12",
-   "mods": 22
-  },
-  {
-   "symbol": "net/fabricmc/fabric/api/entity/FakePlayer#get",
-   "mods": 21
-  },
-  {
-   "symbol": "net/minecraft/class_746",
-   "mods": 21
-  },
-  {
-   "symbol": "net/minecraft/client/gui/screens/worldselection/WorldOpenFlows#createFreshLevel",
-   "mods": 21
-  },
-  {
-   "symbol": "net/minecraft/client/renderer/entity/TntRenderer",
-   "mods": 21
-  },
-  {
-   "symbol": "net/minecraft/client/renderer/entity/state/ArmedEntityRenderState#extractArmedEntityRenderState",
-   "mods": 21
-  },
-  {
-   "symbol": "net/minecraft/client/renderer/entity/state/AvatarRenderState#rightHandItemStack",
-   "mods": 21
-  },
-  {
-   "symbol": "net/minecraft/client/renderer/entity/state/HumanoidRenderState#rightHandItemStack",
-   "mods": 21
-  },
-  {
-   "symbol": "net/minecraft/client/renderer/state/level/WeatherRenderState",
-   "mods": 21
-  },
-  {
-   "symbol": "net/minecraft/core/BlockPos#withinManhattan",
-   "mods": 21
-  },
-  {
-   "symbol": "net/minecraft/server/commands/EnchantCommand",
-   "mods": 21
-  },
-  {
-   "symbol": "net/minecraft/server/commands/MsgCommand",
-   "mods": 21
-  },
-  {
-   "symbol": "net/minecraft/world/clock/ClockTimeMarkers",
-   "mods": 21
-  },
-  {
-   "symbol": "net/minecraft/world/damagesource/DamageTypes#CRAMMING",
-   "mods": 21
-  },
-  {
-   "symbol": "net/minecraft/world/entity/LightningBolt#setCause",
-   "mods": 21
-  },
-  {
-   "symbol": "net/minecraft/world/entity/ai/gossip/GossipType",
-   "mods": 21
-  },
-  {
-   "symbol": "net/minecraft/world/entity/monster/Enderman$EndermanTakeBlockGoal",
-   "mods": 21
   },
   {
    "symbol": "net/minecraft/world/entity/projectile/Projectile#spawnProjectile",
-   "mods": 21
-  },
-  {
-   "symbol": "net/minecraft/world/entity/projectile/arrow/AbstractArrow#doPostHurtEffects",
-   "mods": 21
-  },
-  {
-   "symbol": "net/minecraft/world/level/block/BaseRailBlock#isRail",
-   "mods": 21
-  },
-  {
-   "symbol": "net/minecraft/world/level/block/LeverBlock#POWERED",
-   "mods": 21
-  },
-  {
-   "symbol": "net/minecraft/world/level/block/state/BlockState#getBlockSupportShape",
-   "mods": 21
-  },
-  {
-   "symbol": "org/lwjgl/opengl/GL13",
-   "mods": 21
-  },
-  {
-   "symbol": "org/lwjgl/opengl/GL30C",
-   "mods": 21
-  },
-  {
-   "symbol": "org/lwjgl/opengl/GL32",
-   "mods": 21
-  },
-  {
-   "symbol": "org/lwjgl/system/Pointer",
-   "mods": 21
-  },
-  {
-   "symbol": "com/mojang/blaze3d/platform/InputConstants$Type#KEYSYM",
-   "mods": 20
-  },
-  {
-   "symbol": "com/mojang/blaze3d/platform/Lighting#UBO_SIZE",
-   "mods": 20
-  },
-  {
-   "symbol": "net/fabricmc/fabric/api/permission/v1/PermissionPredicates",
-   "mods": 20
-  },
-  {
-   "symbol": "net/minecraft/client/Options#autoJump",
-   "mods": 20
-  },
-  {
-   "symbol": "net/minecraft/client/multiplayer/ServerData#players",
-   "mods": 20
-  },
-  {
-   "symbol": "net/minecraft/client/renderer/entity/state/HumanoidRenderState#leftHandItemStack",
-   "mods": 20
-  },
-  {
-   "symbol": "net/minecraft/network/chat/numbers/StyledFormat#SIDEBAR_DEFAULT",
-   "mods": 20
-  },
-  {
-   "symbol": "net/minecraft/server/level/ServerChunkCache#addTicketAndLoadWithRadius",
-   "mods": 20
-  },
-  {
-   "symbol": "net/minecraft/stats/ServerRecipeBook#contains",
-   "mods": 20
-  },
-  {
-   "symbol": "net/minecraft/util/ARGB#setBrightness",
-   "mods": 20
+   "mods": 22
   },
   {
    "symbol": "net/minecraft/world/inventory/GrindstoneMenu$4",
-   "mods": 20
+   "mods": 22
   },
   {
-   "symbol": "net/minecraft/world/inventory/ResultContainer#awardUsedRecipes",
-   "mods": 20
+   "symbol": "net/minecraft/world/item/ItemStack#listMatches",
+   "mods": 22
+  },
+  {
+   "symbol": "net/minecraft/world/level/levelgen/placement/FeaturePlacer",
+   "mods": 22
   },
   {
    "symbol": "net/minecraft/world/level/levelgen/presets/WorldPresets#createNormalWorldDimensions",
-   "mods": 20
+   "mods": 22
   },
   {
    "symbol": "net/minecraft/world/waypoints/TrackedWaypoint#distanceSquared",
-   "mods": 20
+   "mods": 22
   },
   {
-   "symbol": "org/lwjgl/opengl/GL33",
-   "mods": 20
+   "symbol": "org/lwjgl/opengl/GL32",
+   "mods": 22
   },
   {
-   "symbol": "org/lwjgl/vulkan/VkDevice",
-   "mods": 20
+   "symbol": "org/lwjgl/system/MemoryStack#longs",
+   "mods": 22
   },
   {
-   "symbol": "com/mojang/renderpearl/backend/vulkan/VulkanDevice#vkDevice",
-   "mods": 19
+   "symbol": "net/fabricmc/fabric/api/event/client/player/ClientPlayerBlockBreakEvents",
+   "mods": 21
   },
   {
-   "symbol": "net/fabricmc/fabric/api/event/lifecycle/v1/ServerLifecycleEvents#BEFORE_SAVE",
-   "mods": 19
-  },
-  {
-   "symbol": "net/fabricmc/fabric/api/event/lifecycle/v1/ServerLifecycleEvents$BeforeSave",
-   "mods": 19
+   "symbol": "net/fabricmc/fabric/api/event/client/player/ClientPlayerBlockBreakEvents$After",
+   "mods": 21
   }
  ]
 }

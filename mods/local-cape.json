@@ -1,0 +1,41 @@
+{
+ "id": "local-cape",
+ "name": "LocalCape",
+ "version": "0.2.1",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/local-cape",
+ "author": "xibau",
+ "description": "display a cape from a local folder.",
+ "needs": [
+  "OptionsList.addBig()"
+ ],
+ "roadmap": "Minecraft's libraries and client API (0.2)",
+ "evidence": "",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "localcape-0.2.1.jar",
+  "published": "2026-12-12"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "entrypoints": {},
+ "mixins": true,
+ "depends": [
+  "fabricloader",
+  "java",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "safe",
+  "why": "only events, HUD, keys, commands and guarded mixin handlers"
+ },
+ "lacks": 1
+}

@@ -1,7 +1,7 @@
 {
  "id": "world-size-display-continued",
  "name": "World Size Display Continued",
- "version": "1.0.0",
+ "version": "1.0.1+26.3",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
@@ -10,13 +10,13 @@
  "description": "A fork of World Size Display by Astralis-B, updated for 26.1+",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-03 (573669bf) (10 classes, 14 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (10 classes, 14 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "world-size-display-1.0.0.jar",
-  "published": "2026-08-06"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "world-size-display-1.0.1+26.3.jar",
+  "published": "2026-12-10"
  },
  "reports": {
   "works": 0,

@@ -1,7 +1,7 @@
 {
  "id": "a-breach-happened",
  "name": "A Breach Happened",
- "version": "1.0.0+mod",
+ "version": "1.0.1+mod",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
@@ -10,13 +10,13 @@
  "description": "A Breach Happened is a psychological horror data pack that introduces 3 new entities and tons of events such as random signs, world events, weird terrain, weird sounds, creepy music, creepy atmosphere and decently large story.",
  "needs": [],
  "roadmap": "",
- "evidence": "file too big to scan (72593981 bytes)",
+ "evidence": "file too big to scan (72634994 bytes)",
  "library": false,
  "scanned": {
   "date": "",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "a-breach-happened-1.0.0.jar",
-  "published": "2026-11-04"
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "a-breach-happened-1.0.1.jar",
+  "published": "2026-12-06"
  },
  "reports": {
   "works": 0,

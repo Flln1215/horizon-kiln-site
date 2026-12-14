@@ -1,0 +1,50 @@
+{
+ "id": "spear-helper-forked",
+ "name": "Spear Helper Forked",
+ "version": "1.0.0+26.3",
+ "status": "not-checked",
+ "statusLabel": "Not checked",
+ "statusMeaning": "In the catalogue, not checked yet.",
+ "url": "https://modrinth.com/mod/spear-helper-forked",
+ "author": "DriedApricots",
+ "description": "The mod adds a bind that, when held, will cause you to rush forward with a spear enchanted with Lunge until your hunger runs out. Make sure your hand is empty or holding a low-cooldown item like a golden carrot before holding the bind.",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (31 classes, 39 members). Not run yet.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "spearhelper-1.0.0+26.3.jar",
+  "published": "2026-11-12"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "run": {
+  "passed": false,
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "client": 1
+ },
+ "mixins": false,
+ "depends": [
+  "fabric-api",
+  "fabricloader",
+  "java",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "partial",
+  "why": "has network channels"
+ },
+ "lacks": 0
+}

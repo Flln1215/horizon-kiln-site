@@ -1,22 +1,22 @@
 {
  "id": "irisrenderfix",
  "name": "IrisRenderFix",
- "version": "1.1.0",
+ "version": "1.2.0",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
  "url": "https://modrinth.com/mod/irisrenderfix",
  "author": "ShrikerChestTrees",
- "description": "Cutout rendering for players, piglins and other stuff in 26.3 (Iris Vulkan/OpenGL). *fork Solid Self",
+ "description": "Cutout rendering for players, piglins and other stuff in 26.3+ (Iris Vulkan/OpenGL). *fork Solid Self",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-03 (573669bf) (10 classes, 6 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (14 classes, 8 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "irisrenderfix-1.1.0.jar",
-  "published": "2026-10-24"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "irisrenderfix-1.2.0.jar",
+  "published": "2026-12-08"
  },
  "reports": {
   "works": 0,

@@ -1,7 +1,7 @@
 {
  "id": "betterview",
  "name": "BetterView",
- "version": "2.2.1+fabric",
+ "version": "2.2.2+fabric",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
@@ -13,10 +13,10 @@
  "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers. No classes at the top level of the file (only nested jars); not scanned.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "betterview-fabric-2.2.1.jar",
-  "published": "2026-09-27"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "betterview-fabric-2.2.2.jar",
+  "published": "2026-12-08"
  },
  "reports": {
   "works": 0,

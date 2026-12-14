@@ -1,0 +1,59 @@
+{
+ "id": "parkourpractice",
+ "name": "Parkour Practice",
+ "version": "2.0.0+26.3",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/parkourpractice",
+ "author": "TheVoidBlock",
+ "description": "Control a client-side ghost player to practice parkour jumps before comitting to them. Very useful in events with parkour that you aren't super comfortable with.",
+ "needs": [
+  "Mixin: 13 points inside the game's methods",
+  "Options.autoJump()",
+  "ChatComponent.storeState()",
+  "ClientPacketListener.getSeenPlayers()",
+  "ClientPacketListener.serverLinks()",
+  "LocalPlayer.getLastSentInput()",
+  "LocalPlayer.itemActivation()",
+  "LocalPlayer.teleportSetPosition()",
+  "UseCooldown.ticks()"
+ ],
+ "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
+ "evidence": "Not run: Java did not start.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "ParkourPractice-2.0.0+26.3.jar",
+  "published": "2026-12-10"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "run": {
+  "passed": false,
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "client": 1
+ },
+ "mixins": true,
+ "depends": [
+  "fabric-api",
+  "fabricloader",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "restart",
+  "why": "@wrap-method and @wrap-operation into the game's classes"
+ },
+ "lacks": 8
+}

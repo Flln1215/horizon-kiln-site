@@ -1,7 +1,7 @@
 {
  "id": "simplecloud-api-plugin",
  "name": "SimpleCloud API Plugin",
- "version": "0.1.0-platform.62",
+ "version": "0.1.0-platform.63",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
@@ -10,13 +10,13 @@
  "description": "This Project aims to provide very easy API access for all SimpleCloud APIs",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-03 (573669bf) (1 classes, 0 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (1 classes, 0 members). Not run yet.",
  "library": true,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "file": "cloud-api-fabric.jar",
-  "published": "2026-11-23"
+  "published": "2026-12-12"
  },
  "reports": {
   "works": 0,

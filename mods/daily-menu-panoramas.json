@@ -1,0 +1,28 @@
+{
+ "id": "daily-menu-panoramas",
+ "name": "Daily Menu Panoramas",
+ "version": "v1.2.4+26.3",
+ "status": "not-checked",
+ "statusLabel": "Not checked",
+ "statusMeaning": "In the catalogue, not checked yet.",
+ "url": "https://modrinth.com/mod/daily-menu-panoramas",
+ "author": "swilia",
+ "description": "Tired of those Mojang Panoramas? Yeah me too",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "file too big to scan (285629407 bytes)",
+ "library": false,
+ "scanned": {
+  "date": "",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "daily_menu_panoramas-1.2.4+26.3.jar",
+  "published": "2026-12-06"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "lacks": 0
+}

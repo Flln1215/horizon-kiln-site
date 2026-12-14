@@ -7,7 +7,7 @@
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/borderless-windowed-vulkan",
  "author": "cutebow",
- "description": "NEW UPDATE! - Adds proper borderless fullscreen with VulkanMod support and fixes black screens when fullscreening or switching windows. Also works without VulkanMod.",
+ "description": "Adds proper borderless fullscreen with VulkanMod support and fixes black screens when fullscreening or switching windows. Also works without VulkanMod.",
  "needs": [
   "net.minecraft.class_2561",
   "net.minecraft.class_2960",
@@ -31,8 +31,8 @@
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "file": "BorderlessWindowedVulkan-1.21-26.3-1.1.4.jar",
   "published": "2026-12-01"
  },

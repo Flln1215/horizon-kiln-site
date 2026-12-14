@@ -1,7 +1,7 @@
 {
  "id": "lambdynamiclights",
  "name": "LambDynamicLights - Dynamic Lights",
- "version": "4.13.0+26.3",
+ "version": "4.13.1+26.3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -13,16 +13,17 @@
   "Mixin: 16 points inside the game's methods",
   "net.minecraft.client.particle.FireflyParticle",
   "net.minecraft.client.particle.HugeExplosionParticle",
-  "net.minecraft.client.particle.SonicBoomParticle"
+  "net.minecraft.client.particle.SonicBoomParticle",
+  "SingleQuadParticle.setLuminance()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "lambdynamiclights-4.13.0+26.3.jar",
-  "published": "2026-09-15"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "lambdynamiclights-4.13.1+26.3.jar",
+  "published": "2026-12-07"
  },
  "reports": {
   "works": 0,
@@ -52,5 +53,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 3
+ "lacks": 4
 }

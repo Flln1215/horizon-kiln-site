@@ -1,7 +1,7 @@
 {
  "id": "salts-anti-aliasing",
  "name": "Salt's Anti-Aliasing",
- "version": "1.1",
+ "version": "1.3",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
@@ -10,13 +10,13 @@
  "description": "Salt’s Anti Aliasing adds modern anti-aliasing, sharpening, supersampling, and upscaling options to Minecraft with in-game controls and scene-only processing that keeps the HUD crisp.",
  "needs": [],
  "roadmap": "",
- "evidence": "file too big to scan (63194459 bytes)",
+ "evidence": "file too big to scan (63268971 bytes)",
  "library": false,
  "scanned": {
   "date": "",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "salts-anti-aliasing-mc26.3-1.1.jar",
-  "published": "2026-11-12"
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "salts-anti-aliasing-mc26.3-1.3.jar",
+  "published": "2026-12-12"
  },
  "reports": {
   "works": 0,

@@ -1,7 +1,7 @@
 {
  "id": "calories",
  "name": "Jugs' Calories",
- "version": "1.5.0",
+ "version": "1.7.0",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -9,36 +9,57 @@
  "author": "OnlyJugs",
  "description": "A mod adding a calories based hunger system and a lot more.",
  "needs": [
-  "Mixin: 7 points inside the game's methods",
+  "Mixin: 28 points inside the game's methods",
   "net.minecraft.tags.GameEventTags",
+  "net.minecraft.world.effect.AbsorptionMobEffect",
   "net.minecraft.world.effect.HealOrHarmMobEffect",
   "net.minecraft.world.effect.RegenerationMobEffect",
   "net.minecraft.world.entity.EntityEvent.Value",
   "net.minecraft.world.entity.TamableAnimal.TamableAnimalPanicGoal",
   "net.minecraft.world.level.levelgen.PhantomSpawner",
+  "PoseStack.Pose.setIdentity()",
+  "ChestModel.setupAnim()",
+  "MultiPlayerGameMode.startDestroyBlock()",
+  "MultiblockChestResources.map()",
+  "MultiblockChestResources.select()",
+  "ChestRenderState.material",
+  "MobRenderer.checkMagicName()",
   "HoldingEntityRenderState.extractHoldingEntityRenderState()",
+  "HoldingEntityRenderState.heldItem",
   "BlockPos.distChessboard()",
+  "ServerboundPlayerCommandPacket.getAction()",
+  "MinecraftServer.forceGameTimeSynchronization()",
   "ServerClockManager.setRate()",
   "DamageSources.starve()",
   "Entity.dampensVibrations()",
   "PathNavigation.moveTo()",
+  "Foods.BEEF",
+  "Foods.BEETROOT",
+  "Foods.CARROT",
+  "Foods.CHICKEN",
+  "Foods.CHORUS_FRUIT",
+  "Foods.GLOW_BERRIES",
+  "Foods.MELON_SLICE",
+  "Foods.MUTTON",
+  "Foods.PORKCHOP",
+  "Foods.POTATO",
+  "Foods.RABBIT",
+  "Foods.SPIDER_EYE",
+  "Foods.SWEET_BERRIES",
+  "Foods.TROPICAL_FISH",
+  "InventoryMenu.setRemoteSlot()",
   "ItemStack.hashStackList()",
   "ItemStack.listMatches()",
-  "RecipePropertySet.BLAST_FURNACE_INPUT",
-  "RecipePropertySet.SMOKER_INPUT",
-  "AbstractBedBlock.getSleptInBedStatType()",
-  "AbstractBedBlock.onStopSleeping()",
-  "Block.popResourceFromFace()",
-  "BaseContainerBlockEntity.isLocked()"
+  "and 11 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "[26.3] Jugs' Calories [1.5.0].jar",
-  "published": "2026-10-04"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "[26.3] Jugs' Calories [1.7.0].jar",
+  "published": "2026-12-13"
  },
  "reports": {
   "works": 0,
@@ -48,8 +69,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -57,7 +78,8 @@
  "entrypoints": {
   "main": 1,
   "client": 1,
-  "modmenu": 1
+  "modmenu": 1,
+  "jade": 1
  },
  "mixins": true,
  "depends": [
@@ -67,7 +89,7 @@
  ],
  "softOff": {
   "class": "restart",
-  "why": "@redirect and @wrap-method into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; generates in the world"
+  "why": "@redirect and @wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; generates in the world"
  },
- "lacks": 20
+ "lacks": 51
 }

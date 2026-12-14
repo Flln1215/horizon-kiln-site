@@ -1,0 +1,37 @@
+{
+ "id": "orbital-wither-cannon-zack858",
+ "name": "Orbital Wither Cannon",
+ "version": "1.9.5",
+ "status": "not-checked",
+ "statusLabel": "Not checked",
+ "statusMeaning": "In the catalogue, not checked yet.",
+ "url": "https://modrinth.com/mod/orbital-wither-cannon-zack858",
+ "author": "Zack858",
+ "description": "The Wither Cannon, the most advanced Cannon ever invented in Minecraft.",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "No classes at the top level of the file (only nested jars); not scanned.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "OrbitalWither-Fabric-Universal-1.9.5.jar",
+  "published": "2026-12-11"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "entrypoints": {},
+ "mixins": false,
+ "depends": [
+  "fabricloader"
+ ],
+ "softOff": {
+  "class": "safe",
+  "why": "no code"
+ },
+ "lacks": 0
+}

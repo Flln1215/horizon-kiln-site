@@ -13,10 +13,10 @@
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "travelersbackpack-fabric-26.3-11.4.6.jar",
-  "published": "2026-11-16"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "travelersbackpack-fabric-26.3-11.4.7.jar",
+  "published": "2026-12-07"
  },
  "reports": {
   "works": 0,
@@ -26,8 +26,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-17",
-  "kiln": "development build 2026-11-17 (2aabcd3)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -37,7 +37,8 @@
   "main": 1,
   "client": 1,
   "jei_mod_plugin": 1,
-  "lambdynlights:initializer": 1
+  "lambdynlights:initializer": 1,
+  "rrv_client": 1
  },
  "mixins": true,
  "depends": [
@@ -51,7 +52,7 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 9,
+ "lacks": 36,
  "works": "Wearable backpacks: its backpack items are in the game.",
  "note": "From Modrinth, unchanged",
  "checked": {

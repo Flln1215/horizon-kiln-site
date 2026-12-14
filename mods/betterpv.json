@@ -1,7 +1,7 @@
 {
  "id": "betterpv",
  "name": "Better Skyblock Profile Viewer",
- "version": "1.2.1+26.3",
+ "version": "1.3.0+26.3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -11,17 +11,33 @@
  "needs": [
   "Mixin: 2 points inside the game's methods",
   "com.mojang.authlib.exceptions.InvalidCredentialsException",
+  "net.minecraft.util.PngInfo",
+  "org.lwjgl.system.MemoryUtil",
   "Minecraft.allowsMultiplayer()",
+  "ClientMannequin.setComponent()",
+  "ModelLayers.BAT",
+  "ModelLayers.COD",
+  "ModelLayers.COW",
+  "ModelLayers.CREEPER",
+  "ModelLayers.ENDERMAN",
+  "ModelLayers.SALMON",
+  "ModelLayers.SKELETON",
+  "ModelLayers.SLIME",
+  "ModelLayers.SLIME_OUTER",
+  "ModelLayers.SPIDER",
+  "ModelLayers.SQUID",
+  "ModelLayers.WITCH",
+  "ModelLayers.ZOMBIE",
   "ItemModelResolver.appendItemLayers()"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
+ "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
-  "file": "BetterPV-1.2.1+26.3.jar",
-  "published": "2026-11-03"
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "BetterPV-1.3.0+26.3.jar",
+  "published": "2026-12-10"
  },
  "reports": {
   "works": 0,
@@ -31,8 +47,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -52,5 +68,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes; runs threads of its own"
  },
- "lacks": 3
+ "lacks": 19
 }

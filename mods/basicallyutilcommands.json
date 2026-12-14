@@ -6,7 +6,7 @@
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/basicallyutilcommands",
- "author": "dexflex_yt",
+ "author": "SumYuzuGirl",
  "description": "a serverside mod adding commands useful to mapmakers and others",
  "needs": [
   "BlockInput.test()",
@@ -16,8 +16,8 @@
  "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers.",
  "library": false,
  "scanned": {
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
   "file": "basicallyutilcommands-3.7-26.jar",
   "published": "2026-11-11"
  },

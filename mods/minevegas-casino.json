@@ -1,0 +1,64 @@
+{
+ "id": "minevegas-casino",
+ "name": "MineVegas Casino",
+ "version": "1.0.4",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/minevegas-casino",
+ "author": "medmed_dev",
+ "description": "Play blackjack, roulette, slots, and more using in-game items as bets, with themed casino decorations.",
+ "needs": [
+  "Mixin: 2 points inside the game's methods",
+  "org.lwjgl.BufferUtils",
+  "org.lwjgl.stb.STBVorbis",
+  "org.lwjgl.stb.STBVorbisInfo",
+  "org.lwjgl.system.MemoryUtil",
+  "EditBox.setCentered()",
+  "AbstractContainerScreen.quickCraftSlots",
+  "SoundEvents.CUSHION_GET_UP",
+  "SoundEvents.CUSHION_SIT",
+  "Entity.removePassenger()",
+  "Villager.POI_MEMORIES"
+ ],
+ "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
+ "evidence": "Not run: Java did not start.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "file": "minevegas-casino-fabric-26.3-1.0.4.jar",
+  "published": "2026-10-21"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "run": {
+  "passed": false,
+  "date": "2026-12-14",
+  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "main": 1,
+  "client": 1,
+  "jei_mod_plugin": 1
+ },
+ "mixins": true,
+ "depends": [
+  "fabric-api",
+  "fabricloader",
+  "java",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "restart",
+  "why": "@modify-arg Kiln doesn't guard; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; data pack files (recipes, loot, tags) stay"
+ },
+ "lacks": 10
+}
