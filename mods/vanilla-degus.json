@@ -1,7 +1,7 @@
 {
  "id": "vanilla-degus",
  "name": "Vanilla Degus",
- "version": "1.7.0",
+ "version": "2.0.1",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -9,9 +9,12 @@
  "author": "minet_muette",
  "description": "The degu, a so-called “singing rat” of the Andes!! This mod adds a new tamable mob, Degu!",
  "needs": [
-  "net.minecraft.world.entity.ai.goal.FollowMobGoal",
+  "net.minecraft.client.renderer.LevelEventHandler",
+  "net.minecraft.world.entity.TamableAnimal.TamableAnimalPanicGoal",
   "BiomeSelectors.includeByKey()",
   "MobRenderer.scale()",
+  "HoldingEntityRenderState.extractHoldingEntityRenderState()",
+  "HoldingEntityRenderState.heldItem",
   "SoundEvents.MUSIC_DISC_11",
   "SoundEvents.MUSIC_DISC_13",
   "SoundEvents.MUSIC_DISC_5",
@@ -35,21 +38,27 @@
   "SoundEvents.MUSIC_DISC_WAIT",
   "SoundEvents.MUSIC_DISC_WARD",
   "BiomeTags.IS_SAVANNA",
+  "BlockTags.CONSUMABLE_DOES_NOT_TELEPORT_TO",
+  "Containers.dropContents()",
   "AgeableMob.canUseGoldenDandelion()",
   "AgeableMob.setAgeLocked()",
+  "Mob.getHeadRotSpeed()",
   "PathfinderMob.ate()",
-  "RandomStrollGoal.getPosition()",
-  "FoodData.eat()",
-  "DyeColor.getMixedColor()"
+  "TamableAnimal.ageLockParticleTimer",
+  "TamableAnimal.canAgeUp()",
+  "TamableAnimal.getBabyStartAge()",
+  "TamableAnimal.isPanicking()",
+  "TamableAnimal.stopInPlace()",
+  "and 21 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3)",
- "evidence": "",
+ "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
-  "file": "vanilla_degus-26.3-v1.7.0-fabric.jar",
-  "published": "2026-09-17"
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "file": "vanilla_degus-26.3-v2.0.1-fabric.jar",
+  "published": "2026-12-14"
  },
  "reports": {
   "works": 0,
@@ -57,12 +66,28 @@
   "broken": 0,
   "latest": []
  },
- "entrypoints": {},
+ "run": {
+  "passed": false,
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "main": 1,
+  "client": 1
+ },
  "mixins": true,
- "depends": [],
+ "depends": [
+  "fabric-api",
+  "fabricloader",
+  "java",
+  "minecraft"
+ ],
  "softOff": {
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); generates in the world"
  },
- "lacks": 32
+ "lacks": 61
 }

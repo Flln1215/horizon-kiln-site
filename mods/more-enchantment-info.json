@@ -1,0 +1,38 @@
+{
+ "id": "more-enchantment-info",
+ "name": "More Enchantment Info",
+ "version": "0.6.0",
+ "status": "not-checked",
+ "statusLabel": "Not checked",
+ "statusMeaning": "In the catalogue, not checked yet.",
+ "url": "https://modrinth.com/mod/more-enchantment-info",
+ "author": "settingdust",
+ "description": "Providing enchantment info to JEI",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "No classes at the top level of the file (only nested jars); not scanned.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "file": "more-enchantment-info-0.6.0.jar",
+  "published": "2026-12-15"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "entrypoints": {},
+ "mixins": false,
+ "depends": [
+  "fabricloader",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "safe",
+  "why": "no code"
+ },
+ "lacks": 0
+}

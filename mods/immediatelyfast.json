@@ -1,7 +1,7 @@
 {
  "id": "immediatelyfast",
  "name": "ImmediatelyFast",
- "version": "1.17.1+26.3-fabric",
+ "version": "1.17.2+26.3-fabric",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -10,22 +10,23 @@
  "description": "Speed up immediate mode rendering in Minecraft",
  "needs": [
   "an access widener",
-  "Mixin: 17 points inside the game's methods",
+  "Mixin: 21 points inside the game's methods",
   "com.mojang.renderpearl.backend.opengl.GlSurface",
   "net.minecraft.client.gui.font.FontTexture",
   "net.minecraft.client.renderer.feature.TextFeatureRenderer.GlyphRenderer",
   "net.minecraft.client.resources.MapTextureManager.MapInstance",
   "org.lwjgl.system.MathUtil",
+  "ScreenRectangle.intersects()",
   "TextFeatureRenderer.getVertexBuilder()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Mixin (0.5)",
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
-  "file": "ImmediatelyFast-Fabric-1.17.1+26.3.jar",
-  "published": "2026-09-17"
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "file": "ImmediatelyFast-Fabric-1.17.2+26.3.jar",
+  "published": "2026-12-14"
  },
  "reports": {
   "works": 0,
@@ -44,5 +45,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes"
  },
- "lacks": 6
+ "lacks": 7
 }

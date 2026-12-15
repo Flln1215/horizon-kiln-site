@@ -10,11 +10,11 @@
  "description": "Filter (customize on/off) for any auto-messaging system, just type the tag and it will auto filter, turn on by re-typing the tag e.g. /cf skywars",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (31 classes, 57 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (31 classes, 57 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "file": "chatfilter-2.0.0.jar",
   "published": "2026-10-08"
  },

@@ -1,7 +1,7 @@
 {
  "id": "betternether-neoforge",
  "name": "BetterNether: New Dawn",
- "version": "26.3.10-fabric",
+ "version": "26.3.11-fabric",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -10,7 +10,7 @@
  "description": "An unofficially maintained continuation of BetterNether for Fabric and NeoForge, bringing the latest BetterNether content to every supported Minecraft version alongside bug fixes, compatibility improvements, and expanded Nether world generation",
  "needs": [
   "an access widener",
-  "Mixin: 4 points inside the game's methods",
+  "Mixin: 8 points inside the game's methods",
   "net.minecraft.world.entity.animal.golem.CopperGolemAi",
   "net.minecraft.world.inventory.BrewingStandMenu.IngredientsSlot",
   "net.minecraft.world.level.levelgen.feature.DeltaFeature",
@@ -39,10 +39,10 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
-  "file": "better-nether-26.3.10.jar",
-  "published": "2026-12-12"
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "file": "better-nether-26.3.11.jar",
+  "published": "2026-12-14"
  },
  "reports": {
   "works": 0,
@@ -52,8 +52,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -76,7 +76,7 @@
  ],
  "softOff": {
   "class": "restart",
-  "why": "@wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); generates in the world"
+  "why": "@redirect and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); generates in the world"
  },
  "lacks": 23
 }

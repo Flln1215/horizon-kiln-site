@@ -10,11 +10,11 @@
  "description": "Creative Tracker is a mod that checks whether players were in Creative mode.\n\nCommands:\n\n/creative track\n/creative check\n/creative share",
  "needs": [],
  "roadmap": "",
- "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers. Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (24 classes, 32 members). Not run yet.",
+ "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers. Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (24 classes, 32 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "file": "creative-tracker-1.0.0.jar",
   "published": "2026-12-05"
  },

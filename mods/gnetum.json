@@ -1,7 +1,7 @@
 {
  "id": "gnetum",
  "name": "Gnetum",
- "version": "4.6.5+26.3-fabric",
+ "version": "4.7.0+26.3-fabric",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -9,21 +9,30 @@
  "author": "decce6",
  "description": "Distribute HUD updates over multiple frames to improve performance",
  "needs": [
-  "Mixin: 8 points inside the game's methods",
+  "Mixin: 9 points inside the game's methods",
+  "com.mojang.renderpearl.backend.opengl.GlQueryPool",
+  "com.mojang.renderpearl.backend.vulkan.VulkanQueryPool",
   "net.fabricmc.fabric.impl.client.rendering.hud.HudElementRegistryImpl.RootLayer",
   "net.fabricmc.fabric.impl.client.rendering.hud.HudLayer",
   "net.minecraft.client.gui.components.debug.DebugEntryFps",
   "net.minecraft.client.renderer.StagedVertexBuffer.GpuBufferPool",
+  "org.lwjgl.opengl.GL15",
+  "org.lwjgl.opengl.GL33",
+  "org.lwjgl.vulkan.VK10",
+  "org.lwjgl.vulkan.VkDevice",
+  "org.lwjgl.vulkan.VkQueueFamilyProperties",
+  "org.lwjgl.vulkan.VkQueueFamilyProperties.Buffer",
+  "VulkanDevice.vkDevice()",
   "GuiRenderState.reset()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
-  "file": "Gnetum-4.6.5+26.3-fabric.jar",
-  "published": "2026-11-16"
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "file": "Gnetum-4.7.0+26.3-fabric.jar",
+  "published": "2026-12-14"
  },
  "reports": {
   "works": 0,
@@ -33,8 +42,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-17",
-  "kiln": "development build 2026-11-17 (2aabcd3)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -53,5 +62,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes"
  },
- "lacks": 5
+ "lacks": 14
 }

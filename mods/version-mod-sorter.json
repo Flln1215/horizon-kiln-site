@@ -10,11 +10,11 @@
  "description": "Sort mods into mods/ subfolders. Loader- or version-named folders load only on matching setups. Supports Fabric, Forge, and NeoForge.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (7 classes, 13 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (7 classes, 13 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "file": "version-mod-sorter-0.2.1.jar",
   "published": "2026-12-08"
  },

@@ -10,11 +10,11 @@
  "description": "A mod adding silver ore, mirrors, a skin editor ui, the ability to see where hostile mobs spawn with soul lanterns, a wither zombie and the ability to see through your pet's eyes.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (24 classes, 25 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (24 classes, 25 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "file": "argent-1.1.0.jar",
   "published": "2026-11-22"
  },

@@ -17,8 +17,8 @@
  "evidence": "",
  "library": true,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "file": "jedis-8.0.0-beta1+2026-06-06-all.jar",
   "published": "2026-10-16"
  },

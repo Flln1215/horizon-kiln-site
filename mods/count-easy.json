@@ -7,7 +7,7 @@
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/count-easy",
  "author": "Codeboy",
- "description": "An unofficial client-side utility mod for DdingTycoon that automatically counts container items and displays totals, prices, and server-specific information in a clean overlay.\n\n띵타이쿤을 위한 비공식 클라이언트 편의성 모드로, 컨테이너의 아이템을 자동 계산하고 개수·가격·서버 전용 정보를 깔끔한 오버레이로 표시합니다",
+ "description": "Count items, search storage you’ve opened and find matching slots. Includes unofficial DdingTycoon tools. 인벤토리와 열어 본 보관함을 검색하고 수량을 확인하세요. 띵타이쿤 전용 기능도 지원합니다.",
  "needs": [
   "an access widener",
   "Mixin: 9 points inside the game's methods",
@@ -33,8 +33,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "file": "count-easy-1.7.6-mc26.3.jar",
   "published": "2026-12-04"
  },

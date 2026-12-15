@@ -10,11 +10,11 @@
  "description": "Steam Bridge is a network proxy mod for Minecraft that uses Steam P2P and SDR for connections. It lets you play with friends without port forwarding or public IPs, ensuring minimal latency, high stability, and secure transport directly through Valve's gami",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (3 classes, 2 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (3 classes, 2 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "file": "steambridge-server-1.0-beta.jar",
   "published": "2026-12-10"
  },

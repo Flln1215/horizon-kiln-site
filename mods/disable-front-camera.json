@@ -10,11 +10,11 @@
  "description": "Skips the front camera when cycling through the cameras modes.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (8 classes, 9 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (8 classes, 9 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "file": "disable_front_camera-fabric-1.2.35.jar",
   "published": "2026-12-13"
  },

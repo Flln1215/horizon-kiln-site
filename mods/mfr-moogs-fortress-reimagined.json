@@ -1,0 +1,38 @@
+{
+ "id": "mfr-moogs-fortress-reimagined",
+ "name": "MFR - Moog's Fortress Reimagined",
+ "version": "1.0.0",
+ "status": "may-work",
+ "statusLabel": "Should work",
+ "statusMeaning": "Its content is data; Kiln 0.2.0 generates its structures in Horizon's worlds. Not tried in the game.",
+ "url": "https://modrinth.com/mod/mfr-moogs-fortress-reimagined",
+ "author": "FinnDog_123",
+ "description": "Replaces the vanilla fortress with a large, many-roomed nether fortress that comes intact, damaged or ruined. The more intact it is, the tougher the fights and the better the loot.",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers. Data only, with 1051 structure files: Kiln 0.2.0 generates structures from data in Horizon's worlds. Not tried in the game.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "file": "MoogsFortressReimagined-universal-1.21-1.0.0.jar",
+  "published": "2026-12-14"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "entrypoints": {},
+ "mixins": false,
+ "depends": [
+  "fabric-resource-loader-v0",
+  "moogs_structures"
+ ],
+ "softOff": {
+  "class": "partial",
+  "why": "generates in the world"
+ },
+ "lacks": 0
+}

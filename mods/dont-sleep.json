@@ -1,22 +1,22 @@
 {
  "id": "dont-sleep",
  "name": "Don't Sleep",
- "version": "dont-sleep_v1.2.0+mod",
- "status": "not-checked",
- "statusLabel": "Not checked",
- "statusMeaning": "In the catalogue, not checked yet.",
+ "version": "Dont-Sleep_v1.2.1+mod",
+ "status": "may-work",
+ "statusLabel": "Should work",
+ "statusMeaning": "Its content is data; Kiln 0.2.0 generates its structures in Horizon's worlds. Not tried in the game.",
  "url": "https://modrinth.com/mod/dont_sleep",
  "author": "DominoWWW",
  "description": "If a player needs the night on a multiplayer server, they can use a command to remind other players not to sleep.",
  "needs": [],
  "roadmap": "",
- "evidence": "Data only, no Java code: Horizon's mod browser imports its data; nothing for Kiln to run.",
+ "evidence": "Data only, with 4 structure files: Kiln 0.2.0 generates structures from data in Horizon's worlds. Not tried in the game.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
-  "file": "dont_sleep-Dont-Sleep_v1.2.0_26.1-26.3.jar",
-  "published": "2026-10-19"
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "file": "dont_sleep-dont-sleep_v1.2.1.jar",
+  "published": "2026-12-14"
  },
  "reports": {
   "works": 0,
@@ -31,7 +31,7 @@
  ],
  "softOff": {
   "class": "partial",
-  "why": "data pack files (recipes, loot, tags) stay"
+  "why": "generates in the world"
  },
  "lacks": 0
 }

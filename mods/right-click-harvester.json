@@ -1,22 +1,24 @@
 {
  "id": "right-click-harvester",
  "name": "Right click harvester",
- "version": "1.2fabric-26.3",
- "status": "not-checked",
- "statusLabel": "Not checked",
- "statusMeaning": "In the catalogue, not checked yet.",
+ "version": "1.3fabric-26.3",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/right-click-harvester",
  "author": "bunchy7s",
- "description": "Basic foila/paper plugin to allow right click harvesting, with some configuration.",
- "needs": [],
- "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (33 classes, 58 members). Not run yet.",
+ "description": "Allow right click harvesting, with configuration and mod support.",
+ "needs": [
+  "BlockTags.BEE_GROWABLES"
+ ],
+ "roadmap": "Code next to data (0.3)",
+ "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
-  "file": "harvester-1.2.0-fabric-26.3.jar",
-  "published": "2026-12-08"
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "file": "1.3fabric-26.3.jar",
+  "published": "2026-12-14"
  },
  "reports": {
   "works": 0,
@@ -26,8 +28,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -46,5 +48,5 @@
   "class": "safe",
   "why": "only events, HUD, keys, commands and guarded mixin handlers"
  },
- "lacks": 0
+ "lacks": 1
 }

@@ -1,7 +1,7 @@
 {
  "id": "immersive-portals-updated",
- "name": "Immersive Portals Updated",
- "version": "v6.4.0-mc26.3",
+ "name": "Immersive Portals: Updated",
+ "version": "v6.4.1-mc26.3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -57,9 +57,9 @@
  "evidence": "Not run: Java did not start.",
  "library": true,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
-  "file": "immersive-portals-updated-6.4.0-mc26.3-fabric.jar",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "file": "immersive-portals-updated-6.4.1-mc26.3-fabric.jar",
   "published": "2026-12-14"
  },
  "reports": {
@@ -70,8 +70,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -94,5 +94,5 @@
   "class": "restart",
   "why": "@overwrite and @redirect and @wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; generates in the world"
  },
- "lacks": 173
+ "lacks": 184
 }

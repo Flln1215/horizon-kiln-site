@@ -6,15 +6,15 @@
  "statusLabel": "Works",
  "statusMeaning": "Tried in the game with Kiln.",
  "url": "https://modrinth.com/mod/compassion-hud",
- "author": "uberpookie",
+ "author": "enceladean",
  "description": "Compassion HUD adds a compass and coordinate readout to the top of your screen",
  "needs": [],
  "roadmap": "",
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "file": "compassion-hud-1.0.1+26.3.jar",
   "published": "2026-09-18"
  },

@@ -1,7 +1,7 @@
 {
  "id": "carpet-ice-addition",
  "name": "Carpet Ice Addition",
- "version": "3.7.1",
+ "version": "3.8.1",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -9,7 +9,7 @@
  "author": "Ice2974",
  "description": "A Carpet extension mod with practical tweaks and fixes.",
  "needs": [
-  "Mixin: 23 points inside the game's methods",
+  "Mixin: 27 points inside the game's methods",
   "net.minecraft.world.entity.ai.behavior.AssignProfessionFromJobSite",
   "net.minecraft.world.entity.ai.behavior.GoToPotentialJobSite",
   "net.minecraft.world.entity.ai.behavior.LookAndFollowTradingPlayerSink",
@@ -21,6 +21,7 @@
   "net.minecraft.world.entity.ai.behavior.VillagerGoalPackages",
   "net.minecraft.world.entity.ai.behavior.YieldJobSite",
   "net.minecraft.world.entity.monster.warden.AngerManagement",
+  "net.minecraft.world.level.block.state.properties.PotentSulfurState",
   "net.minecraft.world.level.levelgen.feature.EndPlatformFeature",
   "ServerRecipeBook.removeRecipes()",
   "ExtraCodecs.NBT",
@@ -31,7 +32,9 @@
   "WanderingTrader.getDespawnDelay()",
   "StonecutterMenu.container",
   "CrafterBlock.getPotentialResults()",
+  "PotentSulfurBlock.STATE",
   "SculkSpreader.clear()",
+  "BlockEntityTypes.POTENT_SULFUR",
   "CrafterBlockEntity.setSlotState()",
   "BuiltinStructures.OCEAN_RUIN_COLD",
   "BuiltinStructures.OCEAN_RUIN_WARM",
@@ -41,10 +44,10 @@
  "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
-  "file": "Carpet-Ice-Addition-v3.7.1-mc26.3.jar",
-  "published": "2026-12-12"
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "file": "Carpet-Ice-Addition-v3.8.1-mc26.3.jar",
+  "published": "2026-12-14"
  },
  "reports": {
   "works": 0,
@@ -54,8 +57,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -74,5 +77,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert)"
  },
- "lacks": 26
+ "lacks": 29
 }

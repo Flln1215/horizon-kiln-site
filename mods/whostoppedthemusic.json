@@ -7,7 +7,7 @@
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/whostoppedthemusic",
  "author": "OGMoo-cow",
- "description": "A full soundtrack editor for Minecraft 26.1 through 26.4 on Fabric and NeoForge: choose what music plays and when, with constant music, custom biome playlists, music discs or your own MP3 and OGG files.",
+ "description": "A music player and soundtrack editor for Minecraft. Play your own music (MP3 and OGG), replace Minecraft music, or build custom music playlists for each biome. Fabric and NeoForge.",
  "needs": [
   "Mixin: 6 points inside the game's methods",
   "net.minecraft.client.gui.components.toasts.NowPlayingToast",
@@ -35,8 +35,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "file": "whostoppedthemusic-1.3.1.jar",
   "published": "2026-12-10"
  },

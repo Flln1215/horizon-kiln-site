@@ -1,7 +1,7 @@
 {
  "id": "lodeway",
  "name": "Lodeway",
- "version": "2026b25",
+ "version": "2026b26",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
@@ -10,13 +10,13 @@
  "description": "Live beautiful web map for your server, impossibly performant.",
  "needs": [],
  "roadmap": "",
- "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers. Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (6 classes, 7 members). Not run yet.",
+ "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers. Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (6 classes, 7 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "file": "lodeway-modrinth.jar",
-  "published": "2026-12-09"
+  "published": "2026-12-14"
  },
  "reports": {
   "works": 0,

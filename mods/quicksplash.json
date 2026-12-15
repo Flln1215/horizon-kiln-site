@@ -10,11 +10,11 @@
  "description": "Automatically detects and throws all Instant Damage II splash potions in your inventory with a fully configurable delay for optimal combat timing and Trajectories.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (67 classes, 127 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (67 classes, 127 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "file": "quick-splash-26.3.jar",
   "published": "2026-12-13"
  },

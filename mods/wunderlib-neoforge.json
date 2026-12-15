@@ -10,11 +10,11 @@
  "description": "An unofficially maintained continuation of WunderLib for Fabric and NeoForge, providing automated configuration screens, grid-based UI layouts, simplified networking, and other utilities used by BetterX mods",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (25 classes, 32 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (25 classes, 32 members). Not run yet.",
  "library": true,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "file": "wunderlib-26.3.3.jar",
   "published": "2026-12-13"
  },

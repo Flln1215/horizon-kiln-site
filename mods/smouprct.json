@@ -1,0 +1,50 @@
+{
+ "id": "smouprct",
+ "name": "SmoupRCT",
+ "version": "1.0.6+26.3",
+ "status": "not-checked",
+ "statusLabel": "Not checked",
+ "statusMeaning": "In the catalogue, not checked yet.",
+ "url": "https://modrinth.com/mod/smouprct",
+ "author": "Smoup",
+ "description": "One-command reconnect & server switching for HolyWorld: .rct rejoins, .rct 31 jumps to server #31. | Мгновенный перезаход и переключение серверов одной командой.",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (44 classes, 68 members). Not run yet.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "file": "SmoupRCT-1.0.6+26.3.jar",
+  "published": "2026-12-14"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "run": {
+  "passed": false,
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "client": 1,
+  "main": 1
+ },
+ "mixins": true,
+ "depends": [
+  "fabric-api",
+  "fabricloader",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "safe",
+  "why": "only events, HUD, keys, commands and guarded mixin handlers"
+ },
+ "lacks": 0
+}

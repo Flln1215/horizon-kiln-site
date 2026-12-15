@@ -1,22 +1,30 @@
 {
  "id": "imageframe-fabric-port",
  "name": "ImageFrame Fabric Port",
- "version": "2.1.4",
- "status": "not-checked",
- "statusLabel": "Not checked",
- "statusMeaning": "In the catalogue, not checked yet.",
+ "version": "2.1.5",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/imageframe-fabric-port",
  "author": "reyhe66243",
  "description": "High-performance, server-side Fabric port of ImageFrame. Place HD images & animated GIFs on maps and walls with zero client-side mods required!",
- "needs": [],
- "roadmap": "",
- "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers. Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (136 classes, 354 members). Not run yet.",
+ "needs": [
+  "Mixin: 1 point inside the game's methods",
+  "net.fabricmc.fabric.api.permission.v1.PermissionPredicates",
+  "net.minecraft.client.renderer.texture.ExternalTextureProvider",
+  "net.minecraft.client.renderer.texture.TextureResources",
+  "net.minecraft.commands.arguments.StringArgument",
+  "net.minecraft.commands.suggestions.SuggestionProviders",
+  "TextureManager.registerProvider()"
+ ],
+ "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
+ "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
-  "file": "imageframe-fabric-2.1.4.jar",
-  "published": "2026-11-15"
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "file": "imageframe-fabric-2.1.5.jar",
+  "published": "2026-12-14"
  },
  "reports": {
   "works": 0,
@@ -26,8 +34,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-17",
-  "kiln": "development build 2026-11-17 (2aabcd3)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -44,8 +52,8 @@
   "minecraft"
  ],
  "softOff": {
-  "class": "partial",
-  "why": "runs threads of its own; has network channels"
+  "class": "restart",
+  "why": "@redirect into the game's classes; runs threads of its own; has network channels"
  },
- "lacks": 0
+ "lacks": 6
 }

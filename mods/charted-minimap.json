@@ -1,7 +1,7 @@
 {
  "id": "charted-minimap",
  "name": "Charted – Minimap, World Map & Waypoints",
- "version": "0.2.0+26.3",
+ "version": "0.3.0+26.3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -12,10 +12,14 @@
   "Mixin: 12 points inside the game's methods",
   "net.minecraft.client.waypoints.ClientWaypointManager",
   "org.lwjgl.system.MemoryUtil",
+  "ModelLayers.DRAGON_SKULL",
   "ClientPacketListener.getWaypointManager()",
+  "ServerPacksSource.createPackRepository()",
   "SoundEvents.NOTE_BLOCK_BIT",
   "ARGB.setBrightness()",
   "LevelHeightAccessor.create()",
+  "WorldDataConfiguration.DEFAULT",
+  "WorldPresets.DEBUG",
   "TrackedWaypoint.distanceSquared()",
   "TrackedWaypoint.id()",
   "TrackedWaypoint.yawAngleToCamera()"
@@ -24,10 +28,10 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
-  "file": "charted-fabric-0.2.0+26.3.jar",
-  "published": "2026-12-08"
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "file": "charted-fabric-0.3.0+26.3.jar",
+  "published": "2026-12-14"
  },
  "reports": {
   "works": 0,
@@ -37,8 +41,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -59,12 +63,13 @@
   "voxelsprout_hooks",
   "voxelsprout_onboarding",
   "voxelsprout_render",
+  "voxelsprout_report",
   "voxelsprout_rules",
   "voxelsprout_ui"
  ],
  "softOff": {
   "class": "restart",
-  "why": "@modify-arg Kiln doesn't guard; runs threads of its own; has network channels"
+  "why": "@modify-arg Kiln doesn't guard; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels"
  },
- "lacks": 9
+ "lacks": 13
 }

@@ -1,22 +1,22 @@
 {
  "id": "jsmacros-reloaded",
  "name": "JsMacros 26+",
- "version": "2.4.0+fabric",
+ "version": "2.5.0+fabric",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
  "url": "https://modrinth.com/mod/jsmacros-reloaded",
  "author": "grepsedawk",
- "description": "Script the Minecraft client in JavaScript, Ruby or Python. Ongoing 26+ support for JsMacros.",
+ "description": "Script the Minecraft client in JavaScript, Ruby, Python, or Rust.",
  "needs": [],
  "roadmap": "",
  "evidence": "No classes at the top level of the file (only nested jars); not scanned.",
  "library": true,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
-  "file": "jsmacros-2.4.0-fabric.jar",
-  "published": "2026-12-11"
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "file": "jsmacros-2.5.0-fabric.jar",
+  "published": "2026-12-14"
  },
  "reports": {
   "works": 0,
@@ -35,7 +35,7 @@
  ],
  "softOff": {
   "class": "restart",
-  "why": "@redirect and @wrap-operation into the game's classes; runs threads of its own"
+  "why": "@redirect and @wrap-method and @wrap-operation into the game's classes; runs threads of its own"
  },
  "lacks": 0
 }

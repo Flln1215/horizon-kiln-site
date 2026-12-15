@@ -10,11 +10,11 @@
  "description": "Plugin for Simple Voice Chat / Plasmo Voice which shows mouth on player model while he is talking",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (74 classes, 104 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (74 classes, 104 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "file": "voice-mouth-1.2.0-26.3-fabric.jar",
   "published": "2026-12-03"
  },

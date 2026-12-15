@@ -1,7 +1,7 @@
 {
  "id": "bettermodel",
  "name": "BetterModel",
- "version": "3.9.0-SNAPSHOT-562",
+ "version": "3.9.0-SNAPSHOT-563",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -56,10 +56,10 @@
  "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers.",
  "library": true,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
-  "file": "bettermodel-3.9.0-SNAPSHOT-562+26.3-fabric.jar",
-  "published": "2026-12-13"
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "file": "bettermodel-3.9.0-SNAPSHOT-563+26.3-fabric.jar",
+  "published": "2026-12-14"
  },
  "reports": {
   "works": 0,
@@ -69,8 +69,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"

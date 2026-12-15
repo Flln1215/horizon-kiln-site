@@ -10,11 +10,11 @@
  "description": "JINZAI Traffic lights adds nearly 160 varied‑style traffic lights, indicator lights and decorative pole blocks.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (34 classes, 54 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (34 classes, 54 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "file": "JINZAI_Trafficlights-Fabric-26.3-2.1.51.jar",
   "published": "2026-12-11"
  },

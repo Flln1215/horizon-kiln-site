@@ -10,11 +10,11 @@
  "description": "A Fabric client-side mod designed for Hypixel SkyBlock. The mod is a bridge (using WebSocket technology) between Minecraft \"Guild Chat\" on Hypixel Skyblock and  a Discord channel.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (46 classes, 94 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (46 classes, 94 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "file": "ApostlesBridgeNext-1.11.12-mc26.3.jar",
   "published": "2026-12-08"
  },

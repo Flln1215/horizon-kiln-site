@@ -1,13 +1,13 @@
 {
  "id": "jacaranda",
- "name": "Jacaranda - Enchantment Outlines",
+ "name": "Jacaranda - Enchantment Visuals",
  "version": "1.1.0",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/jacaranda",
  "author": "PunchyDevGuy",
- "description": "Adds outlines, auras and effects to enchanted items and arms!\nExclusive to work Punchy!",
+ "description": "Adds outlines, auras and effects to enchanted items and arms!\nExclusive to work with Punchy!",
  "needs": [
   "Mixin: 8 points inside the game's methods",
   "net.minecraft.client.renderer.ScreenEffectRenderer",
@@ -34,8 +34,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "file": "jacaranda-1.1.0-fabric-26.3.jar",
   "published": "2026-12-08"
  },

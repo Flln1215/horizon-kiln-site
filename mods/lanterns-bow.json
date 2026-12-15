@@ -1,7 +1,7 @@
 {
  "id": "lanterns-bow",
  "name": "Lanterns Belong on Walls",
- "version": "3.5.1+26.3-fabric",
+ "version": "3.6.0+26.3-fabric",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -16,16 +16,18 @@
   "Level.playSeededSound()",
   "Level.playSeededSound()",
   "Level.playSeededSound()",
+  "EntityBlock.defaultBlockState()",
+  "EntityBlock.registerDefaultState()",
   "WeatheringCopper.WeatherState.BY_ID"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
-  "file": "walllanterns-3.5.1.jar",
-  "published": "2026-11-14"
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "file": "walllanterns-3.6.0.jar",
+  "published": "2026-12-14"
  },
  "reports": {
   "works": 0,
@@ -35,8 +37,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-17",
-  "kiln": "development build 2026-11-17 (2aabcd3)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -57,5 +59,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); data pack files (recipes, loot, tags) stay"
  },
- "lacks": 8
+ "lacks": 10
 }

@@ -1,22 +1,31 @@
 {
  "id": "afkfish",
  "name": "AFKFish",
- "version": "0.2",
- "status": "not-checked",
- "statusLabel": "Not checked",
- "statusMeaning": "In the catalogue, not checked yet.",
+ "version": "1.0",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/afkfish",
  "author": "godkyo98",
  "description": "Afk and go fishing",
- "needs": [],
- "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (48 classes, 81 members). Not run yet.",
+ "needs": [
+  "net.minecraft.client.gui.components.AbstractCycleButton",
+  "net.minecraft.client.gui.components.AbstractCycleButton.Builder",
+  "net.minecraft.client.gui.components.AbstractCycleButton.OnValueChange",
+  "net.minecraft.world.level.material.FluidIds",
+  "CycleButton.Builder.create()",
+  "CycleButton.Builder.withTooltip()",
+  "OptionsList.addBig()",
+  "CommonComponents.joinLines()"
+ ],
+ "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3)",
+ "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
-  "file": "AFKFish-0.2.jar",
-  "published": "2026-09-19"
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "file": "AFKFish-1.0.jar",
+  "published": "2026-12-15"
  },
  "reports": {
   "works": 0,
@@ -26,8 +35,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -47,5 +56,5 @@
   "class": "partial",
   "why": "runs threads of its own"
  },
- "lacks": 0
+ "lacks": 8
 }

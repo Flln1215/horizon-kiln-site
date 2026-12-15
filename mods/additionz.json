@@ -1,0 +1,86 @@
+{
+ "id": "additionz",
+ "name": "AdditionZ",
+ "version": "1.4.2+26.3-fabric",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/additionz",
+ "author": "Globox1997",
+ "description": "Adds random additions like block piercing and fletching table use, everything toggleable",
+ "needs": [
+  "Mixin: 38 points inside the game's methods",
+  "net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry.ModifyConsumer",
+  "net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry.ModifyContext",
+  "net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry.ModifyDefaultAttribute",
+  "net.minecraft.server.level.PlayerSpawnFinder",
+  "net.minecraft.world.entity.ai.behavior.VillagerMakeLove",
+  "net.minecraft.world.level.levelgen.PhantomSpawner",
+  "FabricDefaultAttributeRegistry.MODIFY",
+  "ServerPlayer.isWithinEntityInteractionRange()",
+  "ParticleUtils.spawnParticlesOnBlockFace()",
+  "Util.getRegisteredName()",
+  "LockCode.unlocksWith()",
+  "Entity.deflection()",
+  "LivingEntity.getSecondsToDisableBlocking()",
+  "LivingEntity.igniteForTicks()",
+  "PathfinderMob.closerThan()",
+  "PathfinderMob.swingForAttack()",
+  "MeleeAttackGoal.checkAndPerformAttack()",
+  "AbstractGolem.lastHurtByPlayer",
+  "AbstractGolem.lastHurtByPlayerMemoryTime",
+  "AbstractArrow.onBelowWorld()",
+  "ResultContainer.awardUsedRecipes()",
+  "MerchantOffer.addToSpecialPriceDiff()",
+  "Level.explode()",
+  "FarmlandBlock.turnToBaseBlock()",
+  "LadderBlock.WATERLOGGED",
+  "BannerPatternLayers.CODEC",
+  "BlockEntity.getMaxStackSize()"
+ ],
+ "roadmap": "Code next to data (0.3), Machines (0.4), Mixin (0.5)",
+ "evidence": "Not run: Java did not start.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "file": "additionz-fabric-1.4.2+26.3.jar",
+  "published": "2026-12-14"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "run": {
+  "passed": false,
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "main": 1,
+  "client": 1,
+  "modmenu": 1,
+  "jade": 1,
+  "rei_client": 1,
+  "rei_common": 1
+ },
+ "mixins": true,
+ "depends": [
+  "cloth-config2",
+  "fabric-api",
+  "fabricloader",
+  "java",
+  "libz",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "restart",
+  "why": "@redirect and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); has network channels; data pack files (recipes, loot, tags) stay"
+ },
+ "lacks": 27
+}

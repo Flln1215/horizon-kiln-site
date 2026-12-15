@@ -1,22 +1,22 @@
 {
  "id": "aviesdaycounter-datapack",
  "name": "Avies Day Counter",
- "version": "4.0.0+mod",
+ "version": "4.0.1+mod",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
  "url": "https://modrinth.com/mod/aviesdaycounter-datapack",
  "author": "Avie",
- "description": "Shows the current day of your world above the hotbar.",
+ "description": "A simple Day Counter Datapack",
  "needs": [],
  "roadmap": "",
- "evidence": "Data only, no Java code: Horizon's mod browser imports its data; nothing for Kiln to run.",
+ "evidence": "No classes and no data in the file; not scanned.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
-  "file": "aviesdaycounter-datapack-4.0.0.jar",
-  "published": "2026-11-15"
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "file": "aviesdaycounter-datapack-4.0.1.jar",
+  "published": "2026-12-14"
  },
  "reports": {
   "works": 0,
@@ -30,8 +30,8 @@
   "fabric-resource-loader-v0"
  ],
  "softOff": {
-  "class": "partial",
-  "why": "data pack files (recipes, loot, tags) stay"
+  "class": "safe",
+  "why": "no code"
  },
  "lacks": 0
 }

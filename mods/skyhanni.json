@@ -1,7 +1,7 @@
 {
  "id": "skyhanni",
  "name": "SkyHanni for Hypixel SkyBlock",
- "version": "9.8.0",
+ "version": "9.9.0",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -18,6 +18,7 @@
   "org.apache.commons.compress.archivers.tar.TarArchiveEntry",
   "org.apache.commons.compress.archivers.tar.TarArchiveInputStream",
   "org.apache.commons.compress.compressors.gzip.GzipCompressorInputStream",
+  "org.lwjgl.sdl.SDLClipboard",
   "org.lwjgl.sdl.SDLError",
   "org.lwjgl.sdl.SDLMessageBox",
   "org.lwjgl.system.MemoryUtil",
@@ -50,17 +51,16 @@
   "DamageSources.inWall()",
   "DamageSources.lava()",
   "DamageSources.lightningBolt()",
-  "DamageSources.onFire()",
-  "and 23 more"
+  "and 24 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
-  "file": "SkyHanni-9.8.0-mc26.3.jar",
-  "published": "2026-12-06"
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "file": "SkyHanni-9.9.0-mc26.3.jar",
+  "published": "2026-12-14"
  },
  "reports": {
   "works": 0,
@@ -70,8 +70,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -80,8 +80,7 @@
   "main": 1,
   "modmenu": 1,
   "rei_client": 1,
-  "skyblockapi:imc/pv-profile": 1,
-  "fabric-client-gametest": 1
+  "skyblockapi:imc/pv-profile": 1
  },
  "mixins": true,
  "depends": [
@@ -96,5 +95,5 @@
   "class": "partial",
   "why": "runs threads of its own"
  },
- "lacks": 63
+ "lacks": 64
 }

@@ -10,11 +10,11 @@
  "description": "It allows you to quickly send your coordinates to chat. It supports sending coordinates both to yourself and to other players in a multiplayer game.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (24 classes, 39 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (24 classes, 39 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "file": "quick-print-coords-1.3+26.1-26.4.jar",
   "published": "2026-12-14"
  },

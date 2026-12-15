@@ -7,7 +7,7 @@
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/bettermodmenu",
  "author": "ProjectMichi",
- "description": "A client-side mod management screen for a wide range of Minecraft versions on Fabric, Forge, and NeoForge, distributed as one universal JAR.",
+ "description": "A client-side mod management screen for a wide range of Minecraft versions on Fabric, Forge, and NeoForge",
  "needs": [
   "net.minecraft.client.renderer.texture.ExternalTextureProvider",
   "net.minecraft.client.renderer.texture.TextureResources",
@@ -20,8 +20,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "file": "BetterModmenu-1.0.1.jar",
   "published": "2026-12-13"
  },

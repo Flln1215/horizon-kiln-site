@@ -10,11 +10,11 @@
  "description": "Minecraft Fabric mod that allows you to see the IPv4 and port that you are connecting to even if you use a domain name to connect. Waiting to be ported to MojMap for 26.x",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (10 classes, 9 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (10 classes, 9 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "file": "freqqer-1.4.jar",
   "published": "2026-12-07"
  },

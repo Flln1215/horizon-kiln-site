@@ -1,7 +1,7 @@
 {
  "id": "automodpack",
  "name": "AutoModpack",
- "version": "5.0.0-rc.8",
+ "version": "5.0.0-rc.9",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -12,6 +12,7 @@
   "io.netty.channel.epoll.Epoll",
   "io.netty.channel.epoll.EpollEventLoopGroup",
   "io.netty.channel.epoll.EpollServerSocketChannel",
+  "net.fabricmc.loader.impl.FormattedException",
   "net.fabricmc.loader.impl.discovery.ClasspathModCandidateFinder",
   "net.fabricmc.loader.impl.discovery.DirectoryModCandidateFinder",
   "net.fabricmc.loader.impl.discovery.ModCandidateFinder",
@@ -34,16 +35,17 @@
   "ModCandidateImpl.isBuiltin()",
   "ModCandidateImpl.isRoot()",
   "ModCandidateImpl.setPaths()",
-  "FabricGuiEntry.displayCriticalError()"
+  "FabricGuiEntry.displayCriticalError()",
+  "FabricGuiEntry.displayError()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2)",
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
-  "file": "automodpack-5.0.0-rc.8.jar",
-  "published": "2026-12-11"
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "file": "automodpack-5.0.0-rc.9.jar",
+  "published": "2026-12-14"
  },
  "reports": {
   "works": 0,
@@ -58,5 +60,5 @@
   "class": "partial",
   "why": "runs threads of its own"
  },
- "lacks": 26
+ "lacks": 28
 }

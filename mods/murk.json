@@ -1,7 +1,7 @@
 {
  "id": "murk",
  "name": "The Murk - Darkness Consumes",
- "version": "2.0.0+26.3",
+ "version": "2.0.1+26.3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -9,18 +9,18 @@
  "author": "tiigerbones",
  "description": "A horror-themed Minecraft mod that punishes players for lingering in complete darkness.",
  "needs": [
-  "net.fabricmc.fabric.api.resource.v1.reloader.SimpleReloadListener",
+  "an access widener",
   "SubmitNodeCollector.submitModelPart()",
   "AbstractCandleBlock.extinguish()"
  ],
- "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3)",
+ "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
-  "file": "murk-2.0.0+26.3.jar",
-  "published": "2026-12-09"
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "file": "murk-fabric-2.0.1+26.3.jar",
+  "published": "2026-12-14"
  },
  "reports": {
   "works": 0,
@@ -30,8 +30,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -43,7 +43,6 @@
  },
  "mixins": true,
  "depends": [
-  "cloth-config",
   "fabric-api",
   "fabricloader",
   "java",
@@ -53,5 +52,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); has network channels; data pack files (recipes, loot, tags) stay"
  },
- "lacks": 3
+ "lacks": 2
 }

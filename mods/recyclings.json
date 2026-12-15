@@ -1,7 +1,7 @@
 {
  "id": "recyclings",
  "name": "Recycling",
- "version": "5.3.0+mod",
+ "version": "5.4.0+mod",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
@@ -13,10 +13,10 @@
  "evidence": "Its code calls nothing in Minecraft or the Fabric API that Kiln would have to provide. Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
-  "file": "recyclings-5.3.0.jar",
-  "published": "2026-12-10"
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "file": "recyclings-5.4.0.jar",
+  "published": "2026-12-14"
  },
  "reports": {
   "works": 0,

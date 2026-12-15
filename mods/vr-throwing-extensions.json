@@ -1,29 +1,28 @@
 {
  "id": "vr-throwing-extensions",
  "name": "VR Throwing Extensions",
- "version": "1.4.2-fabric",
+ "version": "1.5.0-fabric-26.3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/vr-throwing-extensions",
  "author": "halfstorm",
- "description": "Minecraft mod allowing Vivecraft players to throw and catch any item!",
+ "description": "Allows Vivecraft/Visor VR players to throw and catch any item! Flatscreen throwing now included!",
  "needs": [
-  "an access widener",
   "ServerChunkCache.addEntity()",
   "ServerChunkCache.removeEntity()",
   "PrimedTnt.defineSynchedData()",
   "Explosion.getDefaultDamageSource()",
   "GameRules.TNT_EXPLODES"
  ],
- "roadmap": "Code next to data (0.3), Mixin (0.5)",
- "evidence": "Not run: Java did not start.",
+ "roadmap": "Code next to data (0.3)",
+ "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
-  "file": "vte-fabric-26.3-1.4.2.jar",
-  "published": "2026-09-21"
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "file": "vte-fabric-26.3-1.5.0.jar",
+  "published": "2026-12-14"
  },
  "reports": {
   "works": 0,
@@ -31,27 +30,9 @@
   "broken": 0,
   "latest": []
  },
- "run": {
-  "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
-  "ticks": 0,
-  "hud": false,
-  "why": "Java did not start"
- },
- "entrypoints": {
-  "main": 1,
-  "client": 1,
-  "modmenu": 1
- },
+ "entrypoints": {},
  "mixins": true,
- "depends": [
-  "fabric-api",
-  "fabricloader",
-  "java",
-  "minecraft",
-  "vivecraft"
- ],
+ "depends": [],
  "softOff": {
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); has network channels"

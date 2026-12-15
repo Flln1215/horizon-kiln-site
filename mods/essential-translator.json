@@ -10,11 +10,11 @@
  "description": "Russian, Ukrainian and pre-reform Russian for Essential’s menus, world hosting, wardrobe and more. One client-side Fabric JAR for Minecraft 1.21.11 and 26.1–26.4.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (2 classes, 3 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (2 classes, 3 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "file": "Essential-Translator-2.1.0-fabric.jar",
   "published": "2026-12-14"
  },

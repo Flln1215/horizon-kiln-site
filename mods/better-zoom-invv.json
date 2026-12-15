@@ -10,11 +10,11 @@
  "description": "🔍 Smooth zoom on C. Scroll to zoom up to 100x, slower mouse while zoomed for steady aiming, optional cinematic camera, hold or toggle. Fabric 26.1–26.3, client-side.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (20 classes, 23 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (20 classes, 23 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "file": "BetterZoom-1.1.0.jar",
   "published": "2026-11-25"
  },

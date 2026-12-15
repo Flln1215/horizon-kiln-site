@@ -1,7 +1,7 @@
 {
  "id": "jarvis-ai-butler",
  "name": "Jarvis: AI butler",
- "version": "0.18.0+fabric",
+ "version": "0.18.1+fabric",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
@@ -10,13 +10,13 @@
  "description": "Jarvis is a feature-rich AI companion plugin that spawns a Citizens NPC who follows you, fights for you, mines for you, builds for you and understands natural language with the use of OpenAI, Claude, Grok, Gemini, or a local Ollama model.",
  "needs": [],
  "roadmap": "",
- "evidence": "file too big to scan (99868862 bytes)",
+ "evidence": "file too big to scan (99902521 bytes)",
  "library": false,
  "scanned": {
   "date": "",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
-  "file": "jarvis-fabric-0.18.0.jar",
-  "published": "2026-11-16"
+  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "file": "jarvis-fabric-0.18.1.jar",
+  "published": "2026-12-15"
  },
  "reports": {
   "works": 0,

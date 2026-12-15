@@ -10,11 +10,11 @@
  "description": "Adds dynamically yapping Illagers! Why? Glad you asked!",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (18 classes, 28 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (18 classes, 28 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "file": "illagerblabber-26.3-Fabric-1.1.0.jar",
   "published": "2026-09-28"
  },

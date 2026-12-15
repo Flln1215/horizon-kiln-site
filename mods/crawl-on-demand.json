@@ -1,0 +1,55 @@
+{
+ "id": "crawl-on-demand",
+ "name": "Crawl on Demand",
+ "version": "26.2-26.x-1.3.5+fabric",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/crawl-on-demand",
+ "author": "CraftyCoder",
+ "description": "Allows the player to assign a hot key to allow going prone (crawling) on demand",
+ "needs": [
+  "ClientPlayNetworking.getSendable()",
+  "ServerPlayNetworking.getReceived()",
+  "ServerPlayNetworking.getSendable()"
+ ],
+ "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3)",
+ "evidence": "Not run: Java did not start.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "file": "crawlondemand-26.2-26.x-1.3.5+fabric.jar",
+  "published": "2026-12-14"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "run": {
+  "passed": false,
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "main": 1,
+  "client": 1
+ },
+ "mixins": true,
+ "depends": [
+  "fabric-api",
+  "fabricloader",
+  "java",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "partial",
+  "why": "has network channels"
+ },
+ "lacks": 3
+}

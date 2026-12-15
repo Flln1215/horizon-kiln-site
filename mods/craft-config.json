@@ -10,11 +10,11 @@
  "description": "A client-side configuration library that supports presets and built-in keybinds.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (95 classes, 327 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (95 classes, 327 members). Not run yet.",
  "library": true,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "file": "craft_config-1.1.17+26.3-fabric.jar",
   "published": "2026-12-10"
  },

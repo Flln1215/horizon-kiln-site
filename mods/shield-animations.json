@@ -7,7 +7,7 @@
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/shield-animations",
  "author": "WilxMC",
- "description": "Smooth, customizable shield animations with separate timing controls for raising, lowering, and the stun animation.",
+ "description": "Smooth, customizable shield animations for blocking and stuns, with optional shield hiding during cooldown.",
  "needs": [
   "Mixin: 3 points inside the game's methods",
   "net.minecraft.client.renderer.item.properties.conditional.IsUsingItem",
@@ -17,8 +17,8 @@
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "file": "Shield Animation-26.3-2.0.jar",
   "published": "2026-12-13"
  },

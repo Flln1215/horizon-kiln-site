@@ -1,7 +1,7 @@
 {
  "id": "loot-rarity",
  "name": "Loot Rarity",
- "version": "1.1.1",
+ "version": "1.1.0",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
@@ -10,13 +10,13 @@
  "description": "Inspirated from an outdated mod, a fully redesigned loot rarity mod that is indicated by beams of light from the items on the ground.  Fully customizable!",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (51 classes, 117 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (53 classes, 125 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
-  "file": "lootrarity-1.1.0.jar",
-  "published": "2026-12-11"
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "file": "LootRarity-1.1.0(fabric).jar",
+  "published": "2026-12-14"
  },
  "reports": {
   "works": 0,
@@ -26,15 +26,16 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
  },
  "entrypoints": {
   "client": 1,
-  "lambdynlights:initializer": 1
+  "lambdynlights:initializer": 1,
+  "modmenu": 1
  },
  "mixins": false,
  "depends": [

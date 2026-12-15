@@ -1,7 +1,7 @@
 {
  "id": "stormies-spiders",
  "name": "Stormie's Spiders",
- "version": "3.3.1-fabric",
+ "version": "3.3.3-fabric",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -18,8 +18,23 @@
   "EntityType.hasUpdateInterval()",
   "Mob.canStandOnFluid()",
   "Mob.getMaxFallDistance()",
+  "PathfinderMob.canStandOnFluid()",
+  "PathfinderMob.getJumpPower()",
+  "PathfinderMob.isAffectedByFluids()",
+  "PathfinderMob.isLocalClientAuthoritative()",
+  "PathfinderMob.playSwimSound()",
+  "PathfinderMob.processFlappingMovement()",
+  "JumpControl.jump",
+  "LookControl.wantedX",
+  "LookControl.wantedY",
+  "LookControl.wantedZ",
+  "MoveControl.strafeForwards",
+  "MoveControl.strafeRight",
   "GroundPathNavigation.createPath()",
+  "GroundPathNavigation.hasDelayedRecomputation",
+  "GroundPathNavigation.nodeEvaluator",
   "PathNavigation.canCutCorner()",
+  "Monster.canClimbOnBlock()",
   "Node.cameFrom",
   "Node.createHash()",
   "Node.distanceManhattan()",
@@ -36,23 +51,16 @@
   "NodeEvaluator.getStart()",
   "NodeEvaluator.prepare()",
   "Path.getDistToTarget()",
-  "Path.getEntityPosAtNode()",
-  "Path.getNextEntityPos()",
-  "Path.setNextNodeIndex()",
-  "Target.getBestNode()",
-  "Target.setReached()",
-  "Target.updateBest()",
-  "WalkNodeEvaluator.done()",
-  "WalkNodeEvaluator.prepare()"
+  "and 17 more"
  ],
  "roadmap": "Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
-  "file": "stormiespiders-fabric-26.3-3.3.1.jar",
-  "published": "2026-09-19"
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "file": "stormiespiders-fabric-26.3-3.3.3.jar",
+  "published": "2026-12-14"
  },
  "reports": {
   "works": 0,
@@ -62,8 +70,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -84,5 +92,5 @@
   "class": "restart",
   "why": "@wrap-operation into the game's classes"
  },
- "lacks": 33
+ "lacks": 57
 }

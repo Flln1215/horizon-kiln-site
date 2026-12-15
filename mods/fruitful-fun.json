@@ -1,7 +1,7 @@
 {
  "id": "fruitful-fun",
  "name": "Fruitful Fun",
- "version": "26.3.0+fabric",
+ "version": "26.3.1+fabric",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -10,7 +10,7 @@
  "description": "Introduces insightful content featuring fruits and beekeeping",
  "needs": [
   "an access widener",
-  "Mixin: 63 points inside the game's methods",
+  "Mixin: 62 points inside the game's methods",
   "net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry.ModifyConsumer",
   "net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry.ModifyContext",
   "net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry.ModifyDefaultAttribute",
@@ -57,10 +57,10 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
-  "file": "FruitfulFun-mc26.3-Fabric-26.3.0.jar",
-  "published": "2026-12-08"
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "file": "FruitfulFun-mc26.3-Fabric-26.3.1.jar",
+  "published": "2026-12-14"
  },
  "reports": {
   "works": 0,
@@ -70,8 +70,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -96,5 +96,5 @@
   "class": "restart",
   "why": "@wrap-method and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); generates in the world"
  },
- "lacks": 107
+ "lacks": 106
 }

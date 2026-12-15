@@ -7,7 +7,7 @@
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/grid-easy",
  "author": "Codeboy",
- "description": "A lightweight 3D grid overlay for precise building, alignment, and per-axis spacing control.\n\n 정밀한 건축과 축별 간격 조절을 위한 가볍고 최적화된 3D Grid Overlay 모드입니다.",
+ "description": "Plan builds with an adjustable 3D grid, measure between two blocks and save named markers. 축별 격자와 거리핀으로 간격을 맞추고 중요한 위치를 저장하세요.",
  "needs": [
   "org.lwjgl.PointerBuffer",
   "org.lwjgl.util.tinyfd.TinyFileDialogs",
@@ -19,8 +19,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "file": "grid-easy-1.5.3-mc26.3.jar",
   "published": "2026-10-28"
  },

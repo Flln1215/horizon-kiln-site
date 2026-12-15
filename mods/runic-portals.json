@@ -10,11 +10,11 @@
  "description": "Stargate-inspired dimensional gateways with rotatable rune blocks, 8.5B+ unique addresses, cinematic dialing sequences, and the Kawoosh effect.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-14 (4a693bd9) (121 classes, 273 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (121 classes, 273 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-15",
+  "kiln": "development build 2026-12-15 (4a693bd9)",
   "file": "runic-portals-1.0.0.jar",
   "published": "2026-09-18"
  },
