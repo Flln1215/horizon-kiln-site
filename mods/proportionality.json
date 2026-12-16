@@ -10,11 +10,11 @@
  "description": "A Minecraft Fabric mod that lets players dynamically change their size and proportionally adjusts their attributes, including health, movement speed, jump strength, attack damage, step height, interaction reach, fall damage, and more.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (82 classes, 148 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-16 (4a693bd9) (82 classes, 148 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-15",
-  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
   "file": "proportionality-1.2.2.jar",
   "published": "2026-12-06"
  },

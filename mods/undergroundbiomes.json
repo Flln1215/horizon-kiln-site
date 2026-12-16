@@ -1,0 +1,50 @@
+{
+ "id": "undergroundbiomes",
+ "name": "undergroundbiomes",
+ "version": "26-3",
+ "status": "not-checked",
+ "statusLabel": "Not checked",
+ "statusMeaning": "In the catalogue, not checked yet.",
+ "url": "https://modrinth.com/mod/undergroundbiomes",
+ "author": "nachtsilberhase",
+ "description": "The mod adds 23 stone variants from the original undergroundbiomes mod.",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-16 (4a693bd9) (35 classes, 55 members). Not run yet.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
+  "file": "undergroundbiomes-26-3.jar",
+  "published": "2026-12-15"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "run": {
+  "passed": false,
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "main": 1
+ },
+ "mixins": true,
+ "depends": [
+  "fabric-api",
+  "fabricloader",
+  "java",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "partial",
+  "why": "registers blocks, items or entities (they stay, inert); generates in the world"
+ },
+ "lacks": 0
+}

@@ -1,6 +1,6 @@
 {
  "id": "motor-assistance",
- "name": "Motor Assistance",
+ "name": "Aim Assistance",
  "version": "3.2.0-MC26.3-fabric",
  "status": "not-checked",
  "statusLabel": "Not checked",
@@ -10,11 +10,11 @@
  "description": "Aim assistance for blocks and mobs. A must-have with controllers or players with disabilities. (no PvP advantage)",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (29 classes, 62 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-16 (4a693bd9) (29 classes, 62 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-15",
-  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
   "file": "motorassistancemod-fabric-26.3-3.2.0.jar",
   "published": "2026-10-09"
  },

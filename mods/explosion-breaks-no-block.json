@@ -10,11 +10,11 @@
  "description": "A simple utility mod that allows you to toggle whether explosions break blocks (still cause damage) and whether explosions damage item entities.",
  "needs": [],
  "roadmap": "",
- "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers. Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (32 classes, 62 members). Not run yet.",
+ "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers. Everything its code calls is covered by Kiln development build 2026-12-16 (4a693bd9) (32 classes, 62 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-15",
-  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
   "file": "explosionbreaksnoblock-26.4-0.3.3.jar",
   "published": "2026-12-11"
  },

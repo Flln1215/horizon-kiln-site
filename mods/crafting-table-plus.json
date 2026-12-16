@@ -10,11 +10,11 @@
  "description": "Crafting table plus by ALhaZera25 , This mod allows you to craft various items from crafting tables that are not supported by Minecraft Vanilla.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (7 classes, 3 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-16 (4a693bd9) (7 classes, 3 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-15",
-  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
   "file": "craftingtableplus-26.3-1.0.0-fabric.jar",
   "published": "2026-12-10"
  },

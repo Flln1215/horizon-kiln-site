@@ -1,7 +1,7 @@
 {
  "id": "betterend-neoforge",
  "name": "BetterEnd: New Dawn",
- "version": "26.3.15-fabric",
+ "version": "26.3.16-fabric",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
@@ -10,13 +10,13 @@
  "description": "An unofficially maintained continuation of BetterEnd for Fabric and NeoForge, bringing the latest BetterEnd content to every supported Minecraft version alongside bug fixes, compatibility improvements, and expanded End world generation",
  "needs": [],
  "roadmap": "",
- "evidence": "file too big to scan (98391779 bytes)",
+ "evidence": "file too big to scan (98391868 bytes)",
  "library": false,
  "scanned": {
   "date": "",
-  "kiln": "development build 2026-12-15 (4a693bd9)",
-  "file": "better-end-26.3.15.jar",
-  "published": "2026-12-14"
+  "kiln": "development build 2026-12-16 (4a693bd9)",
+  "file": "better-end-26.3.16.jar",
+  "published": "2026-12-15"
  },
  "reports": {
   "works": 0,

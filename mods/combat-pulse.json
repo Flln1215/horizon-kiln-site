@@ -1,13 +1,13 @@
 {
- "id": "enhanced-qol",
+ "id": "combat-pulse",
  "name": "Enhanced QoL",
  "version": "1.0",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
- "url": "https://modrinth.com/mod/enhanced-qol",
+ "url": "https://modrinth.com/mod/combat-pulse",
  "author": "Gvoper",
- "description": "🗸 A collection of client-side improvements for a more comfortable game: attack and hitbox\nindicators, damage numbers, zoom, visual tweaks, HUD info elements, waypoints and death\nmarkers, chat, inventory helpers and more.",
+ "description": "🗸 A collection of client-side improvements for a more comfortable game: attack and hitbox\nindicators, damage numbers, zoom, visual tweaks, HUD info elements, waypoints and death markers, chat, inventory helpers and more.",
  "needs": [
   "Mixin: 5 points inside the game's methods",
   "net.minecraft.client.gui.font.TextFieldHelper.CursorStep",
@@ -40,8 +40,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-15",
-  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
   "file": "EnhancedQoL-fabric-1.0.jar",
   "published": "2026-10-17"
  },

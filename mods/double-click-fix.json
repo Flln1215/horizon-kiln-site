@@ -15,10 +15,10 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-15",
-  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
   "file": "double-click-fix-1.0.0.jar",
-  "published": "2026-09-20"
+  "published": "2026-12-15"
  },
  "reports": {
   "works": 0,
@@ -28,8 +28,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"

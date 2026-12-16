@@ -10,11 +10,11 @@
  "description": "A mod for quickly searching Minecraft players in-game by nickname or UUID.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (48 classes, 111 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-16 (4a693bd9) (48 classes, 111 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-15",
-  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
   "file": "player-search-1.2.6+26.3.jar",
   "published": "2026-12-13"
  },

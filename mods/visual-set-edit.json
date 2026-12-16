@@ -1,7 +1,7 @@
 {
  "id": "visual-set-edit",
  "name": "[VSE]Visual Set Edit",
- "version": "26.3-1.0.0.0-fabric26.3",
+ "version": "26.3-1.1.0.0-fabric26.3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -9,16 +9,19 @@
  "author": "sal-fish",
  "description": "This mod lets you edit custom set effects through a visual GUI with intuitive operations.",
  "needs": [
-  "an access widener"
+  "an access widener",
+  "Mixin: 1 point inside the game's methods",
+  "net.fabricmc.fabric.api.entity.event.v1.effect.ServerMobEffectEvents.AfterRemove",
+  "ServerMobEffectEvents.AFTER_REMOVE"
  ],
- "roadmap": "Mixin (0.5)",
+ "roadmap": "Code next to data (0.3), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-15",
-  "kiln": "development build 2026-12-15 (4a693bd9)",
-  "file": "visual-set-edit-26.3-1.0.0.0-fabric26.3.jar",
-  "published": "2026-10-17"
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
+  "file": "visual-set-edit-26.3-1.1.0.0-fabric26.3.jar",
+  "published": "2026-12-15"
  },
  "reports": {
   "works": 0,
@@ -28,8 +31,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -46,8 +49,8 @@
   "minecraft"
  ],
  "softOff": {
-  "class": "partial",
-  "why": "has network channels"
+  "class": "restart",
+  "why": "@redirect into the game's classes; has network channels"
  },
- "lacks": 0
+ "lacks": 2
 }

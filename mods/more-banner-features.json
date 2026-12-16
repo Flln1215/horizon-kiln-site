@@ -7,7 +7,7 @@
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/more-banner-features",
  "author": "DomiIRL",
- "description": "Banners as Cape, Hats, on Horses, Boats, Happy Ghasts, more layers and more!",
+ "description": "Wear a banner as a cape or hat, put it on a horse, boat or happy ghast, hang it from blocks and add more layers!",
  "needs": [
   "Mixin: 8 points inside the game's methods",
   "Sheets.BANNER_PATTERN_BASE",
@@ -27,8 +27,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-15",
-  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
   "file": "MoreBannerFeatures-2.4.2+26.3-fabric.jar",
   "published": "2026-12-04"
  },

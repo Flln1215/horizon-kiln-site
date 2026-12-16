@@ -10,11 +10,11 @@
  "description": "Infinity Cave adds a seemingly infinite cave system beneath the  bedrock layer increasing it from -64 to -128. With this comes many new challenges and an overall different way of experiencing PvE.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (14 classes, 14 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-16 (4a693bd9) (14 classes, 14 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-15",
-  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
   "file": "infinity-cave-0.93-fabric.jar",
   "published": "2026-12-09"
  },

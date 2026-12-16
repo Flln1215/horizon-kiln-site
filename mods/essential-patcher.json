@@ -10,11 +10,11 @@
  "description": "This is a mod for users who want more control over Essential's cosmetics, telemetry, ads, purchase prompts, and client-side behavior.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (17 classes, 40 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-16 (4a693bd9) (17 classes, 40 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-15",
-  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
   "file": "essentialpatcher-26.3-Fabric-1.0.11.jar",
   "published": "2026-12-10"
  },

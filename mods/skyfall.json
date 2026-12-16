@@ -1,7 +1,7 @@
 {
  "id": "skyfall",
  "name": "SkyFall for Hypixel Skyblock",
- "version": "2.5.1",
+ "version": "2.5.2",
  "status": "no-plans",
  "statusLabel": "No plans yet",
  "statusMeaning": "Calls something that is not on Kiln's roadmap yet. Parts of it may already run.",
@@ -18,10 +18,10 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-15",
-  "kiln": "development build 2026-12-15 (4a693bd9)",
-  "file": "skyfall-2.5.1+mc26.3.jar",
-  "published": "2026-12-02"
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
+  "file": "skyfall-2.5.2+mc26.3.jar",
+  "published": "2026-12-15"
  },
  "reports": {
   "works": 0,
@@ -31,8 +31,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-12-03",
-  "kiln": "development build 2026-12-03 (573669bf)",
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"

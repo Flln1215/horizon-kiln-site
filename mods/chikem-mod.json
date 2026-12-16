@@ -7,7 +7,7 @@
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/chikem-mod",
  "author": "Prarambha369",
- "description": "Chickem Where It has Special  Power & Hoomans Can Ride it.\nRide special chickens, breed rare variants, and find GolChick loot in treasure sources.",
+ "description": "Breed, hatch, and ride four special chickens, each with its own ability.",
  "needs": [
   "ChickenRenderer.extractRenderState()",
   "LivingEntity.isJumping()"
@@ -16,8 +16,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-15",
-  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
   "file": "chikem-mod-1.5.0.jar",
   "published": "2026-11-08"
  },

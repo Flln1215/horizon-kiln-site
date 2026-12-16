@@ -7,7 +7,7 @@
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/played",
  "author": "Tenkayro",
- "description": "Played is a lightweight Fabric mod that tracks local playtime for singleplayer worlds and multiplayer servers, with a total playtime display and optional Mod Menu config.",
+ "description": "Played is a lightweight Fabric mod that tracks your playtime in singleplayer worlds and on multiplayer servers. It stores your time locally and shows your overall total. If you have Mod Menu installed, you can open Played’s settings from there.",
  "needs": [
   "Mixin: 1 point inside the game's methods"
  ],
@@ -15,8 +15,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-15",
-  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
   "file": "played-26.11.0.jar",
   "published": "2026-11-13"
  },

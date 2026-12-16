@@ -10,11 +10,11 @@
  "description": "Client-only mod that records death locations, lets you track one, and shows an arrow + world marker so you can find your stuff again. Works in single player and on servers without needing a server install.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (54 classes, 130 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-16 (4a693bd9) (54 classes, 130 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-15",
-  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
   "file": "deathhound-26.3-1.0.2+fabric.jar",
   "published": "2026-12-15"
  },

@@ -10,11 +10,11 @@
  "description": "A multi-platform Minecraft mod that syncs server-side explored areas to clients' Xaero's World Map.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (140 classes, 268 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-16 (4a693bd9) (140 classes, 268 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-15",
-  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
   "file": "mapsyncer-1.0.5-fabric-26.3.jar",
   "published": "2026-12-12"
  },

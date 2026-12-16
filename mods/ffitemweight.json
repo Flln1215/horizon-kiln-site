@@ -10,11 +10,11 @@
  "description": "Adds weight and encumbrance built dynamically from crafting recipes and data. Insanely configurable.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (122 classes, 200 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-16 (4a693bd9) (122 classes, 200 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-15",
-  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
   "file": "ffitemweight-0.10.4+26.3-fabric.jar",
   "published": "2026-12-10"
  },

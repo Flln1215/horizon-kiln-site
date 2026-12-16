@@ -10,11 +10,11 @@
  "description": "Adds a Reroll button to the enchanting table that reshuffles all three enchantment options. Free by default, with an optional XP cost you can turn on in the config.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (20 classes, 21 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-16 (4a693bd9) (20 classes, 21 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-15",
-  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
   "file": "enchant-reroll-1.0.0.jar",
   "published": "2026-10-02"
  },

@@ -1,0 +1,64 @@
+{
+ "id": "openziti-mc",
+ "name": "OpenZiti MC",
+ "version": "0.5.0.mc26.3",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
+ "url": "https://modrinth.com/mod/openziti-mc",
+ "author": "dovholuknf",
+ "description": "Host and join Minecraft worlds over zrok or OpenZiti. Friends join by a name like my-world, with a free zrok account or an OpenZiti identity. No port forwarding, no public IP, nothing opened.",
+ "needs": [
+  "Mixin: 3 points inside the game's methods",
+  "net.minecraft.client.server.LanServerPinger",
+  "net.minecraft.server.commands.PublishCommand",
+  "org.lwjgl.sdl.SDLDialog",
+  "org.lwjgl.sdl.SDL_DialogFileCallback",
+  "org.lwjgl.sdl.SDL_DialogFileFilter",
+  "org.lwjgl.sdl.SDL_DialogFileFilter.Buffer",
+  "org.lwjgl.system.MemoryUtil",
+  "JoinMultiplayerScreen.join()"
+ ],
+ "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Mixin (0.5)",
+ "evidence": "Not run: Java did not start.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
+  "file": "openziti-mc-0.5.0.mc26.3.jar",
+  "published": "2026-12-15"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "run": {
+  "passed": false,
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
+  "ticks": 0,
+  "hud": false,
+  "why": "Java did not start"
+ },
+ "entrypoints": {
+  "main": 1,
+  "client": 1,
+  "modmenu": 1,
+  "voicechat": 1
+ },
+ "mixins": true,
+ "depends": [
+  "cloth-config",
+  "fabric-api",
+  "fabricloader",
+  "java",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "restart",
+  "why": "@redirect into the game's classes; runs threads of its own"
+ },
+ "lacks": 8
+}

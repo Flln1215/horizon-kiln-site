@@ -1,7 +1,7 @@
 {
  "id": "simpleattackindicator",
  "name": "SimpleAttackIndicator",
- "version": "1.0.4",
+ "version": "2.0.0",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
@@ -13,10 +13,10 @@
  "evidence": "No classes at the top level of the file (only nested jars); not scanned.",
  "library": false,
  "scanned": {
-  "date": "2026-12-15",
-  "kiln": "development build 2026-12-15 (4a693bd9)",
-  "file": "attackindicator-1.0.4-universal.jar",
-  "published": "2026-12-10"
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
+  "file": "attackindicator-2.0.0-universal.jar",
+  "published": "2026-12-15"
  },
  "reports": {
   "works": 0,

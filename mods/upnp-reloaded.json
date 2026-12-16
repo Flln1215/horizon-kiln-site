@@ -10,11 +10,11 @@
  "description": "A lightweight plugin that automatically handles port forwarding on supported routers using UPnP with no manual router configuration required.",
  "needs": [],
  "roadmap": "",
- "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers. Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (1 classes, 0 members). Not run yet.",
+ "evidence": "Server-side mod: Kiln runs mods' code on Horizon's single-player server, not on dedicated servers. Everything its code calls is covered by Kiln development build 2026-12-16 (4a693bd9) (1 classes, 0 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-15",
-  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
   "file": "UPnP-1.0.0-Fabric-1.21+.jar",
   "published": "2026-09-29"
  },

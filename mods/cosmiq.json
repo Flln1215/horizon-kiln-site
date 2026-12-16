@@ -1,7 +1,7 @@
 {
  "id": "cosmiq",
  "name": "Cosmiq",
- "version": "0.5.6-26.3-fabric",
+ "version": "0.5.7-26.3-fabric",
  "status": "not-checked",
  "statusLabel": "Not checked",
  "statusMeaning": "In the catalogue, not checked yet.",
@@ -10,12 +10,12 @@
  "description": "Cosmetics, Morphs, emotes, friends, Quests and free world hosting for Minecraft",
  "needs": [],
  "roadmap": "",
- "evidence": "file too big to scan (98041795 bytes)",
+ "evidence": "file too big to scan (98085230 bytes)",
  "library": false,
  "scanned": {
   "date": "2026-12-14",
-  "kiln": "development build 2026-12-15 (4a693bd9)",
-  "file": "cosmiq-0.5.6-26.3-fabric.jar",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
+  "file": "cosmiq-0.5.7-26.3-fabric.jar",
   "published": "2026-12-15"
  },
  "reports": {

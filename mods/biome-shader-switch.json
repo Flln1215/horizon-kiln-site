@@ -10,11 +10,11 @@
  "description": "★ Shader switching based on the player's location: biomes, altitude, or underwater. Requires Iris & Oculus. Automatically switches shaders according to your configuration.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (45 classes, 106 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-16 (4a693bd9) (45 classes, 106 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-15",
-  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
   "file": "BiomeShaderSwitch-2.3.jar",
   "published": "2026-11-26"
  },

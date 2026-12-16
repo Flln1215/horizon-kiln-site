@@ -1,7 +1,7 @@
 {
  "id": "advanced-core-info",
  "name": "Advanced Core Info (ACI)",
- "version": "26.3-1.6.0",
+ "version": "26.3-1.7.0",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -15,10 +15,10 @@
  "evidence": "",
  "library": true,
  "scanned": {
-  "date": "2026-12-15",
-  "kiln": "development build 2026-12-15 (4a693bd9)",
-  "file": "AdvancedCoreInfo-fabric-26.3-1.6.0.jar",
-  "published": "2026-11-25"
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
+  "file": "AdvancedCoreInfo-fabric-26.3-1.7.0.jar",
+  "published": "2026-12-15"
  },
  "reports": {
   "works": 0,

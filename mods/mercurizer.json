@@ -7,7 +7,7 @@
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/mercurizer",
  "author": "_Slib",
- "description": "Better performance for low-end PCs, potato PCs. Possibly on mobile, and also on some mid- or high-end PCs",
+ "description": "Better performance on low-end and potato PCs and mobile",
  "needs": [
   "an access widener",
   "Mixin: 3 points inside the game's methods",
@@ -57,8 +57,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-15",
-  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
   "file": "mercurizer-26.3-1.0.2+0.9.4.jar",
   "published": "2026-12-13"
  },

@@ -10,11 +10,11 @@
  "description": "This project adds search bars to chest and shulker boxes to help you find items by highlighting matching words.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (23 classes, 43 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-16 (4a693bd9) (23 classes, 43 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-15",
-  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
   "file": "chestsearch-fabric-2.0.1+26.3.jar",
   "published": "2026-12-14"
  },

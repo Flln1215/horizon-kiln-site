@@ -6,7 +6,7 @@
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/auto_elytra",
- "author": "Montaro",
+ "author": "M0ntaro",
  "description": "Auto-equips your Elytra when you double-jump.",
  "needs": [
   "Gui.getChat()"
@@ -15,8 +15,8 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-15",
-  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
   "file": "AE_2.0.0U26.3.X.jar",
   "published": "2026-11-29"
  },

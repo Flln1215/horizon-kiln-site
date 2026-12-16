@@ -1,7 +1,7 @@
 {
  "id": "auto-connect",
  "name": "Auto Connect",
- "version": "26.9.1+fabric-26.3",
+ "version": "26.12.1+fabric-26.3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -15,10 +15,10 @@
  "evidence": "",
  "library": false,
  "scanned": {
-  "date": "2026-12-15",
-  "kiln": "development build 2026-12-15 (4a693bd9)",
-  "file": "autoconnect-fabric-26.9.1-26.3.jar",
-  "published": "2026-09-18"
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
+  "file": "autoconnect-fabric-26.12.1-26.3.jar",
+  "published": "2026-12-15"
  },
  "reports": {
   "works": 0,

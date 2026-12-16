@@ -1,7 +1,7 @@
 {
  "id": "emerald-isle-flora",
  "name": "Emerald Isle Flora",
- "version": "1.7.0+26.3-fabric",
+ "version": "1.7.1+26.3-fabric",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -11,17 +11,16 @@
  "needs": [
   "net.minecraft.client.renderer.blockentity.ShelfRenderer",
   "Consumables.POISONOUS_POTATO",
-  "SignBlockEntity.tick()",
-  "TreeGrower.OAK"
+  "SignBlockEntity.tick()"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-15",
-  "kiln": "development build 2026-12-15 (4a693bd9)",
-  "file": "emeraldisleflora-fabric-1.7.0+mc26.3.jar",
-  "published": "2026-12-14"
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
+  "file": "emeraldisleflora-fabric-1.7.1+mc26.3.jar",
+  "published": "2026-12-15"
  },
  "reports": {
   "works": 0,
@@ -31,8 +30,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-12-15",
-  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -55,5 +54,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); generates in the world"
  },
- "lacks": 4
+ "lacks": 3
 }

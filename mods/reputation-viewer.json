@@ -1,0 +1,39 @@
+{
+ "id": "reputation-viewer",
+ "name": "Reputation Viewer",
+ "version": "0.5.0",
+ "status": "not-checked",
+ "statusLabel": "Not checked",
+ "statusMeaning": "In the catalogue, not checked yet.",
+ "url": "https://modrinth.com/mod/reputation-viewer",
+ "author": "settingdust",
+ "description": "See the reputation of the villagers",
+ "needs": [],
+ "roadmap": "",
+ "evidence": "No classes at the top level of the file (only nested jars); not scanned.",
+ "library": false,
+ "scanned": {
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
+  "file": "ReputationViewer-0.5.0.dirty.jar",
+  "published": "2026-12-15"
+ },
+ "reports": {
+  "works": 0,
+  "partly": 0,
+  "broken": 0,
+  "latest": []
+ },
+ "entrypoints": {},
+ "mixins": false,
+ "depends": [
+  "fabric-language-kotlin",
+  "fabricloader",
+  "minecraft"
+ ],
+ "softOff": {
+  "class": "safe",
+  "why": "no code"
+ },
+ "lacks": 0
+}

@@ -1,7 +1,7 @@
 {
  "id": "raccoons-tapkamc",
  "name": "RACCOONS!",
- "version": "1.7.0",
+ "version": "2.0.1",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -9,12 +9,14 @@
  "author": "TapkaMC",
  "description": "Hide your snacks. The raccoons are here.",
  "needs": [
+  "FakePlayer.get()",
   "BlockEntityRenderState.addGeckolibData()",
   "BlockEntityRenderState.getOrDefaultGeckolibData()",
   "LivingEntityRenderState.getOrDefaultGeckolibData()",
   "SoundEvents.CAT_PURR_BABY",
   "BiomeTags.IS_SAVANNA",
   "BiomeTags.SPAWNS_SNOW_FOXES",
+  "EntityProcessor.NOP",
   "TamableAnimal.feed()",
   "MoveControl.setWait()",
   "GroundPathNavigation.setCanWalkOverFences()",
@@ -36,6 +38,7 @@
   "Merchant.getLookControl()",
   "Merchant.getMaxHealth()",
   "Merchant.getMoveControl()",
+  "Merchant.getName()",
   "Merchant.getNavigation()",
   "Merchant.getOwner()",
   "Merchant.getPassengers()",
@@ -45,20 +48,17 @@
   "Merchant.getSpeed()",
   "Merchant.getTarget()",
   "Merchant.getType()",
-  "Merchant.getVehicle()",
-  "Merchant.getX()",
-  "Merchant.getY()",
-  "Merchant.getYRot()",
+  "Merchant.getUUID()",
   "and 20 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-15",
-  "kiln": "development build 2026-12-15 (4a693bd9)",
-  "file": "raccoons-1.7.0+mc26.3.jar",
-  "published": "2026-12-14"
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
+  "file": "raccoons-2.0.1+mc26.3.jar",
+  "published": "2026-12-15"
  },
  "reports": {
   "works": 0,
@@ -68,8 +68,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-12-14",
-  "kiln": "development build 2026-12-14 (4a693bd9)",
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -92,5 +92,5 @@
   "class": "partial",
   "why": "registers blocks, items or entities (they stay, inert); has network channels; generates in the world"
  },
- "lacks": 92
+ "lacks": 101
 }

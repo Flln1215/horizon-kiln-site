@@ -1,7 +1,7 @@
 {
  "id": "magnatour",
  "name": "Magnatour",
- "version": "v26.3-alpha",
+ "version": "v26.3-beta",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -44,22 +44,22 @@
   "Mth.triangleWave()",
   "WeightedList.contains()",
   "DamageSources.sonicBoom()",
+  "AreaEffectCloud.getRadiusOnUse()",
   "Crackiness.GOLEM",
   "Crackiness.byFraction()",
   "EntityType.canSpawnFarFromPlayer()",
   "LivingEntity.dropFromLootTable()",
   "LivingEntity.getLastHurtByPlayerMemoryTime()",
-  "LivingEntity.shouldDropExperience()",
   "and 29 more"
  ],
  "roadmap": "Minecraft's libraries and client API (0.2), Code next to data (0.3), Machines (0.4), Mixin (0.5)",
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-15",
-  "kiln": "development build 2026-12-15 (4a693bd9)",
-  "file": "Magnatour-26.3-alpha.jar",
-  "published": "2026-11-07"
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
+  "file": "Magnatour-26.3-beta.jar",
+  "published": "2026-12-15"
  },
  "reports": {
   "works": 0,
@@ -69,8 +69,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -90,5 +90,5 @@
   "class": "restart",
   "why": "@redirect and @wrap-operation into the game's classes; registers blocks, items or entities (they stay, inert); runs threads of its own; has network channels; generates in the world"
  },
- "lacks": 79
+ "lacks": 99
 }

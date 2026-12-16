@@ -1,22 +1,25 @@
 {
  "id": "sneaky-picking",
  "name": "Sneaky Picking",
- "version": "1.1.1",
- "status": "not-checked",
- "statusLabel": "Not checked",
- "statusMeaning": "In the catalogue, not checked yet.",
+ "version": "1.2.0+26.3-fabric",
+ "status": "planned",
+ "statusLabel": "Planned",
+ "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
  "url": "https://modrinth.com/mod/sneaky_picking",
  "author": "ProstStuff",
  "description": "Only allow picking up items from click or sneaking. It's actually keybind configurable.",
- "needs": [],
- "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (53 classes, 65 members). Not run yet.",
+ "needs": [
+  "net.fabricmc.fabric.api.event.client.player.ClientHotbarScrollEvents",
+  "net.fabricmc.fabric.api.event.client.player.ClientHotbarScrollEvents.Allow"
+ ],
+ "roadmap": "Code next to data (0.3)",
+ "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-15",
-  "kiln": "development build 2026-12-15 (4a693bd9)",
-  "file": "sneaky_picking-1.1.1.jar",
-  "published": "2026-09-18"
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
+  "file": "sneaky_picking-1.2.0+26.3-fabric.jar",
+  "published": "2026-12-15"
  },
  "reports": {
   "works": 0,
@@ -26,8 +29,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"
@@ -47,5 +50,5 @@
   "class": "partial",
   "why": "has network channels"
  },
- "lacks": 0
+ "lacks": 2
 }

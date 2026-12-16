@@ -10,11 +10,11 @@
  "description": "Lets you cycle your inventory through the hotbar: swap a whole inventory row or swap just the selected item (in your hand) with other items in that column. Great for cycling through tools and weapons!",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (16 classes, 25 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-16 (4a693bd9) (16 classes, 25 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-15",
-  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
   "file": "swap-it_26.1-26.4_fabric_v1.0.jar",
   "published": "2026-12-10"
  },

@@ -1,7 +1,7 @@
 {
  "id": "chainveinfabric",
  "name": "ChainVeinFabric",
- "version": "4.1.2+26.3",
+ "version": "4.2.0+26.3",
  "status": "planned",
  "statusLabel": "Planned",
  "statusMeaning": "Calls something that is on Kiln's roadmap. Parts of it may already run.",
@@ -17,10 +17,10 @@
  "evidence": "Not run: Java did not start.",
  "library": false,
  "scanned": {
-  "date": "2026-12-15",
-  "kiln": "development build 2026-12-15 (4a693bd9)",
-  "file": "ChainVeinFabric-4.1.2+26.3.jar",
-  "published": "2026-10-14"
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
+  "file": "ChainVeinFabric-4.2.0+26.3.jar",
+  "published": "2026-12-15"
  },
  "reports": {
   "works": 0,
@@ -30,8 +30,8 @@
  },
  "run": {
   "passed": false,
-  "date": "2026-11-14",
-  "kiln": "development build 2026-11-14 (fa70eeb)",
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
   "ticks": 0,
   "hud": false,
   "why": "Java did not start"

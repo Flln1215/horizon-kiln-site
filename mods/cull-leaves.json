@@ -10,11 +10,11 @@
  "description": "Adds culling to leaf blocks, providing a huge performance boost over vanilla.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (28 classes, 29 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-16 (4a693bd9) (28 classes, 29 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-15",
-  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
   "file": "cullleaves-fabric-4.1.2+26.3.jar",
   "published": "2026-10-10"
  },

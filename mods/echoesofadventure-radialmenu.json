@@ -10,11 +10,11 @@
  "description": "A highly customizable radial menu for Minecraft. Easily bind commands and keybindings to a visual wheel with a built-in GUI editor and per-world configurations.",
  "needs": [],
  "roadmap": "",
- "evidence": "Everything its code calls is covered by Kiln development build 2026-12-15 (4a693bd9) (56 classes, 140 members). Not run yet.",
+ "evidence": "Everything its code calls is covered by Kiln development build 2026-12-16 (4a693bd9) (56 classes, 140 members). Not run yet.",
  "library": false,
  "scanned": {
-  "date": "2026-12-15",
-  "kiln": "development build 2026-12-15 (4a693bd9)",
+  "date": "2026-12-16",
+  "kiln": "development build 2026-12-16 (4a693bd9)",
   "file": "echoesofadventure_radialmenu-fabric-26.3-1.1.2.jar",
   "published": "2026-12-14"
  },
